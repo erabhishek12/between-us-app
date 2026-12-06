@@ -24,6 +24,13 @@ app — see [`docs/media/`](docs/media) and [`docs/GRAPHICS.md`](docs/GRAPHICS.m
 
 ---
 
+## The site
+
+**https://erabhishek12.github.io/between-us-app/** — seven pages: the pitch, all
+21 games, an install guide for Windows/Android/web, **every SmartScreen and Play
+Protect warning drawn screen by screen with the button to press**, downloads with
+checksums, FAQ and privacy. Source in [`site/`](site).
+
 ## Downloads
 
 | what | where |
