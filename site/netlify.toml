@@ -1,0 +1,5 @@
+# Used only if this folder itself is deployed (Netlify "Base directory: site")
+# or dragged in as its own repository. Publishing "." keeps the paths working.
+[build]
+  command = ""
+  publish = "."

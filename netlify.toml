@@ -1,0 +1,89 @@
+# Netlify configuration for the promo site.
+#
+# WHY THIS FILE EXISTS
+# --------------------
+# The repo holds three unrelated things: an app source tree (with a package.json),
+# a design-docs folder, and site/ — seven plain HTML pages with nothing to compile.
+# Left to itself, Netlify guesses: it sees a package.json and wants to run
+# `npm run build`, or it sees a _config.yml and decides the project is Jekyll and
+# runs `bundle exec jekyll build`, which fails with exit code 10 because there is
+# no Gemfile. Both guesses are wrong. This file states the truth: there is no
+# build, and the folder to publish is site/.
+
+[build]
+  # empty command = publish the files as they are
+  command = ""
+  publish = "site"
+
+[build.environment]
+  NODE_VERSION = "20"
+  # belt and braces: nothing to install, nothing to run
+  NPM_FLAGS = "--dry-run"
+
+# ── caching ───────────────────────────────────────────────────────────────────
+# HTML changes on every edit, assets never change under the same name.
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# ── tidy URLs ────────────────────────────────────────────────────────────────
+# /install works as well as /install.html, so links read nicely in a message.
+[[redirects]]
+  from = "/install"
+  to = "/install.html"
+  status = 200
+
+[[redirects]]
+  from = "/games"
+  to = "/games.html"
+  status = 200
+
+[[redirects]]
+  from = "/warnings"
+  to = "/warnings.html"
+  status = 200
+
+[[redirects]]
+  from = "/download"
+  to = "/versions.html"
+  status = 200
+
+[[redirects]]
+  from = "/faq"
+  to = "/faq.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 200
+
+# ── keep the build scripts out of the published site ─────────────────────────
+# site/ also contains the Python generators that produce the pages. They are
+# useful in the repo and noise on the web.
+[[redirects]]
+  from = "/pg_*.py"
+  to = "/index.html"
+  status = 404
+
+[[redirects]]
+  from = "/build_common.py"
+  to = "/index.html"
+  status = 404
