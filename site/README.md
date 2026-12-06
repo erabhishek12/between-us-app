@@ -17,7 +17,7 @@ can never drift apart.
 
 - **https://erabhishek12.github.io/between-us-app/**
 - Downloads as one file:
-  [between-us-promo-site-v1.0.0.zip](https://drive.google.com/file/d/1k6HWnOOYVlb2hn8R-9hyeJO4TQsR9jcV/view)
+  [between-us-promo-site-v1.0.1.zip](https://drive.google.com/file/d/15vNX1FUM5efQ3l9I968pqo6hQ6Ky6XZ5/view)
   (10.2 MB, unzip and open `index.html` — works offline)
 
 Deployed by [`.github/workflows/pages.yml`](../.github/workflows/pages.yml). Pages'
