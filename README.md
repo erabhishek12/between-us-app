@@ -8,6 +8,20 @@ Built for long-distance couples: everything works offline on one device, and the
 that are *about* the two of you (notes, chat, puzzle, memories) sync through Supabase
 when you both sign in.
 
+## See it
+
+![Between Us](docs/media/showcase-hero.png)
+
+| | |
+|---|---|
+| ![Home](docs/media/anim/boot.gif) | ![Library](docs/media/anim/library.gif) |
+| **Cold start → Home** | **The 17-game library** |
+
+![A round of Tic-Tac-Toe](docs/media/anim/tic-tac-toe.gif)
+
+*A round of Tic-Tac-Toe being played. Every image here is captured from the running
+app — see [`docs/media/`](docs/media) and [`docs/GRAPHICS.md`](docs/GRAPHICS.md).*
+
 ---
 
 ## Downloads
@@ -35,6 +49,8 @@ notes and sealed notes, chat with "miss you" nudges, memories, the couple puzzle
 progress export.
 
 **Docs:** [`DESKTOP.md`](DESKTOP.md) build/design notes for the desktop shell ·
+[`docs/GRAPHICS.md`](docs/GRAPHICS.md) the graphics and animation pipeline ·
+[`docs/media/`](docs/media) screenshots, GIFs and the walkthrough video ·
 [`docs/`](docs) the design system, content specs and audits ·
 [`APK-GUIDE.md`](APK-GUIDE.md) how the Android build is produced.
 
@@ -84,6 +100,8 @@ android/        Capacitor Android project (Gradle)
 supabase/       SQL migrations + the notify-partner Edge Function
 docs/           design system, content specs, audits
 promo/          reel scripts and rendered promo videos
+tools/media/    capture_media.py, encode.py, board.py — regenerates all media
+docs/media/     screenshots, animations, showcase boards
 ```
 
 ## Tech
