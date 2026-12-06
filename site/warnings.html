@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security warnings explained — Between Us</title>
+<meta name="description" content="Every Windows SmartScreen and Android Play Protect warning you will see when installing Between Us, drawn screen by screen, with the exact button to press and how to verify the download first.">
+<meta name="theme-color" content="#FF2D78">
+<meta property="og:title" content="Security warnings explained — Between Us">
+<meta property="og:description" content="Every Windows SmartScreen and Android Play Protect warning you will see when installing Between Us, drawn screen by screen, with the exact button to press and how to verify the download first.">
+<meta property="og:image" content="assets/showcase-hero.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/mark.png">
+<link rel="preload" href="assets/fonts/baloo2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="warnings">
+<div class="ground" aria-hidden="true"></div>
+<header class="nav">
+  <a class="brand" href="index.html"><img src="assets/mark.png" alt="" width="30" height="30"> Between&nbsp;Us</a>
+  <nav class="nav-links" id="navLinks" aria-label="Main"><a href="index.html">Home</a><a href="games.html">Games</a><a href="install.html">Install</a><a href="warnings.html" aria-current=page>Warnings</a><a href="versions.html">Download</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a></nav>
+  <div class="nav-actions">
+    <a class="btn btn-sm" href="versions.html#download"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg> Get the app</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › <span>Warnings</span></nav>
+    <span class="kicker">Before you begin</span>
+    <h1>You will see a warning.<br>Here is exactly what it looks like.</h1>
+    <p class="lead" style="max-width:60ch;margin-top:14px">
+      Between Us is not sold through the Microsoft Store or Google Play, and the files are
+      not signed with a paid certificate. Windows and Android therefore warn you the first
+      time — every time you install an app from outside their stores, for every developer,
+      not just this one. Nothing is wrong with the file. Below is each screen, in order,
+      with the button to press.
+    </p>
+    <div class="grid grid-2" style="margin-top:22px">
+      <div class="note note-ok">
+  <div class="note-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></div>
+  <div><h4>It appears once</h4><p>After you allow it the first time, the app opens with no warning at all — from the shortcut, the Start menu or the home screen.</p></div>
+</div>
+      <div class="note note-ok">
+  <div class="note-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div>
+  <div><h4>You can check the file first</h4><p>Every build has a SHA-256 you can compare before running anything — see the <a href='versions.html#verify'>download page</a>.</p></div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ WINDOWS ═════════════════════════════ -->
+<section class="section" id="windows">
+  <div class="wrap">
+    <span class="kicker">Windows 10 / 11</span>
+    <h2>Three notices, in this order</h2>
+    <p class="lead" style="max-width:58ch">Download notice in the browser, then SmartScreen
+    when you run the file, then a browser warning only if you keep a second copy.</p>
+
+    <!-- figure 1 -->
+    <div class="figrow" style="margin-top:30px">
+      <div>
+        <h3 style="font-size:20px;margin-bottom:6px">1 · The browser's download warning</h3>
+        <p class="muted" style="font-size:15px">Chrome and Edge cannot virus-scan an
+        <span class="mono">.exe</span> that has no download reputation, so the download
+        bubble says so. It is not a detection.</p>
+        <div class="desktop-frame" style="margin-top:14px">
+          <div class="desktop-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <div class="desktop-url">github.com/erabhishek12/between-us-app/releases</div>
+          </div>
+          <div style="padding:22px 18px;background:#F7F7F9">
+            <div class="os-dialog" style="margin:0 auto">
+              <div class="t">
+                <span style="font-size:20px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 9v5M12 17h.01"/></svg></span>
+                <b>Between-Us-Setup-1.0.0.exe isn't commonly downloaded</b>
+              </div>
+              <p>Make sure you trust Between-Us-Setup-1.0.0.exe before opening it. Chrome can't scan
+              this file for viruses because it is not a common download.</p>
+              <div class="os-btns">
+                <button class="os-btn">Discard</button>
+                <button class="os-btn hl">Keep</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:10px;font-size:14px"><b>Press “Keep”.</b> If a second sheet
+        appears — <i>“This file is dangerous”</i> — it will offer
+        <b>Keep anyway</b>; that option only exists once you have clicked through the first.</p>
+      </div>
+
+      <div>
+        <h3 style="font-size:20px;margin-bottom:6px">2 · SmartScreen, when you run it</h3>
+        <p class="muted" style="font-size:15px">The blue full-screen notice. This is the one
+        that worries people, and it is the most routine of the three.</p>
+        <div class="desktop-frame" style="margin-top:14px">
+          <div class="desktop-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <div class="desktop-url">Between-Us-Setup-1.0.0.exe</div>
+          </div>
+          <div style="padding:26px 20px;background:#0B3D91;color:#fff">
+            <div style="font-size:15px;font-weight:700;margin-bottom:14px">Windows protected your PC</div>
+            <p style="font-size:12.5px;color:#D6E4FF;margin:0 0 6px">
+              Microsoft Defender SmartScreen prevented an unrecognised app from starting.
+              Running this app might put your PC at risk.</p>
+            <p style="font-size:12.5px;color:#D6E4FF;margin:0 0 16px">
+              <b style="color:#fff">App:</b> Between-Us-Setup-1.0.0.exe<br>
+              <b style="color:#fff">Publisher:</b> Unknown publisher</p>
+            <div style="display:flex;gap:10px;align-items:center">
+              <span class="os-btn hl" style="background:#fff;border-color:#fff;color:#0B3D91">More info</span>
+              <button class="os-btn" style="background:transparent;border-color:#7FA8FF;color:#fff">Don't run</button>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:10px;font-size:14px"><b>Press “More info”, then
+        “Run anyway”.</b> The button only appears after you expand More info — that is
+        deliberate on Microsoft's part, and it is why people think they are stuck.</p>
+      </div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:26px">
+      <div class="note note-warn">
+  <div class="note-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+  <div><h4>What “Unknown publisher” means</h4><p>The file has no Authenticode signature, so Windows has no name to show. Signing certificates require a paid annual subscription and an identity verification; without one, the publisher field is blank for every app in the world.</p></div>
+</div>
+      <div class="note note-info">
+  <div class="note-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5 12 19.5a5 5 0 0 1-7-7l8-8a3.5 3.5 0 0 1 5 5l-8 8a2 2 0 0 1-3-3l7-7"/></svg></div>
+  <div><h4>If “Run anyway” is missing</h4><p>Right-click the downloaded file → <b>Properties</b> → tick <b>Unblock</b> near the bottom → <b>Apply</b>. Windows marks files that came from the internet with a zone flag; clearing it removes the block.</p></div>
+</div>
+    </div>
+
+    <h3 style="font-size:20px;margin:34px 0 6px">3 · The second copy: “Windows cannot verify the publisher”</h3>
+    <p class="muted" style="font-size:15px;max-width:60ch">If you download again after an
+    update you may see the older-style UAC dialog instead of SmartScreen. Same cause, same
+    answer.</p>
+    <div class="desktop-frame" style="margin-top:14px;max-width:520px">
+      <div class="desktop-bar">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <div class="desktop-url">User Account Control</div>
+      </div>
+      <div style="padding:22px;background:#1F1F1F;color:#fff">
+        <div style="font-size:13px;font-weight:700;margin-bottom:10px">Do you want to allow this app to make changes to your device?</div>
+        <p style="font-size:12px;color:#C9C9C9;margin:0 0 14px">
+          <b style="color:#fff">Between Us</b><br>
+          Publisher: Unknown<br>
+          File origin: Downloaded from the Internet</p>
+        <div style="display:flex;gap:8px;justify-content:flex-end">
+          <button class="os-btn">No</button>
+          <button class="os-btn hl primary">Yes</button>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:10px;font-size:14px"><b>Press “Yes”</b> — and note it is the
+    <i>per-user</i> installer, so it does not actually need administrator rights; the
+    prompt is Windows being cautious about the file's origin.</p>
+
+    <div class="note note-ok" style="margin-top:26px">
+      <div class="note-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></div>
+      <div>
+        <h4>How to know the file is genuinely ours</h4>
+        <p>Open a Command Prompt where you downloaded it and run
+        <code>certutil -hashfile Between-Us-Setup-1.0.0.exe SHA256</code>. The first line of output
+        should be
+        <code style="word-break:break-all">964c936268939b3cc13fb5cf45854422fea74d842da265ae34e0b16d374352b0</code>.
+        If it matches, you have the exact build published here — the warning was only about
+        paperwork. Full list on <a href="versions.html#verify">the download page</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ ANDROID ═════════════════════════════ -->
+<section class="section" id="android">
+  <div class="wrap">
+    <span class="kicker">Android</span>
+    <h2>Two sheets, in this order</h2>
+    <p class="lead" style="max-width:58ch">Android guards side-loading with two separate
+    screens: one about the <i>source</i> (your browser), one about the <i>app</i> (Play Protect).</p>
+
+    <div class="figrow" style="margin-top:30px">
+      <div>
+        <h3 style="font-size:20px;margin-bottom:6px">1 · “Your phone is not allowed to install unknown apps”</h3>
+        <p class="muted" style="font-size:15px">This is about Chrome or Files, not about
+        Between Us. Android requires you to grant the app you downloaded <i>with</i> the
+        right to install packages.</p>
+        <div class="phone" style="margin-top:14px">
+          <div class="phone-screen">
+            <div class="phone-status"><span>9:41</span><span>◍ ⋯ ▮</span></div>
+            <div class="phone-body">
+              <div style="font-size:15px;font-weight:700;color:#1B1B1F;line-height:1.3;margin-top:8px">
+                For your security, your phone is not allowed to install unknown apps from this source.
+              </div>
+              <p style="font-size:12px;color:#5A5A66;margin-top:10px;line-height:1.5">
+                You can allow Chrome to install apps from this source in Settings.
+              </p>
+              <div style="flex:1"></div>
+              <div style="display:flex;gap:10px;justify-content:flex-end">
+                <button class="os-btn ghost">Cancel</button>
+                <button class="os-btn hl primary" style="background:#1A73E8;border-color:#1A73E8">Settings</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:10px;font-size:14px"><b>Press “Settings”</b>, switch on
+        <b>Allow from this source</b> for Chrome (or Files), then press Back — the install
+        screen is waiting underneath.</p>
+      </div>
+
+      <div>
+        <h3 style="font-size:20px;margin-bottom:6px">2 · “Unsafe app blocked” / “App scan recommended”</h3>
+        <p class="muted" style="font-size:15px">Play Protect's sheet. It says the app was
+        not scanned by Google and was not installed from the Play Store — both true of
+        every side-loaded app.</p>
+        <div class="phone" style="margin-top:14px">
+          <div class="phone-screen" style="background:#fff">
+            <div class="phone-status"><span>9:42</span><span>◍ ⋯ ▮</span></div>
+            <div class="phone-body">
+              <div style="display:grid;place-items:center;margin-top:18px">
+                <div style="width:52px;height:52px;border-radius:50%;background:#FEF3E2;display:grid;place-items:center;font-size:26px"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 5 7 9 7 9s7-4 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+              </div>
+              <div style="text-align:center;font-size:15px;font-weight:700;color:#1B1B1F;margin-top:14px">
+                Unsafe app blocked
+              </div>
+              <p style="font-size:12px;color:#5A5A66;text-align:center;line-height:1.5;margin-top:8px">
+                Between Us was not scanned by Google. It may be harmful. Play Protect is
+                on for this device.
+              </p>
+              <div style="flex:1"></div>
+              <button class="os-btn" style="width:100%;margin-bottom:8px;text-align:center">OK</button>
+              <button class="os-btn hl" style="width:100%;text-align:center;background:#fff;border-color:#D5D5DA">
+                More details · Install anyway
+              </button>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:10px;font-size:14px"><b>Press “More details”, then
+        “Install anyway”.</b> On older Android versions the button is simply
+        <b>Install anyway</b> under the same sheet.</p>
+      </div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:26px">
+      <div class="note note-info">
+  <div class="note-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div>
+  <div><h4>Play Protect scans, it does not approve</h4><p>It compares an app against Google's reputation data. An app released by an individual, never uploaded to Play, has no reputation to find — so the sheet appears. It is not a virus detection.</p></div>
+</div>
+      <div class="note note-warn">
+  <div class="note-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+  <div><h4>Install the APK from GitHub only</h4><p>Anyone can re-pack an APK. Get it from the release page and compare the SHA-256. A modified APK would fail that check.</p></div>
+</div>
+    </div>
+
+    <div class="note note-ok" style="margin-top:16px">
+      <div class="note-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></div>
+      <div>
+        <h4>Check the APK before installing</h4>
+        <p>On Windows: <code>certutil -hashfile BetweenUs-1.0-release-signed.apk SHA256</code>.
+        On Linux or macOS: <code>sha256sum BetweenUs-1.0-release-signed.apk</code>. Expected:
+        <code style="word-break:break-all">961c868db1158b80ecf850094eb910fa0b6b94eccf4832bfb6dd78c1b5999960</code></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ AFTER ═══════════════════════════════ -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Afterwards</span>
+    <h2>It never asks again</h2>
+    <div class="grid grid-3" style="margin-top:20px">
+      <div class="card">
+        <h4>Windows</h4>
+        <p class="muted" style="font-size:14.5px;margin:6px 0 0">SmartScreen only inspects
+        the file the first time it is run. The installed app launches from the Start menu
+        and the Desktop shortcut with no prompt.</p>
+      </div>
+      <div class="card">
+        <h4>Android</h4>
+        <p class="muted" style="font-size:14.5px;margin:6px 0 0">The “allow from this source”
+        switch stays on for that browser, so future updates install in two taps. Play Protect
+        may re-scan the new version and show the sheet once more.</p>
+      </div>
+      <div class="card">
+        <h4>If you are unsure</h4>
+        <p class="muted" style="font-size:14.5px;margin:6px 0 0">Don't install it. Use the
+        <a href="https://beetween-us.netlify.app" target="_blank" rel="noopener">web version</a>
+        instead — same app, nothing to allow, nothing to trust with install rights.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.png" alt="" width="30" height="30"> Between&nbsp;Us</a>
+        <p style="margin-top:12px;max-width:34ch">A private little world for two — twenty games, notes, chat and memories. Free, no ads, no tracking.</p>
+        <p class="muted" style="font-size:13px">Made by Abhishek Kumar · Patna, Bihar</p>
+      </div>
+      <div>
+        <h5>Pages</h5>
+        <a href="index.html">Home</a><a href="games.html">Games</a><a href="install.html">Install</a><a href="warnings.html">Warnings</a><a href="versions.html">Download</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a>
+      </div>
+      <div>
+        <h5>Elsewhere</h5>
+        <a href="https://github.com/erabhishek12/between-us-app">Source on GitHub</a>
+        <a href="https://github.com/erabhishek12/between-us-app/releases/tag/v1.0.0">All releases</a>
+        <a href="https://beetween-us.netlify.app">Web version</a>
+        <a href="mailto:naturelensbyabhi@gmail.com">Email the maker</a>
+      </div>
+    </div>
+    <p style="margin-top:26px;font-size:12.5px">© <span id="year">2026</span> Abhishek Kumar. The artwork, card text and sounds are original to this project.</p>
+  </div>
+</footer>
+<script src="js/site.js" defer></script>
+</body>
+</html>
