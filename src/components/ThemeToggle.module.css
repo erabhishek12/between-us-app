@@ -1,0 +1,71 @@
+/*
+ * A sun / crescent / split disc, drawn in CSS.
+ *
+ * The project bans text glyphs and SVG in favour of raster assets, but there
+ * is no sun-moon art in the set yet and a theme control that shows the wrong
+ * state is worse than one drawn with a border-radius. This is three divs and
+ * no network request; it can be swapped for a PNG pair later without
+ * touching the component.
+ */
+
+.btn {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  flex-shrink: 0;
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+.btn:active { transform: scale(0.92); }
+
+.glyph {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+}
+
+.disc {
+  position: relative;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  transition: background var(--dur-base) var(--ease-standard),
+              box-shadow var(--dur-base) var(--ease-standard);
+}
+
+/* ---- LIGHT: a filled sun with a soft corona -------------------------- */
+.glyph[data-mode='light'] .disc {
+  background: var(--sunny);
+  box-shadow: 0 0 0 2px rgba(255, 194, 75, 0.28);
+}
+
+/* ---- DARK: a crescent, made by punching a hole with a second shadow -- */
+.glyph[data-mode='dark'] .disc {
+  background: transparent;
+  box-shadow: inset -4px -1px 0 0 var(--lilac);
+}
+
+/* ---- SYSTEM: half and half ------------------------------------------ */
+.glyph[data-mode='system'] .disc {
+  background: linear-gradient(90deg, var(--sunny) 0 50%, var(--lilac) 50% 100%);
+}
+
+/* A dot confirming automatic mode is live, tinted by what it resolved to. */
+.autoDot {
+  position: absolute;
+  bottom: 4px;
+  right: 6px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .disc { transition: none; }
+}

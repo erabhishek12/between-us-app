@@ -1,0 +1,182 @@
+.host { background: var(--screen-bg); }
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  height: var(--hud-height);
+  padding: 0 var(--sp-3);
+  flex-shrink: 0;
+}
+
+.iconBtn {
+  display: grid;
+  place-items: center;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-title);
+  color: var(--pink-700);
+}
+
+.spacer { flex: 1; }
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-4);
+  width: min(100%, 460px);
+  margin: 0 var(--sp-4);
+  padding: var(--sp-8) var(--sp-5);
+  background: var(--surface);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-lg);
+  text-align: center;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  text-align: left;
+  width: 100%;
+}
+
+.steps li { display: flex; gap: var(--sp-3); align-items: flex-start; }
+
+.num {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 24px; height: 24px;
+  border-radius: var(--r-pill);
+  background: var(--accent);
+  color: var(--text-on-accent);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-display);
+}
+
+.status {
+  font-size: var(--fs-meta);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+  color: var(--text-meta);
+  font-weight: var(--fw-heading);
+}
+
+.body { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+
+.loading {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  color: var(--text-meta);
+  font-size: var(--fs-display-2);
+}
+
+.guideBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--layer-modal);
+  display: grid;
+  place-items: center;
+  padding: var(--sp-4);
+  background: rgba(58, 31, 43, 0.42);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.guideSheet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-4);
+  width: min(100%, 440px);
+  max-height: 86svh;
+  overflow-y: auto;
+  padding: var(--sp-6) var(--sp-5) calc(var(--sp-5) + var(--safe-bottom));
+  background: var(--surface);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-xl);
+  text-align: center;
+  animation: sheetIn var(--dur-slow) var(--ease-settle);
+}
+@keyframes sheetIn {
+  from { opacity: 0; transform: translateY(24px) scale(0.94); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ------------------------------------------ long-distance connection pill */
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 var(--sp-2);
+  height: 24px;
+  border-radius: var(--r-pill);
+  background: var(--surface-tint);
+  color: var(--text-meta);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  letter-spacing: var(--tracking-meta);
+  white-space: nowrap;
+}
+
+.link i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-meta);
+  opacity: 0.5;
+}
+
+.linkOn { background: var(--mint-100, #D9F7EC); color: var(--mint-700, #0F7B5A); }
+.linkOn i { background: var(--mint-500, #2ECFA0); opacity: 1; animation: linkPulse 1.6s ease-in-out infinite; }
+
+@keyframes linkPulse { 50% { opacity: 0.35; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .linkOn i { animation: none; }
+}
+
+/* ----------------------------------------------------- session summary */
+
+.summaryRow {
+  display: flex; gap: var(--sp-5); justify-content: center;
+  margin: var(--sp-2) 0;
+}
+.summaryRow span {
+  display: flex; flex-direction: column; align-items: center;
+  font-size: var(--fs-meta); color: var(--text-meta);
+}
+.summaryRow b {
+  font-family: var(--font-display); font-size: var(--fs-heading);
+  color: var(--accent); line-height: 1.1;
+}
+
+.endActions { display: flex; flex-direction: column; gap: var(--sp-2); width: min(100%, 260px); }
+
+/* Dark theme: the connected-link pill. */
+:root[data-theme='dark'] .linkOn { background: #1F3A30; color: #8FDCB6; }
+
+/* ---- guide steps with diagrams ---- */
+.stepBody {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.steps li[data-has-art='true'] {
+  align-items: flex-start;
+  padding-bottom: 6px;
+}

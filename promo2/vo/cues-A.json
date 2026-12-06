@@ -1,0 +1,72 @@
+{
+ "film": "A",
+ "lines": [
+  {
+   "id": "A1",
+   "path": "/home/user/couple-game/promo2/vo/A1.mp3",
+   "start": 0.85,
+   "dur": 5.496,
+   "end": 6.346
+  },
+  {
+   "id": "A2",
+   "path": "/home/user/couple-game/promo2/vo/A2.mp3",
+   "start": 6.766,
+   "dur": 4.344,
+   "end": 11.11
+  },
+  {
+   "id": "A3",
+   "path": "/home/user/couple-game/promo2/vo/A3.mp3",
+   "start": 11.51,
+   "dur": 6.696,
+   "end": 18.206
+  },
+  {
+   "id": "A4",
+   "path": "/home/user/couple-game/promo2/vo/A4.mp3",
+   "start": 18.626,
+   "dur": 6.528,
+   "end": 25.154
+  },
+  {
+   "id": "A5",
+   "path": "/home/user/couple-game/promo2/vo/A5.mp3",
+   "start": 25.614,
+   "dur": 7.416,
+   "end": 33.03
+  },
+  {
+   "id": "A6",
+   "path": "/home/user/couple-game/promo2/vo/A6.mp3",
+   "start": 33.47,
+   "dur": 5.688,
+   "end": 39.158
+  },
+  {
+   "id": "A7",
+   "path": "/home/user/couple-game/promo2/vo/A7.mp3",
+   "start": 39.618,
+   "dur": 6.216,
+   "end": 45.834
+  },
+  {
+   "id": "A8",
+   "path": "/home/user/couple-game/promo2/vo/A8.mp3",
+   "start": 46.334,
+   "dur": 4.824,
+   "end": 51.158
+  }
+ ],
+ "cues": [
+  0.43,
+  6.346,
+  11.09,
+  18.206,
+  25.194,
+  33.05,
+  39.198,
+  45.914
+ ],
+ "total": 54.058
+}

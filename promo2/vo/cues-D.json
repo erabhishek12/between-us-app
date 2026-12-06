@@ -1,0 +1,42 @@
+{
+ "film": "D",
+ "lines": [
+  {
+   "id": "D1",
+   "path": "/home/user/couple-game/promo2/vo/D1.mp3",
+   "start": 0.85,
+   "dur": 3.456,
+   "end": 4.306
+  },
+  {
+   "id": "D2",
+   "path": "/home/user/couple-game/promo2/vo/D2.mp3",
+   "start": 4.706,
+   "dur": 5.304,
+   "end": 10.01
+  },
+  {
+   "id": "D3",
+   "path": "/home/user/couple-game/promo2/vo/D3.mp3",
+   "start": 10.43,
+   "dur": 10.008,
+   "end": 20.438
+  },
+  {
+   "id": "D4",
+   "path": "/home/user/couple-game/promo2/vo/D4.mp3",
+   "start": 20.878,
+   "dur": 9.648,
+   "end": 30.526
+  }
+ ],
+ "cues": [
+  0.43,
+  4.286,
+  10.01,
+  14.614,
+  20.458,
+  26.247
+ ],
+ "total": 33.726
+}

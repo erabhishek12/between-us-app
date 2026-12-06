@@ -1,0 +1,191 @@
+/**
+ * animations.css — the motion specification, in CSS.
+ *
+ * Timings come from ANIMATION.md. Only transform and opacity are animated:
+ * both are compositor-only, so they hold 60fps on a mid-range phone.
+ *
+ * Every animation here has a matching reduced-motion override at the bottom.
+ */
+
+/* ------------------------------------------------------- 4. Deck intro (760ms) */
+
+@keyframes deckRise {
+  0%   { opacity: 0; transform: translateY(40px) scale(0.88) rotateX(18deg); }
+  60%  { opacity: 1; }
+  100% { opacity: 1; transform: none; }
+}
+
+.animDeckIntro {
+  animation: deckRise 760ms var(--ease-out-soft) both;
+}
+
+/* ---------------------------------------------------------- 5. Shuffle (1500ms)
+ * Three layers riffle out, cross over, and settle back into a stack.
+ * Layers are phase-offset so it reads as a real riffle rather than a wobble.
+ */
+
+@keyframes riffleLeft {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  18%  { transform: translate(-38%, -12%) rotate(-14deg); }
+  38%  { transform: translate(-14%, 6%) rotate(-5deg); }
+  58%  { transform: translate(-30%, -8%) rotate(-11deg); }
+  78%  { transform: translate(-6%, 2%) rotate(-3deg); }
+  100% { transform: translate(-7px, 7px) rotate(-2.5deg); }
+}
+
+@keyframes riffleRight {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  18%  { transform: translate(36%, -14%) rotate(15deg); }
+  38%  { transform: translate(12%, 4%) rotate(6deg); }
+  58%  { transform: translate(28%, -10%) rotate(12deg); }
+  78%  { transform: translate(4%, 1%) rotate(2deg); }
+  100% { transform: translate(-3px, 3px) rotate(-1deg); }
+}
+
+@keyframes riffleCentre {
+  0%   { transform: translate(0, 0) rotate(0deg) scale(1); }
+  22%  { transform: translate(0, -18%) rotate(3deg) scale(1.04); }
+  46%  { transform: translate(0, 4%) rotate(-2deg) scale(0.99); }
+  70%  { transform: translate(0, -8%) rotate(1deg) scale(1.02); }
+  100% { transform: none; }
+}
+
+.shuffling .layer1 { animation: riffleLeft   1500ms var(--ease-card) both; }
+.shuffling .layer2 { animation: riffleRight  1500ms var(--ease-card) both; }
+.shuffling .layer3 { animation: riffleCentre 1500ms var(--ease-card) both; }
+
+/* ------------------------------------------------------------ 6. Draw (900ms)
+ * The card lifts off the stack, travels to centre stage, and settles.
+ */
+
+@keyframes cardTravel {
+  0%   { opacity: 0; transform: translate3d(0, 30%, -120px) rotateZ(-6deg) scale(0.72); }
+  35%  { opacity: 1; transform: translate3d(0, 6%, 40px) rotateZ(2deg) scale(0.94); }
+  70%  { transform: translate3d(0, -2%, 10px) rotateZ(-1deg) scale(1.03); }
+  100% { opacity: 1; transform: none; }
+}
+
+.animDraw { animation: cardTravel 900ms var(--ease-card) both; }
+
+/* ------------------------------------------------------- 8. Reveal (staggered)
+ * Content fades up after the flip lands, 90ms apart, so the eye is led.
+ */
+
+@keyframes revealUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.revealStagger > * {
+  animation: revealUp 320ms var(--ease-out-soft) both;
+}
+.revealStagger > *:nth-child(1) { animation-delay: 60ms; }
+.revealStagger > *:nth-child(2) { animation-delay: 150ms; }
+.revealStagger > *:nth-child(3) { animation-delay: 240ms; }
+
+/* ------------------------------------------------- 10. Complete / pass exit */
+
+@keyframes completeExit {
+  0%   { opacity: 1; transform: none; }
+  30%  { transform: scale(1.04) rotateZ(1deg); }
+  100% { opacity: 0; transform: translate3d(0, -18%, 60px) scale(0.9) rotateZ(4deg); }
+}
+
+@keyframes passExit {
+  0%   { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translate3d(-40%, 14%, -40px) rotateZ(-8deg) scale(0.92); }
+}
+
+.animComplete { animation: completeExit 520ms var(--ease-in-soft) both; }
+.animPass     { animation: passExit 400ms var(--ease-in-soft) both; }
+
+/* ------------------------------------------------------ specular sheen sweep */
+
+@keyframes sheenSweep {
+  0%   { transform: translateX(-120%) skewX(-12deg); opacity: 0; }
+  40%  { opacity: 0.75; }
+  100% { transform: translateX(120%) skewX(-12deg); opacity: 0; }
+}
+
+.animSheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    transparent 40%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 60%
+  );
+  animation: sheenSweep 900ms var(--ease-standard) 200ms both;
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------------- misc feedback */
+
+@keyframes popIn {
+  0%   { opacity: 0; transform: scale(0.7); }
+  70%  { transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.animPop { animation: popIn 320ms var(--ease-settle) both; }
+
+@keyframes floatUpFade {
+  0%   { opacity: 0; transform: translateY(0) scale(0.6); }
+  20%  { opacity: 1; transform: translateY(-18px) scale(1.15); }
+  100% { opacity: 0; transform: translateY(-110px) scale(0.9); }
+}
+.animFloat { animation: floatUpFade 1400ms var(--ease-out-soft) both; }
+
+@keyframes pulseRing {
+  0%   { transform: scale(1); opacity: 0.55; }
+  100% { transform: scale(1.7); opacity: 0; }
+}
+.animPulse { animation: pulseRing 700ms var(--ease-out-soft) both; }
+
+@keyframes shakeNo {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+.animShake { animation: shakeNo 260ms var(--ease-standard); }
+
+/* --------------------------------------------------------- 13. Reduced motion
+ * Shuffle becomes a single opacity dip. Flip is instant. Draw is a crossfade.
+ * The state machine is unchanged — only the presentation.
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  .shuffling .layer1,
+  .shuffling .layer2,
+  .shuffling .layer3 {
+    animation: none;
+  }
+  .shuffling { animation: dipOpacity 200ms ease both; }
+  @keyframes dipOpacity {
+    50% { opacity: 0.5; }
+  }
+
+  .animDraw {
+    animation: fadeOnly 120ms ease both;
+  }
+  @keyframes fadeOnly {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  .animComplete,
+  .animPass {
+    animation: fadeOut 120ms ease both;
+  }
+  @keyframes fadeOut {
+    to { opacity: 0; }
+  }
+
+  .revealStagger > * {
+    animation: fadeOnly 120ms ease both;
+  }
+
+  .animSheen::after { animation: none; opacity: 0; }
+  .animFloat { animation-duration: 600ms; }
+}

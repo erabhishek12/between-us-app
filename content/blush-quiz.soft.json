@@ -1,0 +1,6508 @@
+{
+  "version": 1,
+  "gameId": "blush-quiz",
+  "_note": "GENERATED from blush-quiz.json by tools/split-bands.py. Do not edit by hand — edit the combined file and re-run.",
+  "band": "soft",
+  "items": [
+    {
+      "id": "bq-soft-001",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they most want to be kissed right now?",
+      "hi": "अभी वो सबसे ज़्यादा कहाँ किस चाहेंगे?",
+      "choices": [
+        {
+          "en": "Forehead",
+          "hi": "माथा"
+        },
+        {
+          "en": "Cheek",
+          "hi": "गाल"
+        },
+        {
+          "en": "Neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Lips",
+          "hi": "होंठ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-002",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What makes them blush fastest?",
+      "hi": "किस चीज़ से वो सबसे जल्दी शरमाते हैं?",
+      "choices": [
+        {
+          "en": "A compliment",
+          "hi": "तारीफ़"
+        },
+        {
+          "en": "Being stared at",
+          "hi": "घूरा जाना"
+        },
+        {
+          "en": "A whisper",
+          "hi": "फुसफुसाहट"
+        },
+        {
+          "en": "Being teased",
+          "hi": "छेड़ा जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-003",
+      "band": "soft",
+      "category": "touch",
+      "en": "Which touch do they like most?",
+      "hi": "उन्हें कौन सी छुअन सबसे पसंद है?",
+      "choices": [
+        {
+          "en": "Hand on the back",
+          "hi": "पीठ पर हाथ"
+        },
+        {
+          "en": "Fingers in hair",
+          "hi": "बालों में उँगलियाँ"
+        },
+        {
+          "en": "Held hand",
+          "hi": "पकड़ा हुआ हाथ"
+        },
+        {
+          "en": "Arm around waist",
+          "hi": "कमर पर बाँह"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-004",
+      "band": "soft",
+      "category": "romance",
+      "en": "What is their idea of a perfect evening in?",
+      "hi": "घर पर परफ़ेक्ट शाम उनके लिए क्या है?",
+      "choices": [
+        {
+          "en": "Film and cuddling",
+          "hi": "फ़िल्म और चिपकना"
+        },
+        {
+          "en": "Cooking together",
+          "hi": "साथ खाना बनाना"
+        },
+        {
+          "en": "Talking for hours",
+          "hi": "घंटों बातें"
+        },
+        {
+          "en": "Music and dancing",
+          "hi": "म्यूज़िक और डांस"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-005",
+      "band": "soft",
+      "category": "words",
+      "en": "How do they prefer to be complimented?",
+      "hi": "उन्हें तारीफ़ कैसे पसंद है?",
+      "choices": [
+        {
+          "en": "Out loud in front of others",
+          "hi": "सबके सामने ज़ोर से"
+        },
+        {
+          "en": "Quietly in the ear",
+          "hi": "कान में धीरे"
+        },
+        {
+          "en": "In a message",
+          "hi": "मैसेज में"
+        },
+        {
+          "en": "Shown, not said",
+          "hi": "करके दिखाओ, कहो मत"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-006",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they notice first on a date?",
+      "hi": "डेट पर वो सबसे पहले क्या नोटिस करेंगे?",
+      "choices": [
+        {
+          "en": "Your smile",
+          "hi": "तुम्हारी मुस्कान"
+        },
+        {
+          "en": "Your outfit",
+          "hi": "तुम्हारे कपड़े"
+        },
+        {
+          "en": "Your perfume",
+          "hi": "तुम्हारी ख़ुशबू"
+        },
+        {
+          "en": "Your confidence",
+          "hi": "तुम्हारा आत्मविश्वास"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-007",
+      "band": "soft",
+      "category": "touch",
+      "en": "Which is their favourite kind of hug?",
+      "hi": "उन्हें कौन सा हग सबसे पसंद है?",
+      "choices": [
+        {
+          "en": "Tight and long",
+          "hi": "कसकर और लंबा"
+        },
+        {
+          "en": "From behind",
+          "hi": "पीछे से"
+        },
+        {
+          "en": "Quick and sweet",
+          "hi": "झट से और प्यारा"
+        },
+        {
+          "en": "The rocking kind",
+          "hi": "झुलाने वाला"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-008",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would embarrass them most in public?",
+      "hi": "सबके सामने उन्हें सबसे ज़्यादा क्या शर्मिंदा करेगा?",
+      "choices": [
+        {
+          "en": "Being kissed",
+          "hi": "किस किया जाना"
+        },
+        {
+          "en": "Being sung to",
+          "hi": "गाना सुनाया जाना"
+        },
+        {
+          "en": "Loud compliments",
+          "hi": "ज़ोर से तारीफ़"
+        },
+        {
+          "en": "Dancing",
+          "hi": "नाचना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-009",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What is the fastest way to make them smile?",
+      "hi": "उन्हें मुस्कुराने का सबसे तेज़ तरीक़ा क्या है?",
+      "choices": [
+        {
+          "en": "A silly joke",
+          "hi": "बेवकूफ़ मज़ाक"
+        },
+        {
+          "en": "Food",
+          "hi": "खाना"
+        },
+        {
+          "en": "A hug",
+          "hi": "एक हग"
+        },
+        {
+          "en": "Their name said softly",
+          "hi": "धीरे से नाम बुलाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-010",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Which do they find most attractive?",
+      "hi": "उन्हें सबसे आकर्षक क्या लगता है?",
+      "choices": [
+        {
+          "en": "A good laugh",
+          "hi": "अच्छी हँसी"
+        },
+        {
+          "en": "Kind eyes",
+          "hi": "प्यारी आँखें"
+        },
+        {
+          "en": "A calm voice",
+          "hi": "शांत आवाज़"
+        },
+        {
+          "en": "Confidence",
+          "hi": "आत्मविश्वास"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-011",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where do they most like being touched, gently?",
+      "hi": "उन्हें धीरे से कहाँ छुआ जाना पसंद है?",
+      "choices": [
+        {
+          "en": "The back of the neck",
+          "hi": "गर्दन के पीछे"
+        },
+        {
+          "en": "The wrist",
+          "hi": "कलाई"
+        },
+        {
+          "en": "The lower back",
+          "hi": "कमर के नीचे"
+        },
+        {
+          "en": "The face",
+          "hi": "चेहरा"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-012",
+      "band": "soft",
+      "category": "touch",
+      "en": "How long do they want a goodbye kiss to last?",
+      "hi": "विदाई का किस कितनी देर चले, वो चाहेंगे?",
+      "choices": [
+        {
+          "en": "A quick peck",
+          "hi": "झट से"
+        },
+        {
+          "en": "Three seconds",
+          "hi": "तीन सेकंड"
+        },
+        {
+          "en": "Ten seconds",
+          "hi": "दस सेकंड"
+        },
+        {
+          "en": "Until you are late",
+          "hi": "जब तक देर न हो जाए"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-013",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they rather hear?",
+      "hi": "वो क्या सुनना पसंद करेंगे?",
+      "choices": [
+        {
+          "en": "I missed you",
+          "hi": "तुम्हारी याद आई"
+        },
+        {
+          "en": "You look beautiful",
+          "hi": "तुम ख़ूबसूरत लग रहे हो"
+        },
+        {
+          "en": "I am proud of you",
+          "hi": "मुझे तुम पर गर्व है"
+        },
+        {
+          "en": "I chose you again",
+          "hi": "मैंने फिर तुम्हें चुना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-014",
+      "band": "soft",
+      "category": "romance",
+      "en": "What makes them feel most wanted?",
+      "hi": "उन्हें सबसे ज़्यादा चाहा हुआ कब लगता है?",
+      "choices": [
+        {
+          "en": "Being held",
+          "hi": "थामा जाना"
+        },
+        {
+          "en": "Being listened to",
+          "hi": "सुना जाना"
+        },
+        {
+          "en": "Being surprised",
+          "hi": "सरप्राइज़ मिलना"
+        },
+        {
+          "en": "Being missed",
+          "hi": "याद किया जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-015",
+      "band": "soft",
+      "category": "romance",
+      "en": "Which setting feels most romantic to them?",
+      "hi": "उन्हें कौन सी जगह सबसे रोमांटिक लगती है?",
+      "choices": [
+        {
+          "en": "Rooftop at night",
+          "hi": "रात को छत"
+        },
+        {
+          "en": "Rain outside",
+          "hi": "बाहर बारिश"
+        },
+        {
+          "en": "Candles at home",
+          "hi": "घर पर मोमबत्तियाँ"
+        },
+        {
+          "en": "A quiet beach",
+          "hi": "शांत समंदर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-016",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What is their weakness?",
+      "hi": "उनकी कमज़ोरी क्या है?",
+      "choices": [
+        {
+          "en": "Forehead kisses",
+          "hi": "माथे पर किस"
+        },
+        {
+          "en": "Neck touches",
+          "hi": "गर्दन छूना"
+        },
+        {
+          "en": "Being praised",
+          "hi": "तारीफ़ मिलना"
+        },
+        {
+          "en": "Slow dancing",
+          "hi": "धीमा डांस"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-017",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How do they react to being flirted with?",
+      "hi": "फ़्लर्ट करने पर वो कैसे रिएक्ट करते हैं?",
+      "choices": [
+        {
+          "en": "Flirt right back",
+          "hi": "पलटकर फ़्लर्ट"
+        },
+        {
+          "en": "Go quiet",
+          "hi": "चुप हो जाना"
+        },
+        {
+          "en": "Laugh it off",
+          "hi": "हँसकर टाल देना"
+        },
+        {
+          "en": "Blush hard",
+          "hi": "ख़ूब शरमाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-018",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would make them say yes instantly?",
+      "hi": "किस बात पर वो तुरंत हाँ कह देंगे?",
+      "choices": [
+        {
+          "en": "A surprise trip",
+          "hi": "सरप्राइज़ सफ़र"
+        },
+        {
+          "en": "A whole day in bed",
+          "hi": "पूरा दिन बिस्तर में"
+        },
+        {
+          "en": "Their favourite food",
+          "hi": "पसंदीदा खाना"
+        },
+        {
+          "en": "A long drive",
+          "hi": "लंबी ड्राइव"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-019",
+      "band": "soft",
+      "category": "reaction",
+      "en": "Which of these do they secretly enjoy?",
+      "hi": "इनमें से क्या उन्हें चुपके से अच्छा लगता है?",
+      "choices": [
+        {
+          "en": "Being taken care of",
+          "hi": "देखभाल पाना"
+        },
+        {
+          "en": "Being teased",
+          "hi": "छेड़ा जाना"
+        },
+        {
+          "en": "Being chased",
+          "hi": "पीछा किया जाना"
+        },
+        {
+          "en": "Being spoiled",
+          "hi": "लाड़ मिलना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-020",
+      "band": "soft",
+      "category": "romance",
+      "en": "What is their favourite time to be close?",
+      "hi": "उन्हें पास आने का कौन सा वक़्त सबसे पसंद है?",
+      "choices": [
+        {
+          "en": "Early morning",
+          "hi": "सुबह-सुबह"
+        },
+        {
+          "en": "Lazy afternoon",
+          "hi": "सुस्त दोपहर"
+        },
+        {
+          "en": "Late night",
+          "hi": "देर रात"
+        },
+        {
+          "en": "Just before sleep",
+          "hi": "सोने से ठीक पहले"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-021",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What do they like most about your voice?",
+      "hi": "तुम्हारी आवाज़ में उन्हें क्या सबसे अच्छा लगता है?",
+      "choices": [
+        {
+          "en": "When you laugh",
+          "hi": "जब तुम हँसते हो"
+        },
+        {
+          "en": "When you whisper",
+          "hi": "जब तुम फुसफुसाते हो"
+        },
+        {
+          "en": "When you say their name",
+          "hi": "जब नाम लेते हो"
+        },
+        {
+          "en": "When you are sleepy",
+          "hi": "जब नींद में हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-022",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want to be woken up?",
+      "hi": "उन्हें कैसे जगाया जाना पसंद है?",
+      "choices": [
+        {
+          "en": "With a kiss",
+          "hi": "किस से"
+        },
+        {
+          "en": "With chai or coffee",
+          "hi": "चाय या कॉफ़ी से"
+        },
+        {
+          "en": "Slowly, no rush",
+          "hi": "धीरे से, बिना जल्दी"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-023",
+      "band": "soft",
+      "category": "romance",
+      "en": "What is the most romantic thing you could do tonight?",
+      "hi": "आज रात सबसे रोमांटिक क्या कर सकते हो?",
+      "choices": [
+        {
+          "en": "Cook for them",
+          "hi": "उनके लिए खाना बनाना"
+        },
+        {
+          "en": "Massage",
+          "hi": "मालिश"
+        },
+        {
+          "en": "Slow dance",
+          "hi": "धीमा डांस"
+        },
+        {
+          "en": "Just listen",
+          "hi": "बस सुनना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-024",
+      "band": "soft",
+      "category": "words",
+      "en": "Which compliment would land hardest?",
+      "hi": "कौन सी तारीफ़ सबसे गहरी लगेगी?",
+      "choices": [
+        {
+          "en": "You are beautiful",
+          "hi": "तुम ख़ूबसूरत हो"
+        },
+        {
+          "en": "You are so easy to love",
+          "hi": "तुमसे प्यार करना आसान है"
+        },
+        {
+          "en": "I am lucky",
+          "hi": "मैं ख़ुशक़िस्मत हूँ"
+        },
+        {
+          "en": "You feel like home",
+          "hi": "तुम घर जैसे लगते हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-025",
+      "band": "soft",
+      "category": "romance",
+      "en": "What is their favourite kind of attention?",
+      "hi": "उन्हें किस तरह का ध्यान सबसे पसंद है?",
+      "choices": [
+        {
+          "en": "Undivided listening",
+          "hi": "पूरा ध्यान से सुनना"
+        },
+        {
+          "en": "Physical closeness",
+          "hi": "शारीरिक नज़दीकी"
+        },
+        {
+          "en": "Little surprises",
+          "hi": "छोटे सरप्राइज़"
+        },
+        {
+          "en": "Being defended",
+          "hi": "उनका पक्ष लेना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-026",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they never admit out loud?",
+      "hi": "वो ज़ोर से कभी क्या नहीं मानेंगे?",
+      "choices": [
+        {
+          "en": "They love the attention",
+          "hi": "उन्हें ध्यान पाना पसंद है"
+        },
+        {
+          "en": "They get jealous",
+          "hi": "उन्हें जलन होती है"
+        },
+        {
+          "en": "They reread your messages",
+          "hi": "वो तुम्हारे मैसेज दोबारा पढ़ते हैं"
+        },
+        {
+          "en": "They planned this",
+          "hi": "ये सब उन्होंने प्लान किया था"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-027",
+      "band": "soft",
+      "category": "touch",
+      "en": "Which is their ideal amount of PDA?",
+      "hi": "सबके सामने कितना प्यार दिखाना उन्हें ठीक लगता है?",
+      "choices": [
+        {
+          "en": "Hand holding only",
+          "hi": "बस हाथ पकड़ना"
+        },
+        {
+          "en": "Arm around",
+          "hi": "बाँह डालना"
+        },
+        {
+          "en": "A quick kiss",
+          "hi": "झट से किस"
+        },
+        {
+          "en": "None at all",
+          "hi": "कुछ भी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-028",
+      "band": "soft",
+      "category": "romance",
+      "en": "What makes them feel most loved?",
+      "hi": "उन्हें सबसे ज़्यादा प्यार कब महसूस होता है?",
+      "choices": [
+        {
+          "en": "Words",
+          "hi": "शब्दों से"
+        },
+        {
+          "en": "Touch",
+          "hi": "छुअन से"
+        },
+        {
+          "en": "Time together",
+          "hi": "साथ बिताए वक़्त से"
+        },
+        {
+          "en": "Small acts",
+          "hi": "छोटे कामों से"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-029",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Which look of yours do they like most?",
+      "hi": "तुम्हारा कौन सा अंदाज़ उन्हें सबसे पसंद है?",
+      "choices": [
+        {
+          "en": "Dressed up",
+          "hi": "सजा-धजा"
+        },
+        {
+          "en": "Just woken up",
+          "hi": "अभी-अभी जगा हुआ"
+        },
+        {
+          "en": "Comfortable at home",
+          "hi": "घर पर आराम में"
+        },
+        {
+          "en": "Focused on something",
+          "hi": "किसी काम में डूबा हुआ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-030",
+      "band": "soft",
+      "category": "romance",
+      "en": "What is the sweetest thing they have thought about you?",
+      "hi": "तुम्हारे बारे में उन्होंने सबसे प्यारा क्या सोचा है?",
+      "choices": [
+        {
+          "en": "That you are kind",
+          "hi": "कि तुम अच्छे हो"
+        },
+        {
+          "en": "That you are theirs",
+          "hi": "कि तुम उनके हो"
+        },
+        {
+          "en": "That you are beautiful",
+          "hi": "कि तुम ख़ूबसूरत हो"
+        },
+        {
+          "en": "That you are enough",
+          "hi": "कि तुम काफ़ी हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-031",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they most want a goodnight kiss?",
+      "hi": "गुडनाइट किस वो सबसे ज़्यादा कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Forehead",
+          "hi": "माथा"
+        },
+        {
+          "en": "Cheek",
+          "hi": "गाल"
+        },
+        {
+          "en": "Nose",
+          "hi": "नाक"
+        },
+        {
+          "en": "Lips",
+          "hi": "होंठ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-032",
+      "band": "soft",
+      "category": "romance",
+      "en": "What kind of date would they pick on a dull Tuesday?",
+      "hi": "बोरिंग मंगलवार की डेट वो क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Home cooking",
+          "hi": "घर का खाना"
+        },
+        {
+          "en": "Long walk",
+          "hi": "लंबी सैर"
+        },
+        {
+          "en": "A film",
+          "hi": "फ़िल्म"
+        },
+        {
+          "en": "Dessert only",
+          "hi": "सिर्फ़ मिठाई"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-033",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want to be woken on a holiday?",
+      "hi": "छुट्टी पर जगाना वो कैसे चाहेंगे?",
+      "choices": [
+        {
+          "en": "Soft voice",
+          "hi": "नरम आवाज़"
+        },
+        {
+          "en": "A kiss",
+          "hi": "एक किस"
+        },
+        {
+          "en": "Tea in bed",
+          "hi": "बिस्तर पर चाय"
+        },
+        {
+          "en": "Let them sleep",
+          "hi": "सोने दो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-034",
+      "band": "soft",
+      "category": "romance",
+      "en": "Which gift would leave them quiet in a good way?",
+      "hi": "कौन सी गिफ़्ट से वो अच्छे से चुप हों?",
+      "choices": [
+        {
+          "en": "A letter",
+          "hi": "एक पत्र"
+        },
+        {
+          "en": "A playlist",
+          "hi": "प्लेलिस्ट"
+        },
+        {
+          "en": "A plant",
+          "hi": "एक पौधा"
+        },
+        {
+          "en": "A trip plan",
+          "hi": "ट्रिप प्लान"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-035",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they want to sit together in a cafe?",
+      "hi": "कैफ़े में साथ कहाँ बैठना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Window seat",
+          "hi": "खिड़की सीट"
+        },
+        {
+          "en": "Corner booth",
+          "hi": "कोने का बूथ"
+        },
+        {
+          "en": "Near counter",
+          "hi": "काउंटर पास"
+        },
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-036",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want a fight to end?",
+      "hi": "लड़ाई खत्म वो कैसे चाहेंगे?",
+      "choices": [
+        {
+          "en": "A hug",
+          "hi": "हग"
+        },
+        {
+          "en": "A walk",
+          "hi": "सैर"
+        },
+        {
+          "en": "Food",
+          "hi": "खाना"
+        },
+        {
+          "en": "Silence then talk",
+          "hi": "चुप फिर बात"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-037",
+      "band": "soft",
+      "category": "romance",
+      "en": "Which weather makes them want to stay in with you?",
+      "hi": "किस मौसम में साथ घर रहना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Heavy rain",
+          "hi": "तेज़ बारिश"
+        },
+        {
+          "en": "Cold wind",
+          "hi": "सर्द हवा"
+        },
+        {
+          "en": "Too hot",
+          "hi": "बहुत गर्मी"
+        },
+        {
+          "en": "Foggy morning",
+          "hi": "कोहरे वाली सुबह"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-038",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they want written in a bag note?",
+      "hi": "बैग के नोट में क्या लिखा चाहेंगे?",
+      "choices": [
+        {
+          "en": "Come home safe",
+          "hi": "घर सुरक्षित आना"
+        },
+        {
+          "en": "I like you",
+          "hi": "तुम पसंद हो"
+        },
+        {
+          "en": "Eat something",
+          "hi": "कुछ खा लेना"
+        },
+        {
+          "en": "Miss you already",
+          "hi": "अभी से याद"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-039",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they spend a free Sunday morning?",
+      "hi": "फ़्री रविवार सुबह कैसे बिताएँगे?",
+      "choices": [
+        {
+          "en": "Sleep in",
+          "hi": "देर तक सोना"
+        },
+        {
+          "en": "A slow walk",
+          "hi": "धीमी सैर"
+        },
+        {
+          "en": "Cook together",
+          "hi": "साथ पकाना"
+        },
+        {
+          "en": "Do nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-040",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they rather receive on a bad day?",
+      "hi": "बुरे दिन क्या पाना चाहेंगे?",
+      "choices": [
+        {
+          "en": "A long hug",
+          "hi": "लंबा हग"
+        },
+        {
+          "en": "A snack",
+          "hi": "स्नैक"
+        },
+        {
+          "en": "Space then tea",
+          "hi": "स्पेस फिर चाय"
+        },
+        {
+          "en": "A silly joke",
+          "hi": "मज़ाकिया जोक"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-041",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they want to hear I missed you?",
+      "hi": "मैं याद आया कहाँ सुनना चाहेंगे?",
+      "choices": [
+        {
+          "en": "At the door",
+          "hi": "दरवाज़े पर"
+        },
+        {
+          "en": "Over a call",
+          "hi": "कॉल पर"
+        },
+        {
+          "en": "In a text",
+          "hi": "मैसेज में"
+        },
+        {
+          "en": "In a whisper",
+          "hi": "फुसफुसाहट में"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-042",
+      "band": "soft",
+      "category": "romance",
+      "en": "Which song moment would they call ours?",
+      "hi": "कौन सा गाने का पल हमारा कहेंगे?",
+      "choices": [
+        {
+          "en": "First dance",
+          "hi": "पहला डांस"
+        },
+        {
+          "en": "A drive in the car",
+          "hi": "कार में घूमना"
+        },
+        {
+          "en": "Rain outside",
+          "hi": "बाहर बारिश"
+        },
+        {
+          "en": "Late kitchen",
+          "hi": "रात की रसोई"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-043",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they want for a tiny celebration?",
+      "hi": "छोटी खुशी कैसे मनाएँगे?",
+      "choices": [
+        {
+          "en": "Cake at home",
+          "hi": "घर पर केक"
+        },
+        {
+          "en": "A toast",
+          "hi": "एक टोस्ट"
+        },
+        {
+          "en": "New flowers",
+          "hi": "नए फूल"
+        },
+        {
+          "en": "A night walk",
+          "hi": "रात की सैर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-044",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want to be picked up from a station?",
+      "hi": "स्टेशन से कैसे पिकअप चाहेंगे?",
+      "choices": [
+        {
+          "en": "With a snack",
+          "hi": "स्नैक के साथ"
+        },
+        {
+          "en": "With a hug",
+          "hi": "हग के साथ"
+        },
+        {
+          "en": "With quiet",
+          "hi": "चुपचाप"
+        },
+        {
+          "en": "With music",
+          "hi": "गाने के साथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-045",
+      "band": "soft",
+      "category": "romance",
+      "en": "What memory would they frame if they could frame one?",
+      "hi": "एक याद फ़्रेम करें तो कौन सी?",
+      "choices": [
+        {
+          "en": "A laugh",
+          "hi": "एक हँसी"
+        },
+        {
+          "en": "A trip",
+          "hi": "एक ट्रिप"
+        },
+        {
+          "en": "A boring Tuesday",
+          "hi": "बोरिंग मंगलवार"
+        },
+        {
+          "en": "A first hello",
+          "hi": "पहला हैलो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-046",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they want to slow-dance with no music?",
+      "hi": "बिना गाने धीमे डांस कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "Hallway",
+          "hi": "गलियारा"
+        },
+        {
+          "en": "Balcony",
+          "hi": "बालकनी"
+        },
+        {
+          "en": "Living room",
+          "hi": "लिविंग रूम"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-047",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want a compliment delivered?",
+      "hi": "तारीफ़ कैसे सुनना चाहेंगे?",
+      "choices": [
+        {
+          "en": "In person",
+          "hi": "सामने"
+        },
+        {
+          "en": "In a text",
+          "hi": "मैसेज में"
+        },
+        {
+          "en": "In a note",
+          "hi": "नोट में"
+        },
+        {
+          "en": "When alone",
+          "hi": "अकेले में"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-048",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they rather skip to stay with you?",
+      "hi": "साथ रहने के लिए क्या छोड़ेंगे?",
+      "choices": [
+        {
+          "en": "A party",
+          "hi": "पार्टी"
+        },
+        {
+          "en": "Extra work",
+          "hi": "अतिरिक्त काम"
+        },
+        {
+          "en": "A show",
+          "hi": "एक शो"
+        },
+        {
+          "en": "Scrolling",
+          "hi": "स्क्रोलिंग"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-049",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they want to watch the rain?",
+      "hi": "बारिश कहाँ देखना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Window seat",
+          "hi": "खिड़की पर"
+        },
+        {
+          "en": "Balcony",
+          "hi": "बालकनी"
+        },
+        {
+          "en": "Car",
+          "hi": "कार में"
+        },
+        {
+          "en": "Under a shed",
+          "hi": "शेड के नीचे"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-050",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they want as a couple photo?",
+      "hi": "कपल फ़ोटो कैसी चाहेंगे?",
+      "choices": [
+        {
+          "en": "Candid laugh",
+          "hi": "अनजान हँसी"
+        },
+        {
+          "en": "Matching outfits",
+          "hi": "मिलते कपड़े"
+        },
+        {
+          "en": "Just hands",
+          "hi": "सिर्फ़ हाथ"
+        },
+        {
+          "en": "Blurry night",
+          "hi": "धुँधली रात"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-051",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want to be missed when you travel?",
+      "hi": "सफ़र में याद कैसे किया जाए?",
+      "choices": [
+        {
+          "en": "Morning texts",
+          "hi": "सुबह मैसेज"
+        },
+        {
+          "en": "One long call",
+          "hi": "एक लंबी कॉल"
+        },
+        {
+          "en": "Voice notes",
+          "hi": "वॉइस नोट"
+        },
+        {
+          "en": "Food photos",
+          "hi": "खाने की फ़ोटो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-052",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they pick as our smell?",
+      "hi": "हमारी खुशबू क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Clean soap",
+          "hi": "साबुन"
+        },
+        {
+          "en": "Rain",
+          "hi": "बारिश"
+        },
+        {
+          "en": "Coffee",
+          "hi": "कॉफ़ी"
+        },
+        {
+          "en": "Old books",
+          "hi": "पुरानी किताबें"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-053",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they want a forehead kiss in public?",
+      "hi": "पब्लिक में माथे का किस कहाँ?",
+      "choices": [
+        {
+          "en": "Station",
+          "hi": "स्टेशन"
+        },
+        {
+          "en": "Cafe",
+          "hi": "कैफ़े"
+        },
+        {
+          "en": "Park",
+          "hi": "पार्क"
+        },
+        {
+          "en": "Never public",
+          "hi": "कभी पब्लिक नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-054",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they want written on a cheap mug?",
+      "hi": "सस्ते मग पर क्या लिखा चाहेंगे?",
+      "choices": [
+        {
+          "en": "Our names",
+          "hi": "हमारे नाम"
+        },
+        {
+          "en": "A date",
+          "hi": "एक तारीख"
+        },
+        {
+          "en": "A joke",
+          "hi": "एक जोक"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-055",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want a movie night to go?",
+      "hi": "मूवी नाइट कैसे चाहेंगे?",
+      "choices": [
+        {
+          "en": "Talk through it",
+          "hi": "बीच में बात"
+        },
+        {
+          "en": "Silence",
+          "hi": "चुप"
+        },
+        {
+          "en": "Snacks first",
+          "hi": "पहले स्नैक"
+        },
+        {
+          "en": "Pause often",
+          "hi": "बार-बार पॉज़"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-056",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they rather plan together?",
+      "hi": "साथ क्या प्लान करना चाहेंगे?",
+      "choices": [
+        {
+          "en": "A trip",
+          "hi": "ट्रिप"
+        },
+        {
+          "en": "A dinner",
+          "hi": "डिनर"
+        },
+        {
+          "en": "A lazy day",
+          "hi": "आलसी दिन"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-057",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they want to hear a secret?",
+      "hi": "राज़ कहाँ सुनना चाहेंगे?",
+      "choices": [
+        {
+          "en": "In the dark",
+          "hi": "अँधेरे में"
+        },
+        {
+          "en": "On a walk",
+          "hi": "सैर पर"
+        },
+        {
+          "en": "On the sofa",
+          "hi": "सोफ़े पर"
+        },
+        {
+          "en": "Over tea",
+          "hi": "चाय पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-058",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they want you to keep forever?",
+      "hi": "तुम हमेशा क्या रखो ये चाहेंगे?",
+      "choices": [
+        {
+          "en": "A ticket",
+          "hi": "टिकट"
+        },
+        {
+          "en": "A note",
+          "hi": "नोट"
+        },
+        {
+          "en": "A hoodie",
+          "hi": "हुडी"
+        },
+        {
+          "en": "A playlist",
+          "hi": "प्लेलिस्ट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-059",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want to start a year together?",
+      "hi": "नया साल साथ कैसे शुरू करें?",
+      "choices": [
+        {
+          "en": "At home",
+          "hi": "घर पर"
+        },
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        },
+        {
+          "en": "Asleep early",
+          "hi": "जल्दी सोना"
+        },
+        {
+          "en": "Up too late",
+          "hi": "बहुत देर तक"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-060",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they call a perfect ordinary evening?",
+      "hi": "परफ़ेक्ट साधारण शाम क्या कहेंगे?",
+      "choices": [
+        {
+          "en": "Cook and talk",
+          "hi": "पकाओ बात करो"
+        },
+        {
+          "en": "Walk and quiet",
+          "hi": "सैर और शांति"
+        },
+        {
+          "en": "Show and snacks",
+          "hi": "शो और स्नैक"
+        },
+        {
+          "en": "Early sleep",
+          "hi": "जल्दी सोना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-061",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they want to be bored with you?",
+      "hi": "साथ बोर कहाँ होना चाहेंगे?",
+      "choices": [
+        {
+          "en": "A train",
+          "hi": "ट्रेन"
+        },
+        {
+          "en": "A park bench",
+          "hi": "पार्क बेंच"
+        },
+        {
+          "en": "The sofa",
+          "hi": "सोफ़ा"
+        },
+        {
+          "en": "A waiting room",
+          "hi": "वेटिंग रूम"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-062",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they want left on their pillow?",
+      "hi": "तकिए पर क्या छूटा चाहेंगे?",
+      "choices": [
+        {
+          "en": "A note",
+          "hi": "नोट"
+        },
+        {
+          "en": "A sweet",
+          "hi": "मिठाई"
+        },
+        {
+          "en": "Your hoodie",
+          "hi": "तुम्हारी हुडी"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-063",
+      "band": "soft",
+      "category": "romance",
+      "en": "How would they want to be walked to the door?",
+      "hi": "दरवाज़े तक कैसे छोड़ा जाए?",
+      "choices": [
+        {
+          "en": "Hand in hand",
+          "hi": "हाथ में हाथ"
+        },
+        {
+          "en": "Arm around waist",
+          "hi": "कमर में बाँह"
+        },
+        {
+          "en": "A forehead kiss",
+          "hi": "माथे का किस"
+        },
+        {
+          "en": "A wave only",
+          "hi": "सिर्फ़ हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-064",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would they pick as a shared ritual?",
+      "hi": "कॉमन रिवाज़ क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Morning tea",
+          "hi": "सुबह की चाय"
+        },
+        {
+          "en": "Night walk",
+          "hi": "रात की सैर"
+        },
+        {
+          "en": "Sunday market",
+          "hi": "रविवार बाज़ार"
+        },
+        {
+          "en": "Shared playlist",
+          "hi": "कॉमन प्लेलिस्ट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-065",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where do they like a hug the most?",
+      "hi": "हग सबसे अच्छा कहाँ लगता है उन्हें?",
+      "choices": [
+        {
+          "en": "Shoulders",
+          "hi": "कंधे"
+        },
+        {
+          "en": "Waist",
+          "hi": "कमर"
+        },
+        {
+          "en": "From behind",
+          "hi": "पीछे से"
+        },
+        {
+          "en": "Full wrap",
+          "hi": "पूरा लपेट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-066",
+      "band": "soft",
+      "category": "touch",
+      "en": "Which hand do they offer first without thinking?",
+      "hi": "बिना सोचे पहले कौन सा हाथ देते हैं?",
+      "choices": [
+        {
+          "en": "Right",
+          "hi": "दायाँ"
+        },
+        {
+          "en": "Left",
+          "hi": "बायाँ"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "None",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-067",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want your head when you sit close?",
+      "hi": "पास बैठें तो तुम्हारा सिर कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Their shoulder",
+          "hi": "उनके कंधे"
+        },
+        {
+          "en": "Their lap",
+          "hi": "उनकी गोद"
+        },
+        {
+          "en": "Their chest",
+          "hi": "उनकी छाती"
+        },
+        {
+          "en": "Your own space",
+          "hi": "अपनी जगह"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-068",
+      "band": "soft",
+      "category": "touch",
+      "en": "What touch calms them fastest?",
+      "hi": "कौन सा छूना सबसे जल्दी शांत करे?",
+      "choices": [
+        {
+          "en": "Hand squeeze",
+          "hi": "हाथ दबाना"
+        },
+        {
+          "en": "Back rub",
+          "hi": "पीठ दबाना"
+        },
+        {
+          "en": "Hair stroke",
+          "hi": "बाल सहलाना"
+        },
+        {
+          "en": "Forehead rest",
+          "hi": "माथा लगाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-069",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where should you put a hand when they are nervous?",
+      "hi": "घबराए हों तो हाथ कहाँ रखो?",
+      "choices": [
+        {
+          "en": "Their back",
+          "hi": "पीठ"
+        },
+        {
+          "en": "Their knee",
+          "hi": "घुटना"
+        },
+        {
+          "en": "Their wrist",
+          "hi": "कलाई"
+        },
+        {
+          "en": "Give space",
+          "hi": "स्पेस दो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-070",
+      "band": "soft",
+      "category": "touch",
+      "en": "Do they like walking with linked arms or just hands?",
+      "hi": "चलते बाँह पसंद या सिर्फ़ हाथ?",
+      "choices": [
+        {
+          "en": "Linked arms",
+          "hi": "लिपटी बाँह"
+        },
+        {
+          "en": "Just hands",
+          "hi": "सिर्फ़ हाथ"
+        },
+        {
+          "en": "Waist hold",
+          "hi": "कमर पकड़"
+        },
+        {
+          "en": "No hold",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-071",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want a sleepy touch in the morning?",
+      "hi": "सुबह नींद में छूना कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Hair",
+          "hi": "बाल"
+        },
+        {
+          "en": "Shoulder",
+          "hi": "कंधा"
+        },
+        {
+          "en": "Hand",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Not yet",
+          "hi": "अभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-072",
+      "band": "soft",
+      "category": "touch",
+      "en": "What should you play with when they are thinking?",
+      "hi": "जब वो कुछ सोच रहे हों, तब तुम्हें उनकी किस चीज़ से खेलना चाहिए?",
+      "choices": [
+        {
+          "en": "Their fingers",
+          "hi": "उँगलियाँ"
+        },
+        {
+          "en": "Their sleeve",
+          "hi": "आस्तीन"
+        },
+        {
+          "en": "Their ring",
+          "hi": "अंगूठी"
+        },
+        {
+          "en": "Leave them",
+          "hi": "छोड़ो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-073",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want your hand in a crowded place?",
+      "hi": "भीड़ भरी जगह पर वो तुम्हारा हाथ कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "In theirs",
+          "hi": "उनके हाथ में"
+        },
+        {
+          "en": "On their back",
+          "hi": "पीठ पर"
+        },
+        {
+          "en": "On their bag",
+          "hi": "बैग पर"
+        },
+        {
+          "en": "Not touching",
+          "hi": "छूना नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-074",
+      "band": "soft",
+      "category": "touch",
+      "en": "Which side do they like you to sit on?",
+      "hi": "किस साइड बैठना पसंद है उन्हें?",
+      "choices": [
+        {
+          "en": "Left",
+          "hi": "बाएँ"
+        },
+        {
+          "en": "Right",
+          "hi": "दाएँ"
+        },
+        {
+          "en": "Across",
+          "hi": "सामने"
+        },
+        {
+          "en": "No preference",
+          "hi": "कोई फ़र्क नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-075",
+      "band": "soft",
+      "category": "touch",
+      "en": "What kind of back rub would they pick?",
+      "hi": "पीठ दबाना कैसा चुनेंगे?",
+      "choices": [
+        {
+          "en": "Slow and long",
+          "hi": "धीमा लंबा"
+        },
+        {
+          "en": "Quick and firm",
+          "hi": "जल्दी ज़ोर"
+        },
+        {
+          "en": "Shoulders only",
+          "hi": "सिर्फ़ कंधे"
+        },
+        {
+          "en": "None today",
+          "hi": "आज नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-076",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want a forehead rest from you?",
+      "hi": "वो चाहेंगे कि तुम अपना माथा उनके शरीर के किस हिस्से से लगाओ?",
+      "choices": [
+        {
+          "en": "Their forehead",
+          "hi": "उनके माथे"
+        },
+        {
+          "en": "Their shoulder",
+          "hi": "कंधे"
+        },
+        {
+          "en": "Their chest",
+          "hi": "छाती"
+        },
+        {
+          "en": "Not now",
+          "hi": "अभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-077",
+      "band": "soft",
+      "category": "touch",
+      "en": "How do they like their hair touched?",
+      "hi": "बाल कैसे छूना पसंद है?",
+      "choices": [
+        {
+          "en": "From the nape",
+          "hi": "गर्दन से"
+        },
+        {
+          "en": "At the crown",
+          "hi": "सिर के ऊपर"
+        },
+        {
+          "en": "A light scratch",
+          "hi": "हल्की खुजलन"
+        },
+        {
+          "en": "Do not touch",
+          "hi": "मत छूना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-078",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they put their cold hands on you?",
+      "hi": "ठंडे हाथ तुम पर कहाँ रखेंगे?",
+      "choices": [
+        {
+          "en": "Your palms",
+          "hi": "हथेलियाँ"
+        },
+        {
+          "en": "Your neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Your stomach",
+          "hi": "पेट"
+        },
+        {
+          "en": "Your pockets",
+          "hi": "जेब"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-079",
+      "band": "soft",
+      "category": "touch",
+      "en": "What touch means sorry to them?",
+      "hi": "माफ़ी का छूना उनके लिए क्या है?",
+      "choices": [
+        {
+          "en": "A hug",
+          "hi": "हग"
+        },
+        {
+          "en": "A hand squeeze",
+          "hi": "हाथ दबाना"
+        },
+        {
+          "en": "A forehead kiss",
+          "hi": "माथे का किस"
+        },
+        {
+          "en": "Making tea",
+          "hi": "चाय बनाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-080",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want you during a scary scene?",
+      "hi": "डरावने सीन में तुम्हें कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Holding them",
+          "hi": "पकड़े"
+        },
+        {
+          "en": "Beside them",
+          "hi": "बगल में"
+        },
+        {
+          "en": "Covering eyes",
+          "hi": "आँख ढकना"
+        },
+        {
+          "en": "Laughing",
+          "hi": "हँसते"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-081",
+      "band": "soft",
+      "category": "touch",
+      "en": "How long should a goodbye hug last for them?",
+      "hi": "अलविदा हग कितना लंबा चाहेंगे?",
+      "choices": [
+        {
+          "en": "One second",
+          "hi": "एक सेकंड"
+        },
+        {
+          "en": "A few seconds",
+          "hi": "कुछ सेकंड"
+        },
+        {
+          "en": "Until they let go",
+          "hi": "वो छोड़ें तक"
+        },
+        {
+          "en": "Skip the hug",
+          "hi": "हग छोड़ो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-082",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want a playful poke?",
+      "hi": "मज़ाकिया चुभन कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Arm",
+          "hi": "बाजू"
+        },
+        {
+          "en": "Side",
+          "hi": "बगल"
+        },
+        {
+          "en": "Shoulder",
+          "hi": "कंधा"
+        },
+        {
+          "en": "Nowhere",
+          "hi": "कहीं नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-083",
+      "band": "soft",
+      "category": "touch",
+      "en": "What should you warm first when they are cold?",
+      "hi": "ठंड में पहले क्या सेंको?",
+      "choices": [
+        {
+          "en": "Hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Feet",
+          "hi": "पैर"
+        },
+        {
+          "en": "Ears",
+          "hi": "कान"
+        },
+        {
+          "en": "A drink",
+          "hi": "एक ड्रिंक"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-084",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want your arm on a bus?",
+      "hi": "बस में बाँह कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Around them",
+          "hi": "उनके चारों तरफ़"
+        },
+        {
+          "en": "Linked",
+          "hi": "लिपटी"
+        },
+        {
+          "en": "On the rail",
+          "hi": "रेल पर"
+        },
+        {
+          "en": "In your lap",
+          "hi": "गोद में"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-085",
+      "band": "soft",
+      "category": "touch",
+      "en": "Do they like their face held or not?",
+      "hi": "चेहरा थामना पसंद है?",
+      "choices": [
+        {
+          "en": "Both hands",
+          "hi": "दोनों हाथ"
+        },
+        {
+          "en": "One hand",
+          "hi": "एक हाथ"
+        },
+        {
+          "en": "Chin only",
+          "hi": "सिर्फ़ ठुड्डी"
+        },
+        {
+          "en": "Please no",
+          "hi": "मत करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-086",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want a squeeze when they succeed?",
+      "hi": "जब उन्हें कामयाबी मिले, तो वो कहाँ दबाया जाना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Shoulders",
+          "hi": "कंधे"
+        },
+        {
+          "en": "Hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "A full hug",
+          "hi": "पूरा हग"
+        },
+        {
+          "en": "A high five",
+          "hi": "हाई फ़ाइव"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-087",
+      "band": "soft",
+      "category": "touch",
+      "en": "How do they like sitting on a sofa with you?",
+      "hi": "सोफ़े पर कैसे बैठना पसंद?",
+      "choices": [
+        {
+          "en": "Stuck together",
+          "hi": "सटे हुए"
+        },
+        {
+          "en": "A little gap",
+          "hi": "थोड़ी दूरी"
+        },
+        {
+          "en": "Legs over yours",
+          "hi": "टाँगें तुम्हारी पर"
+        },
+        {
+          "en": "Opposite ends",
+          "hi": "दोनों सिरे"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-088",
+      "band": "soft",
+      "category": "touch",
+      "en": "What should you do with their hoodie strings?",
+      "hi": "हुडी की डोरी से क्या करो?",
+      "choices": [
+        {
+          "en": "Play with them",
+          "hi": "खेलो"
+        },
+        {
+          "en": "Tuck them",
+          "hi": "अंदर करो"
+        },
+        {
+          "en": "Leave them",
+          "hi": "छोड़ो"
+        },
+        {
+          "en": "Tie a bow",
+          "hi": "गाँठ बाँधो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-089",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where would they want a tap to get their attention?",
+      "hi": "ध्यान खींचने के लिए वो कहाँ थपथपाया जाना पसंद करेंगे?",
+      "choices": [
+        {
+          "en": "Shoulder",
+          "hi": "कंधा"
+        },
+        {
+          "en": "Elbow",
+          "hi": "कोहनी"
+        },
+        {
+          "en": "Hand",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Call their name",
+          "hi": "नाम लो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-090",
+      "band": "soft",
+      "category": "touch",
+      "en": "How do they like their temples rubbed?",
+      "hi": "कनपटियाँ कैसे दबाना पसंद?",
+      "choices": [
+        {
+          "en": "Very slow",
+          "hi": "बहुत धीमे"
+        },
+        {
+          "en": "Firm",
+          "hi": "ज़ोर से"
+        },
+        {
+          "en": "With two thumbs",
+          "hi": "दो अंगूठे"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-091",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where do they like you to be while they cook?",
+      "hi": "खाना बनाते वक़्त वो तुम्हें कहाँ पसंद करते हैं?",
+      "choices": [
+        {
+          "en": "Behind them",
+          "hi": "पीछे"
+        },
+        {
+          "en": "Beside them",
+          "hi": "बगल"
+        },
+        {
+          "en": "At the table",
+          "hi": "मेज़ पर"
+        },
+        {
+          "en": "Out of the way",
+          "hi": "रास्ते से हटो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-092",
+      "band": "soft",
+      "category": "touch",
+      "en": "What touch would they pick instead of words?",
+      "hi": "शब्दों की जगह कौन सा छूना चुनेंगे?",
+      "choices": [
+        {
+          "en": "A squeeze",
+          "hi": "दबान"
+        },
+        {
+          "en": "A hug",
+          "hi": "हग"
+        },
+        {
+          "en": "A forehead kiss",
+          "hi": "माथे का किस"
+        },
+        {
+          "en": "Sitting close",
+          "hi": "पास बैठना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-093",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react to a surprise visit?",
+      "hi": "सरप्राइज़ विज़िट पर कैसी प्रतिक्रिया?",
+      "choices": [
+        {
+          "en": "Big smile",
+          "hi": "बड़ी मुस्कान"
+        },
+        {
+          "en": "Shy laugh",
+          "hi": "शर्मीली हँसी"
+        },
+        {
+          "en": "Fake scold",
+          "hi": "नकली डाँट"
+        },
+        {
+          "en": "Go quiet",
+          "hi": "चुप हो जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-094",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would their face do if you brought snacks unasked?",
+      "hi": "बिना कहे स्नैक लाओ तो चेहरा क्या करे?",
+      "choices": [
+        {
+          "en": "Brighten",
+          "hi": "चमकना"
+        },
+        {
+          "en": "Tease you",
+          "hi": "छेड़ना"
+        },
+        {
+          "en": "Act casual",
+          "hi": "नॉर्मल दिखना"
+        },
+        {
+          "en": "Get emotional",
+          "hi": "इमोशनल होना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-095",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react if you remembered a tiny detail?",
+      "hi": "छोटी बात याद रखो तो क्या होगा?",
+      "choices": [
+        {
+          "en": "Soft smile",
+          "hi": "नरम मुस्कान"
+        },
+        {
+          "en": "Look away",
+          "hi": "नज़र हटाना"
+        },
+        {
+          "en": "Ask how",
+          "hi": "कैसे पूछना"
+        },
+        {
+          "en": "Hug you",
+          "hi": "हग करना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-096",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you sang badly on purpose?",
+      "hi": "जानबूझकर बुरा गाओ तो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Join in",
+          "hi": "साथ गाना"
+        },
+        {
+          "en": "Cover ears",
+          "hi": "कान ढकना"
+        },
+        {
+          "en": "Record it",
+          "hi": "रिकॉर्ड करना"
+        },
+        {
+          "en": "Kiss you",
+          "hi": "किस करना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-097",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react to a public compliment from you?",
+      "hi": "पब्लिक तारीफ़ पर कैसी प्रतिक्रिया?",
+      "choices": [
+        {
+          "en": "Blush",
+          "hi": "शर्माना"
+        },
+        {
+          "en": "Joke it off",
+          "hi": "मज़ाक उड़ाना"
+        },
+        {
+          "en": "Compliment back",
+          "hi": "वापस तारीफ़"
+        },
+        {
+          "en": "Change topic",
+          "hi": "टॉपिक बदलना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-098",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you fell asleep on them?",
+      "hi": "उन पर सो जाओ तो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Stay still",
+          "hi": "रुके रहना"
+        },
+        {
+          "en": "Take a photo",
+          "hi": "फ़ोटो लेना"
+        },
+        {
+          "en": "Wake you softly",
+          "hi": "धीरे जगाना"
+        },
+        {
+          "en": "Put a blanket",
+          "hi": "कंबल डालना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-099",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react if you wore their hoodie?",
+      "hi": "उनकी हुडी पहनो तो क्या होगा?",
+      "choices": [
+        {
+          "en": "Grin",
+          "hi": "मुस्कान"
+        },
+        {
+          "en": "Take it back",
+          "hi": "वापस लेना"
+        },
+        {
+          "en": "Take a photo",
+          "hi": "फ़ोटो"
+        },
+        {
+          "en": "Say it suits you",
+          "hi": "सूट करती है कहना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-100",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you cried at a film?",
+      "hi": "फ़िल्म पर रोओ तो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Hold you",
+          "hi": "पकड़ना"
+        },
+        {
+          "en": "Tease gently",
+          "hi": "धीरे छेड़ना"
+        },
+        {
+          "en": "Cry too",
+          "hi": "वो भी रोना"
+        },
+        {
+          "en": "Pass tissues",
+          "hi": "टिशू देना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-101",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react to being called cute in public?",
+      "hi": "सबके सामने उन्हें क्यूट कहो तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Deny it",
+          "hi": "इनकार"
+        },
+        {
+          "en": "Blush hard",
+          "hi": "बहुत शर्म"
+        },
+        {
+          "en": "Call you cuter",
+          "hi": "तुम्हें ज़्यादा क्यूट"
+        },
+        {
+          "en": "Ignore it",
+          "hi": "नज़रअंदाज़"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-102",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you waited at their gate?",
+      "hi": "अगर तुम उनके गेट पर इंतज़ार करते मिलो तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Run a little",
+          "hi": "थोड़ा दौड़ना"
+        },
+        {
+          "en": "Act cool",
+          "hi": "कूल दिखना"
+        },
+        {
+          "en": "Get shy",
+          "hi": "शर्माना"
+        },
+        {
+          "en": "Scold the wait",
+          "hi": "इंतज़ार पर डाँट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-103",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react if you cooked their comfort food?",
+      "hi": "अगर तुम उनका पसंदीदा आरामदायक खाना बनाओ तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Go quiet",
+          "hi": "चुप होना"
+        },
+        {
+          "en": "Eat fast",
+          "hi": "जल्दी खाना"
+        },
+        {
+          "en": "Take a photo",
+          "hi": "फ़ोटो"
+        },
+        {
+          "en": "Hug first",
+          "hi": "पहले हग"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-104",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you remembered their order?",
+      "hi": "अगर तुम्हें उनका हमेशा वाला ऑर्डर याद रहे तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Smile small",
+          "hi": "छोटी मुस्कान"
+        },
+        {
+          "en": "Test you again",
+          "hi": "फिर टेस्ट"
+        },
+        {
+          "en": "Say thank you",
+          "hi": "शुक्रिया"
+        },
+        {
+          "en": "Act unsurprised",
+          "hi": "हैरान न होना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-105",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react to a handwritten note?",
+      "hi": "हाथ के नोट पर कैसी प्रतिक्रिया?",
+      "choices": [
+        {
+          "en": "Read twice",
+          "hi": "दो बार पढ़ना"
+        },
+        {
+          "en": "Keep it",
+          "hi": "रख लेना"
+        },
+        {
+          "en": "Tease the writing",
+          "hi": "हस्तलेख छेड़ना"
+        },
+        {
+          "en": "Hug you",
+          "hi": "हग"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-106",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you got lost together?",
+      "hi": "साथ खो जाओ तो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Laugh",
+          "hi": "हँसना"
+        },
+        {
+          "en": "Take charge",
+          "hi": "कमान लेना"
+        },
+        {
+          "en": "Blame the map",
+          "hi": "नक्शा दोष"
+        },
+        {
+          "en": "Hold your hand",
+          "hi": "हाथ पकड़ना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-107",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react if you danced badly in the kitchen?",
+      "hi": "अगर तुम रसोई में बेढंगा डांस करो तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Join worse",
+          "hi": "और बुरा साथ"
+        },
+        {
+          "en": "Film it",
+          "hi": "फ़िल्म करना"
+        },
+        {
+          "en": "Dip you",
+          "hi": "झुकाना"
+        },
+        {
+          "en": "Leave the room",
+          "hi": "कमरा छोड़ना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-108",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you brought them a warm drink?",
+      "hi": "अगर तुम उनके लिए गरम पेय लेकर आओ तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Both hands",
+          "hi": "दोनों हाथ"
+        },
+        {
+          "en": "A look",
+          "hi": "एक नज़र"
+        },
+        {
+          "en": "A thank you kiss",
+          "hi": "शुक्रिया किस"
+        },
+        {
+          "en": "Start talking",
+          "hi": "बात शुरू"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-109",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react if you used their nickname in a shop?",
+      "hi": "अगर तुम दुकान में उनका निकनेम लेकर बुलाओ तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Blush",
+          "hi": "शर्माना"
+        },
+        {
+          "en": "Use yours back",
+          "hi": "तुम्हारा निकनेम"
+        },
+        {
+          "en": "Pretend no",
+          "hi": "न सुनना"
+        },
+        {
+          "en": "Smile only",
+          "hi": "सिर्फ़ मुस्कान"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-110",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you saved them the last bite?",
+      "hi": "अगर तुम आख़िरी निवाला उनके लिए बचा रखो तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Share it",
+          "hi": "बाँटना"
+        },
+        {
+          "en": "Take it",
+          "hi": "ले लेना"
+        },
+        {
+          "en": "Refuse then take",
+          "hi": "ना फिर हाँ"
+        },
+        {
+          "en": "Feed you instead",
+          "hi": "तुम्हें खिलाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-111",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react to a sudden forehead kiss?",
+      "hi": "अचानक माथे पर किस करो तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Freeze",
+          "hi": "रुक जाना"
+        },
+        {
+          "en": "Smile",
+          "hi": "मुस्काना"
+        },
+        {
+          "en": "Kiss back",
+          "hi": "वापस किस"
+        },
+        {
+          "en": "Look around",
+          "hi": "चारों तरफ़ देखना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-112",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you waited through their long story?",
+      "hi": "अगर तुम उनकी लंबी कहानी पूरी सुनो तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Talk more",
+          "hi": "और बात"
+        },
+        {
+          "en": "Get shy",
+          "hi": "शर्माना"
+        },
+        {
+          "en": "Thank you",
+          "hi": "शुक्रिया"
+        },
+        {
+          "en": "Change subject",
+          "hi": "विषय बदलना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-113",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react if you fixed their bag strap?",
+      "hi": "अगर तुम उनके बैग की पट्टी ठीक कर दो तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Soft look",
+          "hi": "नरम नज़र"
+        },
+        {
+          "en": "Joke",
+          "hi": "जोक"
+        },
+        {
+          "en": "Fix yours too",
+          "hi": "तुम्हारा भी ठीक"
+        },
+        {
+          "en": "Say nothing",
+          "hi": "कुछ न कहना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-114",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you sat closer than usual?",
+      "hi": "आम से ज़्यादा पास बैठो तो?",
+      "choices": [
+        {
+          "en": "Stay",
+          "hi": "रहना"
+        },
+        {
+          "en": "Move closer",
+          "hi": "और पास"
+        },
+        {
+          "en": "Tease you",
+          "hi": "छेड़ना"
+        },
+        {
+          "en": "Need a second",
+          "hi": "एक सेकंड"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-115",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react to being missed out loud?",
+      "hi": "अगर तुम ज़ोर से कहो कि उनकी याद आ रही है तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Say it back",
+          "hi": "वापस कहना"
+        },
+        {
+          "en": "Look down",
+          "hi": "नीचे देखना"
+        },
+        {
+          "en": "Make a joke",
+          "hi": "जोक"
+        },
+        {
+          "en": "Hold your hand",
+          "hi": "हाथ पकड़ना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-116",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you clapped for a tiny win of theirs?",
+      "hi": "अगर तुम उनकी छोटी सी जीत पर ताली बजाओ तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Hide face",
+          "hi": "चेहरा छुपाना"
+        },
+        {
+          "en": "Bow",
+          "hi": "झुकना"
+        },
+        {
+          "en": "Clap too",
+          "hi": "वो भी ताली"
+        },
+        {
+          "en": "Tell you stop",
+          "hi": "रुको कहना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-117",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react if you matched their yawn?",
+      "hi": "अगर तुम उनके साथ ही जम्हाई ले लो तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Laugh",
+          "hi": "हँसी"
+        },
+        {
+          "en": "Yawn bigger",
+          "hi": "और बड़ी जम्हाई"
+        },
+        {
+          "en": "Call you sleepy",
+          "hi": "नींद कहना"
+        },
+        {
+          "en": "Suggest bed",
+          "hi": "सोने कहना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-118",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you remembered their childhood snack?",
+      "hi": "अगर तुम्हें उनके बचपन का पसंदीदा स्नैक याद रहे तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Go soft",
+          "hi": "नरम होना"
+        },
+        {
+          "en": "Tell a story",
+          "hi": "कहानी"
+        },
+        {
+          "en": "Want it now",
+          "hi": "अभी चाहिए"
+        },
+        {
+          "en": "Doubt you",
+          "hi": "शक करना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-119",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How would they react if you waited without checking your phone?",
+      "hi": "अगर तुम बिना फ़ोन देखे उनका इंतज़ार करो तो उनकी क्या प्रतिक्रिया होगी?",
+      "choices": [
+        {
+          "en": "Notice it",
+          "hi": "नोटिस"
+        },
+        {
+          "en": "Feel guilty",
+          "hi": "गिल्ट"
+        },
+        {
+          "en": "Hold your hand",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Say nothing",
+          "hi": "चुप"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-120",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you used their mug by accident?",
+      "hi": "अगर तुम ग़लती से उनका मग इस्तेमाल कर लो तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Let you",
+          "hi": "चलने देना"
+        },
+        {
+          "en": "Swap",
+          "hi": "बदलना"
+        },
+        {
+          "en": "Tease forever",
+          "hi": "हमेशा छेड़ना"
+        },
+        {
+          "en": "Wash it for you",
+          "hi": "धो देना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-121",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they notice first if you changed your hair?",
+      "hi": "बाल बदलो तो पहले क्या नोटिस करेंगे?",
+      "choices": [
+        {
+          "en": "The length",
+          "hi": "लंबाई"
+        },
+        {
+          "en": "The color",
+          "hi": "रंग"
+        },
+        {
+          "en": "Your face",
+          "hi": "चेहरा"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-122",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Where do their eyes go first when you walk in?",
+      "hi": "अंदर आओ तो नज़र पहले कहाँ?",
+      "choices": [
+        {
+          "en": "Your eyes",
+          "hi": "आँखें"
+        },
+        {
+          "en": "Your smile",
+          "hi": "मुस्कान"
+        },
+        {
+          "en": "Your clothes",
+          "hi": "कपड़े"
+        },
+        {
+          "en": "Your hands",
+          "hi": "हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-123",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they call your best feature out loud?",
+      "hi": "ज़ोर से तुम्हारी सबसे अच्छी बात क्या कहेंगे?",
+      "choices": [
+        {
+          "en": "Your laugh",
+          "hi": "हँसी"
+        },
+        {
+          "en": "Your eyes",
+          "hi": "आँखें"
+        },
+        {
+          "en": "Your voice",
+          "hi": "आवाज़"
+        },
+        {
+          "en": "Your hands",
+          "hi": "हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-124",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Which outfit of yours do they replay?",
+      "hi": "तुम्हारे कौन से कपड़े दोहराते हैं?",
+      "choices": [
+        {
+          "en": "A hoodie",
+          "hi": "हुडी"
+        },
+        {
+          "en": "A dress",
+          "hi": "ड्रेस"
+        },
+        {
+          "en": "Home clothes",
+          "hi": "घर के कपड़े"
+        },
+        {
+          "en": "That jacket",
+          "hi": "वो जैकेट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-125",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they miss seeing if you were away a week?",
+      "hi": "एक हफ़्ता दूर रहो तो क्या देखने की कमी?",
+      "choices": [
+        {
+          "en": "Your face",
+          "hi": "चेहरा"
+        },
+        {
+          "en": "Your walk",
+          "hi": "चाल"
+        },
+        {
+          "en": "Your mess",
+          "hi": "अव्यवस्था"
+        },
+        {
+          "en": "Your texts",
+          "hi": "मैसेज"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-126",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Where would they look if you were on a stage?",
+      "hi": "स्टेज पर हो तो कहाँ देखेंगे?",
+      "choices": [
+        {
+          "en": "Your eyes",
+          "hi": "आँखें"
+        },
+        {
+          "en": "Your hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "The floor",
+          "hi": "फ़र्श"
+        },
+        {
+          "en": "The crowd",
+          "hi": "भीड़"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-127",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What small habit of yours do they find attractive?",
+      "hi": "कौन सी छोटी आदत आकर्षक लगती है?",
+      "choices": [
+        {
+          "en": "How you think",
+          "hi": "सोचने का तरीका"
+        },
+        {
+          "en": "How you eat",
+          "hi": "खाने का तरीका"
+        },
+        {
+          "en": "How you laugh",
+          "hi": "हँसना"
+        },
+        {
+          "en": "How you wait",
+          "hi": "इंतज़ार"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-128",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Which photo of you would they keep on their phone?",
+      "hi": "फ़ोन पर तुम्हारी कौन सी फ़ोटो रखेंगे?",
+      "choices": [
+        {
+          "en": "A candid",
+          "hi": "अनजान"
+        },
+        {
+          "en": "A silly one",
+          "hi": "मज़ाकिया"
+        },
+        {
+          "en": "A quiet one",
+          "hi": "शांत"
+        },
+        {
+          "en": "A trip one",
+          "hi": "ट्रिप वाली"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-129",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they notice if you were tired?",
+      "hi": "थके हो तो क्या नोटिस करेंगे?",
+      "choices": [
+        {
+          "en": "Your eyes",
+          "hi": "आँखें"
+        },
+        {
+          "en": "Your voice",
+          "hi": "आवाज़"
+        },
+        {
+          "en": "Your posture",
+          "hi": "मुद्रा"
+        },
+        {
+          "en": "Your texts",
+          "hi": "मैसेज"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-130",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Where would they want to look while you talk?",
+      "hi": "बात करते कहाँ देखना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Your eyes",
+          "hi": "आँखें"
+        },
+        {
+          "en": "Your mouth",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Your hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Away politely",
+          "hi": "शिष्ट नज़र"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-131",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they pick as your color?",
+      "hi": "तुम्हारा रंग क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Soft pink",
+          "hi": "नरम गुलाबी"
+        },
+        {
+          "en": "Sky blue",
+          "hi": "आसमानी"
+        },
+        {
+          "en": "Warm cream",
+          "hi": "गरम क्रीम"
+        },
+        {
+          "en": "Deep green",
+          "hi": "गहरा हरा"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-132",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Which laugh of yours do they like most?",
+      "hi": "कौन सी हँसी सबसे पसंद?",
+      "choices": [
+        {
+          "en": "Quiet",
+          "hi": "धीमी"
+        },
+        {
+          "en": "Loud",
+          "hi": "ज़ोर"
+        },
+        {
+          "en": "Snort",
+          "hi": "नक्की"
+        },
+        {
+          "en": "Surprised",
+          "hi": "हैरान"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-133",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they find attractive on a boring day?",
+      "hi": "बोरिंग दिन क्या आकर्षक लगे?",
+      "choices": [
+        {
+          "en": "Your focus",
+          "hi": "फ़ोकस"
+        },
+        {
+          "en": "Your mess hair",
+          "hi": "बिखरे बाल"
+        },
+        {
+          "en": "Your silence",
+          "hi": "खामोशी"
+        },
+        {
+          "en": "Your snack",
+          "hi": "स्नैक"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-134",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Where would they look first in a group photo?",
+      "hi": "ग्रुप फ़ोटो में पहले किसे देखेंगे?",
+      "choices": [
+        {
+          "en": "You",
+          "hi": "तुम्हें"
+        },
+        {
+          "en": "Themselves",
+          "hi": "खुद को"
+        },
+        {
+          "en": "The background",
+          "hi": "बैकग्राउंड"
+        },
+        {
+          "en": "Everyone",
+          "hi": "सबको"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-135",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they miss in your voice on a call?",
+      "hi": "कॉल पर आवाज़ में क्या याद आए?",
+      "choices": [
+        {
+          "en": "The warmth",
+          "hi": "गरमाहट"
+        },
+        {
+          "en": "The jokes",
+          "hi": "जोक"
+        },
+        {
+          "en": "The pauses",
+          "hi": "रुकावटें"
+        },
+        {
+          "en": "The volume",
+          "hi": "आवाज़"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-136",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Which of your habits would they copy?",
+      "hi": "कौन सी आदत कॉपी करेंगे?",
+      "choices": [
+        {
+          "en": "Your tea",
+          "hi": "चाय"
+        },
+        {
+          "en": "Your walk",
+          "hi": "चाल"
+        },
+        {
+          "en": "Your phrases",
+          "hi": "वाक्य"
+        },
+        {
+          "en": "Your playlist",
+          "hi": "प्लेलिस्ट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-137",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they call cute that you hate?",
+      "hi": "तुम्हें नापसंद वो क्या क्यूट कहेंगे?",
+      "choices": [
+        {
+          "en": "Your frown",
+          "hi": "तेवर"
+        },
+        {
+          "en": "Your mess",
+          "hi": "अव्यवस्था"
+        },
+        {
+          "en": "Your stubbornness",
+          "hi": "ज़िद"
+        },
+        {
+          "en": "Your yawns",
+          "hi": "जम्हाई"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-138",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Where would they want to see you laugh tonight?",
+      "hi": "आज रात हँसी कहाँ देखना चाहेंगे?",
+      "choices": [
+        {
+          "en": "At home",
+          "hi": "घर पर"
+        },
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        },
+        {
+          "en": "On a call",
+          "hi": "कॉल पर"
+        },
+        {
+          "en": "In a photo",
+          "hi": "फ़ोटो में"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-139",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they notice if you wore something new?",
+      "hi": "नई चीज़ पहनो तो क्या नोटिस?",
+      "choices": [
+        {
+          "en": "Straight away",
+          "hi": "तुरंत"
+        },
+        {
+          "en": "After an hour",
+          "hi": "एक घंटे बाद"
+        },
+        {
+          "en": "If told",
+          "hi": "बताओ तो"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-140",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Which part of your day would they like to watch?",
+      "hi": "दिन का कौन सा हिस्सा देखना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Morning",
+          "hi": "सुबह"
+        },
+        {
+          "en": "Work",
+          "hi": "काम"
+        },
+        {
+          "en": "Evening",
+          "hi": "शाम"
+        },
+        {
+          "en": "Sleepy night",
+          "hi": "नींद रात"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-141",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they find attractive in a fight recovery?",
+      "hi": "लड़ाई के बाद सुलह करते वक्त उन्हें क्या आकर्षक लगता है?",
+      "choices": [
+        {
+          "en": "Your honesty",
+          "hi": "ईमानदारी"
+        },
+        {
+          "en": "Your softness",
+          "hi": "नर्मी"
+        },
+        {
+          "en": "Your humor",
+          "hi": "ह्यूमर"
+        },
+        {
+          "en": "Your quiet",
+          "hi": "खामोशी"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-142",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Where would they look if you were across a room?",
+      "hi": "कमरे के उस पार हो तो कहाँ देखेंगे?",
+      "choices": [
+        {
+          "en": "Your face",
+          "hi": "चेहरा"
+        },
+        {
+          "en": "Your hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "The door",
+          "hi": "दरवाज़ा"
+        },
+        {
+          "en": "Their drink",
+          "hi": "उनका ड्रिंक"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-143",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What would they pick as your signature look?",
+      "hi": "सिग्नेचर लुक क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Soft smile",
+          "hi": "नरम मुस्कान"
+        },
+        {
+          "en": "Messy hair",
+          "hi": "बिखरे बाल"
+        },
+        {
+          "en": "That jacket",
+          "hi": "वो जैकेट"
+        },
+        {
+          "en": "Sleepy eyes",
+          "hi": "नींद आँखें"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-144",
+      "band": "soft",
+      "category": "attraction",
+      "en": "Which of your silences do they like?",
+      "hi": "कौन सी खामोशी पसंद है?",
+      "choices": [
+        {
+          "en": "Thinking",
+          "hi": "सोचती"
+        },
+        {
+          "en": "Comfortable",
+          "hi": "आरामदायक"
+        },
+        {
+          "en": "Sleepy",
+          "hi": "नींद वाली"
+        },
+        {
+          "en": "None",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-145",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they want to hear first at the door?",
+      "hi": "दरवाज़े पर पहले क्या सुनना चाहेंगे?",
+      "choices": [
+        {
+          "en": "I missed you",
+          "hi": "तुम याद आए"
+        },
+        {
+          "en": "You hungry",
+          "hi": "भूख है"
+        },
+        {
+          "en": "Come in",
+          "hi": "अंदर आओ"
+        },
+        {
+          "en": "Long day",
+          "hi": "लंबा दिन"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-146",
+      "band": "soft",
+      "category": "words",
+      "en": "Which pet name would they actually answer to?",
+      "hi": "किस निकनेम पर सच में जवाब देंगे?",
+      "choices": [
+        {
+          "en": "A sweet one",
+          "hi": "मीठा"
+        },
+        {
+          "en": "A silly one",
+          "hi": "मज़ाकिया"
+        },
+        {
+          "en": "Their name",
+          "hi": "असली नाम"
+        },
+        {
+          "en": "No names",
+          "hi": "कोई नाम नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-147",
+      "band": "soft",
+      "category": "words",
+      "en": "How would they want bad news delivered?",
+      "hi": "बुरी खबर कैसे सुनना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Straight",
+          "hi": "साफ़"
+        },
+        {
+          "en": "Soft first",
+          "hi": "पहले नरम"
+        },
+        {
+          "en": "In person",
+          "hi": "सामने"
+        },
+        {
+          "en": "After food",
+          "hi": "खाने बाद"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-148",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they rather get in the morning?",
+      "hi": "सुबह क्या पाना चाहेंगे?",
+      "choices": [
+        {
+          "en": "A text",
+          "hi": "मैसेज"
+        },
+        {
+          "en": "A call",
+          "hi": "कॉल"
+        },
+        {
+          "en": "Silence",
+          "hi": "चुप"
+        },
+        {
+          "en": "A voice note",
+          "hi": "वॉइस नोट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-149",
+      "band": "soft",
+      "category": "words",
+      "en": "Which sentence would they save in screenshots?",
+      "hi": "कौन सा वाक्य स्क्रीनशॉट करेंगे?",
+      "choices": [
+        {
+          "en": "I like you",
+          "hi": "तुम पसंद हो"
+        },
+        {
+          "en": "Come home",
+          "hi": "घर आओ"
+        },
+        {
+          "en": "I am proud",
+          "hi": "गर्व है"
+        },
+        {
+          "en": "Sleep well",
+          "hi": "अच्छे से सोना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-150",
+      "band": "soft",
+      "category": "words",
+      "en": "How would they want an apology to sound?",
+      "hi": "माफ़ी कैसी लगनी चाहिए?",
+      "choices": [
+        {
+          "en": "Short and clear",
+          "hi": "छोटी साफ़"
+        },
+        {
+          "en": "Long and soft",
+          "hi": "लंबी नरम"
+        },
+        {
+          "en": "With a plan",
+          "hi": "प्लान के साथ"
+        },
+        {
+          "en": "With a hug",
+          "hi": "हग के साथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-151",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they want whispered in a crowd?",
+      "hi": "भीड़ में क्या फुसफुसाया जाए?",
+      "choices": [
+        {
+          "en": "A joke",
+          "hi": "जोक"
+        },
+        {
+          "en": "A plan",
+          "hi": "प्लान"
+        },
+        {
+          "en": "I like you",
+          "hi": "तुम पसंद हो"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-152",
+      "band": "soft",
+      "category": "words",
+      "en": "Which language would they want a love line in?",
+      "hi": "प्यार की लाइन किस भाषा में?",
+      "choices": [
+        {
+          "en": "Hindi",
+          "hi": "हिंदी"
+        },
+        {
+          "en": "English",
+          "hi": "अंग्रेज़ी"
+        },
+        {
+          "en": "Mix",
+          "hi": "मिक्स"
+        },
+        {
+          "en": "No lines",
+          "hi": "कोई लाइन नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-153",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they rather not hear when tired?",
+      "hi": "थके हों तो क्या न सुनें?",
+      "choices": [
+        {
+          "en": "Questions",
+          "hi": "सवाल"
+        },
+        {
+          "en": "Plans",
+          "hi": "प्लान"
+        },
+        {
+          "en": "Jokes",
+          "hi": "जोक"
+        },
+        {
+          "en": "Silence",
+          "hi": "खामोशी"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-154",
+      "band": "soft",
+      "category": "words",
+      "en": "How would they want you to say stay?",
+      "hi": "वो चाहेंगे कि तुम 'रुक जाओ' किस तरह कहो?",
+      "choices": [
+        {
+          "en": "Soft",
+          "hi": "नरम"
+        },
+        {
+          "en": "Playful",
+          "hi": "मस्ती"
+        },
+        {
+          "en": "Serious",
+          "hi": "गंभीर"
+        },
+        {
+          "en": "Do not say it",
+          "hi": "मत कहो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-155",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they pick as a couple password?",
+      "hi": "कपल पासवर्ड क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "A food",
+          "hi": "खाना"
+        },
+        {
+          "en": "A place",
+          "hi": "जगह"
+        },
+        {
+          "en": "A date",
+          "hi": "तारीख"
+        },
+        {
+          "en": "A joke",
+          "hi": "जोक"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-156",
+      "band": "soft",
+      "category": "words",
+      "en": "Which word would they want you to use more?",
+      "hi": "कौन सा शब्द ज़्यादा बोलो?",
+      "choices": [
+        {
+          "en": "Proud",
+          "hi": "गर्व"
+        },
+        {
+          "en": "Home",
+          "hi": "घर"
+        },
+        {
+          "en": "Soon",
+          "hi": "जल्द"
+        },
+        {
+          "en": "Us",
+          "hi": "हम"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-157",
+      "band": "soft",
+      "category": "words",
+      "en": "How would they want a story about them to start?",
+      "hi": "वो चाहेंगे कि उनके बारे में सुनाई जाने वाली कहानी कैसे शुरू हो?",
+      "choices": [
+        {
+          "en": "With a laugh",
+          "hi": "हँसी से"
+        },
+        {
+          "en": "With a fact",
+          "hi": "तथ्य से"
+        },
+        {
+          "en": "With a secret",
+          "hi": "राज़ से"
+        },
+        {
+          "en": "Do not tell",
+          "hi": "मत बताओ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-158",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they rather you never joke about?",
+      "hi": "किस बात का मज़ाक न उड़ाओ?",
+      "choices": [
+        {
+          "en": "Family",
+          "hi": "परिवार"
+        },
+        {
+          "en": "Work",
+          "hi": "काम"
+        },
+        {
+          "en": "Their body",
+          "hi": "शरीर"
+        },
+        {
+          "en": "Our fights",
+          "hi": "हमारी लड़ाई"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-159",
+      "band": "soft",
+      "category": "words",
+      "en": "How would they want good night to sound?",
+      "hi": "वो चाहेंगे कि गुड नाइट किस अंदाज़ में कहा जाए?",
+      "choices": [
+        {
+          "en": "Short",
+          "hi": "छोटी"
+        },
+        {
+          "en": "Long",
+          "hi": "लंबी"
+        },
+        {
+          "en": "A voice note",
+          "hi": "वॉइस नोट"
+        },
+        {
+          "en": "Just a heart word",
+          "hi": "सिर्फ़ प्यार शब्द"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-160",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they want you to ask more often?",
+      "hi": "क्या ज़्यादा पूछो ये चाहेंगे?",
+      "choices": [
+        {
+          "en": "How was it",
+          "hi": "कैसा रहा"
+        },
+        {
+          "en": "Did you eat",
+          "hi": "खाया क्या"
+        },
+        {
+          "en": "Need me",
+          "hi": "ज़रूरत है"
+        },
+        {
+          "en": "Nothing extra",
+          "hi": "कुछ अतिरिक्त नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-161",
+      "band": "soft",
+      "category": "words",
+      "en": "Which compliment would they believe?",
+      "hi": "कौन सी तारीफ़ मानेंगे?",
+      "choices": [
+        {
+          "en": "About effort",
+          "hi": "मेहनत"
+        },
+        {
+          "en": "About kindness",
+          "hi": "दया"
+        },
+        {
+          "en": "About looks",
+          "hi": "रूप"
+        },
+        {
+          "en": "About humor",
+          "hi": "ह्यूमर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-162",
+      "band": "soft",
+      "category": "words",
+      "en": "How would they want a secret kept?",
+      "hi": "राज़ कैसे रखा जाए?",
+      "choices": [
+        {
+          "en": "Never retell",
+          "hi": "कभी न कहो"
+        },
+        {
+          "en": "Joke version only",
+          "hi": "सिर्फ़ जोक"
+        },
+        {
+          "en": "Tell me later",
+          "hi": "बाद में बताना"
+        },
+        {
+          "en": "Write it down",
+          "hi": "लिख रखना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-163",
+      "band": "soft",
+      "category": "words",
+      "en": "What would they pick as our last line of the night?",
+      "hi": "रात की आख़िरी लाइन क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Sleep well",
+          "hi": "अच्छे से सोना"
+        },
+        {
+          "en": "See you",
+          "hi": "फिर मिलेंगे"
+        },
+        {
+          "en": "I liked today",
+          "hi": "आज अच्छा लगा"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-164",
+      "band": "soft",
+      "category": "words",
+      "en": "How would they want you to say their name?",
+      "hi": "वो चाहेंगे कि तुम उनका नाम किस तरह पुकारो?",
+      "choices": [
+        {
+          "en": "Soft",
+          "hi": "नरम"
+        },
+        {
+          "en": "Playful",
+          "hi": "मस्ती"
+        },
+        {
+          "en": "Serious",
+          "hi": "गंभीर"
+        },
+        {
+          "en": "Rarely",
+          "hi": "कम"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-165",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they forget at home most often?",
+      "hi": "घर पर सबसे ज़्यादा क्या भूलेंगे?",
+      "choices": [
+        {
+          "en": "Charger",
+          "hi": "चार्जर"
+        },
+        {
+          "en": "Keys",
+          "hi": "चाबियाँ"
+        },
+        {
+          "en": "Water bottle",
+          "hi": "बोतल"
+        },
+        {
+          "en": "A jacket",
+          "hi": "जैकेट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-166",
+      "band": "soft",
+      "category": "habits",
+      "en": "How do they like their tea or coffee?",
+      "hi": "चाय या कॉफ़ी कैसे पसंद?",
+      "choices": [
+        {
+          "en": "Very sweet",
+          "hi": "बहुत मीठी"
+        },
+        {
+          "en": "Less sugar",
+          "hi": "कम चीनी"
+        },
+        {
+          "en": "No sugar",
+          "hi": "बिना चीनी"
+        },
+        {
+          "en": "They skip it",
+          "hi": "पीते नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-167",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do with the last fry?",
+      "hi": "आख़िरी फ़्राई का क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Give it to you",
+          "hi": "तुम्हें देंगे"
+        },
+        {
+          "en": "Eat it",
+          "hi": "खा लेंगे"
+        },
+        {
+          "en": "Split it",
+          "hi": "बाँटेंगे"
+        },
+        {
+          "en": "Leave it",
+          "hi": "छोड़ेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-168",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they handle a messy room?",
+      "hi": "गंदा कमरा कैसे संभालेंगे?",
+      "choices": [
+        {
+          "en": "Clean now",
+          "hi": "अभी साफ़"
+        },
+        {
+          "en": "Clean later",
+          "hi": "बाद में"
+        },
+        {
+          "en": "Ignore it",
+          "hi": "नज़रअंदाज़"
+        },
+        {
+          "en": "Ask for help",
+          "hi": "मदद माँगना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-169",
+      "band": "soft",
+      "category": "habits",
+      "en": "What alarm habit would they pick?",
+      "hi": "अलार्म की आदत क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "One alarm",
+          "hi": "एक अलार्म"
+        },
+        {
+          "en": "Many alarms",
+          "hi": "कई अलार्म"
+        },
+        {
+          "en": "No alarm",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "You wake them",
+          "hi": "तुम जगाओ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-170",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they eat popcorn in a film?",
+      "hi": "फ़िल्म में पॉपकॉर्न कैसे खाएँगे?",
+      "choices": [
+        {
+          "en": "Fast",
+          "hi": "जल्दी"
+        },
+        {
+          "en": "Slow",
+          "hi": "धीमे"
+        },
+        {
+          "en": "Share always",
+          "hi": "हमेशा बाँटना"
+        },
+        {
+          "en": "Their own box",
+          "hi": "अपना बॉक्स"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-171",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do on a long queue?",
+      "hi": "लंबी लाइन में क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Talk",
+          "hi": "बात"
+        },
+        {
+          "en": "Scroll",
+          "hi": "स्क्रोल"
+        },
+        {
+          "en": "People watch",
+          "hi": "लोग देखना"
+        },
+        {
+          "en": "Lean on you",
+          "hi": "तुम पर झुकना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-172",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they treat leftovers?",
+      "hi": "बचा खाना कैसे?",
+      "choices": [
+        {
+          "en": "Save it",
+          "hi": "बचाना"
+        },
+        {
+          "en": "Finish what you started",
+          "hi": "जो शुरू किया वो पूरा करना"
+        },
+        {
+          "en": "Forget it",
+          "hi": "भूलना"
+        },
+        {
+          "en": "Cook new",
+          "hi": "नया पकाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-173",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do with a shared blanket?",
+      "hi": "एक ही कंबल दोनों के बीच हो तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Steal it",
+          "hi": "चुराना"
+        },
+        {
+          "en": "Share half",
+          "hi": "आधा बाँटना"
+        },
+        {
+          "en": "Give it to you",
+          "hi": "तुम्हें देना"
+        },
+        {
+          "en": "Get another",
+          "hi": "दूसरा लाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-174",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they cross a street with you?",
+      "hi": "साथ सड़क कैसे पार करेंगे?",
+      "choices": [
+        {
+          "en": "Hold your hand",
+          "hi": "हाथ पकड़ना"
+        },
+        {
+          "en": "Walk ahead",
+          "hi": "आगे चलना"
+        },
+        {
+          "en": "Wait for you",
+          "hi": "इंतज़ार"
+        },
+        {
+          "en": "Look both ways twice",
+          "hi": "दो बार देखना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-175",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do if it started raining?",
+      "hi": "अगर अचानक बारिश शुरू हो जाए तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Run",
+          "hi": "दौड़ना"
+        },
+        {
+          "en": "Walk anyway",
+          "hi": "वैसे चलना"
+        },
+        {
+          "en": "Wait under shade",
+          "hi": "ओट में रुको"
+        },
+        {
+          "en": "Book a taxi",
+          "hi": "टैक्सी बुलाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-176",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they pack a bag?",
+      "hi": "बैग कैसे पैक करेंगे?",
+      "choices": [
+        {
+          "en": "Too much",
+          "hi": "बहुत ज़्यादा"
+        },
+        {
+          "en": "Too little",
+          "hi": "बहुत कम"
+        },
+        {
+          "en": "Exactly right",
+          "hi": "ठीक-ठाक"
+        },
+        {
+          "en": "At the last minute",
+          "hi": "आख़िरी मिनट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-177",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do with unread messages?",
+      "hi": "बिना पढ़े पड़े मैसेज का वो क्या करते हैं?",
+      "choices": [
+        {
+          "en": "Reply fast",
+          "hi": "जल्दी जवाब"
+        },
+        {
+          "en": "Reply later",
+          "hi": "बाद में"
+        },
+        {
+          "en": "Forget",
+          "hi": "भूलना"
+        },
+        {
+          "en": "Voice note",
+          "hi": "वॉइस नोट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-178",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they sit in a rickshaw with you?",
+      "hi": "रिक्शा में कैसे बैठेंगे?",
+      "choices": [
+        {
+          "en": "Pressed close",
+          "hi": "सटे"
+        },
+        {
+          "en": "Giving space",
+          "hi": "स्पेस"
+        },
+        {
+          "en": "Talking to driver",
+          "hi": "ड्राइवर से बात"
+        },
+        {
+          "en": "On their phone",
+          "hi": "फ़ोन पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-179",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do at 2 a.m. if awake?",
+      "hi": "अगर रात दो बजे नींद न आए तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Snack",
+          "hi": "स्नैक"
+        },
+        {
+          "en": "Talk",
+          "hi": "बात"
+        },
+        {
+          "en": "Scroll",
+          "hi": "स्क्रोल"
+        },
+        {
+          "en": "Try to sleep",
+          "hi": "सोने की कोशिश"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-180",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they handle being late together?",
+      "hi": "अगर तुम दोनों साथ में लेट हो जाओ तो वो कैसे सँभालेंगे?",
+      "choices": [
+        {
+          "en": "Apologize",
+          "hi": "माफ़ी"
+        },
+        {
+          "en": "Joke",
+          "hi": "जोक"
+        },
+        {
+          "en": "Blame traffic",
+          "hi": "ट्रैफ़िक दोष"
+        },
+        {
+          "en": "Walk faster",
+          "hi": "तेज़ चलना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-181",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do with one umbrella?",
+      "hi": "अगर दोनों के पास सिर्फ़ एक छाता हो तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Cover you more",
+          "hi": "तुम्हें ज़्यादा ढकना"
+        },
+        {
+          "en": "Cover themselves",
+          "hi": "खुद को"
+        },
+        {
+          "en": "Share evenly",
+          "hi": "बराबर"
+        },
+        {
+          "en": "Get wet laughing",
+          "hi": "भीगकर हँसना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-182",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they choose a show?",
+      "hi": "शो कैसे चुनेंगे?",
+      "choices": [
+        {
+          "en": "Let you pick",
+          "hi": "तुम चुनो"
+        },
+        {
+          "en": "They pick",
+          "hi": "वो चुनें"
+        },
+        {
+          "en": "Coin flip",
+          "hi": "सिक्का"
+        },
+        {
+          "en": "Rewatch old",
+          "hi": "पुराना दोबारा"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-183",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do after a long call with family?",
+      "hi": "परिवार से लंबी बात करने के बाद वो क्या करते हैं?",
+      "choices": [
+        {
+          "en": "Need quiet",
+          "hi": "शांति चाहिए"
+        },
+        {
+          "en": "Need a hug",
+          "hi": "हग चाहिए"
+        },
+        {
+          "en": "Need food",
+          "hi": "खाना चाहिए"
+        },
+        {
+          "en": "Need a walk",
+          "hi": "सैर चाहिए"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-184",
+      "band": "soft",
+      "category": "habits",
+      "en": "How would they treat a shared playlist?",
+      "hi": "दोनों की साझा प्लेलिस्ट के साथ वो कैसा बर्ताव करेंगे?",
+      "choices": [
+        {
+          "en": "Add often",
+          "hi": "बार-बार जोड़ना"
+        },
+        {
+          "en": "Never touch",
+          "hi": "कभी न छूना"
+        },
+        {
+          "en": "Delete secretly",
+          "hi": "चुपके डिलीट"
+        },
+        {
+          "en": "Argue songs",
+          "hi": "गानों पर बहस"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-185",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they say we are best at?",
+      "hi": "हम सबसे अच्छे किसमें हैं ये कहेंगे?",
+      "choices": [
+        {
+          "en": "Talking",
+          "hi": "बात"
+        },
+        {
+          "en": "Silence",
+          "hi": "खामोशी"
+        },
+        {
+          "en": "Trips",
+          "hi": "ट्रिप"
+        },
+        {
+          "en": "Ordinary days",
+          "hi": "साधारण दिन"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-186",
+      "band": "soft",
+      "category": "us",
+      "en": "Where would they say we fight least?",
+      "hi": "सबसे कम लड़ाई कहाँ कहेंगे?",
+      "choices": [
+        {
+          "en": "Kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "Outside",
+          "hi": "बाहर"
+        },
+        {
+          "en": "On calls",
+          "hi": "कॉल पर"
+        },
+        {
+          "en": "In crowds",
+          "hi": "भीड़ में"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-187",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they protect first about us?",
+      "hi": "हमारे बारे में पहले क्या बचाएँगे?",
+      "choices": [
+        {
+          "en": "Our time",
+          "hi": "हमारा वक्त"
+        },
+        {
+          "en": "Our jokes",
+          "hi": "हमारे जोक"
+        },
+        {
+          "en": "Our privacy",
+          "hi": "प्राइवेसी"
+        },
+        {
+          "en": "Our plans",
+          "hi": "हमारे प्लान"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-188",
+      "band": "soft",
+      "category": "us",
+      "en": "How would they describe us to a stranger in one word?",
+      "hi": "किसी अजनबी को वो हम दोनों के रिश्ते को एक शब्द में कैसे बताएँगे?",
+      "choices": [
+        {
+          "en": "Easy",
+          "hi": "आसान"
+        },
+        {
+          "en": "Loud",
+          "hi": "ज़ोर"
+        },
+        {
+          "en": "Quiet",
+          "hi": "शांत"
+        },
+        {
+          "en": "Stubborn",
+          "hi": "ज़िद्दी"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-189",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they want our friends to notice?",
+      "hi": "दोस्त क्या नोटिस करें ये चाहेंगे?",
+      "choices": [
+        {
+          "en": "We are kind",
+          "hi": "हम दयालु"
+        },
+        {
+          "en": "We laugh",
+          "hi": "हम हँसते"
+        },
+        {
+          "en": "We wait",
+          "hi": "हम रुकते"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-190",
+      "band": "soft",
+      "category": "us",
+      "en": "Where would they say our home is?",
+      "hi": "घर कहाँ है ये कहेंगे?",
+      "choices": [
+        {
+          "en": "This room",
+          "hi": "यह कमरा"
+        },
+        {
+          "en": "Wherever we eat",
+          "hi": "जहाँ खाएँ"
+        },
+        {
+          "en": "On a walk",
+          "hi": "सैर पर"
+        },
+        {
+          "en": "On a call",
+          "hi": "कॉल पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-191",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they pick as our unofficial ritual?",
+      "hi": "अनऑफ़िशियल रिवाज़ क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Shared tea",
+          "hi": "साथ चाय"
+        },
+        {
+          "en": "Door hug",
+          "hi": "दरवाज़े का हग"
+        },
+        {
+          "en": "Late texts",
+          "hi": "देर मैसेज"
+        },
+        {
+          "en": "Sunday market",
+          "hi": "रविवार बाज़ार"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-192",
+      "band": "soft",
+      "category": "us",
+      "en": "How would they want us to handle money talks?",
+      "hi": "पैसे की बात कैसे चाहेंगे?",
+      "choices": [
+        {
+          "en": "Straight",
+          "hi": "साफ़"
+        },
+        {
+          "en": "Later",
+          "hi": "बाद में"
+        },
+        {
+          "en": "With food",
+          "hi": "खाने साथ"
+        },
+        {
+          "en": "Avoid it",
+          "hi": "टालना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-193",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they say we should do more?",
+      "hi": "क्या ज़्यादा करें ये कहेंगे?",
+      "choices": [
+        {
+          "en": "Walks",
+          "hi": "सैर"
+        },
+        {
+          "en": "Cooking",
+          "hi": "पकाना"
+        },
+        {
+          "en": "Doing nothing",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "Trips",
+          "hi": "ट्रिप"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-194",
+      "band": "soft",
+      "category": "us",
+      "en": "Where would they want our next ordinary date?",
+      "hi": "वो चाहेंगे कि हमारी अगली आम सी डेट कहाँ हो?",
+      "choices": [
+        {
+          "en": "Same cafe",
+          "hi": "वही कैफ़े"
+        },
+        {
+          "en": "A new street",
+          "hi": "नई गली"
+        },
+        {
+          "en": "At home",
+          "hi": "घर पर"
+        },
+        {
+          "en": "A station chai",
+          "hi": "स्टेशन चाय"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-195",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they keep if we could keep one thing?",
+      "hi": "अगर हम सिर्फ़ एक चीज़ रख सकें तो वो क्या रखना चाहेंगे?",
+      "choices": [
+        {
+          "en": "A playlist",
+          "hi": "प्लेलिस्ट"
+        },
+        {
+          "en": "A photo",
+          "hi": "फ़ोटो"
+        },
+        {
+          "en": "A mug",
+          "hi": "मग"
+        },
+        {
+          "en": "A ticket",
+          "hi": "टिकट"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-196",
+      "band": "soft",
+      "category": "us",
+      "en": "How would they want us to spend a bonus day off?",
+      "hi": "अतिरिक्त छुट्टी कैसे बिताएँ?",
+      "choices": [
+        {
+          "en": "Sleep",
+          "hi": "सोना"
+        },
+        {
+          "en": "Go out",
+          "hi": "बाहर"
+        },
+        {
+          "en": "Clean together",
+          "hi": "साथ साफ़"
+        },
+        {
+          "en": "Do nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-197",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they say is our weather?",
+      "hi": "हमारा मौसम क्या कहेंगे?",
+      "choices": [
+        {
+          "en": "Rain",
+          "hi": "बारिश"
+        },
+        {
+          "en": "Winter sun",
+          "hi": "सर्द धूप"
+        },
+        {
+          "en": "Night air",
+          "hi": "रात की हवा"
+        },
+        {
+          "en": "Cloudy",
+          "hi": "बादल"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-198",
+      "band": "soft",
+      "category": "us",
+      "en": "Where would they want to be in five ordinary years?",
+      "hi": "पाँच साधारण सालों के बाद वो खुद को कहाँ देखना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Same city",
+          "hi": "वही शहर"
+        },
+        {
+          "en": "Near family",
+          "hi": "परिवार पास"
+        },
+        {
+          "en": "Somewhere new",
+          "hi": "नई जगह"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-199",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they call our kind of love in one word?",
+      "hi": "हमारे जैसे प्यार को वो एक शब्द में क्या नाम देंगे?",
+      "choices": [
+        {
+          "en": "Steady",
+          "hi": "स्थिर"
+        },
+        {
+          "en": "Silly",
+          "hi": "मस्ताना"
+        },
+        {
+          "en": "Quiet",
+          "hi": "शांत"
+        },
+        {
+          "en": "Hungry",
+          "hi": "भूखा"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-200",
+      "band": "soft",
+      "category": "us",
+      "en": "How would they want a hard week with you to end?",
+      "hi": "कठिन हफ़्ता साथ कैसे खत्म हो?",
+      "choices": [
+        {
+          "en": "Early sleep",
+          "hi": "जल्दी सोना"
+        },
+        {
+          "en": "A walk",
+          "hi": "सैर"
+        },
+        {
+          "en": "A meal",
+          "hi": "खाना"
+        },
+        {
+          "en": "A long talk",
+          "hi": "लंबी बात"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-201",
+      "band": "soft",
+      "category": "habits",
+      "en": "What would they do first on a free morning?",
+      "hi": "खाली सुबह वो सबसे पहले क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Sleep in",
+          "hi": "सोते रहना"
+        },
+        {
+          "en": "Make tea",
+          "hi": "चाय बनाना"
+        },
+        {
+          "en": "Check their phone",
+          "hi": "फोन देखना"
+        },
+        {
+          "en": "Go for a walk",
+          "hi": "सैर पर जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-202",
+      "band": "soft",
+      "category": "habits",
+      "en": "How do they handle a bad mood?",
+      "hi": "बुरे मूड में वो क्या करते हैं?",
+      "choices": [
+        {
+          "en": "Go quiet",
+          "hi": "चुप हो जाना"
+        },
+        {
+          "en": "Talk it out",
+          "hi": "बात करके निकालना"
+        },
+        {
+          "en": "Distract themselves",
+          "hi": "ध्यान भटकाना"
+        },
+        {
+          "en": "Sleep it off",
+          "hi": "सोकर भुलाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-203",
+      "band": "soft",
+      "category": "habits",
+      "en": "What do they always forget?",
+      "hi": "वो हमेशा क्या भूलते हैं?",
+      "choices": [
+        {
+          "en": "Keys",
+          "hi": "चाबियाँ"
+        },
+        {
+          "en": "To eat",
+          "hi": "खाना"
+        },
+        {
+          "en": "To reply",
+          "hi": "जवाब देना"
+        },
+        {
+          "en": "Where they put things",
+          "hi": "चीज़ें कहाँ रखीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-204",
+      "band": "soft",
+      "category": "romance",
+      "en": "What is their idea of a perfect date?",
+      "hi": "उनकी नज़र में परफेक्ट डेट क्या है?",
+      "choices": [
+        {
+          "en": "Quiet dinner",
+          "hi": "शांत डिनर"
+        },
+        {
+          "en": "Long drive",
+          "hi": "लंबी ड्राइव"
+        },
+        {
+          "en": "Staying home",
+          "hi": "घर पर रहना"
+        },
+        {
+          "en": "Something new",
+          "hi": "कुछ नया"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-205",
+      "band": "soft",
+      "category": "romance",
+      "en": "How do they show they care most?",
+      "hi": "वो परवाह सबसे ज़्यादा कैसे दिखाते हैं?",
+      "choices": [
+        {
+          "en": "Doing things for you",
+          "hi": "तुम्हारे काम करके"
+        },
+        {
+          "en": "Saying it",
+          "hi": "कहकर"
+        },
+        {
+          "en": "Touching you",
+          "hi": "छूकर"
+        },
+        {
+          "en": "Giving you time",
+          "hi": "वक्त देकर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-206",
+      "band": "soft",
+      "category": "romance",
+      "en": "What would make them cry happy tears?",
+      "hi": "किस बात पर उन्हें खुशी के आँसू आएँगे?",
+      "choices": [
+        {
+          "en": "A handwritten letter",
+          "hi": "हाथ से लिखा पत्र"
+        },
+        {
+          "en": "A surprise trip",
+          "hi": "सरप्राइज़ यात्रा"
+        },
+        {
+          "en": "You meeting their family",
+          "hi": "तुम्हारा उनके परिवार से मिलना"
+        },
+        {
+          "en": "An old photo",
+          "hi": "एक पुरानी तस्वीर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-207",
+      "band": "soft",
+      "category": "words",
+      "en": "What compliment lands best with them?",
+      "hi": "उन पर कौन सी तारीफ सबसे असर करती है?",
+      "choices": [
+        {
+          "en": "You are kind",
+          "hi": "तुम अच्छे इंसान हो"
+        },
+        {
+          "en": "You look beautiful",
+          "hi": "तुम सुंदर लग रहे हो"
+        },
+        {
+          "en": "I am proud of you",
+          "hi": "मुझे तुम पर गर्व है"
+        },
+        {
+          "en": "I need you",
+          "hi": "मुझे तुम्हारी ज़रूरत है"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-208",
+      "band": "soft",
+      "category": "words",
+      "en": "What do they say when they are nervous?",
+      "hi": "घबराहट में वो क्या कहते हैं?",
+      "choices": [
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "It is fine",
+          "hi": "सब ठीक है"
+        },
+        {
+          "en": "They joke",
+          "hi": "मज़ाक करते हैं"
+        },
+        {
+          "en": "They over explain",
+          "hi": "ज़्यादा समझाने लगते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-209",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What do they like most about themselves?",
+      "hi": "खुद में उन्हें सबसे ज़्यादा क्या पसंद है?",
+      "choices": [
+        {
+          "en": "Their eyes",
+          "hi": "आँखें"
+        },
+        {
+          "en": "Their smile",
+          "hi": "मुस्कान"
+        },
+        {
+          "en": "Their mind",
+          "hi": "दिमाग"
+        },
+        {
+          "en": "Their humour",
+          "hi": "हास्य"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-210",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What did they first notice about you?",
+      "hi": "तुममें उन्होंने सबसे पहले क्या नोटिस किया?",
+      "choices": [
+        {
+          "en": "Your eyes",
+          "hi": "आँखें"
+        },
+        {
+          "en": "Your laugh",
+          "hi": "हँसी"
+        },
+        {
+          "en": "Your voice",
+          "hi": "आवाज़"
+        },
+        {
+          "en": "Your confidence",
+          "hi": "आत्मविश्वास"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-211",
+      "band": "soft",
+      "category": "us",
+      "en": "What is their favourite memory of us?",
+      "hi": "हमारी उनकी पसंदीदा याद कौन सी है?",
+      "choices": [
+        {
+          "en": "The first day",
+          "hi": "पहला दिन"
+        },
+        {
+          "en": "A trip",
+          "hi": "एक यात्रा"
+        },
+        {
+          "en": "An ordinary evening",
+          "hi": "एक आम शाम"
+        },
+        {
+          "en": "A hard day we got through",
+          "hi": "एक मुश्किल दिन जो हमने पार किया"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-212",
+      "band": "soft",
+      "category": "us",
+      "en": "What do they think we do best together?",
+      "hi": "वो क्या सोचते हैं हम साथ में सबसे अच्छा क्या करते हैं?",
+      "choices": [
+        {
+          "en": "Talking",
+          "hi": "बातें करना"
+        },
+        {
+          "en": "Laughing",
+          "hi": "हँसना"
+        },
+        {
+          "en": "Travelling",
+          "hi": "घूमना"
+        },
+        {
+          "en": "Doing nothing",
+          "hi": "कुछ न करना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-213",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they change about our routine?",
+      "hi": "हमारी दिनचर्या में वो क्या बदलेंगे?",
+      "choices": [
+        {
+          "en": "More time alone together",
+          "hi": "साथ अकेले ज़्यादा वक्त"
+        },
+        {
+          "en": "More going out",
+          "hi": "ज़्यादा बाहर जाना"
+        },
+        {
+          "en": "Earlier nights",
+          "hi": "जल्दी रातें"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-214",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How do they react to a surprise gift?",
+      "hi": "सरप्राइज़ तोहफे पर वो कैसी प्रतिक्रिया देते हैं?",
+      "choices": [
+        {
+          "en": "Squeal",
+          "hi": "चीख पड़ना"
+        },
+        {
+          "en": "Go still",
+          "hi": "शांत हो जाना"
+        },
+        {
+          "en": "Cry a little",
+          "hi": "थोड़ा रो देना"
+        },
+        {
+          "en": "Pretend to be calm",
+          "hi": "शांत होने का नाटक"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-215",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What makes them laugh hardest?",
+      "hi": "वो सबसे ज़्यादा किस पर हँसते हैं?",
+      "choices": [
+        {
+          "en": "Your bad jokes",
+          "hi": "तुम्हारे बेकार मज़ाक"
+        },
+        {
+          "en": "Animals",
+          "hi": "जानवर"
+        },
+        {
+          "en": "Someone falling",
+          "hi": "किसी का गिरना"
+        },
+        {
+          "en": "Their own jokes",
+          "hi": "अपने ही मज़ाक"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-216",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How do they act when they are shy?",
+      "hi": "शर्माने पर वो कैसे होते हैं?",
+      "choices": [
+        {
+          "en": "Look away",
+          "hi": "नज़र हटा लेना"
+        },
+        {
+          "en": "Talk too much",
+          "hi": "ज़्यादा बोलना"
+        },
+        {
+          "en": "Go red",
+          "hi": "लाल हो जाना"
+        },
+        {
+          "en": "Change the subject",
+          "hi": "बात बदलना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-217",
+      "band": "soft",
+      "category": "touch",
+      "en": "What touch calms them fastest?",
+      "hi": "कौन सा स्पर्श उन्हें सबसे जल्दी शांत करता है?",
+      "choices": [
+        {
+          "en": "Hand on their back",
+          "hi": "पीठ पर हाथ"
+        },
+        {
+          "en": "Head scratch",
+          "hi": "सिर सहलाना"
+        },
+        {
+          "en": "A tight hug",
+          "hi": "कसकर गले लगाना"
+        },
+        {
+          "en": "Just holding hands",
+          "hi": "बस हाथ थामना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-218",
+      "band": "soft",
+      "category": "touch",
+      "en": "Where do they like being kissed goodnight?",
+      "hi": "गुडनाइट किस वो कहाँ पसंद करते हैं?",
+      "choices": [
+        {
+          "en": "Forehead",
+          "hi": "माथा"
+        },
+        {
+          "en": "Cheek",
+          "hi": "गाल"
+        },
+        {
+          "en": "Lips",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Hand",
+          "hi": "हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-219",
+      "band": "soft",
+      "category": "time",
+      "en": "When are they most themselves?",
+      "hi": "वो सबसे ज़्यादा खुद जैसे कब होते हैं?",
+      "choices": [
+        {
+          "en": "Early morning",
+          "hi": "सुबह-सुबह"
+        },
+        {
+          "en": "Late night",
+          "hi": "देर रात"
+        },
+        {
+          "en": "With friends",
+          "hi": "दोस्तों के साथ"
+        },
+        {
+          "en": "Alone with you",
+          "hi": "तुम्हारे साथ अकेले"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-220",
+      "band": "soft",
+      "category": "setting",
+      "en": "What is their ideal weekend?",
+      "hi": "उनका आदर्श वीकेंड क्या है?",
+      "choices": [
+        {
+          "en": "Total rest",
+          "hi": "पूरा आराम"
+        },
+        {
+          "en": "A short trip",
+          "hi": "छोटी यात्रा"
+        },
+        {
+          "en": "Friends over",
+          "hi": "दोस्तों का आना"
+        },
+        {
+          "en": "A project",
+          "hi": "कोई काम"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-221",
+      "band": "soft",
+      "category": "habits",
+      "en": "What do they do when they cannot sleep?",
+      "hi": "नींद न आने पर वो क्या करते हैं?",
+      "choices": [
+        {
+          "en": "Scroll",
+          "hi": "स्क्रॉल करना"
+        },
+        {
+          "en": "Read",
+          "hi": "पढ़ना"
+        },
+        {
+          "en": "Wake you up",
+          "hi": "तुम्हें जगाना"
+        },
+        {
+          "en": "Get a snack",
+          "hi": "कुछ खाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-222",
+      "band": "soft",
+      "category": "deep",
+      "en": "What do they worry about most?",
+      "hi": "वो सबसे ज़्यादा किस बात की चिंता करते हैं?",
+      "choices": [
+        {
+          "en": "Money",
+          "hi": "पैसा"
+        },
+        {
+          "en": "Family",
+          "hi": "परिवार"
+        },
+        {
+          "en": "The future",
+          "hi": "भविष्य"
+        },
+        {
+          "en": "Disappointing you",
+          "hi": "तुम्हें निराश करना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-223",
+      "band": "soft",
+      "category": "deep",
+      "en": "What makes them feel loved?",
+      "hi": "उन्हें प्यार महसूस कब होता है?",
+      "choices": [
+        {
+          "en": "Being listened to",
+          "hi": "सुना जाना"
+        },
+        {
+          "en": "Being touched",
+          "hi": "छुआ जाना"
+        },
+        {
+          "en": "Being helped",
+          "hi": "मदद मिलना"
+        },
+        {
+          "en": "Being chosen",
+          "hi": "चुना जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-224",
+      "band": "soft",
+      "category": "deep",
+      "en": "What do they need after a hard day?",
+      "hi": "मुश्किल दिन के बाद उन्हें क्या चाहिए?",
+      "choices": [
+        {
+          "en": "Silence",
+          "hi": "खामोशी"
+        },
+        {
+          "en": "A hug",
+          "hi": "एक झप्पी"
+        },
+        {
+          "en": "Food",
+          "hi": "खाना"
+        },
+        {
+          "en": "To vent",
+          "hi": "भड़ास निकालना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-225",
+      "band": "soft",
+      "category": "romance",
+      "en": "What song reminds them of you?",
+      "hi": "कौन सा गाना उन्हें तुम्हारी याद दिलाता है?",
+      "choices": [
+        {
+          "en": "The first one you shared",
+          "hi": "जो पहले साझा किया"
+        },
+        {
+          "en": "Something old",
+          "hi": "कोई पुराना"
+        },
+        {
+          "en": "Something sad",
+          "hi": "कोई उदास"
+        },
+        {
+          "en": "They do not have one",
+          "hi": "उनका कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-226",
+      "band": "soft",
+      "category": "words",
+      "en": "What nickname do they secretly love?",
+      "hi": "कौन सा नाम उन्हें चुपके से पसंद है?",
+      "choices": [
+        {
+          "en": "The silly one",
+          "hi": "बेवकूफी वाला"
+        },
+        {
+          "en": "Their real name",
+          "hi": "असली नाम"
+        },
+        {
+          "en": "Something short",
+          "hi": "कोई छोटा"
+        },
+        {
+          "en": "The one only you use",
+          "hi": "जो सिर्फ तुम कहते हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-227",
+      "band": "soft",
+      "category": "habits",
+      "en": "What do they always overpack?",
+      "hi": "वो हमेशा ज़्यादा क्या भर लेते हैं?",
+      "choices": [
+        {
+          "en": "Clothes",
+          "hi": "कपड़े"
+        },
+        {
+          "en": "Chargers",
+          "hi": "चार्जर"
+        },
+        {
+          "en": "Snacks",
+          "hi": "खाने का सामान"
+        },
+        {
+          "en": "Shoes",
+          "hi": "जूते"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-228",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What do they find attractive that surprises people?",
+      "hi": "लोगों को हैरान करने वाली कौन सी चीज़ उन्हें आकर्षक लगती है?",
+      "choices": [
+        {
+          "en": "Hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Voice",
+          "hi": "आवाज़"
+        },
+        {
+          "en": "Confidence",
+          "hi": "आत्मविश्वास"
+        },
+        {
+          "en": "Kindness",
+          "hi": "दयालुता"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-229",
+      "band": "soft",
+      "category": "us",
+      "en": "Who apologises first usually?",
+      "hi": "आमतौर पर पहले माफी कौन माँगता है?",
+      "choices": [
+        {
+          "en": "They do",
+          "hi": "वो"
+        },
+        {
+          "en": "You do",
+          "hi": "तुम"
+        },
+        {
+          "en": "Nobody",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "Both at once",
+          "hi": "दोनों एक साथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-230",
+      "band": "soft",
+      "category": "us",
+      "en": "What do they brag about you for?",
+      "hi": "वो तुम्हारे बारे में किस बात पर शेखी बघारते हैं?",
+      "choices": [
+        {
+          "en": "Your work",
+          "hi": "तुम्हारा काम"
+        },
+        {
+          "en": "Your looks",
+          "hi": "तुम्हारा दिखना"
+        },
+        {
+          "en": "How you treat them",
+          "hi": "तुम्हारा उनके साथ बर्ताव"
+        },
+        {
+          "en": "Your cooking",
+          "hi": "तुम्हारा खाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-231",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How do they act when jealous?",
+      "hi": "जलन में वो कैसे होते हैं?",
+      "choices": [
+        {
+          "en": "Quiet",
+          "hi": "चुप"
+        },
+        {
+          "en": "Extra sweet",
+          "hi": "ज़्यादा प्यारे"
+        },
+        {
+          "en": "They joke about it",
+          "hi": "मज़ाक करते हैं"
+        },
+        {
+          "en": "They say it straight",
+          "hi": "सीधे बोल देते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-232",
+      "band": "soft",
+      "category": "time",
+      "en": "What time do they actually want to sleep?",
+      "hi": "वो असल में कितने बजे सोना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Before 10",
+          "hi": "10 से पहले"
+        },
+        {
+          "en": "Around midnight",
+          "hi": "आधी रात के आसपास"
+        },
+        {
+          "en": "After 2am",
+          "hi": "रात 2 के बाद"
+        },
+        {
+          "en": "Whenever you do",
+          "hi": "जब तुम सोओ"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-233",
+      "band": "soft",
+      "category": "habits",
+      "en": "What is their comfort watch?",
+      "hi": "उनका आरामदायक शो कौन सा है?",
+      "choices": [
+        {
+          "en": "A sitcom",
+          "hi": "कोई सिटकॉम"
+        },
+        {
+          "en": "A childhood film",
+          "hi": "बचपन की फिल्म"
+        },
+        {
+          "en": "Something on their phone",
+          "hi": "फोन पर कुछ"
+        },
+        {
+          "en": "Nothing, they read",
+          "hi": "कुछ नहीं, वो पढ़ते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-234",
+      "band": "soft",
+      "category": "deep",
+      "en": "What are they proudest of?",
+      "hi": "उन्हें किस बात पर सबसे ज़्यादा गर्व है?",
+      "choices": [
+        {
+          "en": "Their work",
+          "hi": "अपने काम पर"
+        },
+        {
+          "en": "Their family",
+          "hi": "परिवार पर"
+        },
+        {
+          "en": "Surviving something",
+          "hi": "कुछ झेल जाने पर"
+        },
+        {
+          "en": "You",
+          "hi": "तुम पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-235",
+      "band": "soft",
+      "category": "romance",
+      "en": "Where would they want to be proposed to?",
+      "hi": "वो कहाँ प्रस्ताव चाहेंगे?",
+      "choices": [
+        {
+          "en": "At home",
+          "hi": "घर पर"
+        },
+        {
+          "en": "Somewhere beautiful",
+          "hi": "किसी सुंदर जगह"
+        },
+        {
+          "en": "With family around",
+          "hi": "परिवार के बीच"
+        },
+        {
+          "en": "Somewhere random",
+          "hi": "किसी अचानक जगह"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-236",
+      "band": "soft",
+      "category": "words",
+      "en": "What phrase do they say too much?",
+      "hi": "वो कौन सा वाक्य ज़्यादा बोलते हैं?",
+      "choices": [
+        {
+          "en": "Actually",
+          "hi": "असल में"
+        },
+        {
+          "en": "I am fine",
+          "hi": "मैं ठीक हूँ"
+        },
+        {
+          "en": "One second",
+          "hi": "एक सेकंड"
+        },
+        {
+          "en": "It is okay",
+          "hi": "कोई बात नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-237",
+      "band": "soft",
+      "category": "us",
+      "en": "What is the first thing they would save from a fire?",
+      "hi": "आग में वो सबसे पहले क्या बचाएँगे?",
+      "choices": [
+        {
+          "en": "Photos",
+          "hi": "तस्वीरें"
+        },
+        {
+          "en": "Their phone",
+          "hi": "फोन"
+        },
+        {
+          "en": "Something you gave them",
+          "hi": "तुम्हारी दी चीज़"
+        },
+        {
+          "en": "The pet",
+          "hi": "पालतू"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-238",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What outfit of yours do they like most?",
+      "hi": "तुम्हारा कौन सा पहनावा उन्हें सबसे पसंद है?",
+      "choices": [
+        {
+          "en": "Formal",
+          "hi": "औपचारिक"
+        },
+        {
+          "en": "Casual",
+          "hi": "आम"
+        },
+        {
+          "en": "Traditional",
+          "hi": "पारंपरिक"
+        },
+        {
+          "en": "Whatever you sleep in",
+          "hi": "जो तुम सोते वक्त पहनते हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-239",
+      "band": "soft",
+      "category": "habits",
+      "en": "How do they take criticism?",
+      "hi": "आलोचना वो कैसे लेते हैं?",
+      "choices": [
+        {
+          "en": "Badly at first",
+          "hi": "पहले बुरी तरह"
+        },
+        {
+          "en": "Well",
+          "hi": "अच्छे से"
+        },
+        {
+          "en": "They laugh",
+          "hi": "हँस देते हैं"
+        },
+        {
+          "en": "They go silent",
+          "hi": "चुप हो जाते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-240",
+      "band": "soft",
+      "category": "reaction",
+      "en": "What would they do if you cried?",
+      "hi": "तुम रो पड़ो तो वो क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Hold you",
+          "hi": "गले लगाएँगे"
+        },
+        {
+          "en": "Ask what happened",
+          "hi": "पूछेंगे क्या हुआ"
+        },
+        {
+          "en": "Fix the problem",
+          "hi": "समस्या हल करेंगे"
+        },
+        {
+          "en": "Sit quietly with you",
+          "hi": "चुपचाप साथ बैठेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-241",
+      "band": "soft",
+      "category": "deep",
+      "en": "What is their biggest regret?",
+      "hi": "उनका सबसे बड़ा पछतावा क्या है?",
+      "choices": [
+        {
+          "en": "Something they said",
+          "hi": "कही हुई कोई बात"
+        },
+        {
+          "en": "Something they did not do",
+          "hi": "न किया हुआ कोई काम"
+        },
+        {
+          "en": "A person",
+          "hi": "कोई इंसान"
+        },
+        {
+          "en": "Wasted time",
+          "hi": "बर्बाद वक्त"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-242",
+      "band": "soft",
+      "category": "time",
+      "en": "What is their favourite month?",
+      "hi": "उनका पसंदीदा महीना कौन सा है?",
+      "choices": [
+        {
+          "en": "December",
+          "hi": "दिसंबर"
+        },
+        {
+          "en": "Their birthday month",
+          "hi": "अपने जन्म का महीना"
+        },
+        {
+          "en": "Monsoon",
+          "hi": "बरसात का"
+        },
+        {
+          "en": "They do not care",
+          "hi": "उन्हें फर्क नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-243",
+      "band": "soft",
+      "category": "us",
+      "en": "What do they think you do best?",
+      "hi": "वो क्या सोचते हैं तुम सबसे अच्छा क्या करते हो?",
+      "choices": [
+        {
+          "en": "Make them laugh",
+          "hi": "उन्हें हँसाना"
+        },
+        {
+          "en": "Take care of them",
+          "hi": "उनका ख्याल रखना"
+        },
+        {
+          "en": "Understand them",
+          "hi": "उन्हें समझना"
+        },
+        {
+          "en": "Push them",
+          "hi": "उन्हें आगे बढ़ाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-244",
+      "band": "soft",
+      "category": "romance",
+      "en": "What small gift would delight them?",
+      "hi": "कौन सा छोटा तोहफा उन्हें खुश कर देगा?",
+      "choices": [
+        {
+          "en": "Flowers",
+          "hi": "फूल"
+        },
+        {
+          "en": "Their favourite snack",
+          "hi": "पसंदीदा नाश्ता"
+        },
+        {
+          "en": "A book",
+          "hi": "एक किताब"
+        },
+        {
+          "en": "A note",
+          "hi": "एक चिट्ठी"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-245",
+      "band": "soft",
+      "category": "habits",
+      "en": "What do they do the moment they get home?",
+      "hi": "घर पहुँचते ही वो क्या करते हैं?",
+      "choices": [
+        {
+          "en": "Change clothes",
+          "hi": "कपड़े बदलना"
+        },
+        {
+          "en": "Eat",
+          "hi": "खाना"
+        },
+        {
+          "en": "Lie down",
+          "hi": "लेट जाना"
+        },
+        {
+          "en": "Talk about the day",
+          "hi": "दिन की बात करना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-246",
+      "band": "soft",
+      "category": "attraction",
+      "en": "What do they wish they were better at?",
+      "hi": "वो किसमें बेहतर होना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Talking about feelings",
+          "hi": "भावनाओं की बात करना"
+        },
+        {
+          "en": "Being on time",
+          "hi": "वक्त पर होना"
+        },
+        {
+          "en": "Saying no",
+          "hi": "मना करना"
+        },
+        {
+          "en": "Relaxing",
+          "hi": "आराम करना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-247",
+      "band": "soft",
+      "category": "words",
+      "en": "What is the last thing they want to hear before sleeping?",
+      "hi": "सोने से पहले वो आखिर में क्या सुनना चाहते हैं?",
+      "choices": [
+        {
+          "en": "I love you",
+          "hi": "आई लव यू"
+        },
+        {
+          "en": "Goodnight",
+          "hi": "गुडनाइट"
+        },
+        {
+          "en": "Their name",
+          "hi": "अपना नाम"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-248",
+      "band": "soft",
+      "category": "reaction",
+      "en": "How do they react to being photographed?",
+      "hi": "फोटो खिंचवाने पर वो कैसी प्रतिक्रिया देते हैं?",
+      "choices": [
+        {
+          "en": "Pose",
+          "hi": "पोज़ देना"
+        },
+        {
+          "en": "Hide",
+          "hi": "छुप जाना"
+        },
+        {
+          "en": "Pull a face",
+          "hi": "मुँह बनाना"
+        },
+        {
+          "en": "Complain then pose",
+          "hi": "शिकायत करके पोज़ देना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-249",
+      "band": "soft",
+      "category": "deep",
+      "en": "What do they hope you never find out?",
+      "hi": "वो क्या चाहते हैं कि तुम्हें कभी पता न चले?",
+      "choices": [
+        {
+          "en": "Something embarrassing",
+          "hi": "कोई शर्मनाक बात"
+        },
+        {
+          "en": "Something they spent",
+          "hi": "खर्च की गई कोई रकम"
+        },
+        {
+          "en": "An old feeling",
+          "hi": "कोई पुराना एहसास"
+        },
+        {
+          "en": "Nothing at all",
+          "hi": "कुछ भी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-250",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they name our house?",
+      "hi": "वो हमारे घर का क्या नाम रखेंगे?",
+      "choices": [
+        {
+          "en": "Something romantic",
+          "hi": "कुछ रोमांटिक"
+        },
+        {
+          "en": "Something funny",
+          "hi": "कुछ मज़ाकिया"
+        },
+        {
+          "en": "Their family name",
+          "hi": "अपने परिवार का नाम"
+        },
+        {
+          "en": "They would not name it",
+          "hi": "वो नाम नहीं रखेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-251",
+      "band": "soft",
+      "category": "habits",
+      "en": "What do they always do first when they get home?",
+      "hi": "घर पहुँचते ही वो सबसे पहले हमेशा क्या करते हैं?",
+      "choices": [
+        {
+          "en": "Take their shoes off",
+          "hi": "जूते उतारते हैं"
+        },
+        {
+          "en": "Check their phone",
+          "hi": "फ़ोन देखते हैं"
+        },
+        {
+          "en": "Drink water",
+          "hi": "पानी पीते हैं"
+        },
+        {
+          "en": "Change their clothes",
+          "hi": "कपड़े बदलते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-252",
+      "band": "soft",
+      "category": "us",
+      "en": "What would they say is the best thing about us?",
+      "hi": "उनके हिसाब से हम दोनों में सबसे अच्छी बात क्या है?",
+      "choices": [
+        {
+          "en": "How easy it is",
+          "hi": "कि सब कितना आसान है"
+        },
+        {
+          "en": "How much we laugh",
+          "hi": "कि हम कितना हँसते हैं"
+        },
+        {
+          "en": "How honest we are",
+          "hi": "कि हम कितने सच्चे हैं"
+        },
+        {
+          "en": "How safe it feels",
+          "hi": "कि कितना सुरक्षित लगता है"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-253",
+      "band": "soft",
+      "category": "care",
+      "en": "How do they most want to be comforted when upset?",
+      "hi": "परेशान होने पर वो सबसे ज़्यादा कैसे सँभाला जाना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Held without talking",
+          "hi": "बिना बोले थामा जाना"
+        },
+        {
+          "en": "Talked through it",
+          "hi": "बात करके सुलझाना"
+        },
+        {
+          "en": "Distracted completely",
+          "hi": "पूरी तरह ध्यान बँटाना"
+        },
+        {
+          "en": "Left alone for a while",
+          "hi": "थोड़ी देर अकेला छोड़ा जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-254",
+      "band": "soft",
+      "category": "words",
+      "en": "Which compliment would land best with them?",
+      "hi": "उन्हें कौन सी तारीफ़ सबसे ज़्यादा छू जाएगी?",
+      "choices": [
+        {
+          "en": "You are kind",
+          "hi": "तुम दयालु हो"
+        },
+        {
+          "en": "You are funny",
+          "hi": "तुम मज़ेदार हो"
+        },
+        {
+          "en": "You are beautiful",
+          "hi": "तुम सुंदर हो"
+        },
+        {
+          "en": "You are dependable",
+          "hi": "तुम पर भरोसा किया जा सकता है"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-255",
+      "band": "soft",
+      "category": "play",
+      "en": "What would they choose for a free Sunday?",
+      "hi": "खाली रविवार के लिए वो क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Sleep all morning",
+          "hi": "पूरी सुबह सोना"
+        },
+        {
+          "en": "Go somewhere new",
+          "hi": "कहीं नई जगह जाना"
+        },
+        {
+          "en": "Cook something slowly",
+          "hi": "आराम से कुछ पकाना"
+        },
+        {
+          "en": "See friends",
+          "hi": "दोस्तों से मिलना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-256",
+      "band": "soft",
+      "category": "habits",
+      "en": "What is their most predictable habit?",
+      "hi": "उनकी सबसे पहचानी जा सकने वाली आदत क्या है?",
+      "choices": [
+        {
+          "en": "Always late by ten minutes",
+          "hi": "हमेशा दस मिनट देर"
+        },
+        {
+          "en": "Re-reading messages",
+          "hi": "मैसेज दोबारा पढ़ना"
+        },
+        {
+          "en": "Losing their keys",
+          "hi": "चाबियाँ खोना"
+        },
+        {
+          "en": "Overordering food",
+          "hi": "ज़्यादा खाना मँगाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-257",
+      "band": "soft",
+      "category": "deep",
+      "en": "What do they worry about most, honestly?",
+      "hi": "सच में वो सबसे ज़्यादा किस बात की चिंता करते हैं?",
+      "choices": [
+        {
+          "en": "Money",
+          "hi": "पैसे की"
+        },
+        {
+          "en": "Their family",
+          "hi": "अपने परिवार की"
+        },
+        {
+          "en": "Losing you",
+          "hi": "तुम्हें खोने की"
+        },
+        {
+          "en": "Not doing enough",
+          "hi": "काफ़ी न कर पाने की"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-258",
+      "band": "soft",
+      "category": "first",
+      "en": "What did they think of you on day one?",
+      "hi": "पहले दिन उन्होंने तुम्हारे बारे में क्या सोचा था?",
+      "choices": [
+        {
+          "en": "Too quiet",
+          "hi": "बहुत चुप"
+        },
+        {
+          "en": "Too much",
+          "hi": "हद से ज़्यादा"
+        },
+        {
+          "en": "Interesting",
+          "hi": "दिलचस्प"
+        },
+        {
+          "en": "Not their type",
+          "hi": "उनके टाइप के नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-259",
+      "band": "soft",
+      "category": "care",
+      "en": "What small thing makes their whole day better?",
+      "hi": "कौन सी छोटी बात उनका पूरा दिन बेहतर कर देती है?",
+      "choices": [
+        {
+          "en": "A good cup of tea",
+          "hi": "एक अच्छी चाय"
+        },
+        {
+          "en": "A message from you",
+          "hi": "तुम्हारा एक मैसेज"
+        },
+        {
+          "en": "Finishing a task",
+          "hi": "कोई काम पूरा होना"
+        },
+        {
+          "en": "Being told well done",
+          "hi": "शाबाशी मिलना"
+        }
+      ]
+    },
+    {
+      "id": "bq-soft-260",
+      "band": "soft",
+      "category": "future",
+      "en": "Where do they actually want to live?",
+      "hi": "असल में वो कहाँ रहना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Near the sea",
+          "hi": "समंदर के पास"
+        },
+        {
+          "en": "In the hills",
+          "hi": "पहाड़ों में"
+        },
+        {
+          "en": "In a big city",
+          "hi": "बड़े शहर में"
+        },
+        {
+          "en": "Wherever you are",
+          "hi": "जहाँ तुम हो"
+        }
+      ]
+    }
+  ]
+}

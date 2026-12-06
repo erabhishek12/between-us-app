@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+desktop/node_modules/
+
+# build output
+dist/
+desktop/app/
+desktop/release/
+release/
+build/
+android/app/build/
+android/build/
+android/.gradle/
+android/capacitor-cordova-android-plugins/build/
+android/app/src/main/assets/public/
+*.tsbuildinfo
+.DS_Store
+*.log
+
+# secrets — never commit these
+.env
+.env.local
+.env.*.local
+android/local.properties
+android/app/*.keystore
+*.jks
+KEYSTORE-CREDENTIALS.txt
+supabase/.env
+supabase/functions/.env
+
+# scratch
+tmp/
+.tmp/
+
+# android signing
+android/keystore.properties
+keystore.properties
+*.keystore

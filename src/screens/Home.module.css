@@ -1,0 +1,502 @@
+/*
+ * Home — one dominant hero, then supporting rows of decreasing weight.
+ *
+ * The old page gave four blocks the same visual weight and the eye had
+ * nowhere to land. Here the hero is roughly twice the mass of anything
+ * else, and each row below it steps down in size and contrast.
+ */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  padding-bottom: var(--sp-8);
+}
+
+/* Rows fade up in sequence. --i is set per row in the JSX, so the page
+   assembles itself top to bottom instead of appearing all at once. */
+.page > * {
+  animation: rise var(--dur-slow) var(--ease-out-soft) backwards;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ===================================================================
+   HERO
+   =================================================================== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r-xl);
+  padding: var(--sp-6) var(--sp-5) var(--sp-5);
+  box-shadow: var(--sh-lg);
+  isolation: isolate;
+  background: linear-gradient(150deg, var(--pink-100), var(--pink-200) 55%, var(--lilac));
+}
+
+/* Time of day changes the hero's colour. Morning is warm and pale, night is
+   deep and quiet, so opening the app at 1am does not look like 9am. */
+.page[data-slot='morning'] .hero {
+  background: linear-gradient(150deg, #FFF0DC, #FFDCE8 55%, #FFC8DE);
+}
+.page[data-slot='afternoon'] .hero {
+  background: linear-gradient(150deg, #FFE9F3, #FFD3E6 55%, #E9D5FA);
+}
+.page[data-slot='evening'] .hero {
+  background: linear-gradient(150deg, #FFD9E8, #F3C4EE 55%, #D9C2F7);
+}
+.page[data-slot='night'] .hero {
+  background: linear-gradient(150deg, #E4D4F7, #D6C6F2 55%, #C9BDEE);
+}
+
+/* Two soft blooms, offset and slowly drifting. They give the card depth
+   without a single image request. */
+.heroGlowA,
+.heroGlowB {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(38px);
+  pointer-events: none;
+  z-index: -1;
+}
+.heroGlowA {
+  width: 240px; height: 240px;
+  top: -90px; right: -60px;
+  background: rgba(255, 255, 255, 0.75);
+  animation: drift 14s var(--ease-standard) infinite alternate;
+}
+.heroGlowB {
+  width: 200px; height: 200px;
+  bottom: -80px; left: -50px;
+  background: rgba(255, 214, 236, 0.85);
+  animation: drift 18s var(--ease-standard) infinite alternate-reverse;
+}
+@keyframes drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to   { transform: translate3d(-18px, 14px, 0) scale(1.12); }
+}
+
+.heroInner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--sp-2);
+}
+
+/* ---------------------------------------------------- the two of you */
+.pair {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: var(--sp-2);
+}
+.face {
+  display: grid;
+  place-items: center;
+  width: 76px; height: 76px;
+  border-radius: var(--r-pill);
+  /* --card, not #fff: a pure-white disc glares on the dark plum ground. */
+  background: var(--card);
+  box-shadow: 0 6px 20px rgba(190, 40, 110, 0.22);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.face img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* No partner yet: hold the shape so the row does not jump when they join. */
+.faceEmpty { opacity: 0.38; }
+
+.heartDot {
+  display: grid;
+  place-items: center;
+  width: 32px; height: 32px;
+  border-radius: var(--r-pill);
+  background: var(--card);
+  box-shadow: 0 3px 10px rgba(190, 40, 110, 0.2);
+  margin: 0 -12px;
+  z-index: 1;
+  animation: beat 2.6s var(--ease-settle) infinite;
+}
+@keyframes beat {
+  0%, 88%, 100% { transform: scale(1); }
+  92%           { transform: scale(1.16); }
+  96%           { transform: scale(1.04); }
+}
+
+/* ------------------------------------------------------------- copy */
+.greeting {
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  letter-spacing: var(--tracking-meta);
+  text-transform: uppercase;
+  color: var(--pink-700);
+  opacity: 0.72;
+}
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: var(--fs-display-2);
+  line-height: var(--lh-tight);
+  color: var(--pink-700);
+  text-wrap: balance;
+}
+
+.heroSub {
+  font-size: var(--fs-body);
+  color: var(--text);
+  opacity: 0.78;
+  max-width: 30ch;
+  text-wrap: balance;
+}
+
+/* ---------------------------------------------------------- actions */
+.heroActions {
+  display: flex;
+  gap: var(--sp-2);
+  margin-top: var(--sp-3);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cta,
+.ctaGhost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  height: var(--btn-height);
+  padding: 0 var(--sp-5);
+  border-radius: var(--r-pill);
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body);
+  transition: transform var(--dur-fast) var(--ease-settle),
+              box-shadow var(--dur-fast) var(--ease-standard);
+}
+.cta {
+  background: var(--pink-700);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(190, 40, 110, 0.32);
+}
+.ctaGhost {
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--pink-700);
+  backdrop-filter: blur(6px);
+}
+.cta:active, .ctaGhost:active { transform: scale(0.97); }
+
+/* ===================================================================
+   STATS
+   =================================================================== */
+.statRow {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  color: var(--text);
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+.stat b {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: var(--fs-title);
+  color: var(--pink-700);
+  line-height: 1.1;
+}
+.stat small {
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+  text-align: center;
+}
+.statDivider {
+  width: 1px;
+  align-self: stretch;
+  background: var(--border-subtle);
+  flex-shrink: 0;
+}
+
+/* ===================================================================
+   LONG DISTANCE
+   =================================================================== */
+.ldBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  color: #fff;
+  box-shadow: var(--sh-accent);
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+.ldBanner:active { transform: scale(0.99); }
+.ldIcon {
+  display: grid;
+  place-items: center;
+  width: 44px; height: 44px;
+  border-radius: var(--r-md);
+  background: rgba(255, 255, 255, 0.22);
+  flex-shrink: 0;
+}
+.ldText { display: flex; flex-direction: column; gap: 1px; flex: 1; min-width: 0; }
+.ldText b {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body-lg);
+}
+.ldText small { font-size: var(--fs-meta); opacity: 0.9; }
+
+/* ===================================================================
+   SHELF
+   =================================================================== */
+.sectionHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-3);
+}
+.sectionTitle {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-title);
+  color: var(--text);
+}
+.seeAll {
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  color: var(--pink-700);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+}
+
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-3);
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--sp-3);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  color: var(--text);
+  overflow: hidden;
+  transition: transform var(--dur-fast) var(--ease-settle),
+              box-shadow var(--dur-fast) var(--ease-standard);
+}
+@media (hover: hover) and (pointer: fine) {
+  .tile:hover { transform: translateY(-3px); box-shadow: var(--sh-md); }
+}
+.tile:active { transform: scale(0.98); }
+
+/* Each tile gets its own tint so the shelf is not four grey squares. */
+.tile:nth-child(1) .tileArt { background: linear-gradient(150deg, #FFE3EF, #FFD0E4); }
+.tile:nth-child(2) .tileArt { background: linear-gradient(150deg, #E7F6FF, #D3ECFF); }
+.tile:nth-child(3) .tileArt { background: linear-gradient(150deg, #FFF3D9, #FFE7B8); }
+.tile:nth-child(4) .tileArt { background: linear-gradient(150deg, #EFE6FF, #E0D2FB); }
+
+.tileArt {
+  display: grid;
+  place-items: center;
+  height: 84px;
+  border-radius: var(--r-md);
+  margin-bottom: var(--sp-2);
+}
+.tileName {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body);
+  color: var(--pink-700);
+  line-height: 1.2;
+}
+.tileMeta {
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+}
+
+/* ===================================================================
+   FOOT
+   =================================================================== */
+.footNote {
+  text-align: center;
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  padding-top: var(--sp-2);
+}
+
+/* ===================================================================
+   MOTION OFF
+   =================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .page > *,
+  .heroGlowA,
+  .heroGlowB,
+  .heartDot { animation: none; }
+  .tile, .cta, .ctaGhost, .ldBanner { transition: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .tile:hover { transform: none; }
+  }
+}
+
+/* ===================================================================
+   FAVOURITE — one tap back into the game they actually play
+   =================================================================== */
+.resume {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  color: var(--text);
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+.resume:active { transform: scale(0.99); }
+.resumeArt {
+  display: grid;
+  place-items: center;
+  width: 42px; height: 42px;
+  border-radius: var(--r-md);
+  background: linear-gradient(150deg, #FFE0D2, #FFC9B4);
+  flex-shrink: 0;
+}
+.resumeText { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.resumeText small {
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+}
+.resumeText b {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body);
+  color: var(--pink-700);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.resumeCount {
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume { transition: none; }
+}
+
+/* ===================================================================
+   COUNTERS — shown in the hero once a together-since date exists
+   =================================================================== */
+.counters {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+  width: 100%;
+}
+.countDivide {
+  width: 48px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.16;
+}
+
+/* Shown only while no together-since date is set. */
+.dateNudge {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  color: var(--text);
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+.dateNudge:active { transform: scale(0.99); }
+.dateNudge .ldText b { color: var(--pink-700); }
+.dateNudge .ldText small { color: var(--text-muted); }
+
+.dateIcon {
+  display: grid;
+  place-items: center;
+  width: 42px; height: 42px;
+  border-radius: var(--r-md);
+  background: linear-gradient(150deg, #FFF3D9, #FFE5B4);
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) { .dateNudge { transition: none; } }
+
+/* ===================================================================
+   DARK THEME OVERRIDES
+   ===================================================================
+   The hero and tile gradients are literal pastels, not tokens, because each
+   one is a bespoke three-stop blend rather than a reusable colour. Literals
+   do not invert, so in dark mode they stayed pale — and the text on them is
+   --pink-700, which the dark palette lifts to a LIGHT pink. Light text on a
+   pale ground is unreadable, so each surface needs its own dark version.
+   =================================================================== */
+:root[data-theme='dark'] .page[data-slot='morning'] .hero {
+  background: linear-gradient(150deg, #3A2A20, #3E2430 55%, #43263A);
+}
+:root[data-theme='dark'] .page[data-slot='afternoon'] .hero {
+  background: linear-gradient(150deg, #37232F, #3E2436 55%, #382A4A);
+}
+:root[data-theme='dark'] .page[data-slot='evening'] .hero {
+  background: linear-gradient(150deg, #3B2333, #3A2440 55%, #33264C);
+}
+:root[data-theme='dark'] .page[data-slot='night'] .hero {
+  background: linear-gradient(150deg, #2C2340, #2A2144 55%, #272049);
+}
+
+/* The blooms are white washes; on a dark ground they must be dark lifts. */
+:root[data-theme='dark'] .heroGlowA { background: rgba(255, 255, 255, 0.10); }
+:root[data-theme='dark'] .heroGlowB { background: rgba(255, 140, 190, 0.16); }
+
+/* Frosted button on a dark hero needs to darken, not lighten. */
+:root[data-theme='dark'] .ctaGhost {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--pink-700);
+}
+/* The solid CTA inverts: a light pink fill with dark text reads far better
+   on plum than dark-pink-on-plum, which is nearly invisible. */
+:root[data-theme='dark'] .cta {
+  background: var(--pink-700);
+  color: #2A1520;
+}
+
+:root[data-theme='dark'] .tile:nth-child(1) .tileArt { background: linear-gradient(150deg, #3B2530, #45283A); }
+:root[data-theme='dark'] .tile:nth-child(2) .tileArt { background: linear-gradient(150deg, #1F2E3A, #23374A); }
+:root[data-theme='dark'] .tile:nth-child(3) .tileArt { background: linear-gradient(150deg, #3A3020, #47391F); }
+:root[data-theme='dark'] .tile:nth-child(4) .tileArt { background: linear-gradient(150deg, #2E2842, #382E52); }
+
+:root[data-theme='dark'] .resumeArt { background: linear-gradient(150deg, #3E2A24, #4A2F26); }
+:root[data-theme='dark'] .dateIcon  { background: linear-gradient(150deg, #3A3020, #47391F); }

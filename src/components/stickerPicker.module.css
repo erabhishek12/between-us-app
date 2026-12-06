@@ -1,0 +1,94 @@
+/*
+ * StickerPicker — shared by the chat composer and the in-game tray.
+ */
+
+.panel {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(58, 31, 43, 0.16);
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  /* The row is short; a scrollbar here just looks broken. */
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar { display: none; }
+
+.tab {
+  flex: 0 0 auto;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  background: var(--pink-50);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: background 0.16s ease, opacity 0.16s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tab:hover { opacity: 1; }
+}
+
+.tabOn {
+  color: #fff;
+  background: var(--pink-500);
+  opacity: 1;
+}
+
+.grid {
+  display: grid;
+  gap: 6px;
+  /* Cap the height so the picker never pushes the composer off screen. */
+  max-height: 232px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.cell {
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cell:hover { background: var(--pink-50); }
+}
+.cell:active { transform: scale(0.9); }
+
+.cell img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.empty {
+  padding: 16px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--ink);
+  text-align: center;
+  background: var(--card);
+  border-radius: 18px;
+  opacity: 0.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cell { transition: none; }
+}

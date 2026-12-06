@@ -1,0 +1,301 @@
+/*
+ * gameSocial.module.css — floating reactions, live bubbles, and the dock.
+ *
+ * The whole layer sits above the game but must never swallow a tap, so
+ * everything is pointer-events:none except the actual controls.
+ */
+
+.flyLayer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  overflow: hidden;
+}
+
+.fly {
+  position: absolute;
+  bottom: 96px;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  animation: rise 1.8s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+  filter: drop-shadow(0 6px 14px rgba(194, 24, 91, 0.35));
+}
+
+/* The partner's reactions drift the other way, so at a glance you can tell
+   who sent what without a label. */
+.fly[data-from='them'] { animation-name: riseThem; }
+
+@keyframes rise {
+  0%   { transform: translateY(0) scale(0.5) rotate(-6deg);   opacity: 0; }
+  15%  { transform: translateY(-14px) scale(1.15) rotate(3deg); opacity: 1; }
+  70%  { opacity: 1; }
+  100% { transform: translateY(-220px) scale(0.85) rotate(10deg); opacity: 0; }
+}
+
+@keyframes riseThem {
+  0%   { transform: translateY(0) scale(0.5) rotate(6deg);    opacity: 0; }
+  15%  { transform: translateY(-14px) scale(1.15) rotate(-3deg); opacity: 1; }
+  70%  { opacity: 1; }
+  100% { transform: translateY(-220px) scale(0.85) rotate(-10deg); opacity: 0; }
+}
+
+/* ---------------------------------------------------------------- bubbles */
+.msgLayer {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+  z-index: 41;
+}
+
+.bubble {
+  max-width: 78%;
+  padding: 9px 14px;
+  border-radius: 18px;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  animation: pop 0.26s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14);
+  word-break: break-word;
+}
+
+.bubble[data-from='them'] {
+  align-self: flex-start;
+  background: var(--surface, #fff);
+  color: var(--text, #2A1A22);
+  border-bottom-left-radius: 6px;
+}
+
+.bubble[data-from='me'] {
+  align-self: flex-end;
+  background: var(--pink-500, #FF2D78);
+  color: #fff;
+  border-bottom-right-radius: 6px;
+}
+
+.who {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  opacity: 0.6;
+  margin-bottom: 1px;
+}
+
+@keyframes pop {
+  from { transform: scale(0.85) translateY(6px); opacity: 0; }
+  to   { transform: scale(1) translateY(0);      opacity: 1; }
+}
+
+/* ------------------------------------------------------------------- dock */
+.dock {
+  position: fixed;
+  right: 12px;
+  bottom: 78px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  z-index: 42;
+}
+
+.buttons { display: flex; gap: 8px; }
+
+.fab {
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: var(--surface, #fff);
+  box-shadow: 0 4px 14px rgba(194, 24, 91, 0.24);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform 0.16s ease, background 0.16s ease;
+}
+
+.fab:active { transform: scale(0.92); }
+.fab[data-on='true'] { background: var(--pink-100, #FFE4EE); }
+
+.stickerGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 10px;
+  background: var(--surface, rgba(255,255,255,0.97));
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(194, 24, 91, 0.22);
+  animation: pop 0.2s ease;
+}
+
+.sticker {
+  width: 52px;
+  height: 52px;
+  border: none;
+  background: transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+.sticker:active { transform: scale(0.88); background: var(--pink-50, #FFF3F7); }
+
+/* --------------------------------------------------------------- composer */
+.composer {
+  width: min(78vw, 320px);
+  padding: 10px;
+  background: var(--surface, rgba(255,255,255,0.97));
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(194, 24, 91, 0.22);
+  animation: pop 0.2s ease;
+}
+
+.quickRow { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
+
+.quick {
+  border: none;
+  background: var(--pink-50, #FFF3F7);
+  color: var(--pink-700, #C2185B);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.quick:active { transform: scale(0.94); }
+
+.inputRow { display: flex; gap: 6px; }
+
+.input {
+  flex: 1;
+  min-width: 0;
+  border: 1.5px solid var(--pink-100, #FFE4EE);
+  border-radius: 999px;
+  padding: 9px 14px;
+  font: inherit;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.input:focus { border-color: var(--pink-400, #FF80AB); }
+
+.send {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border: none;
+  border-radius: 50%;
+  background: var(--pink-500, #FF2D78);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.send:active { transform: scale(0.92); }
+
+.localNote {
+  margin: 0;
+  max-width: 220px;
+  text-align: right;
+  font-size: 0.72rem;
+  color: var(--text-muted, #7A6A72);
+  background: rgba(255, 255, 255, 0.9);
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fly, .bubble, .stickerGrid, .composer { animation: none; }
+  .fly { opacity: 1; }
+}
+
+/*
+ * Dark theme.
+ *
+ * The bubbles and panels are near-white by default. Left alone they stay
+ * bright in dark mode while the token-driven text on them turns pale, so the
+ * text disappears. These override the surfaces to match the dark palette.
+ */
+:root[data-theme='dark'] .bubble[data-from='them'],
+:root[data-theme='dark'] .stickerGrid,
+:root[data-theme='dark'] .composer,
+:root[data-theme='dark'] .fab {
+  background: #2C1F27;
+  color: #F6E9EF;
+}
+
+:root[data-theme='dark'] .fab[data-on='true'] { background: #3E2A34; }
+:root[data-theme='dark'] .quick { background: #3E2A34; color: #FFA8C8; }
+:root[data-theme='dark'] .input {
+  background: #241A20;
+  border-color: #3E2A34;
+  color: #F6E9EF;
+}
+:root[data-theme='dark'] .sticker:active { background: #3E2A34; }
+:root[data-theme='dark'] .localNote { background: rgba(44, 31, 39, 0.9); }
+
+/* ------------------------------------------------- sticker categories */
+
+/*
+ * The tray gained tabs (Stickers / Romantic / any other subfolder). The
+ * panel wraps the tab row and the grid so the grid can scroll on its own
+ * without the tabs scrolling away.
+ */
+.stickerPanel {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(58, 31, 43, 0.16);
+}
+
+.catRow {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  /* Hide the scrollbar; the row is short and a bar looks broken here. */
+  scrollbar-width: none;
+}
+
+.catRow::-webkit-scrollbar { display: none; }
+
+.catTab {
+  flex: 0 0 auto;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  background: var(--pink-50);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: background 0.16s ease, opacity 0.16s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .catTab:hover { opacity: 1; }
+}
+
+.catOn {
+  color: #fff;
+  background: var(--pink-500);
+  opacity: 1;
+}
+
+/* The picker moved into the shared StickerPicker component; this just docks
+   it above the game's action row. */
+.stickerDock {
+  width: min(320px, 78vw);
+}

@@ -1,0 +1,131 @@
+.shell {
+min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--safe-top);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  position: sticky;
+  top: 0;
+  z-index: var(--layer-hud);
+  background: rgba(255, 246, 249, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.brand { display: flex; align-items: center; gap: var(--sp-2); }
+
+.brandName {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: var(--fs-title);
+  color: var(--pink-700);
+}
+
+.langToggle {
+  min-width: var(--tap-min);
+  min-height: 36px;
+  padding: 0 var(--sp-3);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-meta);
+  letter-spacing: var(--tracking-meta);
+  box-shadow: var(--sh-sm);
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--sp-4) var(--sp-4) calc(var(--tabbar-height) + var(--sp-8));
+}
+
+.tabs {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: var(--layer-hud);
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: var(--sp-1);
+  padding: var(--sp-2) var(--sp-2) calc(var(--sp-2) + var(--safe-bottom));
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 -6px 24px -12px rgba(214, 110, 150, 0.4);
+}
+
+.tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-height: var(--tap-min);
+  padding: var(--sp-1);
+  border-radius: var(--r-md);
+  color: var(--text-meta);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  transition: color var(--dur-fast) var(--ease-standard);
+}
+
+.tab img { opacity: 0.45; transition: opacity var(--dur-fast) var(--ease-standard); }
+.active { color: var(--accent); }
+.active img { opacity: 1; }
+
+/* Settings sits in the header so the tab bar stays at five targets. */
+.topActions { display: flex; align-items: center; gap: var(--sp-2); }
+
+.settingsBtn {
+  display: grid; place-items: center;
+  width: 36px; height: 36px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  transition: transform var(--dur-instant) var(--ease-standard);
+}
+.settingsBtn:active { transform: scale(0.92); }
+.settingsOn { background: var(--accent-tint); box-shadow: inset 0 0 0 2px var(--accent-soft); }
+
+/* Unread badge on the chat button. Positioned on the button itself rather
+   than in flow, so the header does not reflow when a message arrives. */
+.settingsBtn { position: relative; }
+
+.badge {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--r-pill);
+  background: var(--accent);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: var(--fw-display);
+  line-height: 1;
+  box-shadow: 0 0 0 2px var(--surface);
+  animation: badgePop var(--dur-base) var(--ease-settle);
+}
+
+@keyframes badgePop {
+  0%   { transform: scale(0); }
+  62%  { transform: scale(1.22); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge { animation: none; }
+}

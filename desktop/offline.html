@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Between Us — offline</title>
+<style>
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: grid; place-items: center; text-align: center;
+    background: #FFF5F8; color: #3A1F2B;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 40px;
+  }
+  h1 { font-size: 24px; margin: 18px 0 8px; }
+  p { margin: 0 auto; max-width: 420px; color: #6C4C5A; line-height: 1.55; }
+  .hint { margin-top: 22px; font-size: 13px; color: #8A6C76; }
+</style>
+</head>
+<body>
+  <div>
+    <svg width="86" height="86" viewBox="0 0 100 100" aria-hidden="true">
+      <path fill="#FF2D78" opacity=".9"
+        d="M50 88C24 70 8 56 8 38.5A20.5 20.5 0 0 1 50 29a20.5 20.5 0 0 1 42 9.5C92 56 76 70 50 88Z" />
+    </svg>
+    <h1>You are offline</h1>
+    <p>Everything inside Between Us — all 17 games, the whole deck — is bundled with the app and
+       works without a connection. Only pairing, chat and two-phone sync need the network.</p>
+    <p class="hint">Reconnect and this page will disappear on its own.</p>
+  </div>
+  <script>
+    // The shell has no internet dependency, but the couple features do: come
+    // back on our own as soon as a connection exists.
+    window.addEventListener('online', () => location.replace('bu://app/index.html'));
+    setInterval(() => { if (navigator.onLine) location.replace('bu://app/index.html'); }, 4000);
+  </script>
+</body>
+</html>

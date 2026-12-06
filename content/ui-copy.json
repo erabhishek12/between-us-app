@@ -1,0 +1,593 @@
+{
+  "version": 1,
+  "_note": "All user-facing chrome copy. No emoji anywhere. Reactions are PNG images, not characters.",
+  "disclaimer": {
+    "title": {
+      "en": "A quick heads up",
+      "hi": "एक छोटी सी बात"
+    },
+    "body": [
+      {
+        "en": "This app is built for two.",
+        "hi": "ये ऐप दो लोगों के लिए बना है।"
+      },
+      {
+        "en": "It is not designed for the gloriously, magnificently single. If that is you right now, keep a respectful distance. This one will only make you sigh.",
+        "hi": "ये उन शानदार अकेले लोगों के लिए नहीं है। अगर अभी तुम वही हो, तो थोड़ी दूरी रखो। ये सिर्फ़ आहें भरवाएगा।"
+      },
+      {
+        "en": "Everything here stays between the two of you. No feeds, no followers, no one else watching.",
+        "hi": "यहाँ सब कुछ तुम दोनों के बीच रहेगा। कोई फ़ीड नहीं, कोई फ़ॉलोअर नहीं, कोई देखने वाला नहीं।"
+      }
+    ],
+    "primary": {
+      "en": "We are two",
+      "hi": "हम दो हैं"
+    },
+    "secondary": {
+      "en": "I will show myself out",
+      "hi": "मैं चलता हूँ"
+    },
+    "exitTitle": {
+      "en": "Fair enough.",
+      "hi": "ठीक है।"
+    },
+    "exitBody": {
+      "en": "We will be here when the situation improves.",
+      "hi": "जब हालात बदलें, हम यहीं मिलेंगे।"
+    },
+    "exitBack": {
+      "en": "Actually, let me back in",
+      "hi": "रुको, मुझे वापस आने दो"
+    }
+  },
+  "ageGates": {
+    "soft": {
+      "emblem": "em-soft",
+      "minAge": 15,
+      "title": {
+        "en": "Soft Romance",
+        "hi": "सॉफ्ट रोमांस"
+      },
+      "body": [
+        {
+          "en": "Gentle, affectionate cards for two people who like each other quite a lot.",
+          "hi": "प्यार भरे, नरम कार्ड — उन दो लोगों के लिए जो एक-दूसरे को बहुत पसंद करते हैं।"
+        },
+        {
+          "en": "This level is intended for ages 15 and above.",
+          "hi": "ये लेवल 15 साल और उससे ऊपर के लिए है।"
+        }
+      ],
+      "primary": {
+        "en": "I am 15 or older",
+        "hi": "मैं 15 या उससे बड़ा हूँ"
+      },
+      "secondary": {
+        "en": "Not now",
+        "hi": "अभी नहीं"
+      }
+    },
+    "sensual": {
+      "emblem": "em-sensual",
+      "minAge": 18,
+      "title": {
+        "en": "Sensual Passion",
+        "hi": "सेंसुअल पैशन"
+      },
+      "body": [
+        {
+          "en": "This level contains suggestive adult themes intended for couples.",
+          "hi": "इस लेवल में बड़ों के लिए इशारों वाली बातें हैं, जोड़ों के लिए।"
+        },
+        {
+          "en": "By continuing you confirm you are 18 or older and that both players consent to this content.",
+          "hi": "आगे बढ़कर तुम पुष्टि करते हो कि तुम 18+ हो और दोनों खिलाड़ी इस कंटेंट के लिए राज़ी हैं।"
+        }
+      ],
+      "primary": {
+        "en": "I am 18 or older",
+        "hi": "मैं 18 या उससे बड़ा हूँ"
+      },
+      "secondary": {
+        "en": "Go back",
+        "hi": "वापस जाओ"
+      }
+    },
+    "wild": {
+      "emblem": "em-wild",
+      "minAge": 21,
+      "title": {
+        "en": "Wild Intimacy",
+        "hi": "वाइल्ड इंटिमेसी"
+      },
+      "body": [
+        {
+          "en": "This level contains intense adult themes and is the most explicit content in the app.",
+          "hi": "इस लेवल में सबसे खुला और तीव्र वयस्क कंटेंट है।"
+        },
+        {
+          "en": "By continuing you confirm:",
+          "hi": "आगे बढ़कर तुम पुष्टि करते हो कि:"
+        }
+      ],
+      "bullets": [
+        {
+          "en": "You are 21 or older",
+          "hi": "तुम 21 या उससे बड़े हो"
+        },
+        {
+          "en": "Both players are consenting adults",
+          "hi": "दोनों खिलाड़ी राज़ी बालिग़ हैं"
+        },
+        {
+          "en": "You are somewhere private",
+          "hi": "तुम किसी निजी जगह पर हो"
+        }
+      ],
+      "footer": {
+        "en": "Every card can be passed at any time, with no penalty.",
+        "hi": "हर कार्ड कभी भी पास किया जा सकता है, बिना किसी नुक़सान के।"
+      },
+      "primary": {
+        "en": "I am 21 or older",
+        "hi": "मैं 21 या उससे बड़ा हूँ"
+      },
+      "secondary": {
+        "en": "Go back",
+        "hi": "वापस जाओ"
+      }
+    }
+  },
+  "bandSheet": {
+    "title": {
+      "en": "Before you start",
+      "hi": "शुरू करने से पहले"
+    },
+    "dontShowAgain": {
+      "en": "Do not show this again",
+      "hi": "ये दोबारा मत दिखाना"
+    },
+    "gotIt": {
+      "en": "Got it",
+      "hi": "समझ गया"
+    },
+    "descriptions": {
+      "soft": {
+        "en": "Flirty, clothed and sweet. Talking and light touching.",
+        "hi": "हल्की छेड़छाड़, कपड़ों में, मीठा। बातें और हल्का छूना।"
+      },
+      "sensual": {
+        "en": "Clothes come off. Explicit, but not graphic.",
+        "hi": "कपड़े उतरते हैं। खुला, पर बहुत खुला नहीं।"
+      },
+      "wild": {
+        "en": "Fully graphic. Nothing held back.",
+        "hi": "पूरी तरह खुला। कुछ भी छुपा नहीं।"
+      }
+    }
+  },
+  "controls": {
+    "draw": {
+      "en": "Draw",
+      "hi": "कार्ड खींचो"
+    },
+    "complete": {
+      "en": "Complete",
+      "hi": "हो गया"
+    },
+    "pass": {
+      "en": "Pass",
+      "hi": "पास"
+    },
+    "next": {
+      "en": "Next",
+      "hi": "अगला"
+    },
+    "back": {
+      "en": "Back",
+      "hi": "वापस"
+    },
+    "start": {
+      "en": "Start",
+      "hi": "शुरू करो"
+    },
+    "pause": {
+      "en": "Pause",
+      "hi": "रोको"
+    },
+    "resume": {
+      "en": "Resume",
+      "hi": "फिर शुरू"
+    },
+    "exit": {
+      "en": "Exit",
+      "hi": "बाहर"
+    },
+    "restart": {
+      "en": "Restart",
+      "hi": "दोबारा"
+    },
+    "playAgain": {
+      "en": "Play again",
+      "hi": "फिर खेलो"
+    },
+    "roll": {
+      "en": "Roll",
+      "hi": "रोल करो"
+    },
+    "spin": {
+      "en": "Spin",
+      "hi": "घुमाओ"
+    },
+    "reveal": {
+      "en": "Reveal",
+      "hi": "दिखाओ"
+    },
+    "skip": {
+      "en": "Skip",
+      "hi": "छोड़ो"
+    },
+    "done": {
+      "en": "Done",
+      "hi": "हो गया"
+    },
+    "cancel": {
+      "en": "Cancel",
+      "hi": "रहने दो"
+    },
+    "save": {
+      "en": "Save",
+      "hi": "सेव करो"
+    },
+    "delete": {
+      "en": "Delete",
+      "hi": "हटाओ"
+    },
+    "confirm": {
+      "en": "Confirm",
+      "hi": "पक्का"
+    },
+    "retry": {
+      "en": "Try again",
+      "hi": "फिर कोशिश करो"
+    },
+    "close": {
+      "en": "Close",
+      "hi": "बंद करो"
+    },
+    "truth": {
+      "en": "Truth",
+      "hi": "सच"
+    },
+    "tease": {
+      "en": "Tease",
+      "hi": "छेड़"
+    },
+    "challenge": {
+      "en": "Challenge",
+      "hi": "चुनौती"
+    },
+    "doneIt": {
+      "en": "Done it",
+      "hi": "किया है"
+    },
+    "never": {
+      "en": "Never",
+      "hi": "कभी नहीं"
+    },
+    "passDevice": {
+      "en": "Pass the device",
+      "hi": "फ़ोन दूसरे को दो"
+    },
+    "iAmReady": {
+      "en": "I am ready",
+      "hi": "मैं तैयार हूँ"
+    },
+    "holdToReveal": {
+      "en": "Hold to reveal",
+      "hi": "दिखाने के लिए दबाए रखो"
+    }
+  },
+  "session": {
+    "chooseLength": {
+      "en": "How many cards?",
+      "hi": "कितने कार्ड?"
+    },
+    "progress": {
+      "en": "{current} of {total}",
+      "hi": "{total} में से {current}"
+    },
+    "yourTurn": {
+      "en": "Your turn",
+      "hi": "तुम्हारी बारी"
+    },
+    "theirTurn": {
+      "en": "{name} performs this one",
+      "hi": "ये {name} करेगा"
+    },
+    "conditionActive": {
+      "en": "Rule in play",
+      "hi": "नियम चालू है"
+    },
+    "conditionEnded": {
+      "en": "Rule has ended",
+      "hi": "नियम ख़त्म"
+    },
+    "summaryTitle": {
+      "en": "That was lovely",
+      "hi": "मज़ा आया"
+    },
+    "summaryCards": {
+      "en": "Cards played",
+      "hi": "खेले गए कार्ड"
+    },
+    "summaryTime": {
+      "en": "Time together",
+      "hi": "साथ बिताया वक़्त"
+    },
+    "summaryPassed": {
+      "en": "Passed",
+      "hi": "पास किए"
+    },
+    "resumeTitle": {
+      "en": "Continue where you left off?",
+      "hi": "जहाँ छोड़ा था वहीं से शुरू करें?"
+    },
+    "resumeYes": {
+      "en": "Continue",
+      "hi": "आगे बढ़ो"
+    },
+    "resumeNo": {
+      "en": "Start fresh",
+      "hi": "नए सिरे से"
+    }
+  },
+  "errors": {
+    "generic": {
+      "title": {
+        "en": "Something went wrong",
+        "hi": "कुछ गड़बड़ हो गई"
+      },
+      "body": {
+        "en": "That did not work. Try once more.",
+        "hi": "ये नहीं चला। एक बार और कोशिश करो।"
+      }
+    },
+    "offline": {
+      "title": {
+        "en": "You are offline",
+        "hi": "तुम ऑफ़लाइन हो"
+      },
+      "body": {
+        "en": "Together Mode still works. Long-distance needs a connection.",
+        "hi": "साथ वाला मोड अब भी चलेगा। दूर वाले के लिए कनेक्शन चाहिए।"
+      }
+    },
+    "roomNotFound": {
+      "title": {
+        "en": "That code did not work",
+        "hi": "ये कोड नहीं चला"
+      },
+      "body": {
+        "en": "Check the six characters and try again.",
+        "hi": "छह अक्षर दोबारा देखो और कोशिश करो।"
+      }
+    },
+    "roomFull": {
+      "title": {
+        "en": "That room is full",
+        "hi": "ये कमरा भरा हुआ है"
+      },
+      "body": {
+        "en": "Only two people can be in a room.",
+        "hi": "एक कमरे में सिर्फ़ दो लोग रह सकते हैं।"
+      }
+    },
+    "partnerLeft": {
+      "title": {
+        "en": "Your partner disconnected",
+        "hi": "तुम्हारा पार्टनर डिस्कनेक्ट हो गया"
+      },
+      "body": {
+        "en": "Waiting for them to come back.",
+        "hi": "उनके वापस आने का इंतज़ार है।"
+      }
+    },
+    "reconnecting": {
+      "title": {
+        "en": "Reconnecting",
+        "hi": "फिर से जुड़ रहे हैं"
+      },
+      "body": {
+        "en": "Hold on a moment.",
+        "hi": "ज़रा रुको।"
+      }
+    },
+    "soloContinue": {
+      "title": {
+        "en": "Still not back",
+        "hi": "अब तक वापस नहीं आए"
+      },
+      "body": {
+        "en": "You can wait longer, or carry on by yourself.",
+        "hi": "और इंतज़ार करो, या अकेले आगे बढ़ो।"
+      }
+    },
+    "uploadFailed": {
+      "title": {
+        "en": "That photo did not upload",
+        "hi": "फ़ोटो अपलोड नहीं हुई"
+      },
+      "body": {
+        "en": "It may be too large. Try a different one.",
+        "hi": "शायद बहुत बड़ी है। कोई दूसरी लो।"
+      }
+    },
+    "storageFull": {
+      "title": {
+        "en": "Running out of space",
+        "hi": "जगह ख़त्म हो रही है"
+      },
+      "body": {
+        "en": "Some older data was cleared to make room.",
+        "hi": "जगह बनाने के लिए कुछ पुराना डेटा हटाया गया।"
+      }
+    },
+    "loginFailed": {
+      "title": {
+        "en": "Could not sign in",
+        "hi": "साइन इन नहीं हो पाया"
+      },
+      "body": {
+        "en": "Check your details and try again.",
+        "hi": "अपनी जानकारी देखो और फिर कोशिश करो।"
+      }
+    }
+  },
+  "empty": {
+    "memories": {
+      "title": {
+        "en": "No memories yet",
+        "hi": "अभी कोई याद नहीं"
+      },
+      "body": {
+        "en": "Add the first one. A written moment counts too.",
+        "hi": "पहली जोड़ो। लिखा हुआ पल भी याद है।"
+      },
+      "action": {
+        "en": "Add a memory",
+        "hi": "याद जोड़ो"
+      },
+      "art": "empty-memories"
+    },
+    "noPartner": {
+      "title": {
+        "en": "Nobody connected yet",
+        "hi": "अभी कोई जुड़ा नहीं"
+      },
+      "body": {
+        "en": "Invite your partner to unlock everything.",
+        "hi": "अपने पार्टनर को बुलाओ और सब कुछ खोलो।"
+      },
+      "action": {
+        "en": "Send an invite",
+        "hi": "न्योता भेजो"
+      }
+    },
+    "noSessions": {
+      "title": {
+        "en": "No games played yet",
+        "hi": "अभी कोई खेल नहीं खेला"
+      },
+      "body": {
+        "en": "Pick something from the library and start.",
+        "hi": "लाइब्रेरी से कुछ चुनो और शुरू करो।"
+      },
+      "action": {
+        "en": "Open the library",
+        "hi": "लाइब्रेरी खोलो"
+      }
+    },
+    "poolExhausted": {
+      "title": {
+        "en": "You have seen everything in this level",
+        "hi": "इस लेवल का सब कुछ देख लिया"
+      },
+      "body": {
+        "en": "Starting fresh.",
+        "hi": "नए सिरे से शुरू।"
+      }
+    }
+  },
+  "nav": {
+    "home": {
+      "en": "Home",
+      "hi": "होम"
+    },
+    "play": {
+      "en": "Play",
+      "hi": "खेलो"
+    },
+    "us": {
+      "en": "Us",
+      "hi": "हम"
+    },
+    "memories": {
+      "en": "Memories",
+      "hi": "यादें"
+    },
+    "profile": {
+      "en": "Profile",
+      "hi": "प्रोफ़ाइल"
+    },
+    "settings": {
+      "en": "Settings",
+      "hi": "सेटिंग्स"
+    },
+    "surprises": {
+      "en": "Surprises",
+      "hi": "सरप्राइज़"
+    },
+    "progress": {
+      "en": "Progress",
+      "hi": "प्रगति"
+    },
+    "notes": {
+      "en": "Notes",
+      "hi": "नोट्स"
+    }
+  },
+  "modes": {
+    "together": {
+      "en": "Together",
+      "hi": "साथ में"
+    },
+    "togetherHint": {
+      "en": "One device, side by side",
+      "hi": "एक फ़ोन, साथ बैठकर"
+    },
+    "longDistance": {
+      "en": "Long distance",
+      "hi": "दूर से"
+    },
+    "longDistanceHint": {
+      "en": "Two devices, in sync",
+      "hi": "दो फ़ोन, एक साथ"
+    }
+  },
+  "auth": {
+    "welcomeTitle": {
+      "en": "Made for two",
+      "hi": "दो के लिए बना"
+    },
+    "signIn": {
+      "en": "Sign in",
+      "hi": "साइन इन"
+    },
+    "signUp": {
+      "en": "Create account",
+      "hi": "खाता बनाओ"
+    },
+    "google": {
+      "en": "Continue with Google",
+      "hi": "गूगल से आगे बढ़ो"
+    },
+    "email": {
+      "en": "Email",
+      "hi": "ईमेल"
+    },
+    "password": {
+      "en": "Password",
+      "hi": "पासवर्ड"
+    },
+    "checkInbox": {
+      "en": "Check your inbox to confirm your email.",
+      "hi": "ईमेल पक्का करने के लिए इनबॉक्स देखो।"
+    },
+    "signOut": {
+      "en": "Sign out",
+      "hi": "साइन आउट"
+    }
+  }
+}

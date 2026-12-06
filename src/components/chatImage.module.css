@@ -1,0 +1,137 @@
+/*
+ * ChatImage — photo bubbles in the chat log.
+ */
+
+.wrap {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  line-height: 0;
+  border-radius: 14px;
+}
+
+.img {
+  display: block;
+  /* Bounded so a tall portrait photo cannot take over the whole screen. */
+  max-width: min(240px, 62vw);
+  max-height: 300px;
+  object-fit: cover;
+  cursor: zoom-in;
+  background: var(--pink-50);
+}
+
+.skeleton {
+  display: block;
+  width: 190px;
+  height: 150px;
+  background: linear-gradient(
+    100deg,
+    var(--pink-50) 30%,
+    var(--pink-100) 50%,
+    var(--pink-50) 70%
+  );
+  background-size: 240% 100%;
+  border-radius: 14px;
+  animation: shimmer 1.15s linear infinite;
+}
+
+@keyframes shimmer {
+  to { background-position: -240% 0; }
+}
+
+.uploading,
+.save {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+}
+
+.uploading {
+  padding: 3px 9px;
+  font-size: 0.68rem;
+  line-height: 1.5;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.52);
+  border-radius: 999px;
+}
+
+.save {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.46);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .wrap:hover .save { opacity: 1; }
+}
+
+/* Touch devices have no hover, so the button must always be visible. */
+@media (hover: none) {
+  .save { opacity: 1; }
+}
+
+.caption {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+
+.gone {
+  display: block;
+  padding: 10px 12px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  opacity: 0.65;
+}
+
+/* ------------------------------------------------------------ lightbox */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  gap: 14px;
+  place-content: center;
+  place-items: center;
+  padding: 20px;
+  background: rgba(20, 8, 14, 0.9);
+  animation: fadeIn 0.16s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+}
+
+.lightboxImg {
+  max-width: 94vw;
+  max-height: 76vh;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.lightboxSave {
+  padding: 11px 22px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--pink-500);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton { animation: none; }
+  .lightbox { animation: none; }
+}

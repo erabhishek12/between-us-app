@@ -1,0 +1,4368 @@
+{
+  "version": 1,
+  "gameId": "draw-together",
+  "_note": "One draws, the other guesses. Long-distance only. Difficulty 1 easy to 3 hard.",
+  "words": [
+    {
+      "id": "dw-001",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Heart",
+      "hi": "दिल"
+    },
+    {
+      "id": "dw-002",
+      "category": "object",
+      "difficulty": 1,
+      "en": "House",
+      "hi": "घर"
+    },
+    {
+      "id": "dw-003",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Sun",
+      "hi": "सूरज"
+    },
+    {
+      "id": "dw-004",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Moon",
+      "hi": "चाँद"
+    },
+    {
+      "id": "dw-005",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Star",
+      "hi": "तारा"
+    },
+    {
+      "id": "dw-006",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Tree",
+      "hi": "पेड़"
+    },
+    {
+      "id": "dw-007",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Flower",
+      "hi": "फूल"
+    },
+    {
+      "id": "dw-008",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Cup of tea",
+      "hi": "चाय का कप"
+    },
+    {
+      "id": "dw-009",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Book",
+      "hi": "किताब"
+    },
+    {
+      "id": "dw-010",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Phone",
+      "hi": "फ़ोन"
+    },
+    {
+      "id": "dw-011",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Key",
+      "hi": "चाबी"
+    },
+    {
+      "id": "dw-012",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Clock",
+      "hi": "घड़ी"
+    },
+    {
+      "id": "dw-013",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Umbrella",
+      "hi": "छाता"
+    },
+    {
+      "id": "dw-014",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Balloon",
+      "hi": "गुब्बारा"
+    },
+    {
+      "id": "dw-015",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Cake",
+      "hi": "केक"
+    },
+    {
+      "id": "dw-016",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Ice cream",
+      "hi": "आइसक्रीम"
+    },
+    {
+      "id": "dw-017",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Glasses",
+      "hi": "चश्मा"
+    },
+    {
+      "id": "dw-018",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Shoe",
+      "hi": "जूता"
+    },
+    {
+      "id": "dw-019",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Car",
+      "hi": "गाड़ी"
+    },
+    {
+      "id": "dw-020",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bicycle",
+      "hi": "साइकिल"
+    },
+    {
+      "id": "dw-021",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Boat",
+      "hi": "नाव"
+    },
+    {
+      "id": "dw-022",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Cloud",
+      "hi": "बादल"
+    },
+    {
+      "id": "dw-023",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Rain",
+      "hi": "बारिश"
+    },
+    {
+      "id": "dw-024",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Mountain",
+      "hi": "पहाड़"
+    },
+    {
+      "id": "dw-025",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bridge",
+      "hi": "पुल"
+    },
+    {
+      "id": "dw-026",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Candle",
+      "hi": "मोमबत्ती"
+    },
+    {
+      "id": "dw-027",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Gift box",
+      "hi": "गिफ़्ट का डिब्बा"
+    },
+    {
+      "id": "dw-028",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Ring",
+      "hi": "अंगूठी"
+    },
+    {
+      "id": "dw-029",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Letter",
+      "hi": "चिट्ठी"
+    },
+    {
+      "id": "dw-030",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Camera",
+      "hi": "कैमरा"
+    },
+    {
+      "id": "dw-031",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Guitar",
+      "hi": "गिटार"
+    },
+    {
+      "id": "dw-032",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Pizza",
+      "hi": "पिज़्ज़ा"
+    },
+    {
+      "id": "dw-033",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Chair",
+      "hi": "कुर्सी"
+    },
+    {
+      "id": "dw-034",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Window",
+      "hi": "खिड़की"
+    },
+    {
+      "id": "dw-035",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Door",
+      "hi": "दरवाज़ा"
+    },
+    {
+      "id": "dw-036",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bed",
+      "hi": "बिस्तर"
+    },
+    {
+      "id": "dw-037",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Mirror",
+      "hi": "आईना"
+    },
+    {
+      "id": "dw-038",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Lamp",
+      "hi": "लैंप"
+    },
+    {
+      "id": "dw-039",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bag",
+      "hi": "बैग"
+    },
+    {
+      "id": "dw-040",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Hat",
+      "hi": "टोपी"
+    },
+    {
+      "id": "dw-041",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Fish",
+      "hi": "मछली"
+    },
+    {
+      "id": "dw-042",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bird",
+      "hi": "चिड़िया"
+    },
+    {
+      "id": "dw-043",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Cat",
+      "hi": "बिल्ली"
+    },
+    {
+      "id": "dw-044",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Dog",
+      "hi": "कुत्ता"
+    },
+    {
+      "id": "dw-045",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Butterfly",
+      "hi": "तितली"
+    },
+    {
+      "id": "dw-046",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Leaf",
+      "hi": "पत्ता"
+    },
+    {
+      "id": "dw-047",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Kite",
+      "hi": "पतंग"
+    },
+    {
+      "id": "dw-048",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bell",
+      "hi": "घंटी"
+    },
+    {
+      "id": "dw-049",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Ladder",
+      "hi": "सीढ़ी"
+    },
+    {
+      "id": "dw-050",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bottle",
+      "hi": "बोतल"
+    },
+    {
+      "id": "dw-051",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Holding hands",
+      "hi": "हाथ पकड़े हुए"
+    },
+    {
+      "id": "dw-052",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "A hug",
+      "hi": "गले लगना"
+    },
+    {
+      "id": "dw-053",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "First date",
+      "hi": "पहली डेट"
+    },
+    {
+      "id": "dw-054",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Slow dance",
+      "hi": "धीमा डांस"
+    },
+    {
+      "id": "dw-055",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sharing an umbrella",
+      "hi": "एक छाते में दोनों"
+    },
+    {
+      "id": "dw-056",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Movie night",
+      "hi": "फ़िल्म वाली रात"
+    },
+    {
+      "id": "dw-057",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Long distance call",
+      "hi": "लंबी दूरी की कॉल"
+    },
+    {
+      "id": "dw-058",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Breakfast in bed",
+      "hi": "बिस्तर पर नाश्ता"
+    },
+    {
+      "id": "dw-059",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sunset together",
+      "hi": "साथ में सूरज ढलना"
+    },
+    {
+      "id": "dw-060",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "A love letter",
+      "hi": "प्रेम पत्र"
+    },
+    {
+      "id": "dw-061",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Cooking together",
+      "hi": "साथ खाना बनाना"
+    },
+    {
+      "id": "dw-062",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sleeping on a shoulder",
+      "hi": "कंधे पर सोना"
+    },
+    {
+      "id": "dw-063",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "A shared secret",
+      "hi": "साझा राज़"
+    },
+    {
+      "id": "dw-064",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Missing someone",
+      "hi": "किसी की याद"
+    },
+    {
+      "id": "dw-065",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Falling in love",
+      "hi": "प्यार हो जाना"
+    },
+    {
+      "id": "dw-066",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Anniversary",
+      "hi": "सालगिरह"
+    },
+    {
+      "id": "dw-067",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Whispering",
+      "hi": "कान में फुसफुसाना"
+    },
+    {
+      "id": "dw-068",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "A surprise gift",
+      "hi": "सरप्राइज़ गिफ़्ट"
+    },
+    {
+      "id": "dw-069",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Waiting at a station",
+      "hi": "स्टेशन पर इंतज़ार"
+    },
+    {
+      "id": "dw-070",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Walking in the rain",
+      "hi": "बारिश में चलना"
+    },
+    {
+      "id": "dw-071",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Traffic jam",
+      "hi": "ट्रैफ़िक जाम"
+    },
+    {
+      "id": "dw-072",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Beach day",
+      "hi": "बीच वाला दिन"
+    },
+    {
+      "id": "dw-073",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Rooftop at night",
+      "hi": "रात को छत"
+    },
+    {
+      "id": "dw-074",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Crowded market",
+      "hi": "भीड़ वाला बाज़ार"
+    },
+    {
+      "id": "dw-075",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Train journey",
+      "hi": "ट्रेन का सफ़र"
+    },
+    {
+      "id": "dw-076",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Picnic",
+      "hi": "पिकनिक"
+    },
+    {
+      "id": "dw-077",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Wedding",
+      "hi": "शादी"
+    },
+    {
+      "id": "dw-078",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Birthday party",
+      "hi": "बर्थडे पार्टी"
+    },
+    {
+      "id": "dw-079",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Rainy window",
+      "hi": "बारिश वाली खिड़की"
+    },
+    {
+      "id": "dw-080",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Campfire",
+      "hi": "कैंपफ़ायर"
+    },
+    {
+      "id": "dw-081",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Airport goodbye",
+      "hi": "एयरपोर्ट पर विदाई"
+    },
+    {
+      "id": "dw-082",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Morning chai",
+      "hi": "सुबह की चाय"
+    },
+    {
+      "id": "dw-083",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Getting lost",
+      "hi": "रास्ता भटकना"
+    },
+    {
+      "id": "dw-084",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Late night snack",
+      "hi": "देर रात का स्नैक"
+    },
+    {
+      "id": "dw-085",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Power cut",
+      "hi": "बिजली गुल"
+    },
+    {
+      "id": "dw-086",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Terrace garden",
+      "hi": "छत का बगीचा"
+    },
+    {
+      "id": "dw-087",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Bus stop",
+      "hi": "बस स्टॉप"
+    },
+    {
+      "id": "dw-088",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Street food stall",
+      "hi": "ठेले वाला खाना"
+    },
+    {
+      "id": "dw-089",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Festival lights",
+      "hi": "त्योहार की रोशनी"
+    },
+    {
+      "id": "dw-090",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Empty road",
+      "hi": "सुनसान सड़क"
+    },
+    {
+      "id": "dw-091",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Doing laundry",
+      "hi": "कपड़े धोना"
+    },
+    {
+      "id": "dw-092",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Video call",
+      "hi": "वीडियो कॉल"
+    },
+    {
+      "id": "dw-093",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Waiting for food",
+      "hi": "खाने का इंतज़ार"
+    },
+    {
+      "id": "dw-094",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sharing earphones",
+      "hi": "एक इयरफ़ोन दोनों"
+    },
+    {
+      "id": "dw-095",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Napping together",
+      "hi": "साथ में झपकी"
+    },
+    {
+      "id": "dw-096",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Feeding each other",
+      "hi": "एक-दूसरे को खिलाना"
+    },
+    {
+      "id": "dw-097",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Taking a selfie",
+      "hi": "सेल्फ़ी लेना"
+    },
+    {
+      "id": "dw-098",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Choosing an outfit",
+      "hi": "कपड़े चुनना"
+    },
+    {
+      "id": "dw-099",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Packing a bag",
+      "hi": "बैग पैक करना"
+    },
+    {
+      "id": "dw-100",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Watching stars",
+      "hi": "तारे देखना"
+    },
+    {
+      "id": "dw-101",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Butterflies in the stomach",
+      "hi": "पेट में तितलियाँ"
+    },
+    {
+      "id": "dw-102",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Being nervous",
+      "hi": "घबराहट"
+    },
+    {
+      "id": "dw-103",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Jealousy",
+      "hi": "जलन"
+    },
+    {
+      "id": "dw-104",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Comfort",
+      "hi": "सुकून"
+    },
+    {
+      "id": "dw-105",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Homesick",
+      "hi": "घर की याद"
+    },
+    {
+      "id": "dw-106",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Trust",
+      "hi": "भरोसा"
+    },
+    {
+      "id": "dw-107",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Forgiveness",
+      "hi": "माफ़ी"
+    },
+    {
+      "id": "dw-108",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Overthinking",
+      "hi": "ज़्यादा सोचना"
+    },
+    {
+      "id": "dw-109",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Patience",
+      "hi": "सब्र"
+    },
+    {
+      "id": "dw-110",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A promise",
+      "hi": "वादा"
+    },
+    {
+      "id": "dw-111",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Growing up",
+      "hi": "बड़ा होना"
+    },
+    {
+      "id": "dw-112",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Time passing",
+      "hi": "वक़्त बीतना"
+    },
+    {
+      "id": "dw-113",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A fresh start",
+      "hi": "नई शुरुआत"
+    },
+    {
+      "id": "dw-114",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Silence",
+      "hi": "ख़ामोशी"
+    },
+    {
+      "id": "dw-115",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Deja vu",
+      "hi": "पहले देखा हुआ लगना"
+    },
+    {
+      "id": "dw-116",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Nostalgia",
+      "hi": "पुरानी यादें"
+    },
+    {
+      "id": "dw-117",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Relief",
+      "hi": "राहत"
+    },
+    {
+      "id": "dw-118",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Curiosity",
+      "hi": "जिज्ञासा"
+    },
+    {
+      "id": "dw-119",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Stubbornness",
+      "hi": "ज़िद"
+    },
+    {
+      "id": "dw-120",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Gratitude",
+      "hi": "शुक्रगुज़ारी"
+    },
+    {
+      "id": "dw-121",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Sneezing",
+      "hi": "छींकना"
+    },
+    {
+      "id": "dw-122",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Yawning",
+      "hi": "जम्हाई लेना"
+    },
+    {
+      "id": "dw-123",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Tripping over nothing",
+      "hi": "बेवजह लड़खड़ाना"
+    },
+    {
+      "id": "dw-124",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Laughing too hard",
+      "hi": "बहुत ज़ोर से हँसना"
+    },
+    {
+      "id": "dw-125",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Whistling",
+      "hi": "सीटी बजाना"
+    },
+    {
+      "id": "dw-126",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Tiptoeing",
+      "hi": "दबे पाँव चलना"
+    },
+    {
+      "id": "dw-127",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Stretching",
+      "hi": "अंगड़ाई लेना"
+    },
+    {
+      "id": "dw-128",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Blushing",
+      "hi": "शरमाना"
+    },
+    {
+      "id": "dw-129",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Winking",
+      "hi": "आँख मारना"
+    },
+    {
+      "id": "dw-130",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Sulking",
+      "hi": "मुँह फुलाना"
+    },
+    {
+      "id": "dw-131",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Dancing badly",
+      "hi": "बेढंगा नाचना"
+    },
+    {
+      "id": "dw-132",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Sneaking out",
+      "hi": "चुपके से निकलना"
+    },
+    {
+      "id": "dw-133",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Pretending to sleep",
+      "hi": "सोने का नाटक"
+    },
+    {
+      "id": "dw-134",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Losing an argument",
+      "hi": "बहस हार जाना"
+    },
+    {
+      "id": "dw-135",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Being caught staring",
+      "hi": "घूरते हुए पकड़े जाना"
+    },
+    {
+      "id": "dw-136",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Running late",
+      "hi": "देर हो जाना"
+    },
+    {
+      "id": "dw-137",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Hiding a smile",
+      "hi": "मुस्कान छुपाना"
+    },
+    {
+      "id": "dw-138",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Texting under the table",
+      "hi": "मेज़ के नीचे मैसेज"
+    },
+    {
+      "id": "dw-139",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Forgetting a name",
+      "hi": "नाम भूल जाना"
+    },
+    {
+      "id": "dw-140",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Apologising",
+      "hi": "माफ़ी माँगना"
+    },
+    {
+      "id": "dw-141",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A long distance relationship",
+      "hi": "लंबी दूरी का रिश्ता"
+    },
+    {
+      "id": "dw-142",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Growing old together",
+      "hi": "साथ बूढ़े होना"
+    },
+    {
+      "id": "dw-143",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "The first I love you",
+      "hi": "पहला आई लव यू"
+    },
+    {
+      "id": "dw-144",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Making up after a fight",
+      "hi": "लड़ाई के बाद मान जाना"
+    },
+    {
+      "id": "dw-145",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Meeting the family",
+      "hi": "परिवार से मिलना"
+    },
+    {
+      "id": "dw-146",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Moving in together",
+      "hi": "साथ रहने लगना"
+    },
+    {
+      "id": "dw-147",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A shared playlist",
+      "hi": "साझा प्लेलिस्ट"
+    },
+    {
+      "id": "dw-148",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Inside joke",
+      "hi": "अंदरूनी मज़ाक"
+    },
+    {
+      "id": "dw-149",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Saving up for something",
+      "hi": "किसी चीज़ के लिए बचत"
+    },
+    {
+      "id": "dw-150",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Planning a surprise",
+      "hi": "सरप्राइज़ की तैयारी"
+    },
+    {
+      "id": "dw-151",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bucket",
+      "hi": "बाल्टी"
+    },
+    {
+      "id": "dw-152",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Comb",
+      "hi": "कंघी"
+    },
+    {
+      "id": "dw-153",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Spectacles",
+      "hi": "चश्मा"
+    },
+    {
+      "id": "dw-154",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Wristwatch",
+      "hi": "कलाई घड़ी"
+    },
+    {
+      "id": "dw-155",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Suitcase",
+      "hi": "सूटकेस"
+    },
+    {
+      "id": "dw-156",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Teapot",
+      "hi": "चायदानी"
+    },
+    {
+      "id": "dw-157",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Pillow",
+      "hi": "तकिया"
+    },
+    {
+      "id": "dw-158",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Slipper",
+      "hi": "चप्पल"
+    },
+    {
+      "id": "dw-159",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Envelope",
+      "hi": "लिफ़ाफ़ा"
+    },
+    {
+      "id": "dw-160",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Football",
+      "hi": "फुटबॉल"
+    },
+    {
+      "id": "dw-161",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Toothbrush",
+      "hi": "टूथब्रश"
+    },
+    {
+      "id": "dw-162",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Scissors",
+      "hi": "कैंची"
+    },
+    {
+      "id": "dw-163",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Sunglasses",
+      "hi": "धूप का चश्मा"
+    },
+    {
+      "id": "dw-164",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Backpack",
+      "hi": "बैग"
+    },
+    {
+      "id": "dw-165",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Lipstick",
+      "hi": "लिपस्टिक"
+    },
+    {
+      "id": "dw-166",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Hairclip",
+      "hi": "हेयर क्लिप"
+    },
+    {
+      "id": "dw-167",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Perfume bottle",
+      "hi": "परफ्यूम की शीशी"
+    },
+    {
+      "id": "dw-168",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Earring",
+      "hi": "बाली"
+    },
+    {
+      "id": "dw-169",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Ice cream cone",
+      "hi": "आइसक्रीम कोन"
+    },
+    {
+      "id": "dw-170",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Cup of chai",
+      "hi": "चाय का कप"
+    },
+    {
+      "id": "dw-171",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Slice of cake",
+      "hi": "केक का टुकड़ा"
+    },
+    {
+      "id": "dw-172",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Pizza slice",
+      "hi": "पिज़्ज़ा का टुकड़ा"
+    },
+    {
+      "id": "dw-173",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bangle",
+      "hi": "चूड़ी"
+    },
+    {
+      "id": "dw-174",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Diya",
+      "hi": "दीया"
+    },
+    {
+      "id": "dw-175",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Rickshaw",
+      "hi": "रिक्शा"
+    },
+    {
+      "id": "dw-176",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Cricket bat",
+      "hi": "क्रिकेट बैट"
+    },
+    {
+      "id": "dw-177",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Chandelier",
+      "hi": "झूमर"
+    },
+    {
+      "id": "dw-178",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Typewriter",
+      "hi": "टाइपराइटर"
+    },
+    {
+      "id": "dw-179",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Telescope",
+      "hi": "दूरबीन"
+    },
+    {
+      "id": "dw-180",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Hourglass",
+      "hi": "रेत घड़ी"
+    },
+    {
+      "id": "dw-181",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Sewing machine",
+      "hi": "सिलाई मशीन"
+    },
+    {
+      "id": "dw-182",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Gramophone",
+      "hi": "ग्रामोफ़ोन"
+    },
+    {
+      "id": "dw-183",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Windmill",
+      "hi": "पवनचक्की"
+    },
+    {
+      "id": "dw-184",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Lighthouse",
+      "hi": "लाइटहाउस"
+    },
+    {
+      "id": "dw-185",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Tandoor",
+      "hi": "तंदूर"
+    },
+    {
+      "id": "dw-186",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Sitar",
+      "hi": "सितार"
+    },
+    {
+      "id": "dw-187",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Tabla",
+      "hi": "तबला"
+    },
+    {
+      "id": "dw-188",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Palanquin",
+      "hi": "पालकी"
+    },
+    {
+      "id": "dw-189",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Hammock",
+      "hi": "झूला"
+    },
+    {
+      "id": "dw-190",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Treasure chest",
+      "hi": "खज़ाने का संदूक"
+    },
+    {
+      "id": "dw-191",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Vending machine",
+      "hi": "वेंडिंग मशीन"
+    },
+    {
+      "id": "dw-192",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Parachute",
+      "hi": "पैराशूट"
+    },
+    {
+      "id": "dw-193",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Juggling",
+      "hi": "जगलिंग करना"
+    },
+    {
+      "id": "dw-194",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Skipping rope",
+      "hi": "रस्सी कूदना"
+    },
+    {
+      "id": "dw-195",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Blowing a candle",
+      "hi": "मोमबत्ती बुझाना"
+    },
+    {
+      "id": "dw-196",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Tying shoelaces",
+      "hi": "जूते के फ़ीते बाँधना"
+    },
+    {
+      "id": "dw-197",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Brushing hair",
+      "hi": "बाल सँवारना"
+    },
+    {
+      "id": "dw-198",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Waving goodbye",
+      "hi": "बाय करना"
+    },
+    {
+      "id": "dw-199",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Clapping",
+      "hi": "ताली बजाना"
+    },
+    {
+      "id": "dw-200",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Carrying too much",
+      "hi": "बहुत सारा सामान उठाना"
+    },
+    {
+      "id": "dw-201",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Running for a bus",
+      "hi": "बस के पीछे भागना"
+    },
+    {
+      "id": "dw-202",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Slipping on water",
+      "hi": "पानी पर फिसलना"
+    },
+    {
+      "id": "dw-203",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Hiding behind a door",
+      "hi": "दरवाज़े के पीछे छुपना"
+    },
+    {
+      "id": "dw-204",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Feeding someone",
+      "hi": "किसी को खिलाना"
+    },
+    {
+      "id": "dw-205",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Braiding hair",
+      "hi": "चोटी बनाना"
+    },
+    {
+      "id": "dw-206",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Piggyback ride",
+      "hi": "कंधे पर बिठाना"
+    },
+    {
+      "id": "dw-207",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Tickling",
+      "hi": "गुदगुदी करना"
+    },
+    {
+      "id": "dw-208",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Struggling with an umbrella",
+      "hi": "छाते से जूझना"
+    },
+    {
+      "id": "dw-209",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Rainy balcony",
+      "hi": "बारिश वाली बालकनी"
+    },
+    {
+      "id": "dw-210",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Crowded train",
+      "hi": "भरी हुई ट्रेन"
+    },
+    {
+      "id": "dw-211",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Roadside tea stall",
+      "hi": "सड़क किनारे चाय की दुकान"
+    },
+    {
+      "id": "dw-212",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Terrace at night",
+      "hi": "रात की छत"
+    },
+    {
+      "id": "dw-213",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Empty cinema hall",
+      "hi": "खाली सिनेमा हॉल"
+    },
+    {
+      "id": "dw-214",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Morning market",
+      "hi": "सुबह का बाज़ार"
+    },
+    {
+      "id": "dw-215",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Long car journey",
+      "hi": "लंबा कार का सफ़र"
+    },
+    {
+      "id": "dw-216",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Power cut evening",
+      "hi": "बिजली गई हुई शाम"
+    },
+    {
+      "id": "dw-217",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "First day of monsoon",
+      "hi": "मानसून का पहला दिन"
+    },
+    {
+      "id": "dw-218",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Wedding baraat",
+      "hi": "शादी की बारात"
+    },
+    {
+      "id": "dw-219",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Beach at sunset",
+      "hi": "सूरज ढलते समुद्र किनारा"
+    },
+    {
+      "id": "dw-220",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Study room at 3am",
+      "hi": "रात तीन बजे का स्टडी रूम"
+    },
+    {
+      "id": "dw-221",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Hospital waiting area",
+      "hi": "अस्पताल का वेटिंग एरिया"
+    },
+    {
+      "id": "dw-222",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Kitchen disaster",
+      "hi": "रसोई में गड़बड़"
+    },
+    {
+      "id": "dw-223",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Rooftop kite flying",
+      "hi": "छत पर पतंगबाज़ी"
+    },
+    {
+      "id": "dw-224",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Village bus stop",
+      "hi": "गाँव का बस स्टॉप"
+    },
+    {
+      "id": "dw-225",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Snowy hill station",
+      "hi": "बर्फ़ वाला हिल स्टेशन"
+    },
+    {
+      "id": "dw-226",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Late night phone call",
+      "hi": "देर रात की फ़ोन कॉल"
+    },
+    {
+      "id": "dw-227",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Packing for a trip",
+      "hi": "सफ़र की पैकिंग"
+    },
+    {
+      "id": "dw-228",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Getting caught in rain",
+      "hi": "बारिश में फँस जाना"
+    },
+    {
+      "id": "dw-229",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Family dinner",
+      "hi": "परिवार का खाना"
+    },
+    {
+      "id": "dw-230",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Holding hands in a crowd",
+      "hi": "भीड़ में हाथ थामना"
+    },
+    {
+      "id": "dw-231",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sharing one earphone",
+      "hi": "एक ईयरफ़ोन बाँटना"
+    },
+    {
+      "id": "dw-232",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Fighting over a blanket",
+      "hi": "रज़ाई के लिए झगड़ा"
+    },
+    {
+      "id": "dw-233",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Falling asleep on a shoulder",
+      "hi": "कंधे पर सो जाना"
+    },
+    {
+      "id": "dw-234",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Video call across cities",
+      "hi": "दो शहरों के बीच वीडियो कॉल"
+    },
+    {
+      "id": "dw-235",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Cooking together badly",
+      "hi": "साथ में बेकार खाना बनाना"
+    },
+    {
+      "id": "dw-236",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Choosing a movie forever",
+      "hi": "फ़िल्म चुनने में घंटों"
+    },
+    {
+      "id": "dw-237",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sharing one plate",
+      "hi": "एक ही प्लेट में खाना"
+    },
+    {
+      "id": "dw-238",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Waiting outside a trial room",
+      "hi": "ट्रायल रूम के बाहर इंतज़ार"
+    },
+    {
+      "id": "dw-239",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Taking a bad selfie",
+      "hi": "ख़राब सेल्फ़ी लेना"
+    },
+    {
+      "id": "dw-240",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Walking a dog together",
+      "hi": "साथ में कुत्ता घुमाना"
+    },
+    {
+      "id": "dw-241",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Slow dancing in a kitchen",
+      "hi": "रसोई में धीमा नाच"
+    },
+    {
+      "id": "dw-242",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Reading the same book",
+      "hi": "एक ही किताब पढ़ना"
+    },
+    {
+      "id": "dw-243",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "One person carrying both bags",
+      "hi": "एक इंसान दोनों बैग उठाए"
+    },
+    {
+      "id": "dw-244",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Whispering in a quiet room",
+      "hi": "शांत कमरे में फुसफुसाना"
+    },
+    {
+      "id": "dw-245",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Missing a train together",
+      "hi": "साथ में ट्रेन छूटना"
+    },
+    {
+      "id": "dw-246",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Getting lost on purpose",
+      "hi": "जानबूझकर रास्ता भटकना"
+    },
+    {
+      "id": "dw-247",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sharing headphones on a bus",
+      "hi": "बस में हेडफ़ोन बाँटना"
+    },
+    {
+      "id": "dw-248",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Making chai for two",
+      "hi": "दो के लिए चाय बनाना"
+    },
+    {
+      "id": "dw-249",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Stealing food off a plate",
+      "hi": "प्लेट से खाना चुराना"
+    },
+    {
+      "id": "dw-250",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Waiting up till midnight",
+      "hi": "रात बारह बजे तक जागना"
+    },
+    {
+      "id": "dw-251",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Fixing each other's collar",
+      "hi": "एक दूसरे का कॉलर ठीक करना"
+    },
+    {
+      "id": "dw-252",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Laughing at a private joke",
+      "hi": "अपने मज़ाक पर हँसना"
+    },
+    {
+      "id": "dw-253",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Homesickness",
+      "hi": "घर की याद"
+    },
+    {
+      "id": "dw-254",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Second thoughts",
+      "hi": "दुबारा सोचना"
+    },
+    {
+      "id": "dw-255",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Awkward silence",
+      "hi": "अजीब सी चुप्पी"
+    },
+    {
+      "id": "dw-256",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Relief after bad news",
+      "hi": "बुरी ख़बर के बाद राहत"
+    },
+    {
+      "id": "dw-257",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Almost saying it",
+      "hi": "कहते कहते रुक जाना"
+    },
+    {
+      "id": "dw-258",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Forgiving slowly",
+      "hi": "धीरे धीरे माफ़ करना"
+    },
+    {
+      "id": "dw-259",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Growing apart",
+      "hi": "दूर होते जाना"
+    },
+    {
+      "id": "dw-260",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Coming back together",
+      "hi": "फिर से पास आना"
+    },
+    {
+      "id": "dw-261",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "The night before an exam",
+      "hi": "परीक्षा से पहले की रात"
+    },
+    {
+      "id": "dw-262",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Wanting to be alone",
+      "hi": "अकेले रहने का मन"
+    },
+    {
+      "id": "dw-263",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Pretending to be fine",
+      "hi": "ठीक होने का दिखावा"
+    },
+    {
+      "id": "dw-264",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A promise kept",
+      "hi": "निभाया हुआ वादा"
+    },
+    {
+      "id": "dw-265",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Stage fright",
+      "hi": "मंच का डर"
+    },
+    {
+      "id": "dw-266",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Beginner's luck",
+      "hi": "शुरुआत की क़िस्मत"
+    },
+    {
+      "id": "dw-267",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A weight lifted",
+      "hi": "बोझ उतर जाना"
+    },
+    {
+      "id": "dw-268",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Overthinking at night",
+      "hi": "रात में ज़्यादा सोचना"
+    },
+    {
+      "id": "dw-269",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Quiet confidence",
+      "hi": "शांत आत्मविश्वास"
+    },
+    {
+      "id": "dw-270",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "The last day of a holiday",
+      "hi": "छुट्टी का आख़िरी दिन"
+    },
+    {
+      "id": "dw-271",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Waiting for a reply",
+      "hi": "जवाब का इंतज़ार"
+    },
+    {
+      "id": "dw-272",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Comfortable silence",
+      "hi": "आरामदायक चुप्पी"
+    },
+    {
+      "id": "dw-273",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Starting over",
+      "hi": "फिर से शुरुआत"
+    },
+    {
+      "id": "dw-274",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Letting go",
+      "hi": "छोड़ देना"
+    },
+    {
+      "id": "dw-275",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Being understood",
+      "hi": "समझा जाना"
+    },
+    {
+      "id": "dw-276",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Homecoming",
+      "hi": "घर वापसी"
+    },
+    {
+      "id": "dw-277",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A change of heart",
+      "hi": "मन बदल जाना"
+    },
+    {
+      "id": "dw-278",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Time passing slowly",
+      "hi": "वक़्त का धीरे बीतना"
+    },
+    {
+      "id": "dw-279",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Sudden courage",
+      "hi": "अचानक हिम्मत"
+    },
+    {
+      "id": "dw-280",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Regret",
+      "hi": "पछतावा"
+    },
+    {
+      "id": "dw-281",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Contentment",
+      "hi": "संतोष"
+    },
+    {
+      "id": "dw-282",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Anticipation",
+      "hi": "बेसब्री"
+    },
+    {
+      "id": "dw-283",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Belonging",
+      "hi": "अपनापन"
+    },
+    {
+      "id": "dw-284",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Reflection in a puddle",
+      "hi": "पानी में परछाईं"
+    },
+    {
+      "id": "dw-285",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Shadow on a wall",
+      "hi": "दीवार पर परछाईं"
+    },
+    {
+      "id": "dw-286",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Footprints in sand",
+      "hi": "रेत पर पैरों के निशान"
+    },
+    {
+      "id": "dw-287",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Steam from a cup",
+      "hi": "कप से उठती भाप"
+    },
+    {
+      "id": "dw-288",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "A city skyline at dusk",
+      "hi": "शाम को शहर का नज़ारा"
+    },
+    {
+      "id": "dw-289",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Fireflies in a garden",
+      "hi": "बग़ीचे में जुगनू"
+    },
+    {
+      "id": "dw-290",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Ripples in water",
+      "hi": "पानी की लहरें"
+    },
+    {
+      "id": "dw-291",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "A crowded festival",
+      "hi": "भीड़ भरा त्योहार"
+    },
+    {
+      "id": "dw-292",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Monsoon flooding a street",
+      "hi": "बारिश में डूबी सड़क"
+    },
+    {
+      "id": "dw-293",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "An old family photo",
+      "hi": "पुरानी पारिवारिक तस्वीर"
+    },
+    {
+      "id": "dw-294",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "A letter never sent",
+      "hi": "न भेजी गई चिट्ठी"
+    },
+    {
+      "id": "dw-295",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Two roads meeting",
+      "hi": "दो रास्तों का मिलना"
+    },
+    {
+      "id": "dw-296",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Aeroplane",
+      "hi": "हवाई जहाज़"
+    },
+    {
+      "id": "dw-297",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Train",
+      "hi": "रेलगाड़ी"
+    },
+    {
+      "id": "dw-298",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Tractor",
+      "hi": "ट्रैक्टर"
+    },
+    {
+      "id": "dw-299",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Helicopter",
+      "hi": "हेलिकॉप्टर"
+    },
+    {
+      "id": "dw-300",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Auto rickshaw",
+      "hi": "ऑटो रिक्शा"
+    },
+    {
+      "id": "dw-301",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Scooter",
+      "hi": "स्कूटर"
+    },
+    {
+      "id": "dw-302",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bullock cart",
+      "hi": "बैलगाड़ी"
+    },
+    {
+      "id": "dw-303",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Peacock",
+      "hi": "मोर"
+    },
+    {
+      "id": "dw-304",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Elephant",
+      "hi": "हाथी"
+    },
+    {
+      "id": "dw-305",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Squirrel",
+      "hi": "गिलहरी"
+    },
+    {
+      "id": "dw-306",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Parrot",
+      "hi": "तोता"
+    },
+    {
+      "id": "dw-307",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Owl",
+      "hi": "उल्लू"
+    },
+    {
+      "id": "dw-308",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Camel",
+      "hi": "ऊँट"
+    },
+    {
+      "id": "dw-309",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Sunflower",
+      "hi": "सूरजमुखी"
+    },
+    {
+      "id": "dw-310",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Cactus",
+      "hi": "नागफनी"
+    },
+    {
+      "id": "dw-311",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Coconut tree",
+      "hi": "नारियल का पेड़"
+    },
+    {
+      "id": "dw-312",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Mushroom",
+      "hi": "मशरूम"
+    },
+    {
+      "id": "dw-313",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Rainbow",
+      "hi": "इंद्रधनुष"
+    },
+    {
+      "id": "dw-314",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Snowman",
+      "hi": "बर्फ़ का पुतला"
+    },
+    {
+      "id": "dw-315",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Volcano",
+      "hi": "ज्वालामुखी"
+    },
+    {
+      "id": "dw-316",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Waterfall",
+      "hi": "झरना"
+    },
+    {
+      "id": "dw-317",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bread loaf",
+      "hi": "डबल रोटी"
+    },
+    {
+      "id": "dw-318",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Banana",
+      "hi": "केला"
+    },
+    {
+      "id": "dw-319",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Watermelon",
+      "hi": "तरबूज़"
+    },
+    {
+      "id": "dw-320",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Samosa",
+      "hi": "समोसा"
+    },
+    {
+      "id": "dw-321",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Jalebi",
+      "hi": "जलेबी"
+    },
+    {
+      "id": "dw-322",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Laddoo",
+      "hi": "लड्डू"
+    },
+    {
+      "id": "dw-323",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Mango",
+      "hi": "आम"
+    },
+    {
+      "id": "dw-324",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Chapati",
+      "hi": "रोटी"
+    },
+    {
+      "id": "dw-325",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Fountain pen",
+      "hi": "फ़ाउंटेन पेन"
+    },
+    {
+      "id": "dw-326",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Rocking chair",
+      "hi": "झूलती कुर्सी"
+    },
+    {
+      "id": "dw-327",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Birdcage",
+      "hi": "पिंजरा"
+    },
+    {
+      "id": "dw-328",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Anchor",
+      "hi": "लंगर"
+    },
+    {
+      "id": "dw-329",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Compass",
+      "hi": "कम्पास"
+    },
+    {
+      "id": "dw-330",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Microscope",
+      "hi": "माइक्रोस्कोप"
+    },
+    {
+      "id": "dw-331",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Trophy",
+      "hi": "ट्रॉफ़ी"
+    },
+    {
+      "id": "dw-332",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Piggy bank",
+      "hi": "गुल्लक"
+    },
+    {
+      "id": "dw-333",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Wind chime",
+      "hi": "विंड चाइम"
+    },
+    {
+      "id": "dw-334",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Lantern",
+      "hi": "लालटेन"
+    },
+    {
+      "id": "dw-335",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Swing set",
+      "hi": "झूला"
+    },
+    {
+      "id": "dw-336",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Merry go round",
+      "hi": "झूला चकरी"
+    },
+    {
+      "id": "dw-337",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Ferris wheel",
+      "hi": "चरखी झूला"
+    },
+    {
+      "id": "dw-338",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Hot air balloon",
+      "hi": "गर्म हवा का गुब्बारा"
+    },
+    {
+      "id": "dw-339",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Submarine",
+      "hi": "पनडुब्बी"
+    },
+    {
+      "id": "dw-340",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Castle",
+      "hi": "किला"
+    },
+    {
+      "id": "dw-341",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Fireplace",
+      "hi": "अंगीठी"
+    },
+    {
+      "id": "dw-342",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Chess board",
+      "hi": "शतरंज की बिसात"
+    },
+    {
+      "id": "dw-343",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Painting a wall",
+      "hi": "दीवार रंगना"
+    },
+    {
+      "id": "dw-344",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Watering plants",
+      "hi": "पौधों को पानी देना"
+    },
+    {
+      "id": "dw-345",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Hanging clothes to dry",
+      "hi": "कपड़े सुखाने डालना"
+    },
+    {
+      "id": "dw-346",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Sweeping the floor",
+      "hi": "झाड़ू लगाना"
+    },
+    {
+      "id": "dw-347",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Washing a car",
+      "hi": "गाड़ी धोना"
+    },
+    {
+      "id": "dw-348",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Climbing a tree",
+      "hi": "पेड़ पर चढ़ना"
+    },
+    {
+      "id": "dw-349",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Swimming",
+      "hi": "तैरना"
+    },
+    {
+      "id": "dw-350",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Fishing",
+      "hi": "मछली पकड़ना"
+    },
+    {
+      "id": "dw-351",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Reading in bed",
+      "hi": "बिस्तर पर पढ़ना"
+    },
+    {
+      "id": "dw-352",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Playing cricket",
+      "hi": "क्रिकेट खेलना"
+    },
+    {
+      "id": "dw-353",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Cutting vegetables",
+      "hi": "सब्ज़ी काटना"
+    },
+    {
+      "id": "dw-354",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Making chai",
+      "hi": "चाय बनाना"
+    },
+    {
+      "id": "dw-355",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Taking a photo",
+      "hi": "फ़ोटो लेना"
+    },
+    {
+      "id": "dw-356",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Writing a letter",
+      "hi": "चिट्ठी लिखना"
+    },
+    {
+      "id": "dw-357",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Blowing bubbles",
+      "hi": "बुलबुले उड़ाना"
+    },
+    {
+      "id": "dw-358",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Flying a kite",
+      "hi": "पतंग उड़ाना"
+    },
+    {
+      "id": "dw-359",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Sneaking out quietly",
+      "hi": "चुपके से निकलना"
+    },
+    {
+      "id": "dw-360",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Balancing on one foot",
+      "hi": "एक पैर पर संतुलन"
+    },
+    {
+      "id": "dw-361",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Chasing a runaway hat",
+      "hi": "उड़ती टोपी के पीछे भागना"
+    },
+    {
+      "id": "dw-362",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Trying not to laugh",
+      "hi": "हँसी रोकने की कोशिश"
+    },
+    {
+      "id": "dw-363",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Waking up late",
+      "hi": "देर से उठना"
+    },
+    {
+      "id": "dw-364",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Searching for keys",
+      "hi": "चाबी ढूँढना"
+    },
+    {
+      "id": "dw-365",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Squeezing into a lift",
+      "hi": "लिफ़्ट में घुसना"
+    },
+    {
+      "id": "dw-366",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Old bookshop",
+      "hi": "पुरानी किताबों की दुकान"
+    },
+    {
+      "id": "dw-367",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Rooftop garden",
+      "hi": "छत का बग़ीचा"
+    },
+    {
+      "id": "dw-368",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Night bus window",
+      "hi": "रात की बस की खिड़की"
+    },
+    {
+      "id": "dw-369",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Temple courtyard",
+      "hi": "मंदिर का आँगन"
+    },
+    {
+      "id": "dw-370",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Foggy morning road",
+      "hi": "कोहरे वाली सुबह की सड़क"
+    },
+    {
+      "id": "dw-371",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Crowded metro platform",
+      "hi": "भीड़ भरा मेट्रो प्लेटफ़ॉर्म"
+    },
+    {
+      "id": "dw-372",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Ice cream shop queue",
+      "hi": "आइसक्रीम की दुकान पर लाइन"
+    },
+    {
+      "id": "dw-373",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "First rain on hot road",
+      "hi": "गर्म सड़क पर पहली बारिश"
+    },
+    {
+      "id": "dw-374",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Sleeping cat on a windowsill",
+      "hi": "खिड़की पर सोई बिल्ली"
+    },
+    {
+      "id": "dw-375",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Street food at midnight",
+      "hi": "आधी रात का स्ट्रीट फ़ूड"
+    },
+    {
+      "id": "dw-376",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Empty classroom",
+      "hi": "खाली क्लासरूम"
+    },
+    {
+      "id": "dw-377",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Old family kitchen",
+      "hi": "पुरानी घर की रसोई"
+    },
+    {
+      "id": "dw-378",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Saving each other seats",
+      "hi": "एक दूसरे के लिए सीट रोकना"
+    },
+    {
+      "id": "dw-379",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Splitting the last bite",
+      "hi": "आख़िरी निवाला बाँटना"
+    },
+    {
+      "id": "dw-380",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Arguing about directions",
+      "hi": "रास्ते पर बहस"
+    },
+    {
+      "id": "dw-381",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Matching outfits by accident",
+      "hi": "गलती से एक जैसे कपड़े"
+    },
+    {
+      "id": "dw-382",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Falling asleep during a movie",
+      "hi": "फ़िल्म के बीच सो जाना"
+    },
+    {
+      "id": "dw-383",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Building furniture together",
+      "hi": "साथ में फ़र्नीचर जोड़ना"
+    },
+    {
+      "id": "dw-384",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Teaching each other to cook",
+      "hi": "एक दूसरे को खाना सिखाना"
+    },
+    {
+      "id": "dw-385",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Getting caught staring",
+      "hi": "देखते हुए पकड़े जाना"
+    },
+    {
+      "id": "dw-386",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sharing a blanket outdoors",
+      "hi": "बाहर एक कंबल में"
+    },
+    {
+      "id": "dw-387",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Waiting at the airport gate",
+      "hi": "एयरपोर्ट गेट पर इंतज़ार"
+    },
+    {
+      "id": "dw-388",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Writing on each other's hand",
+      "hi": "एक दूसरे के हाथ पर लिखना"
+    },
+    {
+      "id": "dw-389",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Feeding each other cake",
+      "hi": "एक दूसरे को केक खिलाना"
+    },
+    {
+      "id": "dw-390",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Running in the rain together",
+      "hi": "साथ में बारिश में भागना"
+    },
+    {
+      "id": "dw-391",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sitting in silence side by side",
+      "hi": "साथ बैठकर चुप रहना"
+    },
+    {
+      "id": "dw-392",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Packing one suitcase for two",
+      "hi": "दो के लिए एक सूटकेस"
+    },
+    {
+      "id": "dw-393",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Arguing over the remote",
+      "hi": "रिमोट के लिए झगड़ा"
+    },
+    {
+      "id": "dw-394",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A secret kept for years",
+      "hi": "सालों से रखा राज़"
+    },
+    {
+      "id": "dw-395",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "The moment before saying yes",
+      "hi": "हाँ कहने से पहले का पल"
+    },
+    {
+      "id": "dw-396",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Slowly becoming friends",
+      "hi": "धीरे धीरे दोस्त बनना"
+    },
+    {
+      "id": "dw-397",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Hope after a long wait",
+      "hi": "लंबे इंतज़ार के बाद उम्मीद"
+    },
+    {
+      "id": "dw-398",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Missing the old days",
+      "hi": "पुराने दिनों की याद"
+    },
+    {
+      "id": "dw-399",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Finding something you lost",
+      "hi": "खोई चीज़ मिल जाना"
+    },
+    {
+      "id": "dw-400",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "The end of a long day",
+      "hi": "लंबे दिन का अंत"
+    },
+    {
+      "id": "dw-401",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Feeling small in a big city",
+      "hi": "बड़े शहर में छोटा महसूस करना"
+    },
+    {
+      "id": "dw-402",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Being proud of someone",
+      "hi": "किसी पर गर्व होना"
+    },
+    {
+      "id": "dw-403",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A habit you cannot break",
+      "hi": "न छूटने वाली आदत"
+    },
+    {
+      "id": "dw-404",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Waiting for the rain to stop",
+      "hi": "बारिश रुकने का इंतज़ार"
+    },
+    {
+      "id": "dw-405",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Saying sorry first",
+      "hi": "पहले माफ़ी माँगना"
+    },
+    {
+      "id": "dw-406",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Growing up too fast",
+      "hi": "जल्दी बड़े हो जाना"
+    },
+    {
+      "id": "dw-407",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A dream you keep having",
+      "hi": "बार बार आने वाला सपना"
+    },
+    {
+      "id": "dw-408",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Being brave for someone else",
+      "hi": "किसी और के लिए हिम्मत"
+    },
+    {
+      "id": "dw-409",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Not wanting to leave",
+      "hi": "जाने का मन न होना"
+    },
+    {
+      "id": "dw-410",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Learning something new",
+      "hi": "कुछ नया सीखना"
+    },
+    {
+      "id": "dw-411",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A quiet victory",
+      "hi": "चुपचाप जीत"
+    },
+    {
+      "id": "dw-412",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "The last piece of a puzzle",
+      "hi": "पहेली का आख़िरी टुकड़ा"
+    },
+    {
+      "id": "dw-413",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Making peace with a mistake",
+      "hi": "गलती को स्वीकार करना"
+    },
+    {
+      "id": "dw-414",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Choosing to stay",
+      "hi": "रुकने का फ़ैसला"
+    },
+    {
+      "id": "dw-415",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Feeling lucky",
+      "hi": "क़िस्मत अच्छी लगना"
+    },
+    {
+      "id": "dw-416",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "An unexpected kindness",
+      "hi": "अनजान भलाई"
+    },
+    {
+      "id": "dw-417",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Counting down the days",
+      "hi": "दिन गिनना"
+    },
+    {
+      "id": "dw-418",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Drum",
+      "hi": "ढोल"
+    },
+    {
+      "id": "dw-419",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Whistle",
+      "hi": "सीटी"
+    },
+    {
+      "id": "dw-420",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Broom",
+      "hi": "झाड़ू"
+    },
+    {
+      "id": "dw-421",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Basket",
+      "hi": "टोकरी"
+    },
+    {
+      "id": "dw-422",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Pot",
+      "hi": "मटका"
+    },
+    {
+      "id": "dw-423",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Fan",
+      "hi": "पंखा"
+    },
+    {
+      "id": "dw-424",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Sandcastle",
+      "hi": "रेत का महल"
+    },
+    {
+      "id": "dw-425",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Paper boat",
+      "hi": "कागज़ की नाव"
+    },
+    {
+      "id": "dw-426",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Rope swing",
+      "hi": "रस्सी का झूला"
+    },
+    {
+      "id": "dw-427",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Music box",
+      "hi": "संगीत बॉक्स"
+    },
+    {
+      "id": "dw-428",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Star chart",
+      "hi": "तारों का नक्शा"
+    },
+    {
+      "id": "dw-429",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Sundial",
+      "hi": "धूप घड़ी"
+    },
+    {
+      "id": "dw-430",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Jumping in a puddle",
+      "hi": "पानी में छपाक"
+    },
+    {
+      "id": "dw-431",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Sharing an ice cream",
+      "hi": "आइसक्रीम बाँटना"
+    },
+    {
+      "id": "dw-432",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Trying on hats",
+      "hi": "टोपियाँ आज़माना"
+    },
+    {
+      "id": "dw-433",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Chasing a butterfly",
+      "hi": "तितली के पीछे भागना"
+    },
+    {
+      "id": "dw-434",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Hiding a gift",
+      "hi": "तोहफ़ा छुपाना"
+    },
+    {
+      "id": "dw-435",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Reading a map upside down",
+      "hi": "नक्शा उल्टा पढ़ना"
+    },
+    {
+      "id": "dw-436",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Kite festival",
+      "hi": "पतंग उत्सव"
+    },
+    {
+      "id": "dw-437",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Riverside evening",
+      "hi": "नदी किनारे शाम"
+    },
+    {
+      "id": "dw-438",
+      "category": "scene",
+      "difficulty": 2,
+      "en": "Bookstore corner",
+      "hi": "किताब की दुकान का कोना"
+    },
+    {
+      "id": "dw-439",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Storm through a window",
+      "hi": "खिड़की से तूफ़ान"
+    },
+    {
+      "id": "dw-440",
+      "category": "scene",
+      "difficulty": 3,
+      "en": "Empty swing at dusk",
+      "hi": "शाम को खाली झूला"
+    },
+    {
+      "id": "dw-441",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Wearing each other's clothes",
+      "hi": "एक दूसरे के कपड़े पहनना"
+    },
+    {
+      "id": "dw-442",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Sharing a milkshake",
+      "hi": "एक शेक दो स्ट्रॉ"
+    },
+    {
+      "id": "dw-443",
+      "category": "couple",
+      "difficulty": 2,
+      "en": "Napping on a train",
+      "hi": "ट्रेन में झपकी"
+    },
+    {
+      "id": "dw-444",
+      "category": "couple",
+      "difficulty": 3,
+      "en": "First fight and making up",
+      "hi": "पहला झगड़ा और सुलह"
+    },
+    {
+      "id": "dw-445",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "A song stuck in your head",
+      "hi": "दिमाग़ में अटका गाना"
+    },
+    {
+      "id": "dw-446",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "The calm before a storm",
+      "hi": "तूफ़ान से पहले की शांति"
+    },
+    {
+      "id": "dw-447",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "Growing older together",
+      "hi": "साथ में बूढ़े होना"
+    },
+    {
+      "id": "dw-448",
+      "category": "abstract",
+      "difficulty": 3,
+      "en": "An inside joke",
+      "hi": "अपने बीच का मज़ाक"
+    },
+    {
+      "id": "dw-449",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Ladder",
+      "hi": "सीढ़ी"
+    },
+    {
+      "id": "dw-450",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Kite",
+      "hi": "पतंग"
+    },
+    {
+      "id": "dw-451",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Bucket",
+      "hi": "बाल्टी"
+    },
+    {
+      "id": "dw-452",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Comb",
+      "hi": "कंघी"
+    },
+    {
+      "id": "dw-453",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Ring",
+      "hi": "अंगूठी"
+    },
+    {
+      "id": "dw-454",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Lamp",
+      "hi": "दीपक"
+    },
+    {
+      "id": "dw-455",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Telescope",
+      "hi": "दूरबीन"
+    },
+    {
+      "id": "dw-456",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Typewriter",
+      "hi": "टाइपराइटर"
+    },
+    {
+      "id": "dw-457",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Hourglass",
+      "hi": "रेत घड़ी"
+    },
+    {
+      "id": "dw-458",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Chandelier",
+      "hi": "झूमर"
+    },
+    {
+      "id": "dw-459",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Sewing machine",
+      "hi": "सिलाई मशीन"
+    },
+    {
+      "id": "dw-460",
+      "category": "object",
+      "difficulty": 3,
+      "en": "Gramophone",
+      "hi": "ग्रामोफोन"
+    },
+    {
+      "id": "dw-461",
+      "category": "object",
+      "difficulty": 3,
+      "en": "Kaleidoscope",
+      "hi": "बहुरूपदर्शक"
+    },
+    {
+      "id": "dw-462",
+      "category": "object",
+      "difficulty": 3,
+      "en": "Sundial",
+      "hi": "धूप घड़ी"
+    },
+    {
+      "id": "dw-463",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Duck",
+      "hi": "बत्तख"
+    },
+    {
+      "id": "dw-464",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Frog",
+      "hi": "मेंढक"
+    },
+    {
+      "id": "dw-465",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Crab",
+      "hi": "केकड़ा"
+    },
+    {
+      "id": "dw-466",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Owl",
+      "hi": "उल्लू"
+    },
+    {
+      "id": "dw-467",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Snail",
+      "hi": "घोंघा"
+    },
+    {
+      "id": "dw-468",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Peacock",
+      "hi": "मोर"
+    },
+    {
+      "id": "dw-469",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Kangaroo",
+      "hi": "कंगारू"
+    },
+    {
+      "id": "dw-470",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Octopus",
+      "hi": "ऑक्टोपस"
+    },
+    {
+      "id": "dw-471",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Flamingo",
+      "hi": "राजहंस"
+    },
+    {
+      "id": "dw-472",
+      "category": "animal",
+      "difficulty": 3,
+      "en": "Chameleon",
+      "hi": "गिरगिट"
+    },
+    {
+      "id": "dw-473",
+      "category": "animal",
+      "difficulty": 3,
+      "en": "Platypus",
+      "hi": "प्लैटिपस"
+    },
+    {
+      "id": "dw-474",
+      "category": "animal",
+      "difficulty": 3,
+      "en": "Armadillo",
+      "hi": "आर्मडिलो"
+    },
+    {
+      "id": "dw-475",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Samosa",
+      "hi": "समोसा"
+    },
+    {
+      "id": "dw-476",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Mango",
+      "hi": "आम"
+    },
+    {
+      "id": "dw-477",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Noodles",
+      "hi": "नूडल्स"
+    },
+    {
+      "id": "dw-478",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Laddoo",
+      "hi": "लड्डू"
+    },
+    {
+      "id": "dw-479",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Chai",
+      "hi": "चाय"
+    },
+    {
+      "id": "dw-480",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Biryani",
+      "hi": "बिरयानी"
+    },
+    {
+      "id": "dw-481",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Golgappa",
+      "hi": "गोलगप्पा"
+    },
+    {
+      "id": "dw-482",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Ice cream cone",
+      "hi": "आइसक्रीम कोन"
+    },
+    {
+      "id": "dw-483",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Dosa",
+      "hi": "डोसा"
+    },
+    {
+      "id": "dw-484",
+      "category": "food",
+      "difficulty": 3,
+      "en": "Wedding cake",
+      "hi": "शादी का केक"
+    },
+    {
+      "id": "dw-485",
+      "category": "food",
+      "difficulty": 3,
+      "en": "Thali",
+      "hi": "थाली"
+    },
+    {
+      "id": "dw-486",
+      "category": "place",
+      "difficulty": 1,
+      "en": "Beach",
+      "hi": "समुद्र तट"
+    },
+    {
+      "id": "dw-487",
+      "category": "place",
+      "difficulty": 1,
+      "en": "Bridge",
+      "hi": "पुल"
+    },
+    {
+      "id": "dw-488",
+      "category": "place",
+      "difficulty": 1,
+      "en": "Temple",
+      "hi": "मंदिर"
+    },
+    {
+      "id": "dw-489",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Train station",
+      "hi": "रेलवे स्टेशन"
+    },
+    {
+      "id": "dw-490",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Lighthouse",
+      "hi": "प्रकाश स्तंभ"
+    },
+    {
+      "id": "dw-491",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Market",
+      "hi": "बाज़ार"
+    },
+    {
+      "id": "dw-492",
+      "category": "place",
+      "difficulty": 3,
+      "en": "Airport terminal",
+      "hi": "हवाई अड्डा टर्मिनल"
+    },
+    {
+      "id": "dw-493",
+      "category": "place",
+      "difficulty": 3,
+      "en": "Amusement park",
+      "hi": "मनोरंजन पार्क"
+    },
+    {
+      "id": "dw-494",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Sleeping",
+      "hi": "सोना"
+    },
+    {
+      "id": "dw-495",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Running",
+      "hi": "दौड़ना"
+    },
+    {
+      "id": "dw-496",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Crying",
+      "hi": "रोना"
+    },
+    {
+      "id": "dw-497",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Juggling",
+      "hi": "करतब दिखाना"
+    },
+    {
+      "id": "dw-498",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Whispering",
+      "hi": "फुसफुसाना"
+    },
+    {
+      "id": "dw-499",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Tripping",
+      "hi": "ठोकर खाना"
+    },
+    {
+      "id": "dw-500",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Proposing",
+      "hi": "प्रस्ताव रखना"
+    },
+    {
+      "id": "dw-501",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Arguing",
+      "hi": "बहस करना"
+    },
+    {
+      "id": "dw-502",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Sneaking out",
+      "hi": "चुपके से निकलना"
+    },
+    {
+      "id": "dw-503",
+      "category": "romance",
+      "difficulty": 1,
+      "en": "Heart hands",
+      "hi": "दिल बनाते हाथ"
+    },
+    {
+      "id": "dw-504",
+      "category": "romance",
+      "difficulty": 1,
+      "en": "Rose",
+      "hi": "गुलाब"
+    },
+    {
+      "id": "dw-505",
+      "category": "romance",
+      "difficulty": 1,
+      "en": "Love letter",
+      "hi": "प्रेम पत्र"
+    },
+    {
+      "id": "dw-506",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "First date",
+      "hi": "पहली मुलाकात"
+    },
+    {
+      "id": "dw-507",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "Slow dance",
+      "hi": "धीमा नृत्य"
+    },
+    {
+      "id": "dw-508",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "Holding hands",
+      "hi": "हाथ थामना"
+    },
+    {
+      "id": "dw-509",
+      "category": "romance",
+      "difficulty": 3,
+      "en": "Long distance call",
+      "hi": "लंबी दूरी की कॉल"
+    },
+    {
+      "id": "dw-510",
+      "category": "romance",
+      "difficulty": 3,
+      "en": "Airport goodbye",
+      "hi": "हवाई अड्डे पर विदाई"
+    },
+    {
+      "id": "dw-511",
+      "category": "romance",
+      "difficulty": 3,
+      "en": "Anniversary dinner",
+      "hi": "सालगिरह का खाना"
+    },
+    {
+      "id": "dw-512",
+      "category": "feeling",
+      "difficulty": 2,
+      "en": "Jealousy",
+      "hi": "जलन"
+    },
+    {
+      "id": "dw-513",
+      "category": "feeling",
+      "difficulty": 2,
+      "en": "Relief",
+      "hi": "राहत"
+    },
+    {
+      "id": "dw-514",
+      "category": "feeling",
+      "difficulty": 2,
+      "en": "Homesick",
+      "hi": "घर की याद"
+    },
+    {
+      "id": "dw-515",
+      "category": "feeling",
+      "difficulty": 3,
+      "en": "Nostalgia",
+      "hi": "पुरानी यादें"
+    },
+    {
+      "id": "dw-516",
+      "category": "feeling",
+      "difficulty": 3,
+      "en": "Butterflies",
+      "hi": "दिल की घबराहट"
+    },
+    {
+      "id": "dw-517",
+      "category": "feeling",
+      "difficulty": 3,
+      "en": "Awkward silence",
+      "hi": "अजीब खामोशी"
+    },
+    {
+      "id": "dw-518",
+      "category": "nature",
+      "difficulty": 1,
+      "en": "Rainbow",
+      "hi": "इंद्रधनुष"
+    },
+    {
+      "id": "dw-519",
+      "category": "nature",
+      "difficulty": 1,
+      "en": "Cactus",
+      "hi": "नागफनी"
+    },
+    {
+      "id": "dw-520",
+      "category": "nature",
+      "difficulty": 1,
+      "en": "Waterfall",
+      "hi": "झरना"
+    },
+    {
+      "id": "dw-521",
+      "category": "nature",
+      "difficulty": 2,
+      "en": "Thunderstorm",
+      "hi": "आँधी-तूफान"
+    },
+    {
+      "id": "dw-522",
+      "category": "nature",
+      "difficulty": 2,
+      "en": "Sunflower field",
+      "hi": "सूरजमुखी का खेत"
+    },
+    {
+      "id": "dw-523",
+      "category": "nature",
+      "difficulty": 3,
+      "en": "Northern lights",
+      "hi": "ध्रुवीय ज्योति"
+    },
+    {
+      "id": "dw-524",
+      "category": "nature",
+      "difficulty": 3,
+      "en": "Solar eclipse",
+      "hi": "सूर्य ग्रहण"
+    },
+    {
+      "id": "dw-525",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Suitcase",
+      "hi": "सूटकेस"
+    },
+    {
+      "id": "dw-526",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Camera",
+      "hi": "कैमरा"
+    },
+    {
+      "id": "dw-527",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Guitar",
+      "hi": "गिटार"
+    },
+    {
+      "id": "dw-528",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Cooking together",
+      "hi": "साथ खाना बनाना"
+    },
+    {
+      "id": "dw-529",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Video call",
+      "hi": "वीडियो कॉल"
+    },
+    {
+      "id": "dw-530",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Rooftop",
+      "hi": "छत"
+    },
+    {
+      "id": "dw-531",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Street food cart",
+      "hi": "ठेला"
+    },
+    {
+      "id": "dw-532",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Butterfly",
+      "hi": "तितली"
+    },
+    {
+      "id": "dw-533",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "Sharing an umbrella",
+      "hi": "एक छाते में"
+    },
+    {
+      "id": "dw-534",
+      "category": "feeling",
+      "difficulty": 2,
+      "en": "Surprised",
+      "hi": "हैरान"
+    },
+    {
+      "id": "dw-535",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Spoon",
+      "hi": "चम्मच"
+    },
+    {
+      "id": "dw-536",
+      "category": "object",
+      "difficulty": 1,
+      "en": "Flag",
+      "hi": "झंडा"
+    },
+    {
+      "id": "dw-537",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Goat",
+      "hi": "बकरी"
+    },
+    {
+      "id": "dw-538",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Cow",
+      "hi": "गाय"
+    },
+    {
+      "id": "dw-539",
+      "category": "animal",
+      "difficulty": 1,
+      "en": "Bee",
+      "hi": "मधुमक्खी"
+    },
+    {
+      "id": "dw-540",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Egg",
+      "hi": "अंडा"
+    },
+    {
+      "id": "dw-541",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Roti",
+      "hi": "रोटी"
+    },
+    {
+      "id": "dw-542",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Carrot",
+      "hi": "गाजर"
+    },
+    {
+      "id": "dw-543",
+      "category": "food",
+      "difficulty": 1,
+      "en": "Chai glass",
+      "hi": "चाय का गिलास"
+    },
+    {
+      "id": "dw-544",
+      "category": "nature",
+      "difficulty": 1,
+      "en": "River",
+      "hi": "नदी"
+    },
+    {
+      "id": "dw-545",
+      "category": "place",
+      "difficulty": 1,
+      "en": "Tent",
+      "hi": "तंबू"
+    },
+    {
+      "id": "dw-546",
+      "category": "place",
+      "difficulty": 1,
+      "en": "Well",
+      "hi": "कुआँ"
+    },
+    {
+      "id": "dw-547",
+      "category": "place",
+      "difficulty": 1,
+      "en": "Hut",
+      "hi": "झोपड़ी"
+    },
+    {
+      "id": "dw-548",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Jumping",
+      "hi": "कूदना"
+    },
+    {
+      "id": "dw-549",
+      "category": "action",
+      "difficulty": 1,
+      "en": "Waving",
+      "hi": "हाथ हिलाना"
+    },
+    {
+      "id": "dw-550",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Wheelbarrow",
+      "hi": "ठेला"
+    },
+    {
+      "id": "dw-551",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Accordion",
+      "hi": "अकॉर्डियन"
+    },
+    {
+      "id": "dw-552",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Padlock",
+      "hi": "ताला"
+    },
+    {
+      "id": "dw-553",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Fire extinguisher",
+      "hi": "अग्निशामक"
+    },
+    {
+      "id": "dw-554",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Stethoscope",
+      "hi": "स्टेथोस्कोप"
+    },
+    {
+      "id": "dw-555",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Weighing scale",
+      "hi": "तराज़ू"
+    },
+    {
+      "id": "dw-556",
+      "category": "object",
+      "difficulty": 2,
+      "en": "Treadmill",
+      "hi": "ट्रेडमिल"
+    },
+    {
+      "id": "dw-557",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Porcupine",
+      "hi": "साही"
+    },
+    {
+      "id": "dw-558",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Seahorse",
+      "hi": "समुद्री घोड़ा"
+    },
+    {
+      "id": "dw-559",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Hedgehog",
+      "hi": "कँटीला चूहा"
+    },
+    {
+      "id": "dw-560",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Woodpecker",
+      "hi": "कठफोड़वा"
+    },
+    {
+      "id": "dw-561",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Jellyfish",
+      "hi": "जेलीफ़िश"
+    },
+    {
+      "id": "dw-562",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Rhinoceros",
+      "hi": "गैंडा"
+    },
+    {
+      "id": "dw-563",
+      "category": "animal",
+      "difficulty": 2,
+      "en": "Bat hanging upside down",
+      "hi": "उल्टा लटका चमगादड़"
+    },
+    {
+      "id": "dw-564",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Pineapple",
+      "hi": "अनानास"
+    },
+    {
+      "id": "dw-565",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Birthday cake",
+      "hi": "जन्मदिन का केक"
+    },
+    {
+      "id": "dw-566",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Popcorn bucket",
+      "hi": "पॉपकॉर्न की बाल्टी"
+    },
+    {
+      "id": "dw-567",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Sushi roll",
+      "hi": "सुशी रोल"
+    },
+    {
+      "id": "dw-568",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Gol gappa",
+      "hi": "गोलगप्पा"
+    },
+    {
+      "id": "dw-569",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Cutting chai",
+      "hi": "कटिंग चाय"
+    },
+    {
+      "id": "dw-570",
+      "category": "food",
+      "difficulty": 2,
+      "en": "Kulfi",
+      "hi": "कुल्फ़ी"
+    },
+    {
+      "id": "dw-571",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Railway platform",
+      "hi": "रेलवे प्लेटफ़ॉर्म"
+    },
+    {
+      "id": "dw-572",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Bus stop in the rain",
+      "hi": "बारिश में बस स्टॉप"
+    },
+    {
+      "id": "dw-573",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Petrol pump",
+      "hi": "पेट्रोल पंप"
+    },
+    {
+      "id": "dw-574",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Barber shop",
+      "hi": "नाई की दुकान"
+    },
+    {
+      "id": "dw-575",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Temple bell",
+      "hi": "मंदिर की घंटी"
+    },
+    {
+      "id": "dw-576",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Cinema hall",
+      "hi": "सिनेमा हॉल"
+    },
+    {
+      "id": "dw-577",
+      "category": "place",
+      "difficulty": 2,
+      "en": "Rickshaw stand",
+      "hi": "रिक्शा स्टैंड"
+    },
+    {
+      "id": "dw-578",
+      "category": "nature",
+      "difficulty": 2,
+      "en": "Cactus in a pot",
+      "hi": "गमले में नागफनी"
+    },
+    {
+      "id": "dw-579",
+      "category": "nature",
+      "difficulty": 2,
+      "en": "Lightning bolt",
+      "hi": "बिजली की कड़क"
+    },
+    {
+      "id": "dw-580",
+      "category": "nature",
+      "difficulty": 2,
+      "en": "Bird nest with eggs",
+      "hi": "अंडों वाला घोंसला"
+    },
+    {
+      "id": "dw-581",
+      "category": "nature",
+      "difficulty": 2,
+      "en": "Full moon behind clouds",
+      "hi": "बादलों के पीछे पूरा चाँद"
+    },
+    {
+      "id": "dw-582",
+      "category": "nature",
+      "difficulty": 2,
+      "en": "Falling leaves",
+      "hi": "गिरते पत्ते"
+    },
+    {
+      "id": "dw-583",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Riding a bicycle",
+      "hi": "साइकिल चलाना"
+    },
+    {
+      "id": "dw-584",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Washing clothes",
+      "hi": "कपड़े धोना"
+    },
+    {
+      "id": "dw-585",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Blowing out candles",
+      "hi": "मोमबत्तियाँ बुझाना"
+    },
+    {
+      "id": "dw-586",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Carrying too many bags",
+      "hi": "बहुत सारे थैले उठाना"
+    },
+    {
+      "id": "dw-587",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Slipping on a banana peel",
+      "hi": "केले के छिलके पर फिसलना"
+    },
+    {
+      "id": "dw-588",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Cooking on a stove",
+      "hi": "चूल्हे पर खाना बनाना"
+    },
+    {
+      "id": "dw-589",
+      "category": "action",
+      "difficulty": 2,
+      "en": "Reading under a blanket",
+      "hi": "कंबल के नीचे पढ़ना"
+    },
+    {
+      "id": "dw-590",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "Two cups of tea",
+      "hi": "चाय के दो कप"
+    },
+    {
+      "id": "dw-591",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "A shared headphone",
+      "hi": "बँटा हुआ हेडफ़ोन"
+    },
+    {
+      "id": "dw-592",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "First date nerves",
+      "hi": "पहली मुलाक़ात की घबराहट"
+    },
+    {
+      "id": "dw-593",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "Slow dancing",
+      "hi": "धीमा नाच"
+    },
+    {
+      "id": "dw-594",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "A goodbye at a station",
+      "hi": "स्टेशन पर विदाई"
+    },
+    {
+      "id": "dw-595",
+      "category": "romance",
+      "difficulty": 2,
+      "en": "Falling asleep together",
+      "hi": "साथ सो जाना"
+    },
+    {
+      "id": "dw-596",
+      "category": "feeling",
+      "difficulty": 3,
+      "en": "Impatience",
+      "hi": "बेसब्री"
+    },
+    {
+      "id": "dw-597",
+      "category": "feeling",
+      "difficulty": 3,
+      "en": "Overconfidence",
+      "hi": "हद से ज़्यादा भरोसा"
+    },
+    {
+      "id": "dw-598",
+      "category": "feeling",
+      "difficulty": 3,
+      "en": "Guilty pleasure",
+      "hi": "चोरी का सुख"
+    },
+    {
+      "id": "dw-599",
+      "category": "feeling",
+      "difficulty": 3,
+      "en": "Disappointment",
+      "hi": "मायूसी"
+    },
+    {
+      "id": "dw-600",
+      "category": "nature",
+      "difficulty": 3,
+      "en": "The smell of first rain",
+      "hi": "पहली बारिश की ख़ुशबू"
+    },
+    {
+      "id": "dw-601",
+      "category": "nature",
+      "difficulty": 3,
+      "en": "Gravity",
+      "hi": "गुरुत्वाकर्षण"
+    },
+    {
+      "id": "dw-602",
+      "category": "nature",
+      "difficulty": 3,
+      "en": "Echo",
+      "hi": "प्रतिध्वनि"
+    },
+    {
+      "id": "dw-603",
+      "category": "nature",
+      "difficulty": 3,
+      "en": "A mirage",
+      "hi": "मृगतृष्णा"
+    },
+    {
+      "id": "dw-604",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Procrastinating",
+      "hi": "टालमटोल करना"
+    },
+    {
+      "id": "dw-605",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Eavesdropping",
+      "hi": "छुपकर सुनना"
+    },
+    {
+      "id": "dw-606",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Pretending to work",
+      "hi": "काम करने का नाटक"
+    },
+    {
+      "id": "dw-607",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Missing the last bus",
+      "hi": "आख़िरी बस छूटना"
+    },
+    {
+      "id": "dw-608",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Overthinking a message",
+      "hi": "मैसेज पर बहुत सोचना"
+    },
+    {
+      "id": "dw-609",
+      "category": "action",
+      "difficulty": 3,
+      "en": "Getting caught in a lie",
+      "hi": "झूठ पकड़ा जाना"
+    },
+    {
+      "id": "dw-610",
+      "category": "object",
+      "difficulty": 3,
+      "en": "Time zone difference",
+      "hi": "समय क्षेत्र का अंतर"
+    },
+    {
+      "id": "dw-611",
+      "category": "object",
+      "difficulty": 3,
+      "en": "Wi-Fi signal",
+      "hi": "वाई-फ़ाई सिग्नल"
+    },
+    {
+      "id": "dw-612",
+      "category": "object",
+      "difficulty": 3,
+      "en": "A dead phone battery",
+      "hi": "फ़ोन की ख़त्म बैटरी"
+    },
+    {
+      "id": "dw-613",
+      "category": "object",
+      "difficulty": 3,
+      "en": "Monday morning",
+      "hi": "सोमवार की सुबह"
+    },
+    {
+      "id": "dw-614",
+      "category": "object",
+      "difficulty": 3,
+      "en": "The last slice",
+      "hi": "आख़िरी टुकड़ा"
+    },
+    {
+      "id": "dw-615",
+      "category": "romance",
+      "difficulty": 3,
+      "en": "Long distance",
+      "hi": "दूर का रिश्ता"
+    },
+    {
+      "id": "dw-616",
+      "category": "romance",
+      "difficulty": 3,
+      "en": "Saying it first",
+      "hi": "पहले कह देना"
+    },
+    {
+      "id": "dw-617",
+      "category": "romance",
+      "difficulty": 3,
+      "en": "A reunion at an airport",
+      "hi": "हवाई अड्डे पर दोबारा मिलना"
+    },
+    {
+      "id": "dw-618",
+      "category": "romance",
+      "difficulty": 3,
+      "en": "Almost kissing",
+      "hi": "क़रीब आकर रुक जाना"
+    },
+    {
+      "id": "dw-619",
+      "category": "place",
+      "difficulty": 3,
+      "en": "The middle of nowhere",
+      "hi": "बीचोंबीच सुनसान जगह"
+    },
+    {
+      "id": "dw-620",
+      "category": "place",
+      "difficulty": 3,
+      "en": "A childhood home",
+      "hi": "बचपन का घर"
+    },
+    {
+      "id": "dw-621",
+      "category": "place",
+      "difficulty": 3,
+      "en": "The edge of a cliff",
+      "hi": "चट्टान का किनारा"
+    },
+    {
+      "id": "dw-622",
+      "category": "place",
+      "difficulty": 3,
+      "en": "A crowded market",
+      "hi": "भीड़ भरा बाज़ार"
+    },
+    {
+      "id": "dw-623",
+      "category": "feeling",
+      "difficulty": 3,
+      "en": "Being late but calm",
+      "hi": "देर हो जाने पर भी शांत"
+    }
+  ]
+}

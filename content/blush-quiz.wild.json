@@ -1,0 +1,6483 @@
+{
+  "version": 1,
+  "gameId": "blush-quiz",
+  "_note": "GENERATED from blush-quiz.json by tools/split-bands.py. Do not edit by hand — edit the combined file and re-run.",
+  "band": "wild",
+  "items": [
+    {
+      "id": "bq-wild-001",
+      "band": "wild",
+      "category": "position",
+      "en": "What is their favourite position, really?",
+      "hi": "असल में उनकी पसंदीदा पोज़ीशन कौन सी है?",
+      "choices": [
+        {
+          "en": "On top",
+          "hi": "ऊपर"
+        },
+        {
+          "en": "From behind",
+          "hi": "पीछे से"
+        },
+        {
+          "en": "Face to face",
+          "hi": "आमने-सामने"
+        },
+        {
+          "en": "Against a wall",
+          "hi": "दीवार से लगकर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-002",
+      "band": "wild",
+      "category": "deep",
+      "en": "How do they most want to finish?",
+      "hi": "वो सबसे ज़्यादा कैसे ख़त्म होना चाहते हैं?",
+      "choices": [
+        {
+          "en": "From oral",
+          "hi": "ओरल से"
+        },
+        {
+          "en": "From hands",
+          "hi": "हाथों से"
+        },
+        {
+          "en": "Together with you",
+          "hi": "तुम्हारे साथ"
+        },
+        {
+          "en": "However it happens",
+          "hi": "जैसे भी हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-003",
+      "band": "wild",
+      "category": "desire",
+      "en": "What do they want more of?",
+      "hi": "वो और क्या चाहते हैं?",
+      "choices": [
+        {
+          "en": "Foreplay",
+          "hi": "फ़ोरप्ले"
+        },
+        {
+          "en": "Roughness",
+          "hi": "सख़्ती"
+        },
+        {
+          "en": "Time",
+          "hi": "वक़्त"
+        },
+        {
+          "en": "Frequency",
+          "hi": "बार-बार"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-004",
+      "band": "wild",
+      "category": "control",
+      "en": "Do they want to be dominant or submissive?",
+      "hi": "वो हावी रहना चाहते हैं या समर्पित?",
+      "choices": [
+        {
+          "en": "Dominant",
+          "hi": "हावी"
+        },
+        {
+          "en": "Submissive",
+          "hi": "समर्पित"
+        },
+        {
+          "en": "Switch",
+          "hi": "बदलते हुए"
+        },
+        {
+          "en": "Never thought about it",
+          "hi": "कभी सोचा नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-005",
+      "band": "wild",
+      "category": "time",
+      "en": "How long do they actually want it to last?",
+      "hi": "असल में वो कितनी देर चाहते हैं?",
+      "choices": [
+        {
+          "en": "Ten minutes",
+          "hi": "दस मिनट"
+        },
+        {
+          "en": "Half an hour",
+          "hi": "आधा घंटा"
+        },
+        {
+          "en": "An hour plus",
+          "hi": "एक घंटे से ज़्यादा"
+        },
+        {
+          "en": "Until neither can move",
+          "hi": "जब तक हिला न जाए"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-006",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "What would they be most willing to try?",
+      "hi": "वो सबसे ज़्यादा क्या आज़माने को तैयार होंगे?",
+      "choices": [
+        {
+          "en": "Being tied up",
+          "hi": "बाँधा जाना"
+        },
+        {
+          "en": "Blindfold",
+          "hi": "आँखें बँधना"
+        },
+        {
+          "en": "Mirror",
+          "hi": "आईना"
+        },
+        {
+          "en": "Somewhere risky",
+          "hi": "कोई ख़तरनाक जगह"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-007",
+      "band": "wild",
+      "category": "deep",
+      "en": "What makes them finish fastest?",
+      "hi": "उन्हें सबसे जल्दी क्या ख़त्म करता है?",
+      "choices": [
+        {
+          "en": "Your mouth",
+          "hi": "तुम्हारा मुँह"
+        },
+        {
+          "en": "Your hands",
+          "hi": "तुम्हारे हाथ"
+        },
+        {
+          "en": "Your voice",
+          "hi": "तुम्हारी आवाज़"
+        },
+        {
+          "en": "Eye contact",
+          "hi": "नज़र मिलना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-008",
+      "band": "wild",
+      "category": "marks",
+      "en": "Do they like marks?",
+      "hi": "क्या उन्हें निशान पसंद हैं?",
+      "choices": [
+        {
+          "en": "Love them",
+          "hi": "बहुत"
+        },
+        {
+          "en": "Only hidden ones",
+          "hi": "सिर्फ़ छुपे हुए"
+        },
+        {
+          "en": "Only they leave them",
+          "hi": "सिर्फ़ वो छोड़ें"
+        },
+        {
+          "en": "No marks",
+          "hi": "कोई निशान नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-009",
+      "band": "wild",
+      "category": "place",
+      "en": "Where outside the bedroom would they most want to have sex?",
+      "hi": "बेडरूम के बाहर वो सबसे ज़्यादा कहाँ सेक्स करना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Shower",
+          "hi": "शॉवर"
+        },
+        {
+          "en": "Kitchen",
+          "hi": "किचन"
+        },
+        {
+          "en": "Floor",
+          "hi": "फ़र्श"
+        },
+        {
+          "en": "Somewhere not at home",
+          "hi": "घर के बाहर कहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-010",
+      "band": "wild",
+      "category": "sound",
+      "en": "How loud are they really?",
+      "hi": "वो असल में कितनी आवाज़ करते हैं?",
+      "choices": [
+        {
+          "en": "Silent",
+          "hi": "बिल्कुल चुप"
+        },
+        {
+          "en": "Quiet",
+          "hi": "धीमे"
+        },
+        {
+          "en": "Loud",
+          "hi": "ज़ोर से"
+        },
+        {
+          "en": "Depends who is home",
+          "hi": "घर पर कौन है उस पर निर्भर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-011",
+      "band": "wild",
+      "category": "control",
+      "en": "What is their hard limit?",
+      "hi": "उनकी पक्की हद क्या है?",
+      "choices": [
+        {
+          "en": "Nothing painful",
+          "hi": "कोई दर्द नहीं"
+        },
+        {
+          "en": "Nothing recorded",
+          "hi": "कोई रिकॉर्डिंग नहीं"
+        },
+        {
+          "en": "Nothing in public",
+          "hi": "सबके सामने कुछ नहीं"
+        },
+        {
+          "en": "They have none",
+          "hi": "उनकी कोई हद नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-012",
+      "band": "wild",
+      "category": "oral",
+      "en": "Would they rather give or receive oral?",
+      "hi": "वो ओरल देना पसंद करेंगे या लेना?",
+      "choices": [
+        {
+          "en": "Give",
+          "hi": "देना"
+        },
+        {
+          "en": "Receive",
+          "hi": "लेना"
+        },
+        {
+          "en": "Both equally",
+          "hi": "दोनों बराबर"
+        },
+        {
+          "en": "At the same time",
+          "hi": "एक साथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-013",
+      "band": "wild",
+      "category": "solo",
+      "en": "What do they think about when alone?",
+      "hi": "अकेले में वो क्या सोचते हैं?",
+      "choices": [
+        {
+          "en": "A memory of you",
+          "hi": "तुम्हारी एक याद"
+        },
+        {
+          "en": "Something untried",
+          "hi": "कुछ अनछुआ"
+        },
+        {
+          "en": "Being taken",
+          "hi": "लिया जाना"
+        },
+        {
+          "en": "Being in charge",
+          "hi": "कंट्रोल में होना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-014",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "How do they feel about being watched?",
+      "hi": "देखे जाने पर वो कैसा महसूस करते हैं?",
+      "choices": [
+        {
+          "en": "Love it",
+          "hi": "बहुत पसंद"
+        },
+        {
+          "en": "Shy but curious",
+          "hi": "शरमाते पर जिज्ञासु"
+        },
+        {
+          "en": "Only by you",
+          "hi": "सिर्फ़ तुमसे"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-015",
+      "band": "wild",
+      "category": "deep",
+      "en": "What is the fastest way to make them lose control?",
+      "hi": "उनका कंट्रोल छुड़ाने का सबसे तेज़ तरीक़ा क्या है?",
+      "choices": [
+        {
+          "en": "Neck and throat",
+          "hi": "गर्दन और गला"
+        },
+        {
+          "en": "Talking dirty",
+          "hi": "बेबाक बातें"
+        },
+        {
+          "en": "Going slow",
+          "hi": "धीरे करना"
+        },
+        {
+          "en": "Not letting them finish",
+          "hi": "ख़त्म न होने देना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-016",
+      "band": "wild",
+      "category": "frequency",
+      "en": "How many rounds is their real answer?",
+      "hi": "उनका असली जवाब कितने राउंड है?",
+      "choices": [
+        {
+          "en": "One good one",
+          "hi": "एक अच्छा"
+        },
+        {
+          "en": "Two",
+          "hi": "दो"
+        },
+        {
+          "en": "Three or more",
+          "hi": "तीन या ज़्यादा"
+        },
+        {
+          "en": "Until morning",
+          "hi": "सुबह तक"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-017",
+      "band": "wild",
+      "category": "words",
+      "en": "What would they want you to say?",
+      "hi": "वो चाहेंगे तुम क्या कहो?",
+      "choices": [
+        {
+          "en": "You are mine",
+          "hi": "तुम मेरे हो"
+        },
+        {
+          "en": "Do not stop",
+          "hi": "रुको मत"
+        },
+        {
+          "en": "Good",
+          "hi": "शाबाश"
+        },
+        {
+          "en": "Nothing at all",
+          "hi": "कुछ भी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-018",
+      "band": "wild",
+      "category": "time",
+      "en": "Do they want it planned or spontaneous?",
+      "hi": "उन्हें प्लान किया हुआ चाहिए या अचानक?",
+      "choices": [
+        {
+          "en": "Planned all day",
+          "hi": "दिन भर की प्लानिंग"
+        },
+        {
+          "en": "Completely sudden",
+          "hi": "बिल्कुल अचानक"
+        },
+        {
+          "en": "Woken up for it",
+          "hi": "इसके लिए जगाया जाना"
+        },
+        {
+          "en": "Any of these",
+          "hi": "इनमें कोई भी"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-019",
+      "band": "wild",
+      "category": "past",
+      "en": "What is the boldest thing they have already done?",
+      "hi": "सबसे बेबाक क्या वो पहले ही कर चुके हैं?",
+      "choices": [
+        {
+          "en": "Somewhere public",
+          "hi": "किसी सार्वजनिक जगह"
+        },
+        {
+          "en": "Sent a photo",
+          "hi": "फ़ोटो भेजी"
+        },
+        {
+          "en": "Been tied up",
+          "hi": "बँधे हैं"
+        },
+        {
+          "en": "Nothing yet",
+          "hi": "अभी कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-020",
+      "band": "wild",
+      "category": "deep",
+      "en": "How do they want the night to end?",
+      "hi": "वो रात कैसे ख़त्म करना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Tangled asleep",
+          "hi": "लिपटकर सो जाना"
+        },
+        {
+          "en": "Talking about it",
+          "hi": "उस पर बात"
+        },
+        {
+          "en": "Shower together",
+          "hi": "साथ शॉवर"
+        },
+        {
+          "en": "One more time",
+          "hi": "एक बार और"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-021",
+      "band": "wild",
+      "category": "confess",
+      "en": "What would they never admit they want?",
+      "hi": "वो क्या चाहते हैं पर कभी नहीं मानेंगे?",
+      "choices": [
+        {
+          "en": "To be used",
+          "hi": "इस्तेमाल किया जाना"
+        },
+        {
+          "en": "To be worshipped",
+          "hi": "पूजा जाना"
+        },
+        {
+          "en": "To lose control",
+          "hi": "कंट्रोल खोना"
+        },
+        {
+          "en": "To be denied",
+          "hi": "मना किया जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-022",
+      "band": "wild",
+      "category": "control",
+      "en": "What do they want you to do without asking?",
+      "hi": "वो चाहते हैं तुम बिना पूछे क्या करो?",
+      "choices": [
+        {
+          "en": "Hold their wrists down",
+          "hi": "उनकी कलाइयाँ पकड़कर रोकना"
+        },
+        {
+          "en": "Undress them",
+          "hi": "कपड़े उतारो"
+        },
+        {
+          "en": "Use your mouth between their legs",
+          "hi": "उनकी टाँगों के बीच मुँह से करना"
+        },
+        {
+          "en": "Have sex from behind",
+          "hi": "पीछे से सेक्स करना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-023",
+      "band": "wild",
+      "category": "control",
+      "en": "What is their reaction when you take charge?",
+      "hi": "जब तुम कंट्रोल लेते हो तो उनकी क्या प्रतिक्रिया होती है?",
+      "choices": [
+        {
+          "en": "Melt instantly",
+          "hi": "तुरंत पिघल जाते हैं"
+        },
+        {
+          "en": "Fight back playfully",
+          "hi": "मज़ाक में विरोध"
+        },
+        {
+          "en": "Go completely quiet",
+          "hi": "बिल्कुल चुप"
+        },
+        {
+          "en": "Ask for more",
+          "hi": "और माँगते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-024",
+      "band": "wild",
+      "category": "desire",
+      "en": "Which would they choose for tonight?",
+      "hi": "आज रात के लिए वो क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "Rough and fast",
+          "hi": "सख़्त और तेज़"
+        },
+        {
+          "en": "Slow and deep",
+          "hi": "धीमा और गहरा"
+        },
+        {
+          "en": "Long teasing",
+          "hi": "लंबी छेड़छाड़"
+        },
+        {
+          "en": "Their choice entirely",
+          "hi": "पूरी तरह उनकी मर्ज़ी"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-025",
+      "band": "wild",
+      "category": "desire",
+      "en": "What part of you do they want most right now?",
+      "hi": "अभी वो तुम्हारा कौन सा हिस्सा सबसे ज़्यादा चाहते हैं?",
+      "choices": [
+        {
+          "en": "Your mouth",
+          "hi": "तुम्हारा मुँह"
+        },
+        {
+          "en": "Your hands",
+          "hi": "तुम्हारे हाथ"
+        },
+        {
+          "en": "Your weight on them",
+          "hi": "उन पर तुम्हारा बोझ"
+        },
+        {
+          "en": "All of it",
+          "hi": "सब कुछ"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-026",
+      "band": "wild",
+      "category": "tease",
+      "en": "How do they respond to being denied?",
+      "hi": "मना किए जाने पर वो कैसे रिएक्ट करते हैं?",
+      "choices": [
+        {
+          "en": "Beg",
+          "hi": "गिड़गिड़ाते हैं"
+        },
+        {
+          "en": "Get frustrated",
+          "hi": "झुँझला जाते हैं"
+        },
+        {
+          "en": "Take it themselves",
+          "hi": "ख़ुद ले लेते हैं"
+        },
+        {
+          "en": "Love the wait",
+          "hi": "इंतज़ार पसंद करते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-027",
+      "band": "wild",
+      "category": "past",
+      "en": "What would they say is the best you two have had?",
+      "hi": "वो कहेंगे तुम दोनों का सबसे अच्छा कौन सा था?",
+      "choices": [
+        {
+          "en": "The first time",
+          "hi": "पहली बार"
+        },
+        {
+          "en": "After a fight",
+          "hi": "लड़ाई के बाद"
+        },
+        {
+          "en": "A random ordinary night",
+          "hi": "कोई आम रात"
+        },
+        {
+          "en": "The last time",
+          "hi": "पिछली बार"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-028",
+      "band": "wild",
+      "category": "words",
+      "en": "What do they want to hear right after?",
+      "hi": "बाद में वो तुरंत क्या सुनना चाहते हैं?",
+      "choices": [
+        {
+          "en": "That it was good",
+          "hi": "कि अच्छा था"
+        },
+        {
+          "en": "That you love them",
+          "hi": "कि तुम्हें प्यार है"
+        },
+        {
+          "en": "Nothing, just be held",
+          "hi": "कुछ नहीं, बस थामे रहो"
+        },
+        {
+          "en": "When is next time",
+          "hi": "अगली बार कब"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-029",
+      "band": "wild",
+      "category": "desire",
+      "en": "What is the one thing they will always say yes to?",
+      "hi": "वो किस एक चीज़ को हमेशा हाँ कहेंगे?",
+      "choices": [
+        {
+          "en": "Being kissed awake",
+          "hi": "किस से जगाया जाना"
+        },
+        {
+          "en": "A shower together",
+          "hi": "साथ शॉवर"
+        },
+        {
+          "en": "A whole free day",
+          "hi": "पूरा ख़ाली दिन"
+        },
+        {
+          "en": "Anything you ask",
+          "hi": "जो भी तुम माँगो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-030",
+      "band": "wild",
+      "category": "deep",
+      "en": "What makes them feel closest to you afterwards?",
+      "hi": "बाद में उन्हें तुमसे सबसे ज़्यादा जुड़ाव कब लगता है?",
+      "choices": [
+        {
+          "en": "Being held",
+          "hi": "थामा जाना"
+        },
+        {
+          "en": "Talking",
+          "hi": "बातें"
+        },
+        {
+          "en": "Laughing about it",
+          "hi": "उस पर हँसना"
+        },
+        {
+          "en": "Falling asleep touching",
+          "hi": "छूते हुए सो जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-031",
+      "band": "wild",
+      "category": "desire",
+      "en": "What would they want first tonight, in their body not their manners?",
+      "hi": "शिष्टाचार नहीं शरीर में आज रात पहले क्या चाहेंगे?",
+      "choices": [
+        {
+          "en": "Your mouth",
+          "hi": "तुम्हारा मुँह"
+        },
+        {
+          "en": "Your hands",
+          "hi": "तुम्हारे हाथ"
+        },
+        {
+          "en": "You inside",
+          "hi": "तुम अंदर"
+        },
+        {
+          "en": "To be filled",
+          "hi": "भरा जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-032",
+      "band": "wild",
+      "category": "desire",
+      "en": "Where would they want you to finish?",
+      "hi": "वो चाहेंगे कि तुम्हारा ऑर्गैज़्म कहाँ हो?",
+      "choices": [
+        {
+          "en": "Inside",
+          "hi": "अंदर"
+        },
+        {
+          "en": "On their tongue",
+          "hi": "जीभ पर"
+        },
+        {
+          "en": "On their stomach",
+          "hi": "पेट पर"
+        },
+        {
+          "en": "They will say",
+          "hi": "वो कहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-033",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want you so badly talking feels slow?",
+      "hi": "इतनी चाहत कि बात धीमी लगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "They will talk anyway",
+          "hi": "फिर भी बोलेंगे"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-034",
+      "band": "wild",
+      "category": "desire",
+      "en": "What should you skip at the start, if they had a vote?",
+      "hi": "शुरुआत में क्या छोड़ो अगर वो वोट दें?",
+      "choices": [
+        {
+          "en": "Being gentle",
+          "hi": "नरम होना"
+        },
+        {
+          "en": "Clothes",
+          "hi": "कपड़े"
+        },
+        {
+          "en": "Talking",
+          "hi": "बात"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-035",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want to be filled until they cannot think?",
+      "hi": "क्या वो चाहेंगे कि सेक्स इतना गहरा हो कि उनसे सोचा भी न जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Not that far",
+          "hi": "इतना नहीं"
+        },
+        {
+          "en": "Ask in the moment",
+          "hi": "वक्त पर पूछो"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-036",
+      "band": "wild",
+      "category": "desire",
+      "en": "Where would they want your mouth first?",
+      "hi": "मुँह पहले कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Between their legs",
+          "hi": "टाँगों के बीच"
+        },
+        {
+          "en": "On their chest",
+          "hi": "छाती पर"
+        },
+        {
+          "en": "On their mouth",
+          "hi": "होंठ पर"
+        },
+        {
+          "en": "They will put it",
+          "hi": "वो रखेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-037",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want you selfish in bed tonight?",
+      "hi": "आज बिस्तर पर स्वार्थी चाहेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "A little",
+          "hi": "थोड़ा"
+        },
+        {
+          "en": "Take turns",
+          "hi": "बारी-बारी"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-038",
+      "band": "wild",
+      "category": "desire",
+      "en": "Should you keep going after they already came?",
+      "hi": "उनका ऑर्गैज़्म हो जाने के बाद भी क्या तुम्हें जारी रखना चाहिए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Ask first",
+          "hi": "पहले पूछो"
+        },
+        {
+          "en": "Hold them",
+          "hi": "पकड़ो"
+        },
+        {
+          "en": "Stop",
+          "hi": "रुको"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-039",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want filthy talk while you are still inside?",
+      "hi": "क्या वो चाहेंगे कि सेक्स के दौरान तुम बेबाक बातें करते रहो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "After",
+          "hi": "बाद में"
+        },
+        {
+          "en": "Only their name",
+          "hi": "सिर्फ़ नाम"
+        },
+        {
+          "en": "No talk",
+          "hi": "बात नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-040",
+      "band": "wild",
+      "category": "desire",
+      "en": "What would they want ruined on purpose?",
+      "hi": "जानबूझकर क्या ख़राब हो?",
+      "choices": [
+        {
+          "en": "Makeup",
+          "hi": "मेकअप"
+        },
+        {
+          "en": "Hair",
+          "hi": "बाल"
+        },
+        {
+          "en": "The sheets",
+          "hi": "चादर"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-041",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they admit they were touching themselves thinking of your hands?",
+      "hi": "तुम्हारे हाथ सोचकर खुद छूना कबूल करेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Only if asked",
+          "hi": "पूछो तो"
+        },
+        {
+          "en": "Never out loud",
+          "hi": "कभी ज़ोर से नहीं"
+        },
+        {
+          "en": "They want you to watch",
+          "hi": "देखो ये चाहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-042",
+      "band": "wild",
+      "category": "desire",
+      "en": "Should you come without warning to watch their face?",
+      "hi": "क्या तुम्हें बिना बताए ऑर्गैज़्म तक पहुँचना चाहिए, सिर्फ़ उनका चेहरा देखने के लिए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Warn them",
+          "hi": "बताओ"
+        },
+        {
+          "en": "They will tell you when",
+          "hi": "वो बताएँगे कब"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-043",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want a second round before catching breath?",
+      "hi": "साँस आने से पहले दूसरा राउंड?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "After water",
+          "hi": "पानी बाद"
+        },
+        {
+          "en": "In the shower",
+          "hi": "शावर में"
+        },
+        {
+          "en": "One is enough",
+          "hi": "एक काफ़ी"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-044",
+      "band": "wild",
+      "category": "desire",
+      "en": "What would they want your voice alone to do?",
+      "hi": "वो चाहेंगे कि सिर्फ़ तुम्हारी आवाज़ से उन्हें क्या महसूस हो?",
+      "choices": [
+        {
+          "en": "Get them close",
+          "hi": "पास लाए"
+        },
+        {
+          "en": "Talk filthy",
+          "hi": "गंदी बात"
+        },
+        {
+          "en": "Say their name",
+          "hi": "नाम ले"
+        },
+        {
+          "en": "Go quiet",
+          "hi": "चुप"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-045",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want you inside before the door is locked?",
+      "hi": "क्या वो चाहेंगे कि दरवाज़ा बंद होने से पहले ही सेक्स शुरू हो जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Lock first",
+          "hi": "पहले ताला"
+        },
+        {
+          "en": "Against the door",
+          "hi": "दरवाज़े से"
+        },
+        {
+          "en": "Never that rushed",
+          "hi": "इतनी जल्दी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-046",
+      "band": "wild",
+      "category": "desire",
+      "en": "Where would they want to feel you get hard, or wet, first?",
+      "hi": "पहले सख़्त या गीला कहाँ महसूस करें?",
+      "choices": [
+        {
+          "en": "In your hand",
+          "hi": "तुम्हारे हाथ"
+        },
+        {
+          "en": "Against their hip",
+          "hi": "कूल्हे से"
+        },
+        {
+          "en": "In their mouth",
+          "hi": "उनके मुँह"
+        },
+        {
+          "en": "They will show",
+          "hi": "वो दिखाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-047",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want to be taken apart slowly then all at once?",
+      "hi": "पहले धीरे फिर एक साथ खोले जाएँ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Slow the whole time",
+          "hi": "पूरा धीमे"
+        },
+        {
+          "en": "Fast from the start",
+          "hi": "शुरू से तेज़"
+        },
+        {
+          "en": "They will set it",
+          "hi": "वो तय करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-048",
+      "band": "wild",
+      "category": "desire",
+      "en": "What should you do with their legs when they want you?",
+      "hi": "जब उन्हें तुम्हारी चाहत हो, तब तुम्हें उनकी टाँगों के साथ क्या करना चाहिए?",
+      "choices": [
+        {
+          "en": "Open them",
+          "hi": "खोलो"
+        },
+        {
+          "en": "Over your shoulders",
+          "hi": "कंधों पर"
+        },
+        {
+          "en": "Wrapped around",
+          "hi": "लपेटो"
+        },
+        {
+          "en": "Let them decide",
+          "hi": "वो तय करें"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-049",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want you to stay ready while they finish a thought?",
+      "hi": "क्या वो चाहेंगे कि उनकी बात पूरी होने तक तुम तैयार खड़े रहो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Start anyway",
+          "hi": "फिर भी शुरू"
+        },
+        {
+          "en": "They will not think",
+          "hi": "सोचेंगे नहीं"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-050",
+      "band": "wild",
+      "category": "desire",
+      "en": "How greedy would they want you to be?",
+      "hi": "कितने लालची चाहेंगे?",
+      "choices": [
+        {
+          "en": "Very",
+          "hi": "बहुत"
+        },
+        {
+          "en": "A little",
+          "hi": "थोड़ा"
+        },
+        {
+          "en": "Let them be greedy",
+          "hi": "वो लालची हों"
+        },
+        {
+          "en": "Not that word",
+          "hi": "वो शब्द नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-051",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want you to use them the way they thought all day?",
+      "hi": "क्या वो चाहेंगे कि तुम उनके साथ ठीक वैसे सेक्स करो जैसा उन्होंने दिन भर सोचा है?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Tell the thought first",
+          "hi": "पहले ख्याल बताओ"
+        },
+        {
+          "en": "Softer than the thought",
+          "hi": "ख्याल से नरम"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-052",
+      "band": "wild",
+      "category": "desire",
+      "en": "What would they want skipped: dinner or sleep?",
+      "hi": "क्या छूटे: डिनर या नींद?",
+      "choices": [
+        {
+          "en": "Dinner",
+          "hi": "डिनर"
+        },
+        {
+          "en": "Sleep",
+          "hi": "नींद"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "Both if needed",
+          "hi": "ज़रूरत दोनों"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-053",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want you to pull them down by the belt?",
+      "hi": "क्या वो चाहेंगे कि तुम उनकी बेल्ट पकड़कर उन्हें अपनी ओर खींचो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Ask first",
+          "hi": "पहले पूछो"
+        },
+        {
+          "en": "They will pull you",
+          "hi": "वो खींचेंगे"
+        },
+        {
+          "en": "No belts",
+          "hi": "बेल्ट नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-054",
+      "band": "wild",
+      "category": "desire",
+      "en": "Where would they want the mess?",
+      "hi": "गड़बड़ कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "On them",
+          "hi": "उन पर"
+        },
+        {
+          "en": "On you",
+          "hi": "तुम पर"
+        },
+        {
+          "en": "In a towel",
+          "hi": "तौलिये पर"
+        },
+        {
+          "en": "They will not care",
+          "hi": "फ़र्क नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-055",
+      "band": "wild",
+      "category": "desire",
+      "en": "Would they want another round in the shower after the bed?",
+      "hi": "बिस्तर बाद शावर में एक राउंड और?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Bed only",
+          "hi": "सिर्फ़ बिस्तर"
+        },
+        {
+          "en": "Shower only",
+          "hi": "सिर्फ़ शावर"
+        },
+        {
+          "en": "Sleep after bed",
+          "hi": "बिस्तर बाद सोना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-056",
+      "band": "wild",
+      "category": "desire",
+      "en": "What would they want you to say when they are close?",
+      "hi": "जब वो ऑर्गैज़्म के करीब हों, तब वो चाहेंगे कि तुम क्या कहो?",
+      "choices": [
+        {
+          "en": "Come",
+          "hi": "आ जाओ"
+        },
+        {
+          "en": "Look at me",
+          "hi": "मुझे देखो"
+        },
+        {
+          "en": "Their name",
+          "hi": "उनका नाम"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-057",
+      "band": "wild",
+      "category": "control",
+      "en": "Who should decide the moment they are allowed to finish?",
+      "hi": "यह कौन तय करे कि वो कब पूरा कर सकते हैं?",
+      "choices": [
+        {
+          "en": "Them",
+          "hi": "वो"
+        },
+        {
+          "en": "You",
+          "hi": "तुम"
+        },
+        {
+          "en": "Together",
+          "hi": "साथ"
+        },
+        {
+          "en": "No rules",
+          "hi": "कोई नियम नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-058",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want their hands above their head?",
+      "hi": "क्या वो चाहेंगे कि उनके हाथ सिर के ऊपर पकड़े रहें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "On your hips",
+          "hi": "तुम्हारे कूल्हे"
+        },
+        {
+          "en": "Holding the bed",
+          "hi": "बिस्तर थामें"
+        },
+        {
+          "en": "Free",
+          "hi": "आज़ाद"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-059",
+      "band": "wild",
+      "category": "control",
+      "en": "Should they ask first or take the lead from the first kiss?",
+      "hi": "क्या उन्हें पहले पूछना चाहिए, या पहले किस से ही कमान अपने हाथ ले लेनी चाहिए?",
+      "choices": [
+        {
+          "en": "Ask first",
+          "hi": "पहले पूछें"
+        },
+        {
+          "en": "Lead from the kiss",
+          "hi": "किस से लीड"
+        },
+        {
+          "en": "You lead",
+          "hi": "तुम लीड"
+        },
+        {
+          "en": "Switch",
+          "hi": "बदलते रहो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-060",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want a light hand on their throat?",
+      "hi": "क्या वो चाहेंगे कि तुम्हारा हाथ हल्के से उनके गले पर हो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "Only if they ask",
+          "hi": "वो माँगें तो"
+        },
+        {
+          "en": "On their hips instead",
+          "hi": "कमर पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-061",
+      "band": "wild",
+      "category": "control",
+      "en": "Who picks where you go, them or you?",
+      "hi": "कहाँ जाओ ये कौन चुने?",
+      "choices": [
+        {
+          "en": "Them",
+          "hi": "वो"
+        },
+        {
+          "en": "You",
+          "hi": "तुम"
+        },
+        {
+          "en": "Ask each time",
+          "hi": "हर बार पूछो"
+        },
+        {
+          "en": "Follow the heat",
+          "hi": "गरमी के पीछे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-062",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want to stay on their knees until you say up?",
+      "hi": "क्या वो चाहेंगे कि जब तक तुम उठने को न कहो, वो घुटनों पर रहें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "A little while",
+          "hi": "थोड़ी देर"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "You on yours",
+          "hi": "तुम अपने पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-063",
+      "band": "wild",
+      "category": "control",
+      "en": "Should they say your name out loud while you are having sex?",
+      "hi": "सेक्स के दौरान क्या वो तुम्हारा नाम ज़ोर से लेते रहें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Your name in yours",
+          "hi": "तुम्हारे मुँह उनका"
+        },
+        {
+          "en": "No names",
+          "hi": "नाम नहीं"
+        },
+        {
+          "en": "They will moan it",
+          "hi": "कराहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-064",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want their wrists pinned gently?",
+      "hi": "क्या वो चाहेंगे कि उनकी कलाइयाँ हल्के से दबाकर पकड़ी जाएँ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Hold them loose",
+          "hi": "ढीली थामो"
+        },
+        {
+          "en": "They pin yours",
+          "hi": "वो तुम्हारी दबाएँ"
+        },
+        {
+          "en": "No pinning",
+          "hi": "दबाना नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-065",
+      "band": "wild",
+      "category": "control",
+      "en": "Who should finish first in their head?",
+      "hi": "सिर में पहले कौन खत्म?",
+      "choices": [
+        {
+          "en": "Them",
+          "hi": "वो"
+        },
+        {
+          "en": "You",
+          "hi": "तुम"
+        },
+        {
+          "en": "Together",
+          "hi": "साथ"
+        },
+        {
+          "en": "No score",
+          "hi": "कोई स्कोर नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-066",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want one rule for the rest of the night?",
+      "hi": "क्या वो चाहेंगे कि बाकी रात के लिए एक नियम तय हो जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "No rules",
+          "hi": "कोई नियम नहीं"
+        },
+        {
+          "en": "One joke rule",
+          "hi": "एक मज़ाक नियम"
+        },
+        {
+          "en": "They will set it",
+          "hi": "वो तय करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-067",
+      "band": "wild",
+      "category": "control",
+      "en": "Should they look at you when they come?",
+      "hi": "आते वक्त तुम्हें देखें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "They may hide",
+          "hi": "छुपा सकते हैं"
+        },
+        {
+          "en": "You look away",
+          "hi": "तुम नज़र हटाओ"
+        },
+        {
+          "en": "Does not matter",
+          "hi": "कोई फ़र्क नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-068",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want you to stop them just before they finish, again and again, until they ask you properly?",
+      "hi": "क्या वो चाहेंगे कि तुम उन्हें पूरा होने से ठीक पहले बार-बार रोको, जब तक वो ढंग से न माँगें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Do not edge",
+          "hi": "एज मत करो"
+        },
+        {
+          "en": "Once only",
+          "hi": "एक बार"
+        },
+        {
+          "en": "They will edge you",
+          "hi": "वो तुम्हें एज करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-069",
+      "band": "wild",
+      "category": "control",
+      "en": "Hands on the wall or on you?",
+      "hi": "हाथ दीवार पर या तुम पर?",
+      "choices": [
+        {
+          "en": "Wall",
+          "hi": "दीवार"
+        },
+        {
+          "en": "On you",
+          "hi": "तुम पर"
+        },
+        {
+          "en": "Above their head",
+          "hi": "सिर के ऊपर"
+        },
+        {
+          "en": "Wherever you put them",
+          "hi": "जहाँ रखो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-070",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want you to take the lead from the first kiss?",
+      "hi": "क्या वो चाहेंगे कि पहले किस से ही कमान तुम्हारे हाथ में आ जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "They will lead",
+          "hi": "वो लीड करेंगे"
+        },
+        {
+          "en": "Share it",
+          "hi": "बाँटो"
+        },
+        {
+          "en": "No lead talk",
+          "hi": "लीड की बात नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-071",
+      "band": "wild",
+      "category": "control",
+      "en": "Should they stay dressed from the waist if they want control?",
+      "hi": "अगर कमान उनके हाथ हो, तो क्या उन्हें कमर के नीचे कपड़े पहने रहने चाहिए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Nothing on",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "Your call",
+          "hi": "तुम तय करो"
+        },
+        {
+          "en": "Shirt only",
+          "hi": "सिर्फ़ शर्ट"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-072",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want to count out loud for you?",
+      "hi": "तुम्हारे लिए ज़ोर से गिनें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "In their head",
+          "hi": "मन में"
+        },
+        {
+          "en": "You count",
+          "hi": "तुम गिनो"
+        },
+        {
+          "en": "No counting",
+          "hi": "गिनती नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-073",
+      "band": "wild",
+      "category": "control",
+      "en": "Who chooses the next place in the room?",
+      "hi": "कमरे में अगली जगह कौन चुने?",
+      "choices": [
+        {
+          "en": "Them",
+          "hi": "वो"
+        },
+        {
+          "en": "You",
+          "hi": "तुम"
+        },
+        {
+          "en": "Coin flip",
+          "hi": "सिक्का"
+        },
+        {
+          "en": "Stay put",
+          "hi": "वहीं रहो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-074",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want to be told to open their legs?",
+      "hi": "टाँगें खोलने को कहा जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "They will without asking",
+          "hi": "बिना कहे खोलेंगे"
+        },
+        {
+          "en": "Never that phrase",
+          "hi": "वो वाक्य नहीं"
+        },
+        {
+          "en": "Ask softly",
+          "hi": "नरम पूछो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-075",
+      "band": "wild",
+      "category": "control",
+      "en": "Should they hold still inside, or move the whole time?",
+      "hi": "अंदर रुके रहें या पूरे वक्त हिलें?",
+      "choices": [
+        {
+          "en": "Hold still",
+          "hi": "रुके"
+        },
+        {
+          "en": "Keep moving",
+          "hi": "हिलते रहें"
+        },
+        {
+          "en": "You decide",
+          "hi": "तुम तय करो"
+        },
+        {
+          "en": "Ask in the moment",
+          "hi": "वक्त पर पूछो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-076",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want you to use their mouth first tonight?",
+      "hi": "क्या वो चाहेंगे कि आज रात सबसे पहले उनका मुँह इस्तेमाल हो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Yours first",
+          "hi": "पहले तुम्हारा"
+        },
+        {
+          "en": "Together",
+          "hi": "साथ"
+        },
+        {
+          "en": "No oral first",
+          "hi": "पहले मुँह नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-077",
+      "band": "wild",
+      "category": "control",
+      "en": "How should a safe word be treated tonight?",
+      "hi": "आज रात सुरक्षित शब्द के साथ कैसा बर्ताव होना चाहिए?",
+      "choices": [
+        {
+          "en": "Serious",
+          "hi": "गंभीर"
+        },
+        {
+          "en": "A joke then serious",
+          "hi": "मज़ाक फिर गंभीर"
+        },
+        {
+          "en": "They will set it",
+          "hi": "वो तय करेंगे"
+        },
+        {
+          "en": "Just pay attention",
+          "hi": "ध्यान रखना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-078",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want you to use your hand to bring them close to orgasm, then stop, again and again?",
+      "hi": "क्या वो चाहेंगे कि तुम हाथ से उन्हें ऑर्गैज़्म के करीब लाओ, फिर रोको, और बार-बार यही करो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Do not tease",
+          "hi": "छेड़ो मत"
+        },
+        {
+          "en": "Mouth instead",
+          "hi": "मुँह से"
+        },
+        {
+          "en": "They will say stop",
+          "hi": "रुको कहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-079",
+      "band": "wild",
+      "category": "control",
+      "en": "Should they stay on top so you can watch, or under?",
+      "hi": "क्या उन्हें ऊपर रहना चाहिए ताकि तुम देख सको, या नीचे?",
+      "choices": [
+        {
+          "en": "On top",
+          "hi": "ऊपर"
+        },
+        {
+          "en": "Under",
+          "hi": "नीचे"
+        },
+        {
+          "en": "Switch",
+          "hi": "बदलो"
+        },
+        {
+          "en": "They will pick",
+          "hi": "वो चुनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-080",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they want you to set the pace with their hips held still?",
+      "hi": "क्या वो चाहेंगे कि तुम उनके कूल्हे थामकर रफ़्तार खुद तय करो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Let their hips move",
+          "hi": "कूल्हे हिलने दो"
+        },
+        {
+          "en": "They set pace",
+          "hi": "वो रफ़्तार तय"
+        },
+        {
+          "en": "Ask first",
+          "hi": "पहले पूछो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-081",
+      "band": "wild",
+      "category": "position",
+      "en": "Wall, bed edge, or floor first in their head?",
+      "hi": "सिर में पहले दीवार, किनारा, या फ़र्श?",
+      "choices": [
+        {
+          "en": "Wall",
+          "hi": "दीवार"
+        },
+        {
+          "en": "Bed edge",
+          "hi": "किनारा"
+        },
+        {
+          "en": "Floor",
+          "hi": "फ़र्श"
+        },
+        {
+          "en": "Bed proper",
+          "hi": "ठीक बिस्तर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-082",
+      "band": "wild",
+      "category": "position",
+      "en": "Would they want you from behind against the wall?",
+      "hi": "क्या वो चाहेंगे कि दीवार के सहारे झुककर तुम पीछे से सेक्स करो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Facing you",
+          "hi": "मुँह देख"
+        },
+        {
+          "en": "Bed instead",
+          "hi": "बिस्तर"
+        },
+        {
+          "en": "They will show",
+          "hi": "वो दिखाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-083",
+      "band": "wild",
+      "category": "position",
+      "en": "On top so they can watch everything?",
+      "hi": "क्या वो ऊपर रहना चाहेंगे ताकि सब कुछ देख सकें?",
+      "choices": [
+        {
+          "en": "Them on top",
+          "hi": "वो ऊपर"
+        },
+        {
+          "en": "You on top",
+          "hi": "तुम ऊपर"
+        },
+        {
+          "en": "Switch halfway",
+          "hi": "बीच में बदलो"
+        },
+        {
+          "en": "No watching",
+          "hi": "देखना नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-084",
+      "band": "wild",
+      "category": "position",
+      "en": "Legs on shoulders or wrapped around the waist?",
+      "hi": "कंधों पर टाँगें या कमर लिपटी?",
+      "choices": [
+        {
+          "en": "Shoulders",
+          "hi": "कंधे"
+        },
+        {
+          "en": "Waist",
+          "hi": "कमर"
+        },
+        {
+          "en": "One of each",
+          "hi": "एक एक"
+        },
+        {
+          "en": "They will move them",
+          "hi": "वो हिलाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-085",
+      "band": "wild",
+      "category": "position",
+      "en": "Which do they secretly prefer, urgency or patience?",
+      "hi": "उन्हें चुपके से क्या पसंद है, जल्दबाज़ी या सब्र?",
+      "choices": [
+        {
+          "en": "Urgency",
+          "hi": "जल्दबाज़ी"
+        },
+        {
+          "en": "Patience",
+          "hi": "सब्र"
+        },
+        {
+          "en": "Depends on mood",
+          "hi": "मूड पर"
+        },
+        {
+          "en": "Both in one night",
+          "hi": "एक ही रात में दोनों"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-086",
+      "band": "wild",
+      "category": "position",
+      "en": "Would they want to be kept on their stomach?",
+      "hi": "क्या वो चाहेंगे कि उन्हें पेट के बल लिटाकर रखा जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "On their back",
+          "hi": "पीठ के बल"
+        },
+        {
+          "en": "On their side",
+          "hi": "करवट"
+        },
+        {
+          "en": "They will flip",
+          "hi": "वो पलटेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-087",
+      "band": "wild",
+      "category": "position",
+      "en": "Mirror or no mirror?",
+      "hi": "शीशा या नहीं?",
+      "choices": [
+        {
+          "en": "Mirror",
+          "hi": "शीशा"
+        },
+        {
+          "en": "No mirror",
+          "hi": "नहीं"
+        },
+        {
+          "en": "They will not look",
+          "hi": "नहीं देखेंगे"
+        },
+        {
+          "en": "Cover it",
+          "hi": "ढक दो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-088",
+      "band": "wild",
+      "category": "position",
+      "en": "Sit on top facing you, or facing away from you?",
+      "hi": "ऊपर बैठें तो तुम्हारी तरफ मुँह करके या पीठ करके?",
+      "choices": [
+        {
+          "en": "Facing you",
+          "hi": "मुँह देख"
+        },
+        {
+          "en": "Facing away",
+          "hi": "पीठ"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "They will sit still",
+          "hi": "बैठे रहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-089",
+      "band": "wild",
+      "category": "position",
+      "en": "Chair, sofa bend, or both?",
+      "hi": "कुर्सी, सोफ़ा झुकना, या दोनों?",
+      "choices": [
+        {
+          "en": "Chair",
+          "hi": "कुर्सी"
+        },
+        {
+          "en": "Sofa",
+          "hi": "सोफ़ा"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Bed only",
+          "hi": "सिर्फ़ बिस्तर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-090",
+      "band": "wild",
+      "category": "position",
+      "en": "Hold the headboard or hold you?",
+      "hi": "हेडबोर्ड थामें या तुम्हें?",
+      "choices": [
+        {
+          "en": "Headboard",
+          "hi": "हेडबोर्ड"
+        },
+        {
+          "en": "You",
+          "hi": "तुम्हें"
+        },
+        {
+          "en": "The sheets",
+          "hi": "चादर"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-091",
+      "band": "wild",
+      "category": "position",
+      "en": "Switch halfway or stay in one?",
+      "hi": "बीच में बदलें या एक में रहें?",
+      "choices": [
+        {
+          "en": "Switch",
+          "hi": "बदलो"
+        },
+        {
+          "en": "Stay",
+          "hi": "रहें"
+        },
+        {
+          "en": "When knees complain",
+          "hi": "घुटने बोलें तब"
+        },
+        {
+          "en": "They will say",
+          "hi": "वो कहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-092",
+      "band": "wild",
+      "category": "position",
+      "en": "One foot on the floor or both off?",
+      "hi": "एक पैर फ़र्श या दोनों ऊपर?",
+      "choices": [
+        {
+          "en": "One on floor",
+          "hi": "एक फ़र्श"
+        },
+        {
+          "en": "Both off",
+          "hi": "दोनों ऊपर"
+        },
+        {
+          "en": "Kneeling",
+          "hi": "घुटने"
+        },
+        {
+          "en": "They will adjust",
+          "hi": "वो एडजस्ट करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-093",
+      "band": "wild",
+      "category": "position",
+      "en": "Would they want you to lift them even a little?",
+      "hi": "क्या वो चाहेंगे कि तुम उन्हें थोड़ा सा भी ऊपर उठाओ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Do not try",
+          "hi": "कोशिश मत"
+        },
+        {
+          "en": "Against the wall is enough",
+          "hi": "दीवार काफ़ी"
+        },
+        {
+          "en": "They will climb you",
+          "hi": "वो चढ़ेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-094",
+      "band": "wild",
+      "category": "position",
+      "en": "Spooned and deep, or face to face tight?",
+      "hi": "चम्मच और गहरा, या मुँह के सामने कसा?",
+      "choices": [
+        {
+          "en": "Spooned",
+          "hi": "चम्मच"
+        },
+        {
+          "en": "Face to face",
+          "hi": "मुँह के सामने"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "They will roll",
+          "hi": "वो करवट लेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-095",
+      "band": "wild",
+      "category": "position",
+      "en": "Edge of the bed so you can stand?",
+      "hi": "खड़े रहने बिस्तर का किनारा?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Fully on the bed",
+          "hi": "पूरा बिस्तर"
+        },
+        {
+          "en": "They will stand",
+          "hi": "वो खड़े होंगे"
+        },
+        {
+          "en": "Floor",
+          "hi": "फ़र्श"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-096",
+      "band": "wild",
+      "category": "position",
+      "en": "Prone and slow, or on their back loud?",
+      "hi": "पेट के बल धीमे या पीठ के बल ज़ोर?",
+      "choices": [
+        {
+          "en": "Prone slow",
+          "hi": "पेट धीमे"
+        },
+        {
+          "en": "Back loud",
+          "hi": "पीठ ज़ोर"
+        },
+        {
+          "en": "Mix",
+          "hi": "मिक्स"
+        },
+        {
+          "en": "They will not pick",
+          "hi": "नहीं चुनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-097",
+      "band": "wild",
+      "category": "position",
+      "en": "Sit on a chair with one leg on each side, or lean forward over the sofa?",
+      "hi": "कुर्सी पर दोनों तरफ टाँग करके बैठना, या सोफे पर आगे झुकना?",
+      "choices": [
+        {
+          "en": "Chair",
+          "hi": "कुर्सी"
+        },
+        {
+          "en": "Sofa",
+          "hi": "सोफ़ा"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "They will sit on you",
+          "hi": "तुम पर बैठेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-098",
+      "band": "wild",
+      "category": "position",
+      "en": "Keep them seated or keep them standing?",
+      "hi": "उन्हें बैठाकर सेक्स करना चाहिए या खड़ा रखकर?",
+      "choices": [
+        {
+          "en": "Seated",
+          "hi": "बैठे"
+        },
+        {
+          "en": "Standing",
+          "hi": "खड़े"
+        },
+        {
+          "en": "Start seated",
+          "hi": "बैठे शुरू"
+        },
+        {
+          "en": "They will change",
+          "hi": "वो बदलेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-099",
+      "band": "wild",
+      "category": "position",
+      "en": "Ankle on your shoulder or calf around your waist?",
+      "hi": "उनका टखना तुम्हारे कंधे पर हो या उनकी पिंडली तुम्हारी कमर के इर्द-गिर्द?",
+      "choices": [
+        {
+          "en": "Ankle",
+          "hi": "टखना"
+        },
+        {
+          "en": "Calf",
+          "hi": "पिंडली"
+        },
+        {
+          "en": "Both legs up",
+          "hi": "दोनों ऊपर"
+        },
+        {
+          "en": "They will kick free",
+          "hi": "छुड़ाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-100",
+      "band": "wild",
+      "category": "position",
+      "en": "Would they want to stay in one position until it hurts a little?",
+      "hi": "क्या वो चाहेंगे कि एक ही पोज़ीशन में तब तक रहें जब तक हल्का दर्द न होने लगे?",
+      "choices": [
+        {
+          "en": "Until knees complain",
+          "hi": "घुटने बोलें तक"
+        },
+        {
+          "en": "Switch early",
+          "hi": "जल्दी बदलो"
+        },
+        {
+          "en": "Ask them",
+          "hi": "पूछो"
+        },
+        {
+          "en": "Never hurt",
+          "hi": "दर्द नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-101",
+      "band": "wild",
+      "category": "position",
+      "en": "Folded in half or stretched long?",
+      "hi": "आधा मुड़े या लंबे फैले?",
+      "choices": [
+        {
+          "en": "Folded",
+          "hi": "मुड़े"
+        },
+        {
+          "en": "Stretched",
+          "hi": "फैले"
+        },
+        {
+          "en": "Whatever fits",
+          "hi": "जो फिट हो"
+        },
+        {
+          "en": "They will fold you",
+          "hi": "वो तुम्हें मोड़ेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-102",
+      "band": "wild",
+      "category": "position",
+      "en": "Side by side or stacked close?",
+      "hi": "बग़ल में या ऊपर नीचे पास?",
+      "choices": [
+        {
+          "en": "Side by side",
+          "hi": "बग़ल"
+        },
+        {
+          "en": "Stacked",
+          "hi": "ऊपर नीचे"
+        },
+        {
+          "en": "Start stacked",
+          "hi": "ऊपर शुरू"
+        },
+        {
+          "en": "They will roll you",
+          "hi": "वो लुढ़काएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-103",
+      "band": "wild",
+      "category": "deep",
+      "en": "Do they feel most loved when it is slow inside?",
+      "hi": "अंदर धीमे हो तो सबसे प्यार?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "When it is hard",
+          "hi": "जब तेज़"
+        },
+        {
+          "en": "After, holding",
+          "hi": "बाद में पकड़"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-104",
+      "band": "wild",
+      "category": "deep",
+      "en": "Should you stay inside a little longer just to hold them?",
+      "hi": "क्या तुम्हें सिर्फ़ उन्हें बाँहों में रखने के लिए थोड़ी देर और जुड़े रहना चाहिए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Pull out and hold",
+          "hi": "निकालकर पकड़ो"
+        },
+        {
+          "en": "Ask",
+          "hi": "पूछो"
+        },
+        {
+          "en": "They will keep you",
+          "hi": "वो रखेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-105",
+      "band": "wild",
+      "category": "deep",
+      "en": "Is this how they ask for comfort without words?",
+      "hi": "बिना शब्द यूँ सुकून माँगते हैं?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "They will use words",
+          "hi": "शब्द इस्तेमाल करेंगे"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-106",
+      "band": "wild",
+      "category": "deep",
+      "en": "Would they trust you more after you are both shaking?",
+      "hi": "दोनों काँपने बाद ज़्यादा भरोसा?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "They already trust",
+          "hi": "पहले से भरोसा"
+        },
+        {
+          "en": "They need aftercare",
+          "hi": "आफ्टरकेयर चाहिए"
+        },
+        {
+          "en": "They will go quiet",
+          "hi": "चुप होंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-107",
+      "band": "wild",
+      "category": "deep",
+      "en": "Say I love you during or after?",
+      "hi": "प्यार बीच में कहो या बाद?",
+      "choices": [
+        {
+          "en": "During",
+          "hi": "बीच में"
+        },
+        {
+          "en": "After",
+          "hi": "बाद"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Do not say it then",
+          "hi": "तब मत कहो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-108",
+      "band": "wild",
+      "category": "deep",
+      "en": "Aftercare first or another round?",
+      "hi": "पहले आफ्टरकेयर या एक राउंड और?",
+      "choices": [
+        {
+          "en": "Aftercare",
+          "hi": "आफ्टरकेयर"
+        },
+        {
+          "en": "Another round",
+          "hi": "एक और"
+        },
+        {
+          "en": "Water then round",
+          "hi": "पानी फिर राउंड"
+        },
+        {
+          "en": "They will pick",
+          "hi": "वो चुनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-109",
+      "band": "wild",
+      "category": "deep",
+      "en": "Lights on to see them or dark to only feel?",
+      "hi": "देखने लाइट या महसूस अँधेरा?",
+      "choices": [
+        {
+          "en": "Lights on",
+          "hi": "लाइट"
+        },
+        {
+          "en": "Dark",
+          "hi": "अँधेरा"
+        },
+        {
+          "en": "One lamp",
+          "hi": "एक लैंप"
+        },
+        {
+          "en": "They will switch",
+          "hi": "वो बदलेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-110",
+      "band": "wild",
+      "category": "deep",
+      "en": "What felt like too much last time, in their body?",
+      "hi": "पिछली बार शरीर में क्या बहुत लगा?",
+      "choices": [
+        {
+          "en": "The pace",
+          "hi": "रफ़्तार"
+        },
+        {
+          "en": "The depth",
+          "hi": "गहराई"
+        },
+        {
+          "en": "The talk",
+          "hi": "बात"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-111",
+      "band": "wild",
+      "category": "deep",
+      "en": "Would they want your forehead against theirs the whole time?",
+      "hi": "क्या वो चाहेंगे कि पूरे समय तुम्हारा माथा उनके माथे से सटा रहे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "Hide in your neck",
+          "hi": "गर्दन में छुपें"
+        },
+        {
+          "en": "They need air",
+          "hi": "हवा चाहिए"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-112",
+      "band": "wild",
+      "category": "deep",
+      "en": "Should they say they are yours out loud?",
+      "hi": "ज़ोर से कहें मैं तुम्हारा हूँ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "You say it",
+          "hi": "तुम कहो"
+        },
+        {
+          "en": "After",
+          "hi": "बाद में"
+        },
+        {
+          "en": "Too much",
+          "hi": "ज़्यादा"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-113",
+      "band": "wild",
+      "category": "deep",
+      "en": "Do they want to cry if it comes, or laugh?",
+      "hi": "अगर भावना उमड़ आए तो वो रोना चाहेंगे या हँसना?",
+      "choices": [
+        {
+          "en": "Either is fine",
+          "hi": "कोई भी चलता"
+        },
+        {
+          "en": "Hold them",
+          "hi": "पकड़ो"
+        },
+        {
+          "en": "They will hide it",
+          "hi": "छुपाएँगे"
+        },
+        {
+          "en": "Keep it light",
+          "hi": "हल्का रखो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-114",
+      "band": "wild",
+      "category": "deep",
+      "en": "Ask if they feel safe, or hold until they feel it?",
+      "hi": "सुरक्षित हो पूछो या महसूस होने तक थामो?",
+      "choices": [
+        {
+          "en": "Ask",
+          "hi": "पूछो"
+        },
+        {
+          "en": "Hold",
+          "hi": "थामो"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "They will tell you",
+          "hi": "वो बताएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-115",
+      "band": "wild",
+      "category": "deep",
+      "en": "Would they want thank you whispered after, still close?",
+      "hi": "क्या वो चाहेंगे कि बाद में पास लेटे हुए तुम धीरे से शुक्रिया कहो?",
+      "choices": [
+        {
+          "en": "Whisper",
+          "hi": "फुसफुसाहट"
+        },
+        {
+          "en": "Kiss it",
+          "hi": "किस से"
+        },
+        {
+          "en": "No thanks",
+          "hi": "शुक्रिया नहीं"
+        },
+        {
+          "en": "They will thank you",
+          "hi": "वो शुक्रिया करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-116",
+      "band": "wild",
+      "category": "deep",
+      "en": "Go quiet after and hold for one minute?",
+      "hi": "बाद में चुप एक मिनट पकड़ो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Talk after",
+          "hi": "बाद बात"
+        },
+        {
+          "en": "They will talk",
+          "hi": "वो बोलेंगे"
+        },
+        {
+          "en": "Need space after",
+          "hi": "बाद स्पेस"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-117",
+      "band": "wild",
+      "category": "deep",
+      "en": "Share what felt like home, or what felt like too much?",
+      "hi": "वो ये बताएँ कि क्या अपनापन लगा, या ये कि क्या ज़रूरत से ज़्यादा लगा?",
+      "choices": [
+        {
+          "en": "Like home",
+          "hi": "घर जैसा"
+        },
+        {
+          "en": "Too much",
+          "hi": "बहुत"
+        },
+        {
+          "en": "Both short",
+          "hi": "दोनों छोटे"
+        },
+        {
+          "en": "Neither tonight",
+          "hi": "आज कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-118",
+      "band": "wild",
+      "category": "deep",
+      "en": "Would they want you gentle because it is a lot, or deep because they trust?",
+      "hi": "बहुत है इसलिए नरम, या भरोसा है इसलिए गहरा?",
+      "choices": [
+        {
+          "en": "Gentle",
+          "hi": "नरम"
+        },
+        {
+          "en": "Deep",
+          "hi": "गहरा"
+        },
+        {
+          "en": "Start gentle",
+          "hi": "नरम शुरू"
+        },
+        {
+          "en": "They will guide",
+          "hi": "वो गाइड करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-119",
+      "band": "wild",
+      "category": "deep",
+      "en": "Hold their face and thank them without a joke?",
+      "hi": "बिना मज़ाक चेहरा थामकर शुक्रिया?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "A small joke is ok",
+          "hi": "छोटा जोक चलता"
+        },
+        {
+          "en": "They hate thanks",
+          "hi": "शुक्रिया नापसंद"
+        },
+        {
+          "en": "Kiss instead",
+          "hi": "किस करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-120",
+      "band": "wild",
+      "category": "deep",
+      "en": "Stay and breathe together after you finish?",
+      "hi": "क्या ऑर्गैज़्म के बाद साथ लेटकर एक साथ साँस लेनी चाहिए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Get water",
+          "hi": "पानी लो"
+        },
+        {
+          "en": "They will roll away",
+          "hi": "वो करवट लेंगे"
+        },
+        {
+          "en": "Another kiss first",
+          "hi": "पहले एक किस और"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-121",
+      "band": "wild",
+      "category": "deep",
+      "en": "Would they want you to see them after, messy and honest?",
+      "hi": "क्या वो चाहेंगे कि बाद में तुम उन्हें बिखरे और बिल्कुल सच्चे रूप में देखो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Clean up first",
+          "hi": "पहले साफ़"
+        },
+        {
+          "en": "Lights off after",
+          "hi": "बाद लाइट बंद"
+        },
+        {
+          "en": "They will cover up",
+          "hi": "ढक लेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-122",
+      "band": "wild",
+      "category": "deep",
+      "en": "What should you protect after, their quiet or their skin?",
+      "hi": "बाद में क्या बचाओ, खामोशी या त्वचा?",
+      "choices": [
+        {
+          "en": "Quiet",
+          "hi": "खामोशी"
+        },
+        {
+          "en": "Skin",
+          "hi": "त्वचा"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Ask them",
+          "hi": "पूछो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-123",
+      "band": "wild",
+      "category": "oral",
+      "en": "Your mouth first or theirs?",
+      "hi": "पहले तुम्हारा मुँह या उनका?",
+      "choices": [
+        {
+          "en": "Yours",
+          "hi": "तुम्हारा"
+        },
+        {
+          "en": "Theirs",
+          "hi": "उनका"
+        },
+        {
+          "en": "Together",
+          "hi": "साथ"
+        },
+        {
+          "en": "They will start",
+          "hi": "वो शुरू करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-124",
+      "band": "wild",
+      "category": "oral",
+      "en": "Finish in their mouth or on their tongue?",
+      "hi": "उनके मुँह में खत्म या जीभ पर?",
+      "choices": [
+        {
+          "en": "In the mouth",
+          "hi": "मुँह में"
+        },
+        {
+          "en": "On the tongue",
+          "hi": "जीभ पर"
+        },
+        {
+          "en": "Ask then",
+          "hi": "तब पूछो"
+        },
+        {
+          "en": "Not the mouth",
+          "hi": "मुँह नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-125",
+      "band": "wild",
+      "category": "oral",
+      "en": "Would they want to sit on your face?",
+      "hi": "तुम्हारे चेहरे पर बैठें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Lie back instead",
+          "hi": "लेटें"
+        },
+        {
+          "en": "A little",
+          "hi": "थोड़ा"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-126",
+      "band": "wild",
+      "category": "oral",
+      "en": "While they use their mouth on you, should your hands be in their hair or on their thighs?",
+      "hi": "जब वो तुम पर मुँह इस्तेमाल कर रहे हों, तुम्हारे हाथ उनके बालों में हों या जाँघों पर?",
+      "choices": [
+        {
+          "en": "Hair",
+          "hi": "बाल"
+        },
+        {
+          "en": "Thighs",
+          "hi": "जाँघ"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "They will grab",
+          "hi": "वो पकड़ेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-127",
+      "band": "wild",
+      "category": "oral",
+      "en": "Slow with ice or just heat?",
+      "hi": "बर्फ़ के साथ धीमे या गर्मी?",
+      "choices": [
+        {
+          "en": "Ice then mouth",
+          "hi": "बर्फ़ फिर मुँह"
+        },
+        {
+          "en": "Just heat",
+          "hi": "सिर्फ़ गर्मी"
+        },
+        {
+          "en": "No ice",
+          "hi": "बर्फ़ नहीं"
+        },
+        {
+          "en": "They will pick",
+          "hi": "वो चुनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-128",
+      "band": "wild",
+      "category": "oral",
+      "en": "Swallow or let them see it?",
+      "hi": "निगलो या दिखने दो?",
+      "choices": [
+        {
+          "en": "Swallow",
+          "hi": "निगलो"
+        },
+        {
+          "en": "Let them see",
+          "hi": "दिखने दो"
+        },
+        {
+          "en": "Ask",
+          "hi": "पूछो"
+        },
+        {
+          "en": "Kiss after instead",
+          "hi": "बाद में किस"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-129",
+      "band": "wild",
+      "category": "oral",
+      "en": "Wake them up by touching them, or never do that?",
+      "hi": "उन्हें छूकर जगाना, या कभी नहीं?",
+      "choices": [
+        {
+          "en": "Yes wake them",
+          "hi": "हाँ जगाओ"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "If they asked before",
+          "hi": "पहले कहा हो"
+        },
+        {
+          "en": "Coffee first",
+          "hi": "पहले कॉफ़ी"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-130",
+      "band": "wild",
+      "category": "oral",
+      "en": "Would they want you to lick them clean after?",
+      "hi": "क्या वो चाहेंगे कि बाद में तुम उन्हें जीभ से साफ़ करो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Kiss them after",
+          "hi": "बाद में किस"
+        },
+        {
+          "en": "Too much",
+          "hi": "ज़्यादा"
+        },
+        {
+          "en": "They do this to you",
+          "hi": "यह वो तुम्हारे साथ करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-131",
+      "band": "wild",
+      "category": "oral",
+      "en": "Should he put in only the tip of his penis until she asks for more?",
+      "hi": "क्या वो सिर्फ़ अपने लिंग का सिरा अंदर रखे, जब तक वो और न माँगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Take all of it",
+          "hi": "पूरा लो"
+        },
+        {
+          "en": "They hate teasing",
+          "hi": "छेड़ना नापसंद"
+        },
+        {
+          "en": "They will push",
+          "hi": "वो धक्का देंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-132",
+      "band": "wild",
+      "category": "oral",
+      "en": "Hum around them or stay silent?",
+      "hi": "गुनगुनाओ या चुप?",
+      "choices": [
+        {
+          "en": "Hum",
+          "hi": "गुनगुनाओ"
+        },
+        {
+          "en": "Silent",
+          "hi": "चुप"
+        },
+        {
+          "en": "Talk muffled",
+          "hi": "दबी बात"
+        },
+        {
+          "en": "They will tell you",
+          "hi": "वो बताएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-133",
+      "band": "wild",
+      "category": "oral",
+      "en": "Watch them take it or close your eyes?",
+      "hi": "लेते देखो या आँखें बंद?",
+      "choices": [
+        {
+          "en": "Watch",
+          "hi": "देखो"
+        },
+        {
+          "en": "Eyes closed",
+          "hi": "आँखें बंद"
+        },
+        {
+          "en": "They will hide",
+          "hi": "वो छुपाएँगे"
+        },
+        {
+          "en": "Eye contact",
+          "hi": "नज़र मिलाओ"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-134",
+      "band": "wild",
+      "category": "oral",
+      "en": "Both at once if you can, or take turns?",
+      "hi": "हो सके दोनों साथ या बारी?",
+      "choices": [
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Turns",
+          "hi": "बारी"
+        },
+        {
+          "en": "Not tonight",
+          "hi": "आज नहीं"
+        },
+        {
+          "en": "They will start",
+          "hi": "वो शुरू करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-135",
+      "band": "wild",
+      "category": "oral",
+      "en": "Would they use their mouth on you in a locked bathroom if you were alone there?",
+      "hi": "अगर तुम अकेले हो तो क्या वो बंद बाथरूम में तुम पर मुँह इस्तेमाल करेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Never there",
+          "hi": "वहाँ कभी नहीं"
+        },
+        {
+          "en": "A kiss only",
+          "hi": "सिर्फ़ किस"
+        },
+        {
+          "en": "They will pull you",
+          "hi": "वो खींचेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-136",
+      "band": "wild",
+      "category": "oral",
+      "en": "Should they hold your hair while you work?",
+      "hi": "जब तुम मुँह इस्तेमाल कर रहे हो, तब क्या उन्हें तुम्हारे बाल पकड़ने चाहिए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Gently",
+          "hi": "हल्के"
+        },
+        {
+          "en": "Do not pull",
+          "hi": "खींचो मत"
+        },
+        {
+          "en": "Hands on the bed",
+          "hi": "बिस्तर पर हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-137",
+      "band": "wild",
+      "category": "oral",
+      "en": "Edge with your mouth or no teasing, just finish?",
+      "hi": "मुँह से एज या बिना छेड़ खत्म?",
+      "choices": [
+        {
+          "en": "Edge",
+          "hi": "एज"
+        },
+        {
+          "en": "Just finish",
+          "hi": "खत्म करो"
+        },
+        {
+          "en": "Ask them",
+          "hi": "पूछो"
+        },
+        {
+          "en": "They will finish you",
+          "hi": "वो खत्म करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-138",
+      "band": "wild",
+      "category": "oral",
+      "en": "Talk with a mouth full or no talking at all?",
+      "hi": "मुँह भरा बात या बिल्कुल नहीं?",
+      "choices": [
+        {
+          "en": "Muffled yes",
+          "hi": "दबी हाँ"
+        },
+        {
+          "en": "No talking",
+          "hi": "बात नहीं"
+        },
+        {
+          "en": "After",
+          "hi": "बाद में"
+        },
+        {
+          "en": "They will talk",
+          "hi": "वो बोलेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-139",
+      "band": "wild",
+      "category": "oral",
+      "en": "Keep eye contact down there or hide your face?",
+      "hi": "नीचे नज़र या चेहरा छुपाओ?",
+      "choices": [
+        {
+          "en": "Eye contact",
+          "hi": "नज़र"
+        },
+        {
+          "en": "Hide",
+          "hi": "छुपाओ"
+        },
+        {
+          "en": "They will look away",
+          "hi": "वो नज़र हटाएँगे"
+        },
+        {
+          "en": "Does not matter",
+          "hi": "कोई फ़र्क नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-140",
+      "band": "wild",
+      "category": "oral",
+      "en": "Should you start with your hands and then make them orgasm with your mouth?",
+      "hi": "क्या तुम हाथों से शुरू करके फिर मुँह से उन्हें ऑर्गैज़्म तक पहुँचाओ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Mouth the whole time",
+          "hi": "पूरा मुँह"
+        },
+        {
+          "en": "Hands only",
+          "hi": "सिर्फ़ हाथ"
+        },
+        {
+          "en": "They will switch you",
+          "hi": "वो बदलेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-141",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Desk, shower, or kitchen in their head lately?",
+      "hi": "दिमाग में डेस्क, शावर, या रसोई?",
+      "choices": [
+        {
+          "en": "Desk",
+          "hi": "डेस्क"
+        },
+        {
+          "en": "Shower",
+          "hi": "शावर"
+        },
+        {
+          "en": "Kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "Bed only",
+          "hi": "सिर्फ़ बिस्तर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-142",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Would they want the idea of being walked in on, by nobody?",
+      "hi": "क्या उन्हें सिर्फ़ यह ख्याल पसंद आएगा कि कोई आ सकता है, भले असल में कोई न आए?",
+      "choices": [
+        {
+          "en": "The idea only",
+          "hi": "सिर्फ़ ख्याल"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "Lock the door",
+          "hi": "ताला लगाओ"
+        },
+        {
+          "en": "They like risk talk",
+          "hi": "ख़तरे की बात पसंद"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-143",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Which fantasy would they admit to out loud first?",
+      "hi": "कौन सी कल्पना वो सबसे पहले खुलकर मानेंगे?",
+      "choices": [
+        {
+          "en": "Being watched",
+          "hi": "देखा जाना"
+        },
+        {
+          "en": "Being in charge",
+          "hi": "कमान सँभालना"
+        },
+        {
+          "en": "Being told what to do",
+          "hi": "आदेश सुनना"
+        },
+        {
+          "en": "None of them",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-144",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Do they imagine finishing on your stomach in daylight?",
+      "hi": "दिन में पेट पर खत्म करने की कल्पना?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "At night",
+          "hi": "रात को"
+        },
+        {
+          "en": "Never that",
+          "hi": "वो कभी नहीं"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-145",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "In their head, how does it usually start?",
+      "hi": "उनके ख़याल में शुरुआत आमतौर पर कैसे होती है?",
+      "choices": [
+        {
+          "en": "A look",
+          "hi": "एक नज़र"
+        },
+        {
+          "en": "A word",
+          "hi": "एक शब्द"
+        },
+        {
+          "en": "A hand",
+          "hi": "एक हाथ"
+        },
+        {
+          "en": "No warning",
+          "hi": "बिना चेतावनी"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-146",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Hotel window, shower, or desk in the unsaid thought?",
+      "hi": "अनकहा होटल ख्याल: खिड़की, शावर, डेस्क?",
+      "choices": [
+        {
+          "en": "Window",
+          "hi": "खिड़की"
+        },
+        {
+          "en": "Shower",
+          "hi": "शावर"
+        },
+        {
+          "en": "Desk",
+          "hi": "डेस्क"
+        },
+        {
+          "en": "No hotel",
+          "hi": "होटल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-147",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Would they replay you against a wall?",
+      "hi": "दीवार से सटे तुम्हें दोहराएँगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "They already did",
+          "hi": "कर चुके"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-148",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Which sound do they want to hear most from you?",
+      "hi": "तुमसे कौन सी आवाज़ सबसे ज़्यादा सुनना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Their name",
+          "hi": "अपना नाम"
+        },
+        {
+          "en": "A gasp",
+          "hi": "साँस का उखड़ना"
+        },
+        {
+          "en": "Please",
+          "hi": "प्लीज़"
+        },
+        {
+          "en": "Nothing at all",
+          "hi": "कुछ भी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-149",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Would they want a night where you do not check the time?",
+      "hi": "क्या वो ऐसी रात चाहेंगे जिसमें तुम एक बार भी घड़ी न देखो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "One hour",
+          "hi": "एक घंटा"
+        },
+        {
+          "en": "They need the clock",
+          "hi": "घड़ी चाहिए"
+        },
+        {
+          "en": "Until you both drop",
+          "hi": "गिरने तक"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-150",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "What furniture is in their head?",
+      "hi": "सिर में कौन सा फ़र्नीचर?",
+      "choices": [
+        {
+          "en": "A desk",
+          "hi": "डेस्क"
+        },
+        {
+          "en": "The counter",
+          "hi": "काउंटर"
+        },
+        {
+          "en": "The sofa arm",
+          "hi": "सोफ़े की बाँह"
+        },
+        {
+          "en": "Just the bed",
+          "hi": "सिर्फ़ बिस्तर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-151",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Would they keep one filthy fantasy never tried?",
+      "hi": "एक गंदी फ़ैंटेसी कभी न आज़माएँ?",
+      "choices": [
+        {
+          "en": "Keep it",
+          "hi": "रखो"
+        },
+        {
+          "en": "Try one",
+          "hi": "एक आज़माओ"
+        },
+        {
+          "en": "Tell it first",
+          "hi": "पहले बताओ"
+        },
+        {
+          "en": "No list",
+          "hi": "लिस्ट नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-152",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Long shower thought: your mouth or your hands?",
+      "hi": "लंबे शावर का ख्याल: मुँह या हाथ?",
+      "choices": [
+        {
+          "en": "Mouth",
+          "hi": "मुँह"
+        },
+        {
+          "en": "Hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Just the water",
+          "hi": "सिर्फ़ पानी"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-153",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Would they think about your hands on a crowded train?",
+      "hi": "भीड़ ट्रेन में तुम्हारे हाथ सोचेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "Only a look",
+          "hi": "सिर्फ़ नज़र"
+        },
+        {
+          "en": "They will not admit",
+          "hi": "कबूल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-154",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Should that scene have a song?",
+      "hi": "उस सीन में गाना हो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Silence",
+          "hi": "खामोशी"
+        },
+        {
+          "en": "Any slow song",
+          "hi": "कोई धीमा"
+        },
+        {
+          "en": "They will hum",
+          "hi": "वो गुनगुनाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-155",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "How long does the thought usually last for them?",
+      "hi": "वो ख़याल उनके ज़हन में कितनी देर रहता है?",
+      "choices": [
+        {
+          "en": "A second",
+          "hi": "एक पल"
+        },
+        {
+          "en": "All evening",
+          "hi": "पूरी शाम"
+        },
+        {
+          "en": "Days",
+          "hi": "कई दिन"
+        },
+        {
+          "en": "It comes back",
+          "hi": "लौट आता है"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-156",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "What usually pulls them out of a thought to text you?",
+      "hi": "आमतौर पर किस वजह से वो सोचते-सोचते मैसेज कर देते हैं?",
+      "choices": [
+        {
+          "en": "A memory",
+          "hi": "कोई याद"
+        },
+        {
+          "en": "A song",
+          "hi": "कोई गाना"
+        },
+        {
+          "en": "Your photo",
+          "hi": "तुम्हारी फ़ोटो"
+        },
+        {
+          "en": "Boredom",
+          "hi": "बोरियत"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-157",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Balcony door cracked: stay fantasy or try a kiss?",
+      "hi": "बालकनी अधूरी: फ़ैंटेसी रहे या किस आज़माओ?",
+      "choices": [
+        {
+          "en": "Stay fantasy",
+          "hi": "फ़ैंटेसी"
+        },
+        {
+          "en": "A kiss only",
+          "hi": "सिर्फ़ किस"
+        },
+        {
+          "en": "They want more",
+          "hi": "और चाहिए"
+        },
+        {
+          "en": "Never there",
+          "hi": "वहाँ कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-158",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Which unused room is in their head?",
+      "hi": "कौन सा अनजाना कमरा सिर में?",
+      "choices": [
+        {
+          "en": "Guest room",
+          "hi": "गेस्ट रूम"
+        },
+        {
+          "en": "Kitchen floor",
+          "hi": "रसोई फ़र्श"
+        },
+        {
+          "en": "Hallway",
+          "hi": "गलियारा"
+        },
+        {
+          "en": "They use all",
+          "hi": "सब इस्तेमाल"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-159",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Twice tonight or once and very long?",
+      "hi": "आज दो बार या एक बहुत लंबा?",
+      "choices": [
+        {
+          "en": "Twice",
+          "hi": "दो"
+        },
+        {
+          "en": "Once long",
+          "hi": "एक लंबा"
+        },
+        {
+          "en": "Until you lose count",
+          "hi": "गिनती खोने तक"
+        },
+        {
+          "en": "They will say stop",
+          "hi": "रुको कहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-160",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Morning and night, or only afternoon?",
+      "hi": "सुबह और रात, या सिर्फ़ दोपहर?",
+      "choices": [
+        {
+          "en": "Morning and night",
+          "hi": "सुबह रात"
+        },
+        {
+          "en": "Afternoon",
+          "hi": "दोपहर"
+        },
+        {
+          "en": "Whenever they look",
+          "hi": "जब देखें"
+        },
+        {
+          "en": "They will not plan",
+          "hi": "प्लान नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-161",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Quick now, slow later?",
+      "hi": "अभी जल्दी, बाद धीमे?",
+      "choices": [
+        {
+          "en": "Yes that order",
+          "hi": "हाँ वही क्रम"
+        },
+        {
+          "en": "Slow now",
+          "hi": "अभी धीमे"
+        },
+        {
+          "en": "They will set it",
+          "hi": "वो तय करेंगे"
+        },
+        {
+          "en": "One speed",
+          "hi": "एक रफ़्तार"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-162",
+      "band": "wild",
+      "category": "frequency",
+      "en": "A whole weekend in bed or one perfect hour?",
+      "hi": "पूरा वीकेंड बिस्तर या एक सही घंटा?",
+      "choices": [
+        {
+          "en": "Weekend",
+          "hi": "वीकेंड"
+        },
+        {
+          "en": "One hour",
+          "hi": "एक घंटा"
+        },
+        {
+          "en": "Both pieces",
+          "hi": "दोनों टुकड़े"
+        },
+        {
+          "en": "They need air",
+          "hi": "हवा चाहिए"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-163",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Again before sleep or again when they wake?",
+      "hi": "सोने से पहले फिर या जागते फिर?",
+      "choices": [
+        {
+          "en": "Before sleep",
+          "hi": "सोने पहले"
+        },
+        {
+          "en": "On waking",
+          "hi": "जागते"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Let them sleep",
+          "hi": "सोने दो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-164",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Three times if you can, or stop at one deep one?",
+      "hi": "हो सके तीन या एक गहरे पर रुको?",
+      "choices": [
+        {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        {
+          "en": "One deep",
+          "hi": "एक गहरा"
+        },
+        {
+          "en": "See how they are",
+          "hi": "देखो कैसे हैं"
+        },
+        {
+          "en": "They will count",
+          "hi": "वो गिनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-165",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Whenever they look like that, or set a time?",
+      "hi": "वैसे देखें तब, या टाइम तय?",
+      "choices": [
+        {
+          "en": "When they look",
+          "hi": "जब देखें"
+        },
+        {
+          "en": "Set a time",
+          "hi": "टाइम तय"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "No schedule",
+          "hi": "कोई शेड्यूल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-166",
+      "band": "wild",
+      "category": "frequency",
+      "en": "In the shower after the bed, or bed after the shower?",
+      "hi": "बिस्तर बाद शावर या शावर बाद बिस्तर?",
+      "choices": [
+        {
+          "en": "Shower after",
+          "hi": "बाद शावर"
+        },
+        {
+          "en": "Bed after shower",
+          "hi": "शावर बाद बिस्तर"
+        },
+        {
+          "en": "One place only",
+          "hi": "एक जगह"
+        },
+        {
+          "en": "They will pull you",
+          "hi": "वो खींचेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-167",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Skip dinner for it, or dessert then this?",
+      "hi": "इसके लिए डिनर छोड़ो या मिठाई फिर ये?",
+      "choices": [
+        {
+          "en": "Skip dinner",
+          "hi": "डिनर छोड़ो"
+        },
+        {
+          "en": "Dessert then this",
+          "hi": "मिठाई फिर ये"
+        },
+        {
+          "en": "Eat first",
+          "hi": "पहले खाओ"
+        },
+        {
+          "en": "They will cook after",
+          "hi": "बाद में पकाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-168",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Daily for a week as a joke, or save it for Saturday?",
+      "hi": "हफ़्ता रोज़ मज़ाक या शनिवार के लिए?",
+      "choices": [
+        {
+          "en": "The joke week",
+          "hi": "मज़ाक हफ़्ता"
+        },
+        {
+          "en": "Saturday",
+          "hi": "शनिवार"
+        },
+        {
+          "en": "When you miss them",
+          "hi": "जब याद आएँ"
+        },
+        {
+          "en": "They will not joke",
+          "hi": "मज़ाक नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-169",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Until you lose count, or exactly twice and rest?",
+      "hi": "गिनती खोने तक या ठीक दो बार आराम?",
+      "choices": [
+        {
+          "en": "Lose count",
+          "hi": "गिनती खोना"
+        },
+        {
+          "en": "Twice then rest",
+          "hi": "दो फिर आराम"
+        },
+        {
+          "en": "Ask after each",
+          "hi": "हर बाद पूछो"
+        },
+        {
+          "en": "They will rest you",
+          "hi": "वो आराम कराएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-170",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Every time you shower together, or only when you miss them?",
+      "hi": "हर बार जब तुम साथ नहाओ, या सिर्फ़ तब जब उनकी याद आए?",
+      "choices": [
+        {
+          "en": "Every shower",
+          "hi": "हर शावर"
+        },
+        {
+          "en": "When you miss",
+          "hi": "जब याद"
+        },
+        {
+          "en": "Never in shower",
+          "hi": "शावर में नहीं"
+        },
+        {
+          "en": "They will start it",
+          "hi": "वो शुरू करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-171",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Come back at dawn because you were not done?",
+      "hi": "अधूरा लगने पर सुबह लौटो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Let them sleep",
+          "hi": "सोने दो"
+        },
+        {
+          "en": "Text first",
+          "hi": "पहले मैसेज"
+        },
+        {
+          "en": "They will wake you",
+          "hi": "वो जगाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-172",
+      "band": "wild",
+      "category": "frequency",
+      "en": "A weekday lunch break or a whole Sunday?",
+      "hi": "हफ़्ते का लंच ब्रेक या पूरा रविवार?",
+      "choices": [
+        {
+          "en": "Lunch break",
+          "hi": "लंच ब्रेक"
+        },
+        {
+          "en": "Whole Sunday",
+          "hi": "पूरा रविवार"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Neither this week",
+          "hi": "इस हफ़्ते नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-173",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Stay late so you can have the house twice?",
+      "hi": "घर दो बार, देर तक रुको?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Once is enough",
+          "hi": "एक काफ़ी"
+        },
+        {
+          "en": "They have to leave",
+          "hi": "उन्हें जाना है"
+        },
+        {
+          "en": "They will stay",
+          "hi": "वो रुकेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-174",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Count how many times they made you come, or refuse to count?",
+      "hi": "गिनो कितनी बार लाए, या गिनने से इनकार?",
+      "choices": [
+        {
+          "en": "Count",
+          "hi": "गिनो"
+        },
+        {
+          "en": "Refuse",
+          "hi": "इनकार"
+        },
+        {
+          "en": "They will count",
+          "hi": "वो गिनेंगे"
+        },
+        {
+          "en": "Lose track on purpose",
+          "hi": "जानबूझकर खोना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-175",
+      "band": "wild",
+      "category": "sound",
+      "en": "Louder for you, or quieter on purpose?",
+      "hi": "तुम्हारे लिए ज़ोर या जानबूझकर धीमे?",
+      "choices": [
+        {
+          "en": "Louder",
+          "hi": "ज़ोर"
+        },
+        {
+          "en": "Quieter",
+          "hi": "धीमे"
+        },
+        {
+          "en": "They cannot choose",
+          "hi": "चुन नहीं सकते"
+        },
+        {
+          "en": "The bed is louder",
+          "hi": "बिस्तर ज़ोर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-176",
+      "band": "wild",
+      "category": "sound",
+      "en": "Should they moan your name once, slowly?",
+      "hi": "तुम्हारा नाम एक बार धीमे कराहें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "More than once",
+          "hi": "एक से ज़्यादा"
+        },
+        {
+          "en": "No names",
+          "hi": "नाम नहीं"
+        },
+        {
+          "en": "They will shout it",
+          "hi": "चीखेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-177",
+      "band": "wild",
+      "category": "sound",
+      "en": "Do they try to stay silent and fail?",
+      "hi": "चुप रहने की कोशिश करके हारते हैं?",
+      "choices": [
+        {
+          "en": "Yes they fail",
+          "hi": "हाँ हारते"
+        },
+        {
+          "en": "They stay silent",
+          "hi": "चुप रहते"
+        },
+        {
+          "en": "They like being loud",
+          "hi": "ज़ोर पसंद"
+        },
+        {
+          "en": "Depends who is home",
+          "hi": "घर में कौन"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-178",
+      "band": "wild",
+      "category": "sound",
+      "en": "Is the bed allowed to be louder than you?",
+      "hi": "बिस्तर तुमसे ज़ोर चले?",
+      "choices": [
+        {
+          "en": "Yes funny",
+          "hi": "हाँ मज़ाक"
+        },
+        {
+          "en": "Hate that",
+          "hi": "नापसंद"
+        },
+        {
+          "en": "Move to the floor",
+          "hi": "फ़र्श पर जाओ"
+        },
+        {
+          "en": "They will not notice",
+          "hi": "नोटिस नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-179",
+      "band": "wild",
+      "category": "sound",
+      "en": "Whisper instead of talking until they come?",
+      "hi": "आने तक फुसफुसाओ बात नहीं?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Talk filthy",
+          "hi": "गंदी बात"
+        },
+        {
+          "en": "They will talk",
+          "hi": "वो बोलेंगे"
+        },
+        {
+          "en": "Silence",
+          "hi": "खामोशी"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-180",
+      "band": "wild",
+      "category": "sound",
+      "en": "Want that sound from last time again?",
+      "hi": "पिछली बार वाली आवाज़ फिर?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "A new one",
+          "hi": "नई"
+        },
+        {
+          "en": "They were embarrassed",
+          "hi": "शर्म आई"
+        },
+        {
+          "en": "They will not remember",
+          "hi": "याद नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-181",
+      "band": "wild",
+      "category": "sound",
+      "en": "Record just breathing then delete it?",
+      "hi": "साँस रिकॉर्ड कर डिलीट?",
+      "choices": [
+        {
+          "en": "Never record",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "Delete always",
+          "hi": "हमेशा डिलीट"
+        },
+        {
+          "en": "They would hate it",
+          "hi": "नापसंद"
+        },
+        {
+          "en": "Ask first always",
+          "hi": "हमेशा पहले पूछो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-182",
+      "band": "wild",
+      "category": "sound",
+      "en": "Come quietly so neighbours would not know?",
+      "hi": "पड़ोसी न सुनें चुपचाप आएँ?",
+      "choices": [
+        {
+          "en": "Yes quiet",
+          "hi": "हाँ चुप"
+        },
+        {
+          "en": "They cannot",
+          "hi": "नहीं हो पाएगा"
+        },
+        {
+          "en": "They do not care",
+          "hi": "फ़र्क नहीं"
+        },
+        {
+          "en": "Wait until later",
+          "hi": "बाद में"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-183",
+      "band": "wild",
+      "category": "sound",
+      "en": "Ask them to be louder just for you?",
+      "hi": "सिर्फ़ तुम्हारे लिए ज़ोर?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Never ask that",
+          "hi": "वो मत पूछो"
+        },
+        {
+          "en": "They already are",
+          "hi": "पहले से हैं"
+        },
+        {
+          "en": "They will go louder",
+          "hi": "और ज़ोर होंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-184",
+      "band": "wild",
+      "category": "sound",
+      "en": "Laugh because the bed made more noise?",
+      "hi": "बिस्तर की आवाज़ पर हँसो?",
+      "choices": [
+        {
+          "en": "Yes laugh",
+          "hi": "हाँ हँसो"
+        },
+        {
+          "en": "They would freeze",
+          "hi": "रुक जाएँगे"
+        },
+        {
+          "en": "Change rooms",
+          "hi": "कमरा बदलो"
+        },
+        {
+          "en": "Keep going",
+          "hi": "जारी रखो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-185",
+      "band": "wild",
+      "category": "sound",
+      "en": "Keep making that sound they made last time?",
+      "hi": "क्या वो वही आवाज़ दोबारा निकालें जो पिछली बार निकाली थी?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "They will not copy",
+          "hi": "कॉपी नहीं"
+        },
+        {
+          "en": "A softer version",
+          "hi": "नरम वर्ज़न"
+        },
+        {
+          "en": "They will surprise you",
+          "hi": "सरप्राइज़ करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-186",
+      "band": "wild",
+      "category": "sound",
+      "en": "Should you try to stay silent for thirty seconds?",
+      "hi": "तीस सेकंड चुप रहने की कोशिश?",
+      "choices": [
+        {
+          "en": "Yes as a game",
+          "hi": "हाँ खेल"
+        },
+        {
+          "en": "They will break it",
+          "hi": "तोड़ेंगे"
+        },
+        {
+          "en": "No games",
+          "hi": "खेल नहीं"
+        },
+        {
+          "en": "They hate silence",
+          "hi": "खामोशी नापसंद"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-187",
+      "band": "wild",
+      "category": "sound",
+      "en": "Talk after, still inside, or no talk until you hold?",
+      "hi": "अंदर बात बाद में, या पकड़ने तक चुप?",
+      "choices": [
+        {
+          "en": "Talk inside",
+          "hi": "अंदर बात"
+        },
+        {
+          "en": "Hold first",
+          "hi": "पहले पकड़ो"
+        },
+        {
+          "en": "They will talk",
+          "hi": "वो बोलेंगे"
+        },
+        {
+          "en": "Both quiet",
+          "hi": "दोनों चुप"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-188",
+      "band": "wild",
+      "category": "sound",
+      "en": "A yes on every thrust, or a quiet yes once?",
+      "hi": "हर धक्के पर हाँ, या एक चुप हाँ?",
+      "choices": [
+        {
+          "en": "Every thrust",
+          "hi": "हर धक्का"
+        },
+        {
+          "en": "Once quiet",
+          "hi": "एक चुप"
+        },
+        {
+          "en": "They cannot speak",
+          "hi": "बोल नहीं पाएँगे"
+        },
+        {
+          "en": "They will swear",
+          "hi": "गाली देंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-189",
+      "band": "wild",
+      "category": "place",
+      "en": "Kitchen counter because it is closer?",
+      "hi": "पास हो तो किचन काउंटर?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Bed only",
+          "hi": "सिर्फ़ बिस्तर"
+        },
+        {
+          "en": "After cooking",
+          "hi": "पकाने बाद"
+        },
+        {
+          "en": "They will pull you there",
+          "hi": "वहाँ खींचेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-190",
+      "band": "wild",
+      "category": "place",
+      "en": "Fogged car if you are alone?",
+      "hi": "अकेले धुँधली कार?",
+      "choices": [
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "A kiss only",
+          "hi": "सिर्फ़ किस"
+        },
+        {
+          "en": "If it is late",
+          "hi": "देर हो तो"
+        },
+        {
+          "en": "They have thought it",
+          "hi": "सोच चुके"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-191",
+      "band": "wild",
+      "category": "place",
+      "en": "Floor because the bed is unmade?",
+      "hi": "बिस्तर बिखरा तो फ़र्श?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Make the bed",
+          "hi": "बिस्तर लगाओ"
+        },
+        {
+          "en": "They want the mess",
+          "hi": "गड़बड़ चाहिए"
+        },
+        {
+          "en": "Wall instead",
+          "hi": "दीवार"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-192",
+      "band": "wild",
+      "category": "place",
+      "en": "Hotel shower if the bed is soaked?",
+      "hi": "बिस्तर भीगा तो होटल शावर?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Stay in the wet",
+          "hi": "गीले में रहो"
+        },
+        {
+          "en": "They want the bed",
+          "hi": "बिस्तर चाहिए"
+        },
+        {
+          "en": "Order more towels",
+          "hi": "और तौलिये"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-193",
+      "band": "wild",
+      "category": "place",
+      "en": "Fitting room: a kiss then more if empty?",
+      "hi": "फ़िटिंग रूम: किस फिर आगे अगर खाली?",
+      "choices": [
+        {
+          "en": "Kiss only",
+          "hi": "सिर्फ़ किस"
+        },
+        {
+          "en": "Never more",
+          "hi": "आगे कभी नहीं"
+        },
+        {
+          "en": "They would not",
+          "hi": "नहीं करेंगे"
+        },
+        {
+          "en": "They have thought more",
+          "hi": "आगे सोच चुके"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-194",
+      "band": "wild",
+      "category": "place",
+      "en": "Balcony door as cover, still quiet?",
+      "hi": "बालकनी दरवाज़ा ओट, चुप?",
+      "choices": [
+        {
+          "en": "Stay quiet",
+          "hi": "चुप रहो"
+        },
+        {
+          "en": "Never there",
+          "hi": "वहाँ कभी नहीं"
+        },
+        {
+          "en": "A look only",
+          "hi": "सिर्फ़ नज़र"
+        },
+        {
+          "en": "They want the risk",
+          "hi": "ख़तरा चाहिए"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-195",
+      "band": "wild",
+      "category": "place",
+      "en": "City lights while you are inside them?",
+      "hi": "अंदर रहते शहर की लाइटें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Lights off",
+          "hi": "लाइट बंद"
+        },
+        {
+          "en": "They will not look",
+          "hi": "नहीं देखेंगे"
+        },
+        {
+          "en": "Close the curtain",
+          "hi": "पर्दा करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-196",
+      "band": "wild",
+      "category": "place",
+      "en": "Hallway light only?",
+      "hi": "सिर्फ़ गलियारे की लाइट?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Too exposed",
+          "hi": "बहुत खुला"
+        },
+        {
+          "en": "They like it",
+          "hi": "पसंद है"
+        },
+        {
+          "en": "Move inside",
+          "hi": "अंदर चलो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-197",
+      "band": "wild",
+      "category": "place",
+      "en": "Couch with the show still paused?",
+      "hi": "शो रुका सोफ़ा?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Turn it off",
+          "hi": "बंद करो"
+        },
+        {
+          "en": "They will pause it",
+          "hi": "वो पॉज़ करेंगे"
+        },
+        {
+          "en": "Go to bed",
+          "hi": "बिस्तर चलो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-198",
+      "band": "wild",
+      "category": "place",
+      "en": "The desk they work from at home?",
+      "hi": "घर का ऑफ़िस डेस्क?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Never the desk",
+          "hi": "डेस्क कभी नहीं"
+        },
+        {
+          "en": "After work hours",
+          "hi": "काम के घंटे बाद"
+        },
+        {
+          "en": "They have imagined it",
+          "hi": "कल्पना कर चुके"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-199",
+      "band": "wild",
+      "category": "place",
+      "en": "Living room floor with a pillow?",
+      "hi": "तकिए के साथ लिविंग रूम फ़र्श?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Too open",
+          "hi": "बहुत खुला"
+        },
+        {
+          "en": "They want carpet",
+          "hi": "कारपेट चाहिए"
+        },
+        {
+          "en": "Bedroom floor",
+          "hi": "बेडरूम फ़र्श"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-200",
+      "band": "wild",
+      "category": "place",
+      "en": "Against the fridge, really?",
+      "hi": "सच में फ़्रिज से सटा?",
+      "choices": [
+        {
+          "en": "A kiss there",
+          "hi": "वहाँ किस"
+        },
+        {
+          "en": "More than a kiss",
+          "hi": "किस से ज़्यादा"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "They will laugh",
+          "hi": "हँसेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-201",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "What is their most secret fantasy about?",
+      "hi": "उनकी सबसे गुप्त कल्पना किस बारे में है?",
+      "choices": [
+        {
+          "en": "Control",
+          "hi": "नियंत्रण"
+        },
+        {
+          "en": "Being watched",
+          "hi": "देखा जाना"
+        },
+        {
+          "en": "A place",
+          "hi": "एक जगह"
+        },
+        {
+          "en": "Losing control",
+          "hi": "काबू खोना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-202",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "What scenario would they never bring up first?",
+      "hi": "वो कौन सा हालात पहले कभी नहीं छेड़ेंगे?",
+      "choices": [
+        {
+          "en": "Roleplay",
+          "hi": "अभिनय"
+        },
+        {
+          "en": "Restraints",
+          "hi": "बंधन"
+        },
+        {
+          "en": "A recording",
+          "hi": "रिकॉर्डिंग"
+        },
+        {
+          "en": "An audience",
+          "hi": "दर्शक"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-203",
+      "band": "wild",
+      "category": "control",
+      "en": "How far would they let you take control?",
+      "hi": "वो तुम्हें कितना नियंत्रण देंगे?",
+      "choices": [
+        {
+          "en": "Completely",
+          "hi": "पूरी तरह"
+        },
+        {
+          "en": "Most of the way",
+          "hi": "लगभग पूरा"
+        },
+        {
+          "en": "With a safe word",
+          "hi": "सुरक्षित शब्द के साथ"
+        },
+        {
+          "en": "Not far",
+          "hi": "ज़्यादा नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-204",
+      "band": "wild",
+      "category": "control",
+      "en": "Would they beg?",
+      "hi": "क्या वो गिड़गिड़ाएँगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Only if pushed",
+          "hi": "दबाव पड़ने पर"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "They want to be made to",
+          "hi": "वो चाहते हैं मजबूर किया जाए"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-205",
+      "band": "wild",
+      "category": "control",
+      "en": "What would they say if you tied their hands?",
+      "hi": "हाथ बाँधने पर वो क्या कहेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Ask what next",
+          "hi": "पूछेंगे आगे क्या"
+        },
+        {
+          "en": "Laugh nervously",
+          "hi": "घबराकर हँसेंगे"
+        },
+        {
+          "en": "Take over instead",
+          "hi": "उल्टा कमान ले लेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-206",
+      "band": "wild",
+      "category": "oral",
+      "en": "What do they want more of?",
+      "hi": "वो किस चीज़ की ज़्यादा चाहत रखते हैं?",
+      "choices": [
+        {
+          "en": "Giving",
+          "hi": "देना"
+        },
+        {
+          "en": "Receiving",
+          "hi": "लेना"
+        },
+        {
+          "en": "Slower",
+          "hi": "धीमा"
+        },
+        {
+          "en": "Longer",
+          "hi": "लंबा"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-207",
+      "band": "wild",
+      "category": "oral",
+      "en": "What would make it perfect for them?",
+      "hi": "उनके लिए इसे परफेक्ट क्या बनाएगा?",
+      "choices": [
+        {
+          "en": "Eye contact",
+          "hi": "नज़रें मिलना"
+        },
+        {
+          "en": "Being told what to do",
+          "hi": "बताया जाना क्या करना है"
+        },
+        {
+          "en": "No stopping",
+          "hi": "बिना रुके"
+        },
+        {
+          "en": "Being teased first",
+          "hi": "पहले छेड़ा जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-208",
+      "band": "wild",
+      "category": "position",
+      "en": "What have they wanted to try and never said?",
+      "hi": "क्या आज़माना चाहा और कभी कहा नहीं?",
+      "choices": [
+        {
+          "en": "Something standing",
+          "hi": "खड़े होकर कुछ"
+        },
+        {
+          "en": "Something with a mirror",
+          "hi": "आईने वाला कुछ"
+        },
+        {
+          "en": "Something restrained",
+          "hi": "बंधन वाला कुछ"
+        },
+        {
+          "en": "Something outdoors",
+          "hi": "बाहर खुले में कुछ"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-209",
+      "band": "wild",
+      "category": "place",
+      "en": "Where is the riskiest place they would agree to?",
+      "hi": "सबसे जोखिम भरी कौन सी जगह वो मानेंगे?",
+      "choices": [
+        {
+          "en": "A car",
+          "hi": "कार"
+        },
+        {
+          "en": "A balcony",
+          "hi": "बालकनी"
+        },
+        {
+          "en": "Someone else's house",
+          "hi": "किसी और का घर"
+        },
+        {
+          "en": "Nowhere risky",
+          "hi": "कोई जोखिम नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-210",
+      "band": "wild",
+      "category": "place",
+      "en": "Which room have they thought about most?",
+      "hi": "उन्होंने किस कमरे के बारे में सबसे ज़्यादा सोचा?",
+      "choices": [
+        {
+          "en": "Kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "Shower",
+          "hi": "शॉवर"
+        },
+        {
+          "en": "Living room",
+          "hi": "बैठक"
+        },
+        {
+          "en": "Someone else's",
+          "hi": "किसी और का"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-211",
+      "band": "wild",
+      "category": "marks",
+      "en": "Where would they want a mark?",
+      "hi": "वो निशान कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Thigh",
+          "hi": "जाँघ"
+        },
+        {
+          "en": "Shoulder",
+          "hi": "कंधा"
+        },
+        {
+          "en": "Somewhere only you see",
+          "hi": "सिर्फ तुम्हें दिखने वाली जगह"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-212",
+      "band": "wild",
+      "category": "marks",
+      "en": "Do they want to leave marks on you?",
+      "hi": "क्या वो तुम पर निशान छोड़ना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Only if you ask",
+          "hi": "सिर्फ माँगने पर"
+        },
+        {
+          "en": "They already have",
+          "hi": "पहले ही छोड़ चुके"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-213",
+      "band": "wild",
+      "category": "sound",
+      "en": "What sound would they make if they stopped holding back?",
+      "hi": "खुद को न रोकें तो क्या आवाज़ निकलेगी?",
+      "choices": [
+        {
+          "en": "Loud",
+          "hi": "ज़ोर की"
+        },
+        {
+          "en": "Their name for you",
+          "hi": "तुम्हारा नाम"
+        },
+        {
+          "en": "Swearing",
+          "hi": "गाली"
+        },
+        {
+          "en": "They do not know",
+          "hi": "उन्हें नहीं पता"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-214",
+      "band": "wild",
+      "category": "sound",
+      "en": "Could they stay completely silent?",
+      "hi": "क्या वो पूरी तरह चुप रह सकते हैं?",
+      "choices": [
+        {
+          "en": "Easily",
+          "hi": "आसानी से"
+        },
+        {
+          "en": "Barely",
+          "hi": "मुश्किल से"
+        },
+        {
+          "en": "No chance",
+          "hi": "बिल्कुल नहीं"
+        },
+        {
+          "en": "Only if you help",
+          "hi": "सिर्फ तुम्हारी मदद से"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-215",
+      "band": "wild",
+      "category": "solo",
+      "en": "Would they let you watch?",
+      "hi": "क्या वो तुम्हें देखने देंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Too shy",
+          "hi": "बहुत शर्म"
+        },
+        {
+          "en": "Only in the dark",
+          "hi": "सिर्फ अँधेरे में"
+        },
+        {
+          "en": "They would prefer to watch you",
+          "hi": "वो तुम्हें देखना पसंद करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-216",
+      "band": "wild",
+      "category": "solo",
+      "en": "What do they picture when alone?",
+      "hi": "अकेले में वो क्या तस्वीर बनाते हैं?",
+      "choices": [
+        {
+          "en": "A memory of you",
+          "hi": "तुम्हारी एक याद"
+        },
+        {
+          "en": "Something you have never done",
+          "hi": "जो कभी नहीं किया"
+        },
+        {
+          "en": "Being told what to do",
+          "hi": "बताया जाना क्या करना है"
+        },
+        {
+          "en": "Nothing specific",
+          "hi": "कुछ खास नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-217",
+      "band": "wild",
+      "category": "words",
+      "en": "What word do they want you to use?",
+      "hi": "वो चाहते हैं तुम कौन सा शब्द इस्तेमाल करो?",
+      "choices": [
+        {
+          "en": "Something possessive",
+          "hi": "कब्ज़े वाला कुछ"
+        },
+        {
+          "en": "Their name",
+          "hi": "उनका नाम"
+        },
+        {
+          "en": "Something crude",
+          "hi": "कुछ भद्दा"
+        },
+        {
+          "en": "Something sweet",
+          "hi": "कुछ मीठा"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-218",
+      "band": "wild",
+      "category": "words",
+      "en": "How filthy do they want the talk?",
+      "hi": "वो बातें कितनी बेबाक चाहते हैं?",
+      "choices": [
+        {
+          "en": "Very",
+          "hi": "बहुत"
+        },
+        {
+          "en": "A little",
+          "hi": "थोड़ी"
+        },
+        {
+          "en": "Only from you",
+          "hi": "सिर्फ तुमसे"
+        },
+        {
+          "en": "None",
+          "hi": "बिल्कुल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-219",
+      "band": "wild",
+      "category": "risk",
+      "en": "What risk excites them most?",
+      "hi": "कौन सा जोखिम उन्हें सबसे ज़्यादा उत्तेजित करता है?",
+      "choices": [
+        {
+          "en": "Being heard",
+          "hi": "सुने जाना"
+        },
+        {
+          "en": "Being seen",
+          "hi": "देखे जाना"
+        },
+        {
+          "en": "Being interrupted",
+          "hi": "बीच में रोका जाना"
+        },
+        {
+          "en": "None of it",
+          "hi": "इनमें से कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-220",
+      "band": "wild",
+      "category": "risk",
+      "en": "Would they have sex with all the lights on?",
+      "hi": "क्या वो पूरी रोशनी जलाकर सेक्स करेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Prefer dim",
+          "hi": "धीमी पसंद"
+        },
+        {
+          "en": "Only in the dark",
+          "hi": "सिर्फ अँधेरे में"
+        },
+        {
+          "en": "They want to see everything",
+          "hi": "वो सब देखना चाहते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-221",
+      "band": "wild",
+      "category": "toys",
+      "en": "What are they curious about?",
+      "hi": "वो किस चीज़ को लेकर उत्सुक हैं?",
+      "choices": [
+        {
+          "en": "Something new",
+          "hi": "कुछ नया"
+        },
+        {
+          "en": "Blindfold",
+          "hi": "आँख की पट्टी"
+        },
+        {
+          "en": "Restraints",
+          "hi": "बंधन"
+        },
+        {
+          "en": "Nothing extra",
+          "hi": "कुछ अतिरिक्त नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-222",
+      "band": "wild",
+      "category": "toys",
+      "en": "Who should choose it?",
+      "hi": "चुनाव कौन करे?",
+      "choices": [
+        {
+          "en": "You",
+          "hi": "तुम"
+        },
+        {
+          "en": "Them",
+          "hi": "वो"
+        },
+        {
+          "en": "Both together",
+          "hi": "दोनों साथ"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-223",
+      "band": "wild",
+      "category": "tease",
+      "en": "How long could they be denied?",
+      "hi": "उन्हें कितनी देर मना किया जा सकता है?",
+      "choices": [
+        {
+          "en": "Minutes",
+          "hi": "मिनट"
+        },
+        {
+          "en": "An hour",
+          "hi": "एक घंटा"
+        },
+        {
+          "en": "All day",
+          "hi": "पूरा दिन"
+        },
+        {
+          "en": "They would break instantly",
+          "hi": "वो तुरंत टूट जाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-224",
+      "band": "wild",
+      "category": "tease",
+      "en": "What would break them fastest?",
+      "hi": "उन्हें सबसे जल्दी क्या तोड़ेगा?",
+      "choices": [
+        {
+          "en": "Being stopped",
+          "hi": "रोका जाना"
+        },
+        {
+          "en": "Being watched",
+          "hi": "देखा जाना"
+        },
+        {
+          "en": "Words",
+          "hi": "शब्द"
+        },
+        {
+          "en": "Being ignored",
+          "hi": "अनदेखा किया जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-225",
+      "band": "wild",
+      "category": "desire",
+      "en": "What limit are they curious about?",
+      "hi": "किस हद को लेकर वो उत्सुक हैं?",
+      "choices": [
+        {
+          "en": "A place",
+          "hi": "एक जगह"
+        },
+        {
+          "en": "A pace",
+          "hi": "एक रफ्तार"
+        },
+        {
+          "en": "A power thing",
+          "hi": "एक ताकत वाली बात"
+        },
+        {
+          "en": "They are content",
+          "hi": "वो संतुष्ट हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-226",
+      "band": "wild",
+      "category": "desire",
+      "en": "What would they ask for if there were no shame?",
+      "hi": "शर्म न हो तो वो क्या माँगेंगे?",
+      "choices": [
+        {
+          "en": "More often",
+          "hi": "ज़्यादा बार"
+        },
+        {
+          "en": "Something rough",
+          "hi": "कुछ सख्त"
+        },
+        {
+          "en": "Something specific",
+          "hi": "कुछ खास"
+        },
+        {
+          "en": "To be adored",
+          "hi": "चाहा जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-227",
+      "band": "wild",
+      "category": "clothes",
+      "en": "What should stay on?",
+      "hi": "क्या पहना रहना चाहिए?",
+      "choices": [
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "One thing",
+          "hi": "एक चीज़"
+        },
+        {
+          "en": "Whatever you choose",
+          "hi": "जो तुम चुनो"
+        },
+        {
+          "en": "Their favourite thing",
+          "hi": "उनकी पसंदीदा चीज़"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-228",
+      "band": "wild",
+      "category": "clothes",
+      "en": "Would they let you ruin something?",
+      "hi": "क्या वो तुम्हें कुछ बर्बाद करने देंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Only cheap things",
+          "hi": "सिर्फ सस्ती चीज़ें"
+        },
+        {
+          "en": "Absolutely not",
+          "hi": "बिल्कुल नहीं"
+        },
+        {
+          "en": "They would enjoy it",
+          "hi": "उन्हें मज़ा आएगा"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-229",
+      "band": "wild",
+      "category": "gaze",
+      "en": "Could they hold eye contact throughout?",
+      "hi": "क्या वो पूरे वक्त नज़र मिलाए रख सकते हैं?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Too intense",
+          "hi": "बहुत तीव्र"
+        },
+        {
+          "en": "Only at the end",
+          "hi": "सिर्फ आखिर में"
+        },
+        {
+          "en": "They would want you to",
+          "hi": "वो चाहेंगे तुम रखो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-230",
+      "band": "wild",
+      "category": "touch",
+      "en": "Which part of their body is completely out of bounds?",
+      "hi": "उनके शरीर का कौन सा हिस्सा बिल्कुल मना है?",
+      "choices": [
+        {
+          "en": "Nowhere",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "One specific place",
+          "hi": "एक खास जगह"
+        },
+        {
+          "en": "Anything painful",
+          "hi": "दर्द वाला कुछ भी"
+        },
+        {
+          "en": "They will not say",
+          "hi": "वो नहीं बताएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-231",
+      "band": "wild",
+      "category": "touch",
+      "en": "How rough do they actually like it?",
+      "hi": "असल में उन्हें कितना सख्त पसंद है?",
+      "choices": [
+        {
+          "en": "Very",
+          "hi": "बहुत"
+        },
+        {
+          "en": "A little",
+          "hi": "थोड़ा"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        },
+        {
+          "en": "More than they admit",
+          "hi": "मानने से ज़्यादा"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-232",
+      "band": "wild",
+      "category": "frequency",
+      "en": "Would they want to have sex again straight after finishing?",
+      "hi": "क्या वो ऑर्गैज़्म के तुरंत बाद दोबारा सेक्स करना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "After a while",
+          "hi": "थोड़ी देर बाद"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        },
+        {
+          "en": "They want you to decide",
+          "hi": "वो चाहते हैं तुम तय करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-233",
+      "band": "wild",
+      "category": "deep",
+      "en": "What does it mean to them at that moment?",
+      "hi": "उस पल उनके लिए इसका क्या मतलब है?",
+      "choices": [
+        {
+          "en": "Total trust",
+          "hi": "पूरा भरोसा"
+        },
+        {
+          "en": "Escape",
+          "hi": "पलायन"
+        },
+        {
+          "en": "Closeness",
+          "hi": "करीबी"
+        },
+        {
+          "en": "Just fun",
+          "hi": "बस मज़ा"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-234",
+      "band": "wild",
+      "category": "deep",
+      "en": "What still makes them shy?",
+      "hi": "अब भी उन्हें किस बात पर शर्म आती है?",
+      "choices": [
+        {
+          "en": "Being looked at",
+          "hi": "देखा जाना"
+        },
+        {
+          "en": "Asking for things",
+          "hi": "चीज़ें माँगना"
+        },
+        {
+          "en": "Sounds they make",
+          "hi": "अपनी आवाज़ें"
+        },
+        {
+          "en": "Nothing anymore",
+          "hi": "अब कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-235",
+      "band": "wild",
+      "category": "confess",
+      "en": "What have they hidden from you about this?",
+      "hi": "इस बारे में उन्होंने तुमसे क्या छुपाया?",
+      "choices": [
+        {
+          "en": "A want",
+          "hi": "एक चाहत"
+        },
+        {
+          "en": "A dislike",
+          "hi": "एक नापसंदगी"
+        },
+        {
+          "en": "A fantasy",
+          "hi": "एक कल्पना"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-236",
+      "band": "wild",
+      "category": "confess",
+      "en": "What would shock you if they said it?",
+      "hi": "वो कहें तो तुम्हें क्या चौंका देगा?",
+      "choices": [
+        {
+          "en": "How often they think about it",
+          "hi": "वो कितनी बार सोचते हैं"
+        },
+        {
+          "en": "What they want",
+          "hi": "वो क्या चाहते हैं"
+        },
+        {
+          "en": "What they have done",
+          "hi": "उन्होंने क्या किया है"
+        },
+        {
+          "en": "Nothing would",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-237",
+      "band": "wild",
+      "category": "setting",
+      "en": "Planned or spontaneous?",
+      "hi": "तय या अचानक?",
+      "choices": [
+        {
+          "en": "Planned to the minute",
+          "hi": "मिनट तक तय"
+        },
+        {
+          "en": "Completely spontaneous",
+          "hi": "बिल्कुल अचानक"
+        },
+        {
+          "en": "Half and half",
+          "hi": "आधा-आधा"
+        },
+        {
+          "en": "Whatever you decide",
+          "hi": "जो तुम तय करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-238",
+      "band": "wild",
+      "category": "setting",
+      "en": "What would they want set up first?",
+      "hi": "पहले क्या तैयार चाहेंगे?",
+      "choices": [
+        {
+          "en": "Music",
+          "hi": "संगीत"
+        },
+        {
+          "en": "Lighting",
+          "hi": "रोशनी"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "A whole evening",
+          "hi": "पूरी शाम"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-239",
+      "band": "wild",
+      "category": "us",
+      "en": "What is the boldest thing you two have done?",
+      "hi": "तुम दोनों का सबसे साहसी काम कौन सा है?",
+      "choices": [
+        {
+          "en": "A place",
+          "hi": "एक जगह"
+        },
+        {
+          "en": "A risk",
+          "hi": "एक जोखिम"
+        },
+        {
+          "en": "A first",
+          "hi": "एक पहली बार"
+        },
+        {
+          "en": "Nothing yet",
+          "hi": "अभी कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-240",
+      "band": "wild",
+      "category": "us",
+      "en": "What would they want to repeat exactly?",
+      "hi": "वो हूबहू क्या दोहराना चाहेंगे?",
+      "choices": [
+        {
+          "en": "A specific night",
+          "hi": "एक खास रात"
+        },
+        {
+          "en": "A first time",
+          "hi": "एक पहली बार"
+        },
+        {
+          "en": "Something recent",
+          "hi": "कुछ हाल का"
+        },
+        {
+          "en": "Nothing, always new",
+          "hi": "कुछ नहीं, हमेशा नया"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-241",
+      "band": "wild",
+      "category": "position",
+      "en": "Who should decide?",
+      "hi": "तय कौन करे?",
+      "choices": [
+        {
+          "en": "You",
+          "hi": "तुम"
+        },
+        {
+          "en": "Them",
+          "hi": "वो"
+        },
+        {
+          "en": "Alternate",
+          "hi": "बारी-बारी"
+        },
+        {
+          "en": "Whoever is more sure",
+          "hi": "जो ज़्यादा पक्का हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-242",
+      "band": "wild",
+      "category": "oral",
+      "en": "Do they want to be told to stop or keep going?",
+      "hi": "वो सुनना चाहते हैं रुको या जारी रखो?",
+      "choices": [
+        {
+          "en": "Keep going",
+          "hi": "जारी रखो"
+        },
+        {
+          "en": "Stop, then start",
+          "hi": "रुको, फिर शुरू"
+        },
+        {
+          "en": "Nothing said",
+          "hi": "कुछ न कहा जाए"
+        },
+        {
+          "en": "They want to decide",
+          "hi": "वो तय करना चाहते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-243",
+      "band": "wild",
+      "category": "control",
+      "en": "Do they want a safe word?",
+      "hi": "क्या उन्हें सुरक्षित शब्द चाहिए?",
+      "choices": [
+        {
+          "en": "Yes, definitely",
+          "hi": "हाँ, ज़रूर"
+        },
+        {
+          "en": "A look is enough",
+          "hi": "एक नज़र काफी है"
+        },
+        {
+          "en": "Never needed",
+          "hi": "कभी ज़रूरत नहीं पड़ी"
+        },
+        {
+          "en": "They have one already",
+          "hi": "उनके पास पहले से है"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-244",
+      "band": "wild",
+      "category": "fantasy",
+      "en": "Would they want it recorded?",
+      "hi": "क्या वो रिकॉर्ड करवाना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Yes, then deleted",
+          "hi": "हाँ, फिर मिटा दें"
+        },
+        {
+          "en": "Only photos",
+          "hi": "सिर्फ तस्वीरें"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "They have thought about it",
+          "hi": "उन्होंने सोचा है"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-245",
+      "band": "wild",
+      "category": "risk",
+      "en": "What is their limit on being caught?",
+      "hi": "पकड़े जाने की उनकी हद क्या है?",
+      "choices": [
+        {
+          "en": "Thrilling",
+          "hi": "रोमांचक"
+        },
+        {
+          "en": "Terrifying",
+          "hi": "डरावना"
+        },
+        {
+          "en": "Depends who",
+          "hi": "किससे, इस पर निर्भर"
+        },
+        {
+          "en": "Absolutely not",
+          "hi": "बिल्कुल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-246",
+      "band": "wild",
+      "category": "desire",
+      "en": "What do they want you to do without asking?",
+      "hi": "बिना पूछे वो क्या चाहते हैं तुम करो?",
+      "choices": [
+        {
+          "en": "Take over",
+          "hi": "कमान लेना"
+        },
+        {
+          "en": "Start it",
+          "hi": "शुरू करना"
+        },
+        {
+          "en": "Slow down",
+          "hi": "धीमा करना"
+        },
+        {
+          "en": "Surprise them",
+          "hi": "चौंकाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-247",
+      "band": "wild",
+      "category": "words",
+      "en": "Would they narrate if you asked?",
+      "hi": "पूछो तो क्या वो बोलकर बताएँगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Too shy",
+          "hi": "बहुत शर्म"
+        },
+        {
+          "en": "Only whispering",
+          "hi": "सिर्फ फुसफुसाकर"
+        },
+        {
+          "en": "They would love to",
+          "hi": "उन्हें बहुत पसंद आएगा"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-248",
+      "band": "wild",
+      "category": "touch",
+      "en": "No hands at all. Could they manage?",
+      "hi": "हाथ बिल्कुल नहीं। क्या वो कर पाएँगे?",
+      "choices": [
+        {
+          "en": "Easily",
+          "hi": "आसानी से"
+        },
+        {
+          "en": "Struggle",
+          "hi": "मुश्किल से"
+        },
+        {
+          "en": "Not a chance",
+          "hi": "बिल्कुल नहीं"
+        },
+        {
+          "en": "They would find a way",
+          "hi": "वो रास्ता निकाल लेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-249",
+      "band": "wild",
+      "category": "frequency",
+      "en": "All night or twice as intense?",
+      "hi": "पूरी रात या दोगुनी तीव्रता?",
+      "choices": [
+        {
+          "en": "All night",
+          "hi": "पूरी रात"
+        },
+        {
+          "en": "Intense and short",
+          "hi": "तीव्र और छोटा"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Their choice changes",
+          "hi": "उनका चुनाव बदलता रहता है"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-250",
+      "band": "wild",
+      "category": "deep",
+      "en": "What would they want you to know after?",
+      "hi": "बाद में वो क्या चाहते हैं तुम जानो?",
+      "choices": [
+        {
+          "en": "How much they trust you",
+          "hi": "वो कितना भरोसा करते हैं"
+        },
+        {
+          "en": "How good it was",
+          "hi": "कितना अच्छा था"
+        },
+        {
+          "en": "What they want next",
+          "hi": "आगे क्या चाहते हैं"
+        },
+        {
+          "en": "That they love you",
+          "hi": "कि वो तुमसे प्यार करते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-251",
+      "band": "wild",
+      "category": "position",
+      "en": "Which position do they actually enjoy most?",
+      "hi": "असल में उन्हें कौन सी पोज़ीशन सबसे ज़्यादा पसंद है?",
+      "choices": [
+        {
+          "en": "On top, facing you",
+          "hi": "ऊपर, तुम्हारी तरफ़ मुँह करके"
+        },
+        {
+          "en": "On their back, legs up",
+          "hi": "पीठ के बल, टाँगें ऊपर"
+        },
+        {
+          "en": "From behind, kneeling",
+          "hi": "घुटनों के बल, पीछे से"
+        },
+        {
+          "en": "Standing against a wall",
+          "hi": "दीवार से लगकर खड़े-खड़े"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-252",
+      "band": "wild",
+      "category": "oral",
+      "en": "Where do they most want to finish?",
+      "hi": "वो सबसे ज़्यादा कहाँ पूरा होना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Inside you",
+          "hi": "तुम्हारे अंदर"
+        },
+        {
+          "en": "In your mouth",
+          "hi": "तुम्हारे मुँह में"
+        },
+        {
+          "en": "On your chest",
+          "hi": "तुम्हारे सीने पर"
+        },
+        {
+          "en": "Wherever you say",
+          "hi": "जहाँ तुम कहो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-253",
+      "band": "wild",
+      "category": "control",
+      "en": "What do they want you to do when they say stop?",
+      "hi": "जब वो रुकने को कहें तो वो क्या चाहते हैं तुम करो?",
+      "choices": [
+        {
+          "en": "Stop immediately",
+          "hi": "तुरंत रुक जाओ"
+        },
+        {
+          "en": "Slow down only",
+          "hi": "सिर्फ़ धीरे हो जाओ"
+        },
+        {
+          "en": "Keep going",
+          "hi": "चालू रखो"
+        },
+        {
+          "en": "Ask them again",
+          "hi": "फिर से पूछो"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-254",
+      "band": "wild",
+      "category": "oral",
+      "en": "How do they prefer to be licked?",
+      "hi": "उन्हें कैसे चाटा जाना पसंद है?",
+      "choices": [
+        {
+          "en": "Slow circles",
+          "hi": "धीमे गोल घुमाव"
+        },
+        {
+          "en": "Fast and steady",
+          "hi": "तेज़ और लगातार"
+        },
+        {
+          "en": "With fingers too",
+          "hi": "साथ में उँगलियाँ भी"
+        },
+        {
+          "en": "Changing constantly",
+          "hi": "लगातार बदलते हुए"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-255",
+      "band": "wild",
+      "category": "marks",
+      "en": "How rough do they actually want it?",
+      "hi": "असल में वो कितना सख़्त चाहते हैं?",
+      "choices": [
+        {
+          "en": "Much rougher than now",
+          "hi": "अभी से कहीं ज़्यादा"
+        },
+        {
+          "en": "Exactly as now",
+          "hi": "बिलकुल अभी जैसा"
+        },
+        {
+          "en": "Rough then gentle",
+          "hi": "पहले सख़्त फिर नरम"
+        },
+        {
+          "en": "Depends on the day",
+          "hi": "दिन पर निर्भर"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-256",
+      "band": "wild",
+      "category": "toys",
+      "en": "Which would they say yes to first?",
+      "hi": "वो सबसे पहले किसके लिए हाँ कहेंगे?",
+      "choices": [
+        {
+          "en": "A vibrator",
+          "hi": "वाइब्रेटर"
+        },
+        {
+          "en": "Something to tie with",
+          "hi": "बाँधने के लिए कुछ"
+        },
+        {
+          "en": "A blindfold",
+          "hi": "आँखों की पट्टी"
+        },
+        {
+          "en": "Nothing, just hands",
+          "hi": "कुछ नहीं, बस हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-257",
+      "band": "wild",
+      "category": "risk",
+      "en": "How do they feel about being heard?",
+      "hi": "सुने जाने के बारे में वो क्या सोचते हैं?",
+      "choices": [
+        {
+          "en": "Terrified",
+          "hi": "बहुत डरे हुए"
+        },
+        {
+          "en": "Secretly likes it",
+          "hi": "चुपके से पसंद"
+        },
+        {
+          "en": "Does not care",
+          "hi": "परवाह नहीं"
+        },
+        {
+          "en": "Wants it, will not say",
+          "hi": "चाहते हैं, कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-258",
+      "band": "wild",
+      "category": "frequency",
+      "en": "How often would they want it if nothing stopped them?",
+      "hi": "अगर कुछ न रोके तो वो कितनी बार चाहेंगे?",
+      "choices": [
+        {
+          "en": "Every day",
+          "hi": "हर दिन"
+        },
+        {
+          "en": "A few times a week",
+          "hi": "हफ़्ते में कुछ बार"
+        },
+        {
+          "en": "Twice a day",
+          "hi": "दिन में दो बार"
+        },
+        {
+          "en": "Less than you think",
+          "hi": "तुम्हारी सोच से कम"
+        }
+      ]
+    },
+    {
+      "id": "bq-wild-259",
+      "band": "wild",
+      "category": "desire",
+      "en": "What have they wanted but never asked for?",
+      "hi": "उन्होंने क्या चाहा पर कभी माँगा नहीं?",
+      "choices": [
+        {
+          "en": "To be in control",
+          "hi": "नियंत्रण में रहना"
+        },
+        {
+          "en": "To give up control",
+          "hi": "नियंत्रण छोड़ देना"
+        },
+        {
+          "en": "Something much slower",
+          "hi": "कुछ बहुत धीमा"
+        },
+        {
+          "en": "Something much rougher",
+          "hi": "कुछ बहुत सख़्त"
+        }
+      ]
+    }
+  ]
+}

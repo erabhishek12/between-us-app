@@ -1,0 +1,6508 @@
+{
+  "version": 1,
+  "gameId": "blush-quiz",
+  "_note": "GENERATED from blush-quiz.json by tools/split-bands.py. Do not edit by hand — edit the combined file and re-run.",
+  "band": "sensual",
+  "items": [
+    {
+      "id": "bq-sensual-001",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Where do they most want to be kissed tonight?",
+      "hi": "आज रात वो सबसे ज़्यादा कहाँ किस चाहेंगे?",
+      "choices": [
+        {
+          "en": "Neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Collarbone",
+          "hi": "कॉलरबोन"
+        },
+        {
+          "en": "Stomach",
+          "hi": "पेट"
+        },
+        {
+          "en": "Thighs",
+          "hi": "जाँघें"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-002",
+      "band": "sensual",
+      "category": "control",
+      "en": "Do they prefer to lead or be led?",
+      "hi": "वो आगे बढ़ना पसंद करते हैं या पीछे चलना?",
+      "choices": [
+        {
+          "en": "Lead",
+          "hi": "आगे बढ़ना"
+        },
+        {
+          "en": "Be led",
+          "hi": "पीछे चलना"
+        },
+        {
+          "en": "Take turns",
+          "hi": "बारी-बारी"
+        },
+        {
+          "en": "Depends on the mood",
+          "hi": "मूड पर निर्भर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-003",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What turns them on fastest?",
+      "hi": "उन्हें सबसे जल्दी क्या उत्तेजित करता है?",
+      "choices": [
+        {
+          "en": "A whisper",
+          "hi": "फुसफुसाहट"
+        },
+        {
+          "en": "A look",
+          "hi": "एक नज़र"
+        },
+        {
+          "en": "A touch",
+          "hi": "एक छुअन"
+        },
+        {
+          "en": "Being teased",
+          "hi": "छेड़ा जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-004",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Which is their favourite kind of kiss?",
+      "hi": "उन्हें कौन सा किस सबसे पसंद है?",
+      "choices": [
+        {
+          "en": "Slow and deep",
+          "hi": "धीमा और गहरा"
+        },
+        {
+          "en": "Hungry and fast",
+          "hi": "बेसब्र और तेज़"
+        },
+        {
+          "en": "Soft and teasing",
+          "hi": "नरम और छेड़ने वाला"
+        },
+        {
+          "en": "Anywhere but the mouth",
+          "hi": "मुँह छोड़कर कहीं भी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-005",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "How do they like to be undressed?",
+      "hi": "उन्हें कपड़े कैसे उतरवाना पसंद है?",
+      "choices": [
+        {
+          "en": "Slowly, one at a time",
+          "hi": "धीरे-धीरे, एक-एक"
+        },
+        {
+          "en": "All at once",
+          "hi": "सब एक साथ"
+        },
+        {
+          "en": "They undress themselves",
+          "hi": "वो ख़ुद अपने कपड़े उतारें"
+        },
+        {
+          "en": "Not fully",
+          "hi": "पूरे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-006",
+      "band": "sensual",
+      "category": "words",
+      "en": "What do they want to hear most?",
+      "hi": "वो सबसे ज़्यादा क्या सुनना चाहते हैं?",
+      "choices": [
+        {
+          "en": "You are mine",
+          "hi": "तुम मेरे हो"
+        },
+        {
+          "en": "I want you",
+          "hi": "मुझे तुम चाहिए"
+        },
+        {
+          "en": "Do not stop",
+          "hi": "रुको मत"
+        },
+        {
+          "en": "Say my name",
+          "hi": "मेरा नाम लो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-007",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Lights on or off?",
+      "hi": "लाइट जली या बंद?",
+      "choices": [
+        {
+          "en": "On",
+          "hi": "जली"
+        },
+        {
+          "en": "Off",
+          "hi": "बंद"
+        },
+        {
+          "en": "Dim",
+          "hi": "हल्की"
+        },
+        {
+          "en": "Whatever, does not matter",
+          "hi": "कुछ भी, फ़र्क़ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-008",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Which spot on them is most sensitive?",
+      "hi": "उनकी सबसे संवेदनशील जगह कौन सी है?",
+      "choices": [
+        {
+          "en": "Back of the neck",
+          "hi": "गर्दन के पीछे"
+        },
+        {
+          "en": "Inner thigh",
+          "hi": "जाँघ के अंदर"
+        },
+        {
+          "en": "Lower back",
+          "hi": "कमर के नीचे"
+        },
+        {
+          "en": "Behind the ear",
+          "hi": "कान के पीछे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-009",
+      "band": "sensual",
+      "category": "marks",
+      "en": "Do they like marks left on them?",
+      "hi": "क्या उन्हें अपने ऊपर निशान पसंद हैं?",
+      "choices": [
+        {
+          "en": "Yes, visible",
+          "hi": "हाँ, दिखने वाले"
+        },
+        {
+          "en": "Yes, hidden",
+          "hi": "हाँ, छुपे हुए"
+        },
+        {
+          "en": "Not really",
+          "hi": "ज़्यादा नहीं"
+        },
+        {
+          "en": "Only sometimes",
+          "hi": "कभी-कभी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-010",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What would they rather do first?",
+      "hi": "वो पहले क्या करना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Take a shower together",
+          "hi": "साथ में शॉवर"
+        },
+        {
+          "en": "Get straight to it",
+          "hi": "सीधे बात पर"
+        },
+        {
+          "en": "Talk about it first",
+          "hi": "पहले बात"
+        },
+        {
+          "en": "Be surprised",
+          "hi": "सरप्राइज़ मिले"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-011",
+      "band": "sensual",
+      "category": "tease",
+      "en": "How much teasing is too much for them?",
+      "hi": "उनके लिए कितना छेड़ना ज़्यादा है?",
+      "choices": [
+        {
+          "en": "Five minutes",
+          "hi": "पाँच मिनट"
+        },
+        {
+          "en": "Twenty minutes",
+          "hi": "बीस मिनट"
+        },
+        {
+          "en": "An hour",
+          "hi": "एक घंटा"
+        },
+        {
+          "en": "There is no too much",
+          "hi": "ज़्यादा जैसा कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-012",
+      "band": "sensual",
+      "category": "attraction",
+      "en": "What do they find hottest about you?",
+      "hi": "तुम्हारी कौन सी चीज़ उन्हें सबसे हॉट लगती है?",
+      "choices": [
+        {
+          "en": "Your voice",
+          "hi": "तुम्हारी आवाज़"
+        },
+        {
+          "en": "Your hands",
+          "hi": "तुम्हारे हाथ"
+        },
+        {
+          "en": "Your confidence",
+          "hi": "तुम्हारा आत्मविश्वास"
+        },
+        {
+          "en": "The way you look at them",
+          "hi": "तुम्हारा देखने का तरीक़ा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-013",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they rather be watched or watch?",
+      "hi": "वो देखा जाना पसंद करेंगे या देखना?",
+      "choices": [
+        {
+          "en": "Be watched",
+          "hi": "देखा जाना"
+        },
+        {
+          "en": "Watch",
+          "hi": "देखना"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-014",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What is their preferred pace?",
+      "hi": "उन्हें कौन सी रफ़्तार पसंद है?",
+      "choices": [
+        {
+          "en": "Painfully slow",
+          "hi": "बहुत धीमी"
+        },
+        {
+          "en": "Steady",
+          "hi": "एक जैसी"
+        },
+        {
+          "en": "Fast",
+          "hi": "तेज़"
+        },
+        {
+          "en": "Changing throughout",
+          "hi": "बदलती हुई"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-015",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they most like this to happen?",
+      "hi": "वो ये सब सबसे ज़्यादा कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Bed",
+          "hi": "बिस्तर"
+        },
+        {
+          "en": "Shower",
+          "hi": "शॉवर"
+        },
+        {
+          "en": "Somewhere new",
+          "hi": "कोई नई जगह"
+        },
+        {
+          "en": "Wherever you are",
+          "hi": "जहाँ तुम हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-016",
+      "band": "sensual",
+      "category": "reaction",
+      "en": "What do they do when they are close to losing control?",
+      "hi": "कंट्रोल छूटने के क़रीब वो क्या करते हैं?",
+      "choices": [
+        {
+          "en": "Go silent",
+          "hi": "चुप हो जाते हैं"
+        },
+        {
+          "en": "Get louder",
+          "hi": "आवाज़ बढ़ जाती है"
+        },
+        {
+          "en": "Grip harder",
+          "hi": "पकड़ कस लेते हैं"
+        },
+        {
+          "en": "Say your name",
+          "hi": "तुम्हारा नाम लेते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-017",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What would make them beg?",
+      "hi": "वो किस बात पर माँगने लगेंगे?",
+      "choices": [
+        {
+          "en": "Stopping halfway",
+          "hi": "बीच में रुक जाना"
+        },
+        {
+          "en": "Going too slow",
+          "hi": "बहुत धीरे करना"
+        },
+        {
+          "en": "Not touching at all",
+          "hi": "बिल्कुल न छूना"
+        },
+        {
+          "en": "Being told no",
+          "hi": "मना कर देना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-018",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Which of these would surprise them most?",
+      "hi": "इनमें से क्या उन्हें सबसे ज़्यादा चौंकाएगा?",
+      "choices": [
+        {
+          "en": "Being blindfolded",
+          "hi": "आँखें बँधना"
+        },
+        {
+          "en": "Being tied",
+          "hi": "बाँधा जाना"
+        },
+        {
+          "en": "Being told what to do",
+          "hi": "हुक्म मिलना"
+        },
+        {
+          "en": "You taking charge",
+          "hi": "तुम्हारा कंट्रोल लेना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-019",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What do they think about most often?",
+      "hi": "वो सबसे ज़्यादा किस बारे में सोचते हैं?",
+      "choices": [
+        {
+          "en": "A specific memory",
+          "hi": "एक ख़ास याद"
+        },
+        {
+          "en": "Something not tried yet",
+          "hi": "जो अब तक नहीं किया"
+        },
+        {
+          "en": "Your hands",
+          "hi": "तुम्हारे हाथ"
+        },
+        {
+          "en": "Your mouth",
+          "hi": "तुम्हारा मुँह"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-020",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "How do they prefer to start?",
+      "hi": "वो शुरुआत कैसे पसंद करते हैं?",
+      "choices": [
+        {
+          "en": "A long kiss",
+          "hi": "लंबा किस"
+        },
+        {
+          "en": "Being undressed",
+          "hi": "कपड़े उतरना"
+        },
+        {
+          "en": "A whisper",
+          "hi": "फुसफुसाहट"
+        },
+        {
+          "en": "No warning at all",
+          "hi": "बिना किसी चेतावनी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-021",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What is their favourite thing to do to you?",
+      "hi": "तुम्हारे साथ करना उन्हें सबसे क्या पसंद है?",
+      "choices": [
+        {
+          "en": "Kiss your neck",
+          "hi": "गर्दन पर किस"
+        },
+        {
+          "en": "Undress you",
+          "hi": "कपड़े उतारना"
+        },
+        {
+          "en": "Make you wait",
+          "hi": "इंतज़ार करवाना"
+        },
+        {
+          "en": "Watch your reaction",
+          "hi": "तुम्हारी प्रतिक्रिया देखना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-022",
+      "band": "sensual",
+      "category": "words",
+      "en": "Do they like being talked to during?",
+      "hi": "क्या उन्हें बीच में बात करना पसंद है?",
+      "choices": [
+        {
+          "en": "Yes, a lot",
+          "hi": "हाँ, बहुत"
+        },
+        {
+          "en": "A little",
+          "hi": "थोड़ा"
+        },
+        {
+          "en": "Only whispers",
+          "hi": "सिर्फ़ फुसफुसाहट"
+        },
+        {
+          "en": "Complete silence",
+          "hi": "पूरी ख़ामोशी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-023",
+      "band": "sensual",
+      "category": "confess",
+      "en": "What would they never say out loud but want?",
+      "hi": "वो क्या चाहते हैं पर ज़ोर से नहीं कहेंगे?",
+      "choices": [
+        {
+          "en": "To be in charge",
+          "hi": "कंट्रोल में रहना"
+        },
+        {
+          "en": "To give it up",
+          "hi": "कंट्रोल छोड़ना"
+        },
+        {
+          "en": "To be praised",
+          "hi": "तारीफ़ मिलना"
+        },
+        {
+          "en": "To be teased longer",
+          "hi": "और देर छेड़ा जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-024",
+      "band": "sensual",
+      "category": "time",
+      "en": "Which would they pick for tonight?",
+      "hi": "आज रात के लिए वो क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "A long slow evening",
+          "hi": "लंबी धीमी शाम"
+        },
+        {
+          "en": "A quick stolen moment",
+          "hi": "चोरी का छोटा पल"
+        },
+        {
+          "en": "All night",
+          "hi": "पूरी रात"
+        },
+        {
+          "en": "Morning instead",
+          "hi": "सुबह के लिए"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-025",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What makes them lose focus completely?",
+      "hi": "किस चीज़ से उनका ध्यान पूरी तरह टूट जाता है?",
+      "choices": [
+        {
+          "en": "Neck kisses",
+          "hi": "गर्दन पर किस"
+        },
+        {
+          "en": "Nails on skin",
+          "hi": "त्वचा पर नाखून"
+        },
+        {
+          "en": "Breath on the ear",
+          "hi": "कान पर साँस"
+        },
+        {
+          "en": "A hand on the thigh",
+          "hi": "जाँघ पर हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-026",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "How do they feel about mirrors?",
+      "hi": "आईनों के बारे में उनकी क्या राय है?",
+      "choices": [
+        {
+          "en": "Love them",
+          "hi": "बहुत पसंद"
+        },
+        {
+          "en": "Shy about them",
+          "hi": "शरम आती है"
+        },
+        {
+          "en": "Curious",
+          "hi": "जिज्ञासा है"
+        },
+        {
+          "en": "Never thought about it",
+          "hi": "कभी सोचा नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-027",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What is the fastest way to get them in the mood?",
+      "hi": "उनका मूड बनाने का सबसे तेज़ तरीक़ा क्या है?",
+      "choices": [
+        {
+          "en": "A shower and clean sheets",
+          "hi": "शॉवर और साफ़ चादरें"
+        },
+        {
+          "en": "A compliment",
+          "hi": "एक तारीफ़"
+        },
+        {
+          "en": "Being touched unexpectedly",
+          "hi": "अचानक छुआ जाना"
+        },
+        {
+          "en": "A message during the day",
+          "hi": "दिन में एक मैसेज"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-028",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What do they want more of?",
+      "hi": "वो और क्या चाहते हैं?",
+      "choices": [
+        {
+          "en": "Kissing",
+          "hi": "किस"
+        },
+        {
+          "en": "Talking",
+          "hi": "बातें"
+        },
+        {
+          "en": "Teasing",
+          "hi": "छेड़छाड़"
+        },
+        {
+          "en": "Just time",
+          "hi": "बस वक़्त"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-029",
+      "band": "sensual",
+      "category": "deep",
+      "en": "How do they like it to end?",
+      "hi": "उन्हें अंत कैसा पसंद है?",
+      "choices": [
+        {
+          "en": "Tangled and quiet",
+          "hi": "लिपटे और चुप"
+        },
+        {
+          "en": "Talking about it",
+          "hi": "उस पर बात करते हुए"
+        },
+        {
+          "en": "Falling asleep",
+          "hi": "सो जाना"
+        },
+        {
+          "en": "Going again",
+          "hi": "फिर से"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-030",
+      "band": "sensual",
+      "category": "deep",
+      "en": "What is the one thing they would never change?",
+      "hi": "वो एक चीज़ क्या है जो कभी नहीं बदलेंगे?",
+      "choices": [
+        {
+          "en": "The way you kiss",
+          "hi": "तुम्हारा किस करने का तरीक़ा"
+        },
+        {
+          "en": "The way you look at them",
+          "hi": "तुम्हारा देखने का तरीक़ा"
+        },
+        {
+          "en": "How safe they feel",
+          "hi": "कितना सुरक्षित लगता है"
+        },
+        {
+          "en": "The laughing after",
+          "hi": "बाद वाली हँसी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-031",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Where would they want the first touch tonight?",
+      "hi": "आज रात पहला स्पर्श कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Waist",
+          "hi": "कमर"
+        },
+        {
+          "en": "Neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Lower back",
+          "hi": "पीठ के नीचे"
+        },
+        {
+          "en": "Face",
+          "hi": "चेहरा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-032",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What would they want your hands to do first tonight?",
+      "hi": "आज रात हाथ पहले क्या करें ये चाहेंगे?",
+      "choices": [
+        {
+          "en": "Hold their waist",
+          "hi": "कमर थामो"
+        },
+        {
+          "en": "Hold their face",
+          "hi": "चेहरा थामो"
+        },
+        {
+          "en": "Under the shirt",
+          "hi": "शर्ट के नीचे"
+        },
+        {
+          "en": "Stay still",
+          "hi": "रुके रहो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-033",
+      "band": "sensual",
+      "category": "desire",
+      "en": "How would they want you to ask for them?",
+      "hi": "तुम्हें कैसे माँगो ये चाहेंगे?",
+      "choices": [
+        {
+          "en": "In a whisper",
+          "hi": "फुसफुसाहट"
+        },
+        {
+          "en": "With a look",
+          "hi": "एक नज़र"
+        },
+        {
+          "en": "With a touch",
+          "hi": "एक छूना"
+        },
+        {
+          "en": "Just start",
+          "hi": "बस शुरू करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-034",
+      "band": "sensual",
+      "category": "desire",
+      "en": "When would they want you most on an ordinary day?",
+      "hi": "साधारण दिन सबसे ज़्यादा कब चाहेंगे?",
+      "choices": [
+        {
+          "en": "Morning",
+          "hi": "सुबह"
+        },
+        {
+          "en": "Afternoon",
+          "hi": "दोपहर"
+        },
+        {
+          "en": "Late night",
+          "hi": "देर रात"
+        },
+        {
+          "en": "Right after work",
+          "hi": "काम के तुरंत बाद"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-035",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What look from you would they take as come here?",
+      "hi": "तुम्हारी कौन सी नज़र को वो 'इधर आओ' समझेंगे?",
+      "choices": [
+        {
+          "en": "At their mouth",
+          "hi": "होंठ पर"
+        },
+        {
+          "en": "At their neck",
+          "hi": "गर्दन पर"
+        },
+        {
+          "en": "A long stare",
+          "hi": "लंबी नज़र"
+        },
+        {
+          "en": "A small smile",
+          "hi": "छोटी मुस्कान"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-036",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Would they rather you tell or show what you want?",
+      "hi": "बताओ या दिखाओ क्या चाहेंगे?",
+      "choices": [
+        {
+          "en": "Tell",
+          "hi": "बताओ"
+        },
+        {
+          "en": "Show",
+          "hi": "दिखाओ"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Neither yet",
+          "hi": "अभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-037",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Where would they want to be wanted in a crowded room?",
+      "hi": "भीड़ में चाहत कहाँ महसूस करें?",
+      "choices": [
+        {
+          "en": "A look",
+          "hi": "एक नज़र"
+        },
+        {
+          "en": "A hidden hand",
+          "hi": "छुपा हाथ"
+        },
+        {
+          "en": "A whisper",
+          "hi": "फुसफुसाहट"
+        },
+        {
+          "en": "Not there",
+          "hi": "वहाँ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-038",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What should stay on when they want you closer?",
+      "hi": "पास आओ तो क्या पहना रहे?",
+      "choices": [
+        {
+          "en": "The lights",
+          "hi": "लाइटें"
+        },
+        {
+          "en": "A shirt",
+          "hi": "एक शर्ट"
+        },
+        {
+          "en": "Nothing extra",
+          "hi": "कुछ अतिरिक्त नहीं"
+        },
+        {
+          "en": "The music",
+          "hi": "गाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-039",
+      "band": "sensual",
+      "category": "desire",
+      "en": "How slow would they want the first move tonight?",
+      "hi": "पहला मूव कितना धीमा चाहेंगे?",
+      "choices": [
+        {
+          "en": "Very slow",
+          "hi": "बहुत धीमा"
+        },
+        {
+          "en": "Normal",
+          "hi": "सामान्य"
+        },
+        {
+          "en": "Hungry",
+          "hi": "भूखा"
+        },
+        {
+          "en": "They will start",
+          "hi": "वो शुरू करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-040",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What would they want whispered against their collarbone?",
+      "hi": "कॉलरबोन पर क्या फुसफुसाया जाए?",
+      "choices": [
+        {
+          "en": "Their name",
+          "hi": "उनका नाम"
+        },
+        {
+          "en": "I want you",
+          "hi": "तुम चाहिए"
+        },
+        {
+          "en": "Stay",
+          "hi": "रुक जाओ"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-041",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Would they rather the door locked first or a kiss first?",
+      "hi": "वो चाहेंगे कि पहले दरवाज़ा बंद हो या पहले किस?",
+      "choices": [
+        {
+          "en": "Lock first",
+          "hi": "पहले ताला"
+        },
+        {
+          "en": "Kiss first",
+          "hi": "पहले किस"
+        },
+        {
+          "en": "Both at once",
+          "hi": "दोनों साथ"
+        },
+        {
+          "en": "They will decide",
+          "hi": "वो तय करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-042",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Where would they want your mouth after a long day?",
+      "hi": "लंबे दिन बाद मुँह कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Their neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Their lips",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Their shoulder",
+          "hi": "कंधा"
+        },
+        {
+          "en": "Their hands",
+          "hi": "हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-043",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What time feeling would they pick for wanting you?",
+      "hi": "चाहत का वक्त कैसा चुनेंगे?",
+      "choices": [
+        {
+          "en": "Lazy Sunday",
+          "hi": "आलसी रविवार"
+        },
+        {
+          "en": "After midnight",
+          "hi": "आधी रात बाद"
+        },
+        {
+          "en": "Stolen minutes",
+          "hi": "चोरी के मिनट"
+        },
+        {
+          "en": "Right now",
+          "hi": "अभी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-044",
+      "band": "sensual",
+      "category": "desire",
+      "en": "How would they want to be pulled closer?",
+      "hi": "वो चाहेंगे कि तुम उन्हें किस तरह अपने पास खींचो?",
+      "choices": [
+        {
+          "en": "By the waist",
+          "hi": "कमर से"
+        },
+        {
+          "en": "By the shirt",
+          "hi": "शर्ट से"
+        },
+        {
+          "en": "By the hand",
+          "hi": "हाथ से"
+        },
+        {
+          "en": "By a look",
+          "hi": "नज़र से"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-045",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What would they want you to notice without being told?",
+      "hi": "वो चाहेंगे कि तुम बिना बताए उनकी कौन सी बात नोटिस कर लो?",
+      "choices": [
+        {
+          "en": "Their mouth",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Their breathing",
+          "hi": "साँस"
+        },
+        {
+          "en": "Their hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Their silence",
+          "hi": "खामोशी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-046",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Would they want you closer or slower tonight?",
+      "hi": "आज रात पास चाहिए या धीमे?",
+      "choices": [
+        {
+          "en": "Closer",
+          "hi": "पास"
+        },
+        {
+          "en": "Slower",
+          "hi": "धीमे"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "They are unsure",
+          "hi": "पक्का नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-047",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Where would they want a hidden touch at dinner?",
+      "hi": "डिनर की मेज़ पर वो चाहेंगे कि तुम उन्हें चुपके से कहाँ छुओ?",
+      "choices": [
+        {
+          "en": "Under the table",
+          "hi": "टेबल नीचे"
+        },
+        {
+          "en": "On their back",
+          "hi": "पीठ पर"
+        },
+        {
+          "en": "On their wrist",
+          "hi": "कलाई पर"
+        },
+        {
+          "en": "Not at dinner",
+          "hi": "डिनर पर नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-048",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What should you do when they go quiet from wanting you?",
+      "hi": "चाहत में चुप हों तो क्या करो?",
+      "choices": [
+        {
+          "en": "Move closer",
+          "hi": "पास आओ"
+        },
+        {
+          "en": "Ask",
+          "hi": "पूछो"
+        },
+        {
+          "en": "Wait",
+          "hi": "रुको"
+        },
+        {
+          "en": "Kiss them",
+          "hi": "किस करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-049",
+      "band": "sensual",
+      "category": "desire",
+      "en": "How would they want the lights?",
+      "hi": "लाइटें कैसे चाहेंगे?",
+      "choices": [
+        {
+          "en": "All on",
+          "hi": "सब जलती"
+        },
+        {
+          "en": "One lamp",
+          "hi": "एक लैंप"
+        },
+        {
+          "en": "Phone light",
+          "hi": "फ़ोन लाइट"
+        },
+        {
+          "en": "Off",
+          "hi": "बंद"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-050",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What would they want after the first real kiss tonight?",
+      "hi": "पहले असली किस बाद क्या चाहेंगे?",
+      "choices": [
+        {
+          "en": "Another",
+          "hi": "एक और"
+        },
+        {
+          "en": "A pause",
+          "hi": "एक पॉज़"
+        },
+        {
+          "en": "Your hands",
+          "hi": "तुम्हारे हाथ"
+        },
+        {
+          "en": "To talk",
+          "hi": "बात"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-051",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Where would they want you to start undoing something?",
+      "hi": "कुछ खोलना कहाँ से शुरू चाहेंगे?",
+      "choices": [
+        {
+          "en": "Collar",
+          "hi": "कॉलर"
+        },
+        {
+          "en": "Belt",
+          "hi": "बेल्ट"
+        },
+        {
+          "en": "Sleeve",
+          "hi": "आस्तीन"
+        },
+        {
+          "en": "Nothing yet",
+          "hi": "अभी कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-052",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Would they rather be wanted in the morning or at night?",
+      "hi": "वो चाहेंगे कि तुम उन्हें सुबह चाहो या रात में?",
+      "choices": [
+        {
+          "en": "Morning",
+          "hi": "सुबह"
+        },
+        {
+          "en": "Night",
+          "hi": "रात"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Whenever they look",
+          "hi": "जब वो देखें"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-053",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What would they want your voice to do?",
+      "hi": "तुम्हारी आवाज़ क्या करे?",
+      "choices": [
+        {
+          "en": "Go lower",
+          "hi": "और धीमी"
+        },
+        {
+          "en": "Stay talking",
+          "hi": "बात जारी"
+        },
+        {
+          "en": "Say their name",
+          "hi": "नाम लो"
+        },
+        {
+          "en": "Go quiet",
+          "hi": "चुप हो जाओ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-054",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Where would they want to feel your breath?",
+      "hi": "साँस कहाँ महसूस करना चाहेंगे?",
+      "choices": [
+        {
+          "en": "On their neck",
+          "hi": "गर्दन पर"
+        },
+        {
+          "en": "On their lips",
+          "hi": "होंठ पर"
+        },
+        {
+          "en": "On their ear",
+          "hi": "कान पर"
+        },
+        {
+          "en": "On their hands",
+          "hi": "हाथों पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-055",
+      "band": "sensual",
+      "category": "desire",
+      "en": "How would they want a weekday want to happen?",
+      "hi": "हफ़्ते के आम दिन में वो चाहेंगे कि शुरुआत किस तरह हो?",
+      "choices": [
+        {
+          "en": "Quick and close",
+          "hi": "जल्दी और पास"
+        },
+        {
+          "en": "After work slow",
+          "hi": "काम बाद धीमे"
+        },
+        {
+          "en": "Over texts first",
+          "hi": "पहले मैसेज"
+        },
+        {
+          "en": "Not on weekdays",
+          "hi": "हफ़्ते में नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-056",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What would they pick as the start of wanting you?",
+      "hi": "चाहत की शुरुआत क्या चुनेंगे?",
+      "choices": [
+        {
+          "en": "A look",
+          "hi": "नज़र"
+        },
+        {
+          "en": "A text",
+          "hi": "मैसेज"
+        },
+        {
+          "en": "A touch",
+          "hi": "छूना"
+        },
+        {
+          "en": "A song",
+          "hi": "गाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-057",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Would they want you to stay dressed a little longer?",
+      "hi": "क्या वो चाहेंगे कि तुम थोड़ी देर और कपड़े पहने रहो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        },
+        {
+          "en": "One layer",
+          "hi": "एक परत"
+        },
+        {
+          "en": "They will say",
+          "hi": "वो कहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-058",
+      "band": "sensual",
+      "category": "desire",
+      "en": "Where would they want your thumb?",
+      "hi": "अंगूठा कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Their lip",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Their wrist",
+          "hi": "कलाई"
+        },
+        {
+          "en": "Their jaw",
+          "hi": "जबड़ा"
+        },
+        {
+          "en": "Their waist",
+          "hi": "कमर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-059",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What would they want instead of a full kiss at first?",
+      "hi": "शुरुआत में पूरे किस की जगह वो क्या चाहेंगे?",
+      "choices": [
+        {
+          "en": "Corner of mouth",
+          "hi": "होंठ का कोना"
+        },
+        {
+          "en": "Jaw",
+          "hi": "जबड़ा"
+        },
+        {
+          "en": "Collarbone",
+          "hi": "कॉलरबोन"
+        },
+        {
+          "en": "A pause",
+          "hi": "एक पॉज़"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-060",
+      "band": "sensual",
+      "category": "desire",
+      "en": "How obvious would they want their wanting to be?",
+      "hi": "वो चाहेंगे कि उनकी चाहत कितनी साफ़ दिखाई दे?",
+      "choices": [
+        {
+          "en": "Very obvious",
+          "hi": "बहुत साफ़"
+        },
+        {
+          "en": "Only to you",
+          "hi": "सिर्फ़ तुम्हें"
+        },
+        {
+          "en": "Hidden",
+          "hi": "छुपी"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-061",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where should your hand rest when you sit close?",
+      "hi": "पास बैठें तो हाथ कहाँ रहे?",
+      "choices": [
+        {
+          "en": "Their thigh",
+          "hi": "जाँघ"
+        },
+        {
+          "en": "Their waist",
+          "hi": "कमर"
+        },
+        {
+          "en": "Their neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Their knee",
+          "hi": "घुटना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-062",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What touch would undo them a little?",
+      "hi": "कौन सा छूना थोड़ा पिघला दे?",
+      "choices": [
+        {
+          "en": "Inner wrist",
+          "hi": "भीतरी कलाई"
+        },
+        {
+          "en": "Nape",
+          "hi": "गर्दन पीछे"
+        },
+        {
+          "en": "Collarbone",
+          "hi": "कॉलरबोन"
+        },
+        {
+          "en": "Lower back",
+          "hi": "कमर नीचे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-063",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Would they want a hand under the shirt or over it first?",
+      "hi": "वो चाहेंगे कि पहले हाथ शर्ट के नीचे जाए या ऊपर से ही रहे?",
+      "choices": [
+        {
+          "en": "Under",
+          "hi": "नीचे"
+        },
+        {
+          "en": "Over",
+          "hi": "ऊपर"
+        },
+        {
+          "en": "Hem only",
+          "hi": "सिर्फ़ हेम"
+        },
+        {
+          "en": "Wait",
+          "hi": "रुको"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-064",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where would they want your hand in a cinema?",
+      "hi": "सिनेमा हॉल में वो तुम्हारा हाथ कहाँ रखा चाहेंगे?",
+      "choices": [
+        {
+          "en": "Their knee",
+          "hi": "घुटना"
+        },
+        {
+          "en": "Their back",
+          "hi": "पीठ"
+        },
+        {
+          "en": "In theirs",
+          "hi": "उनके हाथ में"
+        },
+        {
+          "en": "To yourself",
+          "hi": "अपने पास"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-065",
+      "band": "sensual",
+      "category": "touch",
+      "en": "How would they want their neck touched?",
+      "hi": "वो चाहेंगे कि उनकी गर्दन किस तरह छुई जाए?",
+      "choices": [
+        {
+          "en": "Slow fingers",
+          "hi": "धीमी उँगलियाँ"
+        },
+        {
+          "en": "A whole palm",
+          "hi": "पूरी हथेली"
+        },
+        {
+          "en": "Mouth first",
+          "hi": "पहले मुँह"
+        },
+        {
+          "en": "Not the neck",
+          "hi": "गर्दन नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-066",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Would they rather you hold their waist from behind?",
+      "hi": "पीछे से कमर पकड़ना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Yes always",
+          "hi": "हमेशा हाँ"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "Only at home",
+          "hi": "सिर्फ़ घर"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-067",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where would they want a thumb instead of a kiss?",
+      "hi": "किस की जगह वो चाहेंगे कि तुम्हारा अंगूठा कहाँ फिरे?",
+      "choices": [
+        {
+          "en": "Lower lip",
+          "hi": "निचला होंठ"
+        },
+        {
+          "en": "Jaw",
+          "hi": "जबड़ा"
+        },
+        {
+          "en": "Wrist",
+          "hi": "कलाई"
+        },
+        {
+          "en": "Collarbone",
+          "hi": "कॉलरबोन"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-068",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What should you do with their hair tonight?",
+      "hi": "आज रात बालों से क्या करो?",
+      "choices": [
+        {
+          "en": "From the nape",
+          "hi": "गर्दन से"
+        },
+        {
+          "en": "A light pull",
+          "hi": "हल्की खिंचाव"
+        },
+        {
+          "en": "Tuck it",
+          "hi": "पीछे करो"
+        },
+        {
+          "en": "Leave it",
+          "hi": "छोड़ो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-069",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where would they want your chest against them?",
+      "hi": "वो चाहेंगे कि तुम्हारा सीना उनके शरीर के किस हिस्से से सटे?",
+      "choices": [
+        {
+          "en": "Their back",
+          "hi": "पीठ"
+        },
+        {
+          "en": "Their chest",
+          "hi": "छाती"
+        },
+        {
+          "en": "While standing",
+          "hi": "खड़े"
+        },
+        {
+          "en": "Not yet",
+          "hi": "अभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-070",
+      "band": "sensual",
+      "category": "touch",
+      "en": "How long should a hand stay on their thigh?",
+      "hi": "उनकी जाँघ पर तुम्हारा हाथ कितनी देर टिका रहना चाहिए?",
+      "choices": [
+        {
+          "en": "A second",
+          "hi": "एक सेकंड"
+        },
+        {
+          "en": "A song",
+          "hi": "एक गाना"
+        },
+        {
+          "en": "Until they move",
+          "hi": "वो हिलें तक"
+        },
+        {
+          "en": "Never there",
+          "hi": "वहाँ कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-071",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Would they want fingers in a belt loop?",
+      "hi": "बेल्ट लूप में उँगली चाहेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Gently",
+          "hi": "हल्के"
+        },
+        {
+          "en": "To pull closer",
+          "hi": "पास खींचने"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-072",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where would they want a line drawn with one finger?",
+      "hi": "वो चाहेंगे कि तुम एक उँगली से लकीर कहाँ खींचो?",
+      "choices": [
+        {
+          "en": "Shoulder to elbow",
+          "hi": "कंधे से कोहनी"
+        },
+        {
+          "en": "Spine",
+          "hi": "रीढ़"
+        },
+        {
+          "en": "Jaw",
+          "hi": "जबड़ा"
+        },
+        {
+          "en": "Collarbone",
+          "hi": "कॉलरबोन"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-073",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What should your hands do while they talk?",
+      "hi": "बात करते हाथ क्या करें?",
+      "choices": [
+        {
+          "en": "Stay on their waist",
+          "hi": "कमर पर रहें"
+        },
+        {
+          "en": "Play with fingers",
+          "hi": "उँगलियों से खेलें"
+        },
+        {
+          "en": "Hold their neck",
+          "hi": "गर्दन थामें"
+        },
+        {
+          "en": "Be still",
+          "hi": "रुकें"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-074",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Would they want to sit in your lap without a word?",
+      "hi": "क्या वो बिना एक शब्द बोले तुम्हारी गोद में बैठना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "If it is private",
+          "hi": "अगर प्राइवेट हो"
+        },
+        {
+          "en": "Maybe later",
+          "hi": "शायद बाद में"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-075",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where would they want warmth from your palms?",
+      "hi": "वो चाहेंगे कि तुम्हारी हथेलियों की गरमाहट कहाँ महसूस हो?",
+      "choices": [
+        {
+          "en": "Their face",
+          "hi": "चेहरा"
+        },
+        {
+          "en": "Their stomach",
+          "hi": "पेट"
+        },
+        {
+          "en": "Their back",
+          "hi": "पीठ"
+        },
+        {
+          "en": "Their hands",
+          "hi": "हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-076",
+      "band": "sensual",
+      "category": "touch",
+      "en": "How would they want their lower lip touched?",
+      "hi": "वो चाहेंगे कि उनका निचला होंठ किस तरह छुआ जाए?",
+      "choices": [
+        {
+          "en": "Thumb",
+          "hi": "अंगूठा"
+        },
+        {
+          "en": "A kiss",
+          "hi": "किस"
+        },
+        {
+          "en": "A bite later",
+          "hi": "बाद में दाँत"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-077",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Would they want your hand in a back pocket?",
+      "hi": "क्या वो चाहेंगे कि तुम्हारा हाथ उनकी पिछली जेब में रहे?",
+      "choices": [
+        {
+          "en": "For a second",
+          "hi": "एक सेकंड"
+        },
+        {
+          "en": "While walking",
+          "hi": "चलते"
+        },
+        {
+          "en": "Only as a joke",
+          "hi": "सिर्फ़ मज़ाक"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-078",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where should you hold them in a doorway kiss?",
+      "hi": "दरवाज़े के किस में कहाँ थामो?",
+      "choices": [
+        {
+          "en": "Waist",
+          "hi": "कमर"
+        },
+        {
+          "en": "Face",
+          "hi": "चेहरा"
+        },
+        {
+          "en": "Wrists",
+          "hi": "कलाई"
+        },
+        {
+          "en": "The door",
+          "hi": "दरवाज़ा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-079",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What touch should come before the kiss?",
+      "hi": "किस से पहले कौन सा छूना?",
+      "choices": [
+        {
+          "en": "Waist",
+          "hi": "कमर"
+        },
+        {
+          "en": "Jaw",
+          "hi": "जबड़ा"
+        },
+        {
+          "en": "Hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "None",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-080",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Would they want thighs touching for a whole song?",
+      "hi": "पूरे गाने जाँघें सटी रहें?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "On the sofa",
+          "hi": "सोफ़े पर"
+        },
+        {
+          "en": "Under a table",
+          "hi": "टेबल नीचे"
+        },
+        {
+          "en": "Too much",
+          "hi": "ज़्यादा है"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-081",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where would they want nails, very light?",
+      "hi": "बहुत हल्के नाखून कहाँ?",
+      "choices": [
+        {
+          "en": "Back",
+          "hi": "पीठ"
+        },
+        {
+          "en": "Arm",
+          "hi": "बाजू"
+        },
+        {
+          "en": "Nape",
+          "hi": "गर्दन पीछे"
+        },
+        {
+          "en": "Nowhere",
+          "hi": "कहीं नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-082",
+      "band": "sensual",
+      "category": "touch",
+      "en": "How would they want their pulse touched?",
+      "hi": "वो चाहेंगे कि उनकी कलाई की नब्ज़ किस तरह छुई जाए?",
+      "choices": [
+        {
+          "en": "At the wrist",
+          "hi": "कलाई पर"
+        },
+        {
+          "en": "At the neck",
+          "hi": "गर्दन पर"
+        },
+        {
+          "en": "With a kiss",
+          "hi": "किस से"
+        },
+        {
+          "en": "Do not",
+          "hi": "मत छूना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-083",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Would they rather your palm or your fingertips?",
+      "hi": "उन्हें तुम्हारी पूरी हथेली पसंद आएगी या सिर्फ़ उँगलियों के पोर?",
+      "choices": [
+        {
+          "en": "Palm",
+          "hi": "हथेली"
+        },
+        {
+          "en": "Fingertips",
+          "hi": "उँगलियाँ"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Depends",
+          "hi": "देखकर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-084",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where would they want you when they cook?",
+      "hi": "जब वो खाना बना रहे हों, तब वो तुम्हें कहाँ खड़ा देखना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Hands on their waist",
+          "hi": "कमर पर हाथ"
+        },
+        {
+          "en": "Kissing their neck",
+          "hi": "गर्दन पर किस"
+        },
+        {
+          "en": "Across the counter",
+          "hi": "काउंटर पार"
+        },
+        {
+          "en": "Out of the way",
+          "hi": "रास्ते से हटो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-085",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they like an almost-kiss more than a kiss?",
+      "hi": "लगभग-किस, किस से ज़्यादा अच्छा लगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "For a minute",
+          "hi": "एक मिनट"
+        },
+        {
+          "en": "Then a real one",
+          "hi": "फिर असली"
+        },
+        {
+          "en": "No, kiss",
+          "hi": "नहीं, किस"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-086",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What should you stop at on purpose?",
+      "hi": "जानबूझकर कहाँ रुको?",
+      "choices": [
+        {
+          "en": "One button",
+          "hi": "एक बटन"
+        },
+        {
+          "en": "The zipper",
+          "hi": "ज़िपर"
+        },
+        {
+          "en": "Their mouth",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Do not stop",
+          "hi": "रुको मत"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-087",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they want you to sit farther on purpose?",
+      "hi": "क्या वो चाहेंगे कि तुम जानबूझकर थोड़ा दूर बैठो?",
+      "choices": [
+        {
+          "en": "Yes to tease",
+          "hi": "छेड़ने हाँ"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "For one song",
+          "hi": "एक गाना"
+        },
+        {
+          "en": "They will move",
+          "hi": "वो खिसकेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-088",
+      "band": "sensual",
+      "category": "tease",
+      "en": "How should you break a kiss?",
+      "hi": "किस कैसे तोड़ो?",
+      "choices": [
+        {
+          "en": "When they lean in",
+          "hi": "वो झुकें तब"
+        },
+        {
+          "en": "After a bite",
+          "hi": "काटने बाद"
+        },
+        {
+          "en": "To whisper",
+          "hi": "फुसफुसाने"
+        },
+        {
+          "en": "Do not break",
+          "hi": "मत तोड़ो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-089",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they want a countdown before a kiss?",
+      "hi": "क्या वो चाहेंगे कि किस से पहले तुम उल्टी गिनती गिनो?",
+      "choices": [
+        {
+          "en": "From ten",
+          "hi": "दस से"
+        },
+        {
+          "en": "From three",
+          "hi": "तीन से"
+        },
+        {
+          "en": "No countdown",
+          "hi": "गिनती नहीं"
+        },
+        {
+          "en": "They will count",
+          "hi": "वो गिनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-090",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What should you take instead of a kiss?",
+      "hi": "किस की जगह तुम्हें उनसे क्या लेना चाहिए?",
+      "choices": [
+        {
+          "en": "Their glass",
+          "hi": "गिलास"
+        },
+        {
+          "en": "Their hand",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Their hoodie",
+          "hi": "हुडी"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-091",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they want you to leave the room for thirty seconds?",
+      "hi": "क्या वो चाहेंगे कि तुम तीस सेकंड के लिए कमरे से बाहर चले जाओ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Text from there",
+          "hi": "वहाँ से मैसेज"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "Only smile",
+          "hi": "सिर्फ़ मुस्काओ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-092",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Where should you look while they talk, to tease?",
+      "hi": "छेड़ने बात करते कहाँ देखो?",
+      "choices": [
+        {
+          "en": "Their mouth",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Their neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Their hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Away then back",
+          "hi": "हटाकर लौटो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-093",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they like not yet said against their lips?",
+      "hi": "होंठ से अभी नहीं कहा जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "It would undo them",
+          "hi": "पिघला देगा"
+        },
+        {
+          "en": "Say soon instead",
+          "hi": "जल्द कहो"
+        },
+        {
+          "en": "No games",
+          "hi": "खेल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-094",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What should you undo then leave?",
+      "hi": "क्या खोलो फिर छोड़ो?",
+      "choices": [
+        {
+          "en": "One button",
+          "hi": "एक बटन"
+        },
+        {
+          "en": "Their belt",
+          "hi": "बेल्ट"
+        },
+        {
+          "en": "A zipper bit",
+          "hi": "ज़िपर थोड़ा"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-095",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they want music louder so you have to get closer?",
+      "hi": "क्या वो चाहेंगे कि गाना तेज़ हो ताकि बात करने के लिए तुम्हें पास आना पड़े?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Music off",
+          "hi": "गाना बंद"
+        },
+        {
+          "en": "Keep it low",
+          "hi": "धीमा रखो"
+        },
+        {
+          "en": "They will come closer",
+          "hi": "वो पास आएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-096",
+      "band": "sensual",
+      "category": "tease",
+      "en": "How should you hold a waistband?",
+      "hi": "कमर का इलास्टिक कैसे थामो?",
+      "choices": [
+        {
+          "en": "Hold, do not pull",
+          "hi": "थामो खींचो मत"
+        },
+        {
+          "en": "Tug once",
+          "hi": "एक बार खींचो"
+        },
+        {
+          "en": "Let go",
+          "hi": "छोड़ो"
+        },
+        {
+          "en": "Do not touch",
+          "hi": "मत छूना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-097",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they want you in the doorway until they come?",
+      "hi": "दरवाज़े पर खड़े रहो जब तक वो आएँ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Call them in",
+          "hi": "अंदर बुलाओ"
+        },
+        {
+          "en": "Meet halfway",
+          "hi": "बीच में मिलो"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-098",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What should you do with your own lip where they can see?",
+      "hi": "वो देखें वहाँ अपने होंठ से क्या?",
+      "choices": [
+        {
+          "en": "Bite it",
+          "hi": "काटो"
+        },
+        {
+          "en": "Smile",
+          "hi": "मुस्काओ"
+        },
+        {
+          "en": "Say nothing",
+          "hi": "चुप"
+        },
+        {
+          "en": "Ask for theirs",
+          "hi": "उनका माँगो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-099",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they like a note instead of a touch, once?",
+      "hi": "क्या एक बार छूने की जगह उन्हें एक लिखा हुआ नोट अच्छा लगेगा?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Then a touch",
+          "hi": "फिर छूना"
+        },
+        {
+          "en": "Too slow",
+          "hi": "बहुत धीमा"
+        },
+        {
+          "en": "No notes",
+          "hi": "नोट नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-100",
+      "band": "sensual",
+      "category": "tease",
+      "en": "How should you count before you kiss them?",
+      "hi": "किस से पहले कैसे गिनो?",
+      "choices": [
+        {
+          "en": "Out loud",
+          "hi": "ज़ोर से"
+        },
+        {
+          "en": "On their skin",
+          "hi": "त्वचा पर"
+        },
+        {
+          "en": "In your head",
+          "hi": "मन में"
+        },
+        {
+          "en": "Do not count",
+          "hi": "मत गिनो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-101",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they want you to start a kiss and stop?",
+      "hi": "क्या वो चाहेंगे कि तुम किस शुरू करके बीच में रुक जाओ?",
+      "choices": [
+        {
+          "en": "Once",
+          "hi": "एक बार"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "If you come back",
+          "hi": "अगर लौटो"
+        },
+        {
+          "en": "They will chase",
+          "hi": "वो पीछे आएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-102",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What should you whisper then go pour water?",
+      "hi": "क्या फुसफुसाओ फिर पानी लो?",
+      "choices": [
+        {
+          "en": "I want you",
+          "hi": "तुम चाहिए"
+        },
+        {
+          "en": "Later",
+          "hi": "बाद में"
+        },
+        {
+          "en": "Stay",
+          "hi": "रुकना"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-103",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they rather a look across the table or a note under the plate?",
+      "hi": "उन्हें मेज़ के उस पार से एक नज़र अच्छी लगेगी या प्लेट के नीचे रखा नोट?",
+      "choices": [
+        {
+          "en": "A look",
+          "hi": "नज़र"
+        },
+        {
+          "en": "A note",
+          "hi": "नोट"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-104",
+      "band": "sensual",
+      "category": "tease",
+      "en": "How should you smile when you say not yet?",
+      "hi": "अभी नहीं कहते कैसे मुस्काओ?",
+      "choices": [
+        {
+          "en": "Soft",
+          "hi": "नरम"
+        },
+        {
+          "en": "Dangerous",
+          "hi": "ख़तरनाक"
+        },
+        {
+          "en": "Sorry",
+          "hi": "माफ़ी जैसा"
+        },
+        {
+          "en": "Do not smile",
+          "hi": "मत मुस्काओ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-105",
+      "band": "sensual",
+      "category": "tease",
+      "en": "Would they want you to play with a zipper and stop?",
+      "hi": "क्या वो चाहेंगे कि तुम ज़िप से खेलो और फिर रुक जाओ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Finish what you started",
+          "hi": "जो शुरू किया वो पूरा करना"
+        },
+        {
+          "en": "Never start",
+          "hi": "शुरू मत करो"
+        },
+        {
+          "en": "They will stop you",
+          "hi": "वो रोकेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-106",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What should you leave on their jaw as a tease?",
+      "hi": "छेड़ने जबड़े पर क्या छोड़ो?",
+      "choices": [
+        {
+          "en": "A kiss mark",
+          "hi": "किस का निशान"
+        },
+        {
+          "en": "Chapstick",
+          "hi": "चैपस्टिक"
+        },
+        {
+          "en": "Your perfume",
+          "hi": "परफ़्यूम"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-107",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What should come off first, in their head?",
+      "hi": "उनके सिर में पहले क्या उतरे?",
+      "choices": [
+        {
+          "en": "Your shirt",
+          "hi": "तुम्हारी शर्ट"
+        },
+        {
+          "en": "Theirs",
+          "hi": "उनकी"
+        },
+        {
+          "en": "A belt",
+          "hi": "बेल्ट"
+        },
+        {
+          "en": "Nothing yet",
+          "hi": "अभी कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-108",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want the lights on while a layer goes?",
+      "hi": "जब एक कपड़ा उतरे, तब क्या वो चाहेंगे कि लाइट जली रहे?",
+      "choices": [
+        {
+          "en": "On",
+          "hi": "जले"
+        },
+        {
+          "en": "One lamp",
+          "hi": "एक लैंप"
+        },
+        {
+          "en": "Off",
+          "hi": "बंद"
+        },
+        {
+          "en": "They will switch",
+          "hi": "वो बदलेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-109",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "How slow should you unbutton them?",
+      "hi": "बटन कितने धीमे खोलो?",
+      "choices": [
+        {
+          "en": "Slower than needed",
+          "hi": "ज़रूरत से धीमे"
+        },
+        {
+          "en": "Normal",
+          "hi": "सामान्य"
+        },
+        {
+          "en": "Let them",
+          "hi": "वो खोलें"
+        },
+        {
+          "en": "Do not",
+          "hi": "मत खोलो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-110",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want to keep a necklace or chain on?",
+      "hi": "क्या वो चाहेंगे कि उनका हार या चेन पहना ही रहे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Take it off",
+          "hi": "उतारो"
+        },
+        {
+          "en": "They will decide",
+          "hi": "वो तय करेंगे"
+        },
+        {
+          "en": "No jewelry",
+          "hi": "जेवर नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-111",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What should you steal and wear?",
+      "hi": "क्या चुराकर पहनो?",
+      "choices": [
+        {
+          "en": "Their hoodie",
+          "hi": "हुडी"
+        },
+        {
+          "en": "Their shirt",
+          "hi": "शर्ट"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "Give yours",
+          "hi": "अपनी दो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-112",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want a zipper halfway on purpose?",
+      "hi": "क्या वो चाहेंगे कि ज़िप जानबूझकर आधी खुली छोड़ दी जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "All the way",
+          "hi": "पूरा"
+        },
+        {
+          "en": "Leave it",
+          "hi": "छोड़ो"
+        },
+        {
+          "en": "No zippers",
+          "hi": "ज़िपर नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-113",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "How would they want you to change in front of them?",
+      "hi": "वो चाहेंगे कि तुम उनके सामने किस तरह कपड़े बदलो?",
+      "choices": [
+        {
+          "en": "Slower",
+          "hi": "धीमे"
+        },
+        {
+          "en": "Normal",
+          "hi": "सामान्य"
+        },
+        {
+          "en": "Turn away",
+          "hi": "मुँह फेरना"
+        },
+        {
+          "en": "Not in front",
+          "hi": "सामने नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-114",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want their watch off or left on?",
+      "hi": "क्या वो चाहेंगे कि उनकी घड़ी उतर जाए या पहनी रहे?",
+      "choices": [
+        {
+          "en": "Off",
+          "hi": "उतरे"
+        },
+        {
+          "en": "On",
+          "hi": "रहे"
+        },
+        {
+          "en": "They will take it",
+          "hi": "वो उतारेंगे"
+        },
+        {
+          "en": "Does not matter",
+          "hi": "कोई फ़र्क नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-115",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What should stay on as the last layer?",
+      "hi": "आख़िरी परत क्या रहे?",
+      "choices": [
+        {
+          "en": "A shirt",
+          "hi": "शर्ट"
+        },
+        {
+          "en": "Your shirt on them",
+          "hi": "तुम्हारी शर्ट उन पर"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "They will say",
+          "hi": "वो कहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-116",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want you to dress them again after a kiss?",
+      "hi": "क्या वो चाहेंगे कि किस के बाद तुम उन्हें दोबारा कपड़े पहनाओ?",
+      "choices": [
+        {
+          "en": "Slowly",
+          "hi": "धीरे"
+        },
+        {
+          "en": "Not tonight",
+          "hi": "आज नहीं"
+        },
+        {
+          "en": "Just the shirt",
+          "hi": "सिर्फ़ शर्ट"
+        },
+        {
+          "en": "They will dress",
+          "hi": "वो पहनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-117",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "How should a belt be treated?",
+      "hi": "बेल्ट के साथ क्या करो?",
+      "choices": [
+        {
+          "en": "Loosen and leave",
+          "hi": "ढीला छोड़ो"
+        },
+        {
+          "en": "Take it off",
+          "hi": "उतारो"
+        },
+        {
+          "en": "Do not touch",
+          "hi": "मत छूना"
+        },
+        {
+          "en": "They will undo it",
+          "hi": "वो खोलेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-118",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want a collar left open?",
+      "hi": "क्या वो चाहेंगे कि शर्ट का कॉलर खुला छोड़ दिया जाए?",
+      "choices": [
+        {
+          "en": "Yes and kiss there",
+          "hi": "हाँ वहाँ किस"
+        },
+        {
+          "en": "Button it",
+          "hi": "बंद करो"
+        },
+        {
+          "en": "They will open it",
+          "hi": "वो खोलेंगे"
+        },
+        {
+          "en": "No collar",
+          "hi": "कॉलर नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-119",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What should you do with their shirt after it is off?",
+      "hi": "उनकी शर्ट उतरने के बाद तुम्हें उसका क्या करना चाहिए?",
+      "choices": [
+        {
+          "en": "Fold it",
+          "hi": "तह करो"
+        },
+        {
+          "en": "Drop it",
+          "hi": "गिरा दो"
+        },
+        {
+          "en": "Wear it",
+          "hi": "पहनो"
+        },
+        {
+          "en": "Hand it back",
+          "hi": "वापस दो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-120",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want one clothing swap for ten minutes?",
+      "hi": "क्या वो चाहेंगे कि दस मिनट के लिए तुम दोनों एक-एक कपड़ा आपस में बदल लो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Just a hoodie",
+          "hi": "सिर्फ़ हुडी"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        },
+        {
+          "en": "Forever",
+          "hi": "हमेशा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-121",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "How would they want sleeves treated?",
+      "hi": "आस्तीन के साथ क्या?",
+      "choices": [
+        {
+          "en": "Pull to show wrist",
+          "hi": "कलाई दिखाओ"
+        },
+        {
+          "en": "Roll them",
+          "hi": "मोड़ो"
+        },
+        {
+          "en": "Leave them",
+          "hi": "छोड़ो"
+        },
+        {
+          "en": "Take the shirt",
+          "hi": "शर्ट उतारो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-122",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they rather buttons or a zipper tonight?",
+      "hi": "आज रात उन्हें बटन वाले कपड़े पसंद आएँगे या ज़िप वाले?",
+      "choices": [
+        {
+          "en": "Buttons",
+          "hi": "बटन"
+        },
+        {
+          "en": "Zipper",
+          "hi": "ज़िपर"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "Over the head",
+          "hi": "सिर से"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-123",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What should you ask them to take off while looking at you?",
+      "hi": "तुम्हें उनसे क्या उतारने को कहना चाहिए, वो भी तुम्हारी आँखों में देखते हुए?",
+      "choices": [
+        {
+          "en": "One thing",
+          "hi": "एक चीज़"
+        },
+        {
+          "en": "Their choice",
+          "hi": "वो चुनें"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "Your choice",
+          "hi": "तुम चुनो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-124",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want shoes off first or last?",
+      "hi": "जूते पहले उतरें या आख़िर?",
+      "choices": [
+        {
+          "en": "First",
+          "hi": "पहले"
+        },
+        {
+          "en": "Last",
+          "hi": "आख़िर"
+        },
+        {
+          "en": "Does not matter",
+          "hi": "कोई फ़र्क नहीं"
+        },
+        {
+          "en": "Keep them",
+          "hi": "रखो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-125",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "How should a waistband be tugged?",
+      "hi": "कमर कैसे खींचो?",
+      "choices": [
+        {
+          "en": "Once then stop",
+          "hi": "एक बार रुको"
+        },
+        {
+          "en": "To pull closer",
+          "hi": "पास खींचो"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        },
+        {
+          "en": "They will",
+          "hi": "वो करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-126",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "Would they want perfume before or after a layer comes off?",
+      "hi": "वो चाहेंगे कि परफ़्यूम कपड़ा उतरने से पहले लगे या बाद में?",
+      "choices": [
+        {
+          "en": "Before",
+          "hi": "पहले"
+        },
+        {
+          "en": "After",
+          "hi": "बाद"
+        },
+        {
+          "en": "None",
+          "hi": "नहीं"
+        },
+        {
+          "en": "On you only",
+          "hi": "सिर्फ़ तुम पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-127",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want tonight to start?",
+      "hi": "वो चाहेंगे कि आज रात की शुरुआत घर के किस हिस्से से हो?",
+      "choices": [
+        {
+          "en": "The sofa",
+          "hi": "सोफ़ा"
+        },
+        {
+          "en": "The kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "The doorway",
+          "hi": "दरवाज़ा"
+        },
+        {
+          "en": "The bed",
+          "hi": "बिस्तर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-128",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they rather a paused show or low music?",
+      "hi": "रुका शो चाहिए या धीमा गाना?",
+      "choices": [
+        {
+          "en": "Paused show",
+          "hi": "रुका शो"
+        },
+        {
+          "en": "Low music",
+          "hi": "धीमा गाना"
+        },
+        {
+          "en": "Silence",
+          "hi": "खामोशी"
+        },
+        {
+          "en": "Rain noise",
+          "hi": "बारिश"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-129",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want a kitchen moment?",
+      "hi": "रसोई में वो चाहेंगे कि तुम उन्हें कहाँ पकड़ो?",
+      "choices": [
+        {
+          "en": "Counter edge",
+          "hi": "काउंटर किनारा"
+        },
+        {
+          "en": "While cooking",
+          "hi": "पकाते"
+        },
+        {
+          "en": "After dishes",
+          "hi": "बर्तन बाद"
+        },
+        {
+          "en": "Not the kitchen",
+          "hi": "रसोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-130",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they want a hotel window open or lights off?",
+      "hi": "होटल खिड़की खुली या लाइट बंद?",
+      "choices": [
+        {
+          "en": "Window open",
+          "hi": "खिड़की खुली"
+        },
+        {
+          "en": "Lights off",
+          "hi": "लाइट बंद"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-131",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want a parked-car closeness, if at all?",
+      "hi": "पार्क कार की नज़दीकी अगर हो तो?",
+      "choices": [
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "Only a kiss",
+          "hi": "सिर्फ़ किस"
+        },
+        {
+          "en": "If it is quiet",
+          "hi": "अगर शांत हो"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-132",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they want rain on the balcony door?",
+      "hi": "बालकनी पर बारिश चाहिए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Too loud",
+          "hi": "बहुत ज़ोर"
+        },
+        {
+          "en": "Inside only",
+          "hi": "सिर्फ़ अंदर"
+        },
+        {
+          "en": "They love it",
+          "hi": "पसंद है"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-133",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want you after a party?",
+      "hi": "पार्टी बाद तुम्हें कहाँ चाहेंगे?",
+      "choices": [
+        {
+          "en": "Straight home",
+          "hi": "सीधे घर"
+        },
+        {
+          "en": "A quiet street",
+          "hi": "शांत गली"
+        },
+        {
+          "en": "The kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "Asleep",
+          "hi": "सोते"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-134",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they rather hallway light or phone light?",
+      "hi": "गलियारे की लाइट या फ़ोन लाइट?",
+      "choices": [
+        {
+          "en": "Hallway",
+          "hi": "गलियारा"
+        },
+        {
+          "en": "Phone",
+          "hi": "फ़ोन"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "All lights",
+          "hi": "सब लाइट"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-135",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want a lazy Sunday closeness?",
+      "hi": "आलसी रविवार की नज़दीकी कहाँ?",
+      "choices": [
+        {
+          "en": "Sofa fort",
+          "hi": "सोफ़ा किला"
+        },
+        {
+          "en": "Bed till noon",
+          "hi": "दोपहर तक बिस्तर"
+        },
+        {
+          "en": "Kitchen floor laugh",
+          "hi": "रसोई फ़र्श हँसी"
+        },
+        {
+          "en": "Balcony",
+          "hi": "बालकनी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-136",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they want a mirror in the room or not?",
+      "hi": "क्या वो चाहेंगे कि कमरे में आईना हो या नहीं?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        },
+        {
+          "en": "Cover it",
+          "hi": "ढक दो"
+        },
+        {
+          "en": "They will not look",
+          "hi": "नहीं देखेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-137",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want city lights in view?",
+      "hi": "शहर की लाइटें कहाँ दिखें?",
+      "choices": [
+        {
+          "en": "Window",
+          "hi": "खिड़की"
+        },
+        {
+          "en": "Balcony",
+          "hi": "बालकनी"
+        },
+        {
+          "en": "Not needed",
+          "hi": "ज़रूरत नहीं"
+        },
+        {
+          "en": "On a screen",
+          "hi": "स्क्रीन पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-138",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they want a shared hoodie on the sofa?",
+      "hi": "क्या वो चाहेंगे कि सोफ़े पर तुम दोनों एक ही हुडी में बैठो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Two robes",
+          "hi": "दो गाउन"
+        },
+        {
+          "en": "Blankets only",
+          "hi": "सिर्फ़ कंबल"
+        },
+        {
+          "en": "Clothes as usual",
+          "hi": "जैसा हमेशा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-139",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want you still half asleep?",
+      "hi": "अधूरी नींद में तुम्हें कहाँ?",
+      "choices": [
+        {
+          "en": "Close",
+          "hi": "पास"
+        },
+        {
+          "en": "Not touching yet",
+          "hi": "अभी मत छूना"
+        },
+        {
+          "en": "Making tea",
+          "hi": "चाय बनाते"
+        },
+        {
+          "en": "Gone quiet",
+          "hi": "चुप"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-140",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they want a locked bathroom laugh or never?",
+      "hi": "बंद बाथरूम हँसी या कभी नहीं?",
+      "choices": [
+        {
+          "en": "A kiss only",
+          "hi": "सिर्फ़ किस"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "If empty house",
+          "hi": "घर खाली हो"
+        },
+        {
+          "en": "They will lead",
+          "hi": "वो लीड करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-141",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want a quiet guest-room closeness?",
+      "hi": "शांत गेस्ट रूम की नज़दीकी कहाँ?",
+      "choices": [
+        {
+          "en": "Never there",
+          "hi": "वहाँ कभी नहीं"
+        },
+        {
+          "en": "A kiss only",
+          "hi": "सिर्फ़ किस"
+        },
+        {
+          "en": "If it is yours",
+          "hi": "अगर तुम्हारा हो"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-142",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they want early still-sleepy closeness or late wide awake?",
+      "hi": "वो सुबह अधूरी नींद में पास आना चाहेंगे या देर रात पूरी तरह जागकर?",
+      "choices": [
+        {
+          "en": "Early sleepy",
+          "hi": "सुबह नींद"
+        },
+        {
+          "en": "Late awake",
+          "hi": "रात जागे"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Neither today",
+          "hi": "आज नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-143",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want you after a long call?",
+      "hi": "लंबी कॉल बाद तुम्हें कहाँ?",
+      "choices": [
+        {
+          "en": "On the sofa",
+          "hi": "सोफ़े पर"
+        },
+        {
+          "en": "In the kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "Already in bed",
+          "hi": "पहले से बिस्तर"
+        },
+        {
+          "en": "Give them a minute",
+          "hi": "एक मिनट दो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-144",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they pick picnic dusk or rooftop after dark?",
+      "hi": "शाम पिकनिक या अँधेरे बाद छत?",
+      "choices": [
+        {
+          "en": "Picnic dusk",
+          "hi": "शाम पिकनिक"
+        },
+        {
+          "en": "Rooftop dark",
+          "hi": "रात छत"
+        },
+        {
+          "en": "Stay inside",
+          "hi": "अंदर रहो"
+        },
+        {
+          "en": "They will pick later",
+          "hi": "बाद में चुनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-145",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they want a blanket fort tonight?",
+      "hi": "आज रात वो कंबल का किला घर में कहाँ बनाना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Living room",
+          "hi": "लिविंग रूम"
+        },
+        {
+          "en": "Bedroom floor",
+          "hi": "बेडरूम फ़र्श"
+        },
+        {
+          "en": "No fort",
+          "hi": "किला नहीं"
+        },
+        {
+          "en": "Just the bed",
+          "hi": "सिर्फ़ बिस्तर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-146",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Would they want you distracting them while they cook?",
+      "hi": "क्या वो चाहेंगे कि खाना बनाते वक्त तुम उन्हें छेड़कर उनका ध्यान भटकाओ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "After cooking",
+          "hi": "पकाने बाद"
+        },
+        {
+          "en": "They will distract you",
+          "hi": "वो छेड़ेंगे"
+        },
+        {
+          "en": "No kitchen play",
+          "hi": "रसोई में नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-147",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Neck, jaw, or mouth first tonight, in their head?",
+      "hi": "उनके सिर में पहले गर्दन, जबड़ा, या होंठ?",
+      "choices": [
+        {
+          "en": "Neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Jaw",
+          "hi": "जबड़ा"
+        },
+        {
+          "en": "Mouth",
+          "hi": "होंठ"
+        },
+        {
+          "en": "They will show",
+          "hi": "वो दिखाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-148",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they want a bite on the lip?",
+      "hi": "होंठ पर दाँत चाहेंगे?",
+      "choices": [
+        {
+          "en": "Once",
+          "hi": "एक बार"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "After a kiss",
+          "hi": "किस बाद"
+        },
+        {
+          "en": "They will bite",
+          "hi": "वो काटेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-149",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "How would they want a neck kiss to go?",
+      "hi": "गर्दन का किस कैसे हो?",
+      "choices": [
+        {
+          "en": "Until they pull you",
+          "hi": "पास खींचें तक"
+        },
+        {
+          "en": "Very light",
+          "hi": "बहुत हल्का"
+        },
+        {
+          "en": "Leave a mark later",
+          "hi": "बाद में निशान"
+        },
+        {
+          "en": "Not the neck",
+          "hi": "गर्दन नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-150",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they want eyes open or closed in a kiss?",
+      "hi": "किस में आँखें खुली या बंद?",
+      "choices": [
+        {
+          "en": "Open",
+          "hi": "खुली"
+        },
+        {
+          "en": "Closed",
+          "hi": "बंद"
+        },
+        {
+          "en": "One of each",
+          "hi": "एक एक"
+        },
+        {
+          "en": "They will not notice",
+          "hi": "नोटिस नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-151",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Where should you not kiss them in a hurry?",
+      "hi": "जल्दी में कहाँ न चूमो?",
+      "choices": [
+        {
+          "en": "The mouth",
+          "hi": "होंठ"
+        },
+        {
+          "en": "The neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "The collarbone",
+          "hi": "कॉलरबोन"
+        },
+        {
+          "en": "Kiss anywhere",
+          "hi": "कहीं भी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-152",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they want a doorway kiss as a start or enough?",
+      "hi": "दरवाज़े का किस शुरू है या काफ़ी?",
+      "choices": [
+        {
+          "en": "A start",
+          "hi": "शुरू"
+        },
+        {
+          "en": "Enough",
+          "hi": "काफ़ी"
+        },
+        {
+          "en": "Then the kitchen",
+          "hi": "फिर रसोई"
+        },
+        {
+          "en": "Skip the door",
+          "hi": "दरवाज़ा छोड़ो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-153",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "How should you kiss their pulse?",
+      "hi": "नब्ज़ कैसे चूमो?",
+      "choices": [
+        {
+          "en": "Wrist",
+          "hi": "कलाई"
+        },
+        {
+          "en": "Throat",
+          "hi": "गला"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Do not",
+          "hi": "मत करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-154",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they want you to stop a kiss first?",
+      "hi": "क्या वो चाहेंगे कि किस पहले तुम रोको?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "To tease",
+          "hi": "छेड़ने"
+        },
+        {
+          "en": "They will stop",
+          "hi": "वो रोकेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-155",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "What should a collarbone kiss mean to them?",
+      "hi": "उनकी हँसली पर किया गया किस उनके लिए क्या मायने रखना चाहिए?",
+      "choices": [
+        {
+          "en": "Stay",
+          "hi": "रुकना"
+        },
+        {
+          "en": "More",
+          "hi": "और"
+        },
+        {
+          "en": "Slow down",
+          "hi": "धीमे"
+        },
+        {
+          "en": "Goodnight",
+          "hi": "गुडनाइट"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-156",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they want to be kissed while still talking?",
+      "hi": "क्या वो चाहेंगे कि बात करते-करते ही उन्हें किस कर लिया जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "After the sentence",
+          "hi": "वाक्य बाद"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "They will kiss you",
+          "hi": "वो किस करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-157",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "How should you come back after pulling away?",
+      "hi": "पीछे हटने के बाद तुम्हें किस तरह वापस उनके पास आना चाहिए?",
+      "choices": [
+        {
+          "en": "Slower",
+          "hi": "धीमे"
+        },
+        {
+          "en": "Hungrier",
+          "hi": "और भूखे"
+        },
+        {
+          "en": "Do not come back yet",
+          "hi": "अभी मत लौटो"
+        },
+        {
+          "en": "They will come",
+          "hi": "वो आएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-158",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they want a kiss on the smile until it becomes a sigh?",
+      "hi": "क्या वो चाहेंगे कि तुम उनकी मुस्कान को तब तक चूमो जब तक वो गहरी साँस में न बदल जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Too much",
+          "hi": "ज़्यादा"
+        },
+        {
+          "en": "Just the smile",
+          "hi": "सिर्फ़ मुस्कान"
+        },
+        {
+          "en": "Skip to the sigh",
+          "hi": "सीधे साँस"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-159",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Where would they want the first kiss of the night?",
+      "hi": "वो चाहेंगे कि रात का पहला किस उनके शरीर के किस हिस्से पर हो?",
+      "choices": [
+        {
+          "en": "Mouth",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Shoulder",
+          "hi": "कंधा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-160",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they want you to kiss along the shirt buttons?",
+      "hi": "क्या वो चाहेंगे कि तुम शर्ट के बटनों की लकीर के साथ-साथ किस करते जाओ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Undo one first",
+          "hi": "पहले एक खोलो"
+        },
+        {
+          "en": "Too slow",
+          "hi": "बहुत धीमा"
+        },
+        {
+          "en": "Mouth only",
+          "hi": "सिर्फ़ होंठ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-161",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "How should an ear kiss go?",
+      "hi": "कान का किस कैसे?",
+      "choices": [
+        {
+          "en": "The edge only",
+          "hi": "सिर्फ़ किनारा"
+        },
+        {
+          "en": "With a whisper",
+          "hi": "फुसफुसाहट साथ"
+        },
+        {
+          "en": "Not the ear",
+          "hi": "कान नहीं"
+        },
+        {
+          "en": "They will show",
+          "hi": "वो दिखाएँगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-162",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they want a public almost-kiss?",
+      "hi": "पब्लिक में लगभग-किस?",
+      "choices": [
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "If no one looks",
+          "hi": "कोई न देखे"
+        },
+        {
+          "en": "A real one",
+          "hi": "असली"
+        },
+        {
+          "en": "Only at home",
+          "hi": "सिर्फ़ घर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-163",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "What should you do after kissing their throat?",
+      "hi": "उनका गला चूमने के बाद तुम्हें क्या करना चाहिए?",
+      "choices": [
+        {
+          "en": "Stay",
+          "hi": "रुको"
+        },
+        {
+          "en": "Walk to the kitchen",
+          "hi": "रसोई चलो"
+        },
+        {
+          "en": "Kiss the mouth",
+          "hi": "होंठ चूमो"
+        },
+        {
+          "en": "Ask if more",
+          "hi": "पूछो और"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-164",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Would they rather many tiny kisses or one long one?",
+      "hi": "उन्हें कई छोटे-छोटे किस पसंद आएँगे या एक लंबा वाला?",
+      "choices": [
+        {
+          "en": "Many tiny",
+          "hi": "कई छोटे"
+        },
+        {
+          "en": "One long",
+          "hi": "एक लंबा"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "They will start",
+          "hi": "वो शुरू करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-165",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Where do they imagine you when they should be working?",
+      "hi": "काम करते तुम्हें कहाँ सोचते हैं?",
+      "choices": [
+        {
+          "en": "Kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "Shower",
+          "hi": "शावर"
+        },
+        {
+          "en": "Couch",
+          "hi": "सोफ़ा"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-166",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they want a night with no clock?",
+      "hi": "क्या वो ऐसी रात चाहेंगे जिसमें कोई घड़ी न देखी जाए?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "One hour max",
+          "hi": "ज़्यादा से ज़्यादा घंटा"
+        },
+        {
+          "en": "Not tonight",
+          "hi": "आज नहीं"
+        },
+        {
+          "en": "They need a clock",
+          "hi": "घड़ी चाहिए"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-167",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Which almost-public thought stays only a thought?",
+      "hi": "कौन सा लगभग-पब्लिक ख्याल सिर्फ़ ख्याल रहे?",
+      "choices": [
+        {
+          "en": "A lift",
+          "hi": "लिफ़्ट"
+        },
+        {
+          "en": "A stairwell",
+          "hi": "सीढ़ी"
+        },
+        {
+          "en": "A car",
+          "hi": "कार"
+        },
+        {
+          "en": "None of those",
+          "hi": "इनमें से नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-168",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they imagine clothes half on or gone?",
+      "hi": "कल्पना में कपड़े आधे या गए?",
+      "choices": [
+        {
+          "en": "Half on",
+          "hi": "आधे"
+        },
+        {
+          "en": "Gone",
+          "hi": "गए"
+        },
+        {
+          "en": "Depends",
+          "hi": "देखकर"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-169",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "What lighting is in that thought?",
+      "hi": "उस ख्याल की लाइट कैसी?",
+      "choices": [
+        {
+          "en": "One lamp",
+          "hi": "एक लैंप"
+        },
+        {
+          "en": "Daylight",
+          "hi": "दिन की रोशनी"
+        },
+        {
+          "en": "Dark",
+          "hi": "अँधेरा"
+        },
+        {
+          "en": "City lights",
+          "hi": "शहर की लाइटें"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-170",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they pick kitchen, shower, or couch in their head lately?",
+      "hi": "पिछले कुछ दिनों में उनके मन में रसोई थी, शॉवर था या सोफ़ा?",
+      "choices": [
+        {
+          "en": "Kitchen",
+          "hi": "रसोई"
+        },
+        {
+          "en": "Shower",
+          "hi": "शावर"
+        },
+        {
+          "en": "Couch",
+          "hi": "सोफ़ा"
+        },
+        {
+          "en": "Bed only",
+          "hi": "सिर्फ़ बिस्तर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-171",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "What hotel thought have they not said?",
+      "hi": "कौन सा होटल ख्याल कहा नहीं?",
+      "choices": [
+        {
+          "en": "The window",
+          "hi": "खिड़की"
+        },
+        {
+          "en": "The shower",
+          "hi": "शावर"
+        },
+        {
+          "en": "The desk",
+          "hi": "डेस्क"
+        },
+        {
+          "en": "No hotel thoughts",
+          "hi": "होटल ख्याल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-172",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they want a song attached to that scene?",
+      "hi": "उस सीन से गाना जुड़ा हो?",
+      "choices": [
+        {
+          "en": "Yes pick one",
+          "hi": "हाँ चुनो"
+        },
+        {
+          "en": "Silence",
+          "hi": "खामोशी"
+        },
+        {
+          "en": "Any slow song",
+          "hi": "कोई धीमा गाना"
+        },
+        {
+          "en": "No soundtrack",
+          "hi": "कोई गाना नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-173",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Which stays fantasy: train, car, or hallway?",
+      "hi": "फ़ैंटेसी रहे: ट्रेन, कार, गलियारा?",
+      "choices": [
+        {
+          "en": "Train",
+          "hi": "ट्रेन"
+        },
+        {
+          "en": "Car",
+          "hi": "कार"
+        },
+        {
+          "en": "Hallway",
+          "hi": "गलियारा"
+        },
+        {
+          "en": "All stay fantasy",
+          "hi": "सब फ़ैंटेसी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-174",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they replay a long shower thought that involves you?",
+      "hi": "लंबे शावर में तुम्हें दोहराएँगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "They already did",
+          "hi": "कर चुके"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-175",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "What time of day do they replay you?",
+      "hi": "दिन के किस वक्त तुम्हें दोहराते हैं?",
+      "choices": [
+        {
+          "en": "Morning",
+          "hi": "सुबह"
+        },
+        {
+          "en": "Afternoon",
+          "hi": "दोपहर"
+        },
+        {
+          "en": "Night",
+          "hi": "रात"
+        },
+        {
+          "en": "On the commute",
+          "hi": "रास्ते में"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-176",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they want you late because of a thought like that?",
+      "hi": "ऐसे ख्याल से लेट होना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Only as a joke",
+          "hi": "सिर्फ़ मज़ाक"
+        },
+        {
+          "en": "Never late",
+          "hi": "लेट नहीं"
+        },
+        {
+          "en": "They will not admit",
+          "hi": "कबूल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-177",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Where is the furniture in their head?",
+      "hi": "सिर में फ़र्नीचर कहाँ है?",
+      "choices": [
+        {
+          "en": "A desk",
+          "hi": "डेस्क"
+        },
+        {
+          "en": "A counter",
+          "hi": "काउंटर"
+        },
+        {
+          "en": "The sofa arm",
+          "hi": "सोफ़े की बाँह"
+        },
+        {
+          "en": "Just the bed",
+          "hi": "सिर्फ़ बिस्तर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-178",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they keep one fantasy never tried?",
+      "hi": "एक फ़ैंटेसी कभी न आज़माएँ?",
+      "choices": [
+        {
+          "en": "Yes keep it",
+          "hi": "हाँ रखो"
+        },
+        {
+          "en": "Try one",
+          "hi": "एक आज़माओ"
+        },
+        {
+          "en": "Tell it first",
+          "hi": "पहले बताओ"
+        },
+        {
+          "en": "No fantasies",
+          "hi": "फ़ैंटेसी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-179",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "What should you ask them to describe, setting or feeling?",
+      "hi": "तुम्हें उनसे क्या बताने को कहना चाहिए, जगह या एहसास?",
+      "choices": [
+        {
+          "en": "Setting",
+          "hi": "जगह"
+        },
+        {
+          "en": "Feeling",
+          "hi": "अहसास"
+        },
+        {
+          "en": "Both short",
+          "hi": "दोनों छोटे"
+        },
+        {
+          "en": "Do not ask",
+          "hi": "मत पूछो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-180",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they want a balcony-door thought to stay quiet?",
+      "hi": "बालकनी दरवाज़े का ख्याल चुप रहे?",
+      "choices": [
+        {
+          "en": "Stay quiet",
+          "hi": "चुप रहे"
+        },
+        {
+          "en": "Say it",
+          "hi": "कह दो"
+        },
+        {
+          "en": "Only a kiss there",
+          "hi": "वहाँ सिर्फ़ किस"
+        },
+        {
+          "en": "Never there",
+          "hi": "वहाँ कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-181",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Which room have they not used yet in their head?",
+      "hi": "सिर में कौन सा कमरा अभी इस्तेमाल नहीं?",
+      "choices": [
+        {
+          "en": "Guest room",
+          "hi": "गेस्ट रूम"
+        },
+        {
+          "en": "Kitchen floor",
+          "hi": "रसोई फ़र्श"
+        },
+        {
+          "en": "Hallway",
+          "hi": "गलियारा"
+        },
+        {
+          "en": "They use all",
+          "hi": "सब इस्तेमाल"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-182",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Would they tell you the scene if you asked once?",
+      "hi": "एक बार पूछो तो सीन बताएँगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "A short version",
+          "hi": "छोटा वर्ज़न"
+        },
+        {
+          "en": "Not tonight",
+          "hi": "आज नहीं"
+        },
+        {
+          "en": "Never out loud",
+          "hi": "कभी ज़ोर से नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-183",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they want filthy-soft or just soft tonight?",
+      "hi": "आज गंदे-नरम चाहिए या सिर्फ़ नरम?",
+      "choices": [
+        {
+          "en": "Filthy-soft",
+          "hi": "गंदे-नरम"
+        },
+        {
+          "en": "Just soft",
+          "hi": "सिर्फ़ नरम"
+        },
+        {
+          "en": "Mix",
+          "hi": "मिक्स"
+        },
+        {
+          "en": "No words",
+          "hi": "कोई शब्द नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-184",
+      "band": "sensual",
+      "category": "words",
+      "en": "How quiet should you say their name?",
+      "hi": "तुम्हें उनका नाम कितनी धीमी आवाज़ में लेना चाहिए?",
+      "choices": [
+        {
+          "en": "Quieter than usual",
+          "hi": "सामान्य से धीमे"
+        },
+        {
+          "en": "Against their mouth",
+          "hi": "होंठ से सटा"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        },
+        {
+          "en": "They will say yours",
+          "hi": "वो तुम्हारा लेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-185",
+      "band": "sensual",
+      "category": "words",
+      "en": "What should you say while kissing their shoulder?",
+      "hi": "उनका कंधा चूमते वक्त तुम्हें क्या कहना चाहिए?",
+      "choices": [
+        {
+          "en": "Stay",
+          "hi": "रुकना"
+        },
+        {
+          "en": "I want you",
+          "hi": "तुम चाहिए"
+        },
+        {
+          "en": "Keep talking",
+          "hi": "बात जारी रखो"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-186",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they want you to narrate or go quiet?",
+      "hi": "क्या वो चाहेंगे कि तुम बोलते रहो या बिल्कुल चुप हो जाओ?",
+      "choices": [
+        {
+          "en": "Narrate",
+          "hi": "बोलो"
+        },
+        {
+          "en": "Go quiet",
+          "hi": "चुप"
+        },
+        {
+          "en": "Only their name",
+          "hi": "सिर्फ़ नाम"
+        },
+        {
+          "en": "They will talk",
+          "hi": "वो बोलेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-187",
+      "band": "sensual",
+      "category": "words",
+      "en": "What sentence would undo them a little?",
+      "hi": "कौन सा वाक्य थोड़ा पिघला दे?",
+      "choices": [
+        {
+          "en": "Come here",
+          "hi": "इधर आओ"
+        },
+        {
+          "en": "I have been thinking",
+          "hi": "सोच रहा था"
+        },
+        {
+          "en": "Look at me",
+          "hi": "मुझे देखो"
+        },
+        {
+          "en": "They will not say",
+          "hi": "कहेंगे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-188",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they like being praised out loud?",
+      "hi": "ज़ोर से तारीफ़ अच्छा लगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Only in private",
+          "hi": "सिर्फ़ प्राइवेट"
+        },
+        {
+          "en": "It flusters them",
+          "hi": "घबराहट"
+        },
+        {
+          "en": "No praise",
+          "hi": "तारीफ़ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-189",
+      "band": "sensual",
+      "category": "words",
+      "en": "Should you ask what they want or already know?",
+      "hi": "पूछो क्या चाहिए या जानो?",
+      "choices": [
+        {
+          "en": "Ask",
+          "hi": "पूछो"
+        },
+        {
+          "en": "Already know",
+          "hi": "जानो"
+        },
+        {
+          "en": "Ask with a look",
+          "hi": "नज़र से पूछो"
+        },
+        {
+          "en": "Let them start",
+          "hi": "वो शुरू करें"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-190",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they want you to keep talking during a kiss?",
+      "hi": "क्या वो चाहेंगे कि किस के दौरान भी तुम बोलते रहो?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "After",
+          "hi": "बाद में"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "They will talk",
+          "hi": "वो बोलेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-191",
+      "band": "sensual",
+      "category": "words",
+      "en": "What should you admit about their mouth?",
+      "hi": "होंठ के बारे में क्या कबूल करो?",
+      "choices": [
+        {
+          "en": "You think of it",
+          "hi": "सोचते हो"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        },
+        {
+          "en": "A joke",
+          "hi": "जोक"
+        },
+        {
+          "en": "They will admit first",
+          "hi": "वो पहले कहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-192",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they want a dare in a whisper or a truth?",
+      "hi": "फुसफुसाहट में डेयर या सच?",
+      "choices": [
+        {
+          "en": "Dare",
+          "hi": "डेयर"
+        },
+        {
+          "en": "Truth",
+          "hi": "सच"
+        },
+        {
+          "en": "Either",
+          "hi": "कोई भी"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-193",
+      "band": "sensual",
+      "category": "words",
+      "en": "How should you tell them they look dangerous?",
+      "hi": "ख़तरनाक लगते हो कैसे कहो?",
+      "choices": [
+        {
+          "en": "Soft",
+          "hi": "नरम"
+        },
+        {
+          "en": "Straight",
+          "hi": "साफ़"
+        },
+        {
+          "en": "With a laugh",
+          "hi": "हँसी साथ"
+        },
+        {
+          "en": "Do not",
+          "hi": "मत कहो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-194",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they want one dirty compliment or one sweet?",
+      "hi": "उन्हें एक बेबाक तारीफ़ चाहिए या एक प्यारी वाली?",
+      "choices": [
+        {
+          "en": "Dirty",
+          "hi": "गंदी"
+        },
+        {
+          "en": "Sweet",
+          "hi": "मीठी"
+        },
+        {
+          "en": "Both short",
+          "hi": "दोनों छोटी"
+        },
+        {
+          "en": "No compliments",
+          "hi": "तारीफ़ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-195",
+      "band": "sensual",
+      "category": "words",
+      "en": "What should you ask next, where or when?",
+      "hi": "तुम्हें आगे क्या पूछना चाहिए, कहाँ या कब?",
+      "choices": [
+        {
+          "en": "Where",
+          "hi": "कहाँ"
+        },
+        {
+          "en": "When",
+          "hi": "कब"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-196",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they want you to repeat after them?",
+      "hi": "क्या वो चाहेंगे कि वो जो कहें, तुम उसे दोहराओ?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Once",
+          "hi": "एक बार"
+        },
+        {
+          "en": "They will repeat",
+          "hi": "वो दोहराएँगे"
+        },
+        {
+          "en": "No repeating",
+          "hi": "दोहराना नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-197",
+      "band": "sensual",
+      "category": "words",
+      "en": "Should you count out loud or in your head?",
+      "hi": "ज़ोर से गिनो या मन में?",
+      "choices": [
+        {
+          "en": "Out loud",
+          "hi": "ज़ोर से"
+        },
+        {
+          "en": "In your head",
+          "hi": "मन में"
+        },
+        {
+          "en": "Do not count",
+          "hi": "मत गिनो"
+        },
+        {
+          "en": "They will count",
+          "hi": "वो गिनेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-198",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they want you to describe last time or tonight?",
+      "hi": "क्या वो चाहेंगे कि तुम पिछली बार के बारे में बताओ या आज रात के बारे में?",
+      "choices": [
+        {
+          "en": "Last time",
+          "hi": "पिछली बार"
+        },
+        {
+          "en": "Tonight",
+          "hi": "आज रात"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        },
+        {
+          "en": "A short both",
+          "hi": "दोनों छोटे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-199",
+      "band": "sensual",
+      "category": "words",
+      "en": "What word should you never use, even softly?",
+      "hi": "कौन सा शब्द नरम भी न बोलो?",
+      "choices": [
+        {
+          "en": "They will tell you",
+          "hi": "वो बताएँगे"
+        },
+        {
+          "en": "Nothing is banned",
+          "hi": "कुछ बैन नहीं"
+        },
+        {
+          "en": "Jokes about leaving",
+          "hi": "जाने के जोक"
+        },
+        {
+          "en": "Anything loud",
+          "hi": "कुछ भी ज़ोर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-200",
+      "band": "sensual",
+      "category": "words",
+      "en": "Would they want I want you whispered then asked if they heard?",
+      "hi": "तुम चाहिए फुसफुसाओ फिर पूछो सुना?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Do not ask",
+          "hi": "मत पूछो"
+        },
+        {
+          "en": "Say it once",
+          "hi": "एक बार कहो"
+        },
+        {
+          "en": "They heard",
+          "hi": "उन्होंने सुना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-201",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What turns them on fastest?",
+      "hi": "उन्हें सबसे जल्दी क्या उत्तेजित करता है?",
+      "choices": [
+        {
+          "en": "Words",
+          "hi": "शब्द"
+        },
+        {
+          "en": "Touch",
+          "hi": "स्पर्श"
+        },
+        {
+          "en": "Being watched",
+          "hi": "देखा जाना"
+        },
+        {
+          "en": "Anticipation",
+          "hi": "इंतज़ार"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-202",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What do they think about most?",
+      "hi": "वो सबसे ज़्यादा किस बारे में सोचते हैं?",
+      "choices": [
+        {
+          "en": "Kissing",
+          "hi": "किस करना"
+        },
+        {
+          "en": "Being held down",
+          "hi": "दबाकर रखा जाना"
+        },
+        {
+          "en": "Something specific",
+          "hi": "कोई खास चीज़"
+        },
+        {
+          "en": "You in general",
+          "hi": "बस तुम्हारे बारे में"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-203",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What would they want right now if they could ask?",
+      "hi": "अभी माँग सकते तो क्या चाहते?",
+      "choices": [
+        {
+          "en": "A slow kiss",
+          "hi": "एक धीमा किस"
+        },
+        {
+          "en": "Hands on them",
+          "hi": "उन पर हाथ"
+        },
+        {
+          "en": "To be undressed",
+          "hi": "कपड़े उतरवाना"
+        },
+        {
+          "en": "To be told what to do",
+          "hi": "बताया जाना क्या करना है"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-204",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where do they most want to be touched?",
+      "hi": "वो सबसे ज़्यादा कहाँ छुआ जाना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Waist",
+          "hi": "कमर"
+        },
+        {
+          "en": "Inner arm",
+          "hi": "बाँह का अंदरूनी हिस्सा"
+        },
+        {
+          "en": "Lower back",
+          "hi": "कमर का निचला हिस्सा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-205",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What pace do they prefer?",
+      "hi": "उन्हें कौन सी रफ्तार पसंद है?",
+      "choices": [
+        {
+          "en": "Painfully slow",
+          "hi": "बेहद धीमी"
+        },
+        {
+          "en": "Steady",
+          "hi": "एक जैसी"
+        },
+        {
+          "en": "Building up",
+          "hi": "बढ़ती हुई"
+        },
+        {
+          "en": "Unpredictable",
+          "hi": "अनिश्चित"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-206",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What kind of pressure do they like?",
+      "hi": "किस तरह का दबाव उन्हें पसंद है?",
+      "choices": [
+        {
+          "en": "Feather light",
+          "hi": "पंख जैसा हल्का"
+        },
+        {
+          "en": "Firm",
+          "hi": "मजबूत"
+        },
+        {
+          "en": "Varying",
+          "hi": "बदलता हुआ"
+        },
+        {
+          "en": "Hard",
+          "hi": "सख्त"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-207",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "How do they want to be kissed?",
+      "hi": "वो कैसे किस चाहते हैं?",
+      "choices": [
+        {
+          "en": "Slowly",
+          "hi": "धीरे"
+        },
+        {
+          "en": "Suddenly",
+          "hi": "अचानक"
+        },
+        {
+          "en": "Deeply",
+          "hi": "गहरा"
+        },
+        {
+          "en": "Everywhere but the mouth",
+          "hi": "होंठों के अलावा हर जगह"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-208",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "Where is their favourite place to be kissed?",
+      "hi": "उनकी पसंदीदा किस की जगह कौन सी है?",
+      "choices": [
+        {
+          "en": "Neck",
+          "hi": "गर्दन"
+        },
+        {
+          "en": "Collarbone",
+          "hi": "हँसली"
+        },
+        {
+          "en": "Stomach",
+          "hi": "पेट"
+        },
+        {
+          "en": "Inner wrist",
+          "hi": "कलाई का अंदरूनी हिस्सा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-209",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What do they want you wearing?",
+      "hi": "वो तुम्हें क्या पहने देखना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Their shirt",
+          "hi": "अपनी शर्ट"
+        },
+        {
+          "en": "Something formal",
+          "hi": "कुछ औपचारिक"
+        },
+        {
+          "en": "Almost nothing",
+          "hi": "लगभग कुछ नहीं"
+        },
+        {
+          "en": "Whatever you like",
+          "hi": "जो तुम्हें पसंद"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-210",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "How do they want to be undressed?",
+      "hi": "वो कैसे कपड़े उतरवाना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Slowly",
+          "hi": "धीरे-धीरे"
+        },
+        {
+          "en": "Quickly",
+          "hi": "जल्दी"
+        },
+        {
+          "en": "By themselves",
+          "hi": "खुद"
+        },
+        {
+          "en": "Not fully",
+          "hi": "पूरे नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-211",
+      "band": "sensual",
+      "category": "control",
+      "en": "Do they want to lead or follow?",
+      "hi": "वो आगे बढ़ना चाहते हैं या पीछे चलना?",
+      "choices": [
+        {
+          "en": "Lead",
+          "hi": "आगे"
+        },
+        {
+          "en": "Follow",
+          "hi": "पीछे"
+        },
+        {
+          "en": "Switch",
+          "hi": "बदलते रहना"
+        },
+        {
+          "en": "Depends on the night",
+          "hi": "रात पर निर्भर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-212",
+      "band": "sensual",
+      "category": "control",
+      "en": "What instruction would they love to hear?",
+      "hi": "कौन सा आदेश सुनना उन्हें अच्छा लगेगा?",
+      "choices": [
+        {
+          "en": "Do not move",
+          "hi": "हिलना मत"
+        },
+        {
+          "en": "Come here",
+          "hi": "इधर आओ"
+        },
+        {
+          "en": "Look at me",
+          "hi": "मुझे देखो"
+        },
+        {
+          "en": "Wait",
+          "hi": "रुको"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-213",
+      "band": "sensual",
+      "category": "tease",
+      "en": "How long can they be teased?",
+      "hi": "उन्हें कितनी देर छेड़ा जा सकता है?",
+      "choices": [
+        {
+          "en": "Not long",
+          "hi": "ज़्यादा नहीं"
+        },
+        {
+          "en": "A few minutes",
+          "hi": "कुछ मिनट"
+        },
+        {
+          "en": "Ages",
+          "hi": "बहुत देर"
+        },
+        {
+          "en": "They tease back",
+          "hi": "वो पलटकर छेड़ते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-214",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What is the best way to make them want it?",
+      "hi": "उन्हें चाहत में लाने का सबसे अच्छा तरीका?",
+      "choices": [
+        {
+          "en": "Ignore them",
+          "hi": "अनदेखा करना"
+        },
+        {
+          "en": "Whisper something",
+          "hi": "कुछ फुसफुसाना"
+        },
+        {
+          "en": "Touch and stop",
+          "hi": "छूकर रुक जाना"
+        },
+        {
+          "en": "Just ask",
+          "hi": "बस पूछ लेना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-215",
+      "band": "sensual",
+      "category": "gaze",
+      "en": "How do they feel about eye contact?",
+      "hi": "नज़रें मिलाने के बारे में वो क्या सोचते हैं?",
+      "choices": [
+        {
+          "en": "Love it",
+          "hi": "बहुत पसंद"
+        },
+        {
+          "en": "Too intense",
+          "hi": "बहुत तीव्र"
+        },
+        {
+          "en": "Only sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "It undoes them",
+          "hi": "वो पिघल जाते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-216",
+      "band": "sensual",
+      "category": "sound",
+      "en": "Are they loud or quiet?",
+      "hi": "वो शोर करते हैं या चुप रहते हैं?",
+      "choices": [
+        {
+          "en": "Loud",
+          "hi": "शोर"
+        },
+        {
+          "en": "Quiet",
+          "hi": "चुप"
+        },
+        {
+          "en": "They hold back",
+          "hi": "रोक लेते हैं"
+        },
+        {
+          "en": "Depends",
+          "hi": "निर्भर करता है"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-217",
+      "band": "sensual",
+      "category": "words",
+      "en": "What do they want to hear?",
+      "hi": "वो क्या सुनना चाहते हैं?",
+      "choices": [
+        {
+          "en": "Their name",
+          "hi": "अपना नाम"
+        },
+        {
+          "en": "How much you want them",
+          "hi": "तुम कितना चाहते हो"
+        },
+        {
+          "en": "Instructions",
+          "hi": "निर्देश"
+        },
+        {
+          "en": "Nothing at all",
+          "hi": "कुछ भी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-218",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Where would they choose?",
+      "hi": "वो कौन सी जगह चुनेंगे?",
+      "choices": [
+        {
+          "en": "Bed",
+          "hi": "बिस्तर"
+        },
+        {
+          "en": "Shower",
+          "hi": "शॉवर"
+        },
+        {
+          "en": "Somewhere new",
+          "hi": "कोई नई जगह"
+        },
+        {
+          "en": "Wherever it starts",
+          "hi": "जहाँ शुरू हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-219",
+      "band": "sensual",
+      "category": "setting",
+      "en": "Lights or dark?",
+      "hi": "रोशनी या अँधेरा?",
+      "choices": [
+        {
+          "en": "Lights on",
+          "hi": "रोशनी"
+        },
+        {
+          "en": "Candles",
+          "hi": "मोमबत्तियाँ"
+        },
+        {
+          "en": "Dark",
+          "hi": "अँधेरा"
+        },
+        {
+          "en": "They do not care",
+          "hi": "फर्क नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-220",
+      "band": "sensual",
+      "category": "frequency",
+      "en": "How often do they actually want it?",
+      "hi": "असल में वो कितनी बार चाहते हैं?",
+      "choices": [
+        {
+          "en": "More than they say",
+          "hi": "कहने से ज़्यादा"
+        },
+        {
+          "en": "About what you do",
+          "hi": "जितना होता है"
+        },
+        {
+          "en": "Less than you think",
+          "hi": "सोच से कम"
+        },
+        {
+          "en": "Depends on the week",
+          "hi": "हफ्ते पर निर्भर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-221",
+      "band": "sensual",
+      "category": "position",
+      "en": "What is their real favourite?",
+      "hi": "असली पसंदीदा कौन सा है?",
+      "choices": [
+        {
+          "en": "Face to face",
+          "hi": "आमने-सामने"
+        },
+        {
+          "en": "From behind",
+          "hi": "पीछे से"
+        },
+        {
+          "en": "On top",
+          "hi": "ऊपर"
+        },
+        {
+          "en": "Whatever is closest",
+          "hi": "जो सबसे करीब हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-222",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "What have they imagined that they have not said?",
+      "hi": "क्या कल्पना की है जो कही नहीं?",
+      "choices": [
+        {
+          "en": "A place",
+          "hi": "कोई जगह"
+        },
+        {
+          "en": "A scenario",
+          "hi": "कोई हालात"
+        },
+        {
+          "en": "Being watched",
+          "hi": "देखा जाना"
+        },
+        {
+          "en": "Something with rules",
+          "hi": "नियमों वाला कुछ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-223",
+      "band": "sensual",
+      "category": "marks",
+      "en": "How do they feel about marks?",
+      "hi": "निशानों के बारे में वो क्या सोचते हैं?",
+      "choices": [
+        {
+          "en": "Love them",
+          "hi": "बहुत पसंद"
+        },
+        {
+          "en": "Only hidden ones",
+          "hi": "सिर्फ छुपे हुए"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        },
+        {
+          "en": "They want to leave them",
+          "hi": "वो छोड़ना चाहते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-224",
+      "band": "sensual",
+      "category": "confess",
+      "en": "What would they never admit out loud?",
+      "hi": "वो कभी ज़ुबान पर क्या नहीं लाएँगे?",
+      "choices": [
+        {
+          "en": "A fantasy",
+          "hi": "एक कल्पना"
+        },
+        {
+          "en": "How much they want you",
+          "hi": "तुम्हें कितना चाहते हैं"
+        },
+        {
+          "en": "Something they liked",
+          "hi": "कोई पसंद आई चीज़"
+        },
+        {
+          "en": "A jealousy",
+          "hi": "एक जलन"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-225",
+      "band": "sensual",
+      "category": "deep",
+      "en": "When do they feel closest to you?",
+      "hi": "वो तुम्हारे सबसे करीब कब महसूस करते हैं?",
+      "choices": [
+        {
+          "en": "During",
+          "hi": "दौरान"
+        },
+        {
+          "en": "Right after",
+          "hi": "ठीक बाद"
+        },
+        {
+          "en": "Falling asleep",
+          "hi": "सोते वक्त"
+        },
+        {
+          "en": "Talking after",
+          "hi": "बाद में बात करते हुए"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-226",
+      "band": "sensual",
+      "category": "time",
+      "en": "When do they want it most?",
+      "hi": "वो सबसे ज़्यादा कब चाहते हैं?",
+      "choices": [
+        {
+          "en": "Morning",
+          "hi": "सुबह"
+        },
+        {
+          "en": "Afternoon",
+          "hi": "दोपहर"
+        },
+        {
+          "en": "Late night",
+          "hi": "देर रात"
+        },
+        {
+          "en": "Whenever you start it",
+          "hi": "जब तुम शुरू करो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-227",
+      "band": "sensual",
+      "category": "us",
+      "en": "What do they want more of from you?",
+      "hi": "तुमसे वो किस चीज़ की ज़्यादा चाहत रखते हैं?",
+      "choices": [
+        {
+          "en": "Initiation",
+          "hi": "पहल"
+        },
+        {
+          "en": "Words",
+          "hi": "शब्द"
+        },
+        {
+          "en": "Patience",
+          "hi": "धैर्य"
+        },
+        {
+          "en": "Surprise",
+          "hi": "अचानकपन"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-228",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What is the most underrated place to touch them?",
+      "hi": "उन्हें छूने की सबसे कम आँकी जगह कौन सी है?",
+      "choices": [
+        {
+          "en": "Behind the ear",
+          "hi": "कान के पीछे"
+        },
+        {
+          "en": "Back of the knee",
+          "hi": "घुटने के पीछे"
+        },
+        {
+          "en": "Inner elbow",
+          "hi": "कोहनी का अंदरूनी हिस्सा"
+        },
+        {
+          "en": "Base of the spine",
+          "hi": "रीढ़ का निचला सिरा"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-229",
+      "band": "sensual",
+      "category": "reaction",
+      "en": "What happens when you whisper to them?",
+      "hi": "उनके कान में फुसफुसाने पर क्या होता है?",
+      "choices": [
+        {
+          "en": "They shiver",
+          "hi": "सिहर जाते हैं"
+        },
+        {
+          "en": "They laugh",
+          "hi": "हँस देते हैं"
+        },
+        {
+          "en": "They go still",
+          "hi": "स्थिर हो जाते हैं"
+        },
+        {
+          "en": "They whisper back",
+          "hi": "पलटकर फुसफुसाते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-230",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What is the most attractive thing you do?",
+      "hi": "तुम्हारा सबसे आकर्षक काम कौन सा है?",
+      "choices": [
+        {
+          "en": "Confidence",
+          "hi": "आत्मविश्वास"
+        },
+        {
+          "en": "Taking charge",
+          "hi": "कमान संभालना"
+        },
+        {
+          "en": "Being gentle",
+          "hi": "नरमी बरतना"
+        },
+        {
+          "en": "Just showing up",
+          "hi": "बस मौजूद रहना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-231",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What of yours do they want to keep?",
+      "hi": "तुम्हारी कौन सी चीज़ वो रखना चाहते हैं?",
+      "choices": [
+        {
+          "en": "A shirt",
+          "hi": "एक शर्ट"
+        },
+        {
+          "en": "A hoodie",
+          "hi": "एक हुडी"
+        },
+        {
+          "en": "A scent",
+          "hi": "एक खुशबू"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-232",
+      "band": "sensual",
+      "category": "control",
+      "en": "Would they let you decide everything?",
+      "hi": "क्या वो तुम्हें सब तय करने देंगे?",
+      "choices": [
+        {
+          "en": "Yes, happily",
+          "hi": "हाँ, खुशी से"
+        },
+        {
+          "en": "Only sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "They would resist",
+          "hi": "वो विरोध करेंगे"
+        },
+        {
+          "en": "They would love it",
+          "hi": "बहुत पसंद करेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-233",
+      "band": "sensual",
+      "category": "tease",
+      "en": "What makes them lose patience?",
+      "hi": "उनका सब्र कब टूटता है?",
+      "choices": [
+        {
+          "en": "Being ignored",
+          "hi": "अनदेखा किया जाना"
+        },
+        {
+          "en": "Slow touch",
+          "hi": "धीमा स्पर्श"
+        },
+        {
+          "en": "Being made to ask",
+          "hi": "माँगने पर मजबूर होना"
+        },
+        {
+          "en": "Nothing, they wait",
+          "hi": "कुछ नहीं, वो इंतज़ार करते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-234",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "Where have they imagined it?",
+      "hi": "उन्होंने कहाँ कल्पना की है?",
+      "choices": [
+        {
+          "en": "A hotel",
+          "hi": "होटल"
+        },
+        {
+          "en": "A car",
+          "hi": "कार"
+        },
+        {
+          "en": "Outdoors",
+          "hi": "बाहर खुले में"
+        },
+        {
+          "en": "Right here",
+          "hi": "ठीक यहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-235",
+      "band": "sensual",
+      "category": "sound",
+      "en": "What sound do they love from you?",
+      "hi": "तुम्हारी कौन सी आवाज़ उन्हें पसंद है?",
+      "choices": [
+        {
+          "en": "Your breathing",
+          "hi": "तुम्हारी साँस"
+        },
+        {
+          "en": "Your voice saying their name",
+          "hi": "उनका नाम लेती तुम्हारी आवाज़"
+        },
+        {
+          "en": "Your laugh",
+          "hi": "तुम्हारी हँसी"
+        },
+        {
+          "en": "Silence",
+          "hi": "खामोशी"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-236",
+      "band": "sensual",
+      "category": "words",
+      "en": "How direct do they want you to be?",
+      "hi": "वो तुमसे कितनी सीधी बात चाहते हैं?",
+      "choices": [
+        {
+          "en": "Very direct",
+          "hi": "बहुत सीधी"
+        },
+        {
+          "en": "Hints only",
+          "hi": "सिर्फ इशारे"
+        },
+        {
+          "en": "Build up to it",
+          "hi": "धीरे-धीरे"
+        },
+        {
+          "en": "Depends on mood",
+          "hi": "मूड पर निर्भर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-237",
+      "band": "sensual",
+      "category": "setting",
+      "en": "What would set the mood best for them?",
+      "hi": "उनका मूड सबसे अच्छा किससे बनेगा?",
+      "choices": [
+        {
+          "en": "Music",
+          "hi": "संगीत"
+        },
+        {
+          "en": "A shower first",
+          "hi": "पहले शॉवर"
+        },
+        {
+          "en": "A slow evening",
+          "hi": "धीमी शाम"
+        },
+        {
+          "en": "Nothing planned",
+          "hi": "कुछ भी तय नहीं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-238",
+      "band": "sensual",
+      "category": "deep",
+      "en": "What do they need afterwards?",
+      "hi": "उसके बाद उन्हें क्या चाहिए?",
+      "choices": [
+        {
+          "en": "To be held",
+          "hi": "बाँहों में लिया जाना"
+        },
+        {
+          "en": "To talk",
+          "hi": "बात करना"
+        },
+        {
+          "en": "Water and quiet",
+          "hi": "पानी और खामोशी"
+        },
+        {
+          "en": "To sleep",
+          "hi": "सोना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-239",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Do they prefer hands or mouth?",
+      "hi": "उन्हें हाथ पसंद हैं या होंठ?",
+      "choices": [
+        {
+          "en": "Hands",
+          "hi": "हाथ"
+        },
+        {
+          "en": "Mouth",
+          "hi": "होंठ"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "Whatever is unexpected",
+          "hi": "जो अनपेक्षित हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-240",
+      "band": "sensual",
+      "category": "us",
+      "en": "What is their favourite thing you have ever done?",
+      "hi": "तुम्हारा किया सबसे पसंदीदा काम कौन सा है?",
+      "choices": [
+        {
+          "en": "Something bold",
+          "hi": "कुछ साहसी"
+        },
+        {
+          "en": "Something gentle",
+          "hi": "कुछ नरम"
+        },
+        {
+          "en": "Something planned",
+          "hi": "कुछ तय"
+        },
+        {
+          "en": "Something spontaneous",
+          "hi": "कुछ अचानक"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-241",
+      "band": "sensual",
+      "category": "desire",
+      "en": "What builds their anticipation best?",
+      "hi": "उनका इंतज़ार सबसे अच्छा किससे बढ़ता है?",
+      "choices": [
+        {
+          "en": "A message during the day",
+          "hi": "दिन में एक मैसेज"
+        },
+        {
+          "en": "A look across the room",
+          "hi": "कमरे के पार एक नज़र"
+        },
+        {
+          "en": "Being told to wait",
+          "hi": "इंतज़ार करने को कहा जाना"
+        },
+        {
+          "en": "Not knowing",
+          "hi": "न जानना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-242",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What would they want to take off you first?",
+      "hi": "वो तुम्हारी क्या चीज़ पहले उतारना चाहेंगे?",
+      "choices": [
+        {
+          "en": "Shirt",
+          "hi": "शर्ट"
+        },
+        {
+          "en": "Whatever is easiest",
+          "hi": "जो सबसे आसान हो"
+        },
+        {
+          "en": "Nothing, slowly",
+          "hi": "कुछ नहीं, धीरे-धीरे"
+        },
+        {
+          "en": "Everything at once",
+          "hi": "सब एक साथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-243",
+      "band": "sensual",
+      "category": "reaction",
+      "en": "How do they react when you compliment their body?",
+      "hi": "जब तुम उनके शरीर की तारीफ करते हो तो वो कैसी प्रतिक्रिया देते हैं?",
+      "choices": [
+        {
+          "en": "Blush",
+          "hi": "शरमा जाते हैं"
+        },
+        {
+          "en": "Deflect",
+          "hi": "टाल देते हैं"
+        },
+        {
+          "en": "Get bolder",
+          "hi": "और बेबाक हो जाते हैं"
+        },
+        {
+          "en": "Go quiet",
+          "hi": "चुप हो जाते हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-244",
+      "band": "sensual",
+      "category": "frequency",
+      "en": "Would they say yes right now?",
+      "hi": "क्या वो अभी हाँ कहेंगे?",
+      "choices": [
+        {
+          "en": "Immediately",
+          "hi": "तुरंत"
+        },
+        {
+          "en": "After some convincing",
+          "hi": "थोड़ा मनाने पर"
+        },
+        {
+          "en": "Later tonight",
+          "hi": "आज रात बाद में"
+        },
+        {
+          "en": "They would ask you to wait",
+          "hi": "वो इंतज़ार को कहेंगे"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-245",
+      "band": "sensual",
+      "category": "control",
+      "en": "Do they like being asked or told?",
+      "hi": "उन्हें पूछा जाना पसंद है या बताया जाना?",
+      "choices": [
+        {
+          "en": "Asked",
+          "hi": "पूछा जाना"
+        },
+        {
+          "en": "Told",
+          "hi": "बताया जाना"
+        },
+        {
+          "en": "Both work",
+          "hi": "दोनों चलते हैं"
+        },
+        {
+          "en": "Told, secretly",
+          "hi": "चुपके से, बताया जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-246",
+      "band": "sensual",
+      "category": "touch",
+      "en": "What would make them stop thinking entirely?",
+      "hi": "उनका सोचना पूरी तरह क्या बंद कर देगा?",
+      "choices": [
+        {
+          "en": "Neck kisses",
+          "hi": "गर्दन पर किस"
+        },
+        {
+          "en": "Being held down",
+          "hi": "दबाकर रखा जाना"
+        },
+        {
+          "en": "Slow hands",
+          "hi": "धीमे हाथ"
+        },
+        {
+          "en": "The right words",
+          "hi": "सही शब्द"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-247",
+      "band": "sensual",
+      "category": "position",
+      "en": "What do they want to try that they have not asked for?",
+      "hi": "क्या आज़माना चाहते हैं जो माँगा नहीं?",
+      "choices": [
+        {
+          "en": "Something new",
+          "hi": "कुछ नया"
+        },
+        {
+          "en": "Something from before",
+          "hi": "पहले वाला कुछ"
+        },
+        {
+          "en": "Something slow",
+          "hi": "कुछ धीमा"
+        },
+        {
+          "en": "They are happy as is",
+          "hi": "वो जैसे हैं खुश हैं"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-248",
+      "band": "sensual",
+      "category": "gaze",
+      "en": "Do they watch you or close their eyes?",
+      "hi": "वो तुम्हें देखते हैं या आँखें बंद करते हैं?",
+      "choices": [
+        {
+          "en": "Watch",
+          "hi": "देखते हैं"
+        },
+        {
+          "en": "Close them",
+          "hi": "बंद करते हैं"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        {
+          "en": "They want you watching",
+          "hi": "वो चाहते हैं तुम देखो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-249",
+      "band": "sensual",
+      "category": "fantasy",
+      "en": "What role would they most enjoy?",
+      "hi": "कौन सी भूमिका उन्हें सबसे अच्छी लगेगी?",
+      "choices": [
+        {
+          "en": "In control",
+          "hi": "नियंत्रण में"
+        },
+        {
+          "en": "Following",
+          "hi": "पीछे चलते हुए"
+        },
+        {
+          "en": "The one being convinced",
+          "hi": "जिसे मनाया जाए"
+        },
+        {
+          "en": "The one convincing",
+          "hi": "जो मनाए"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-250",
+      "band": "sensual",
+      "category": "us",
+      "en": "What would make tonight perfect for them?",
+      "hi": "आज रात उनके लिए क्या परफेक्ट बनाएगा?",
+      "choices": [
+        {
+          "en": "No rush",
+          "hi": "कोई जल्दी नहीं"
+        },
+        {
+          "en": "Something new",
+          "hi": "कुछ नया"
+        },
+        {
+          "en": "Being adored",
+          "hi": "चाहा जाना"
+        },
+        {
+          "en": "Being surprised",
+          "hi": "चौंकाया जाना"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-251",
+      "band": "sensual",
+      "category": "touch",
+      "en": "Where do they most want to be touched first?",
+      "hi": "वो सबसे पहले कहाँ छुआ जाना चाहते हैं?",
+      "choices": [
+        {
+          "en": "The back of the neck",
+          "hi": "गर्दन के पीछे"
+        },
+        {
+          "en": "The inner thigh",
+          "hi": "जाँघ के अंदर"
+        },
+        {
+          "en": "The lower back",
+          "hi": "कमर के नीचे"
+        },
+        {
+          "en": "The stomach",
+          "hi": "पेट पर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-252",
+      "band": "sensual",
+      "category": "kissing",
+      "en": "What kind of kiss do they actually prefer?",
+      "hi": "उन्हें असल में किस तरह का चुंबन पसंद है?",
+      "choices": [
+        {
+          "en": "Slow and long",
+          "hi": "धीमा और लंबा"
+        },
+        {
+          "en": "Hard and sudden",
+          "hi": "ज़ोरदार और अचानक"
+        },
+        {
+          "en": "Barely touching",
+          "hi": "बस छूता हुआ"
+        },
+        {
+          "en": "With teeth involved",
+          "hi": "दाँतों के साथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-253",
+      "band": "sensual",
+      "category": "clothes",
+      "en": "What do they most like seeing you in?",
+      "hi": "तुम्हें किसमें देखना उन्हें सबसे ज़्यादा पसंद है?",
+      "choices": [
+        {
+          "en": "Their shirt",
+          "hi": "अपनी शर्ट में"
+        },
+        {
+          "en": "Nothing at all",
+          "hi": "बिलकुल कुछ नहीं"
+        },
+        {
+          "en": "Something formal",
+          "hi": "कुछ औपचारिक"
+        },
+        {
+          "en": "Whatever you sleep in",
+          "hi": "जो तुम सोते वक़्त पहनते हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-254",
+      "band": "sensual",
+      "category": "control",
+      "en": "Which do they actually want?",
+      "hi": "असल में वो क्या चाहते हैं?",
+      "choices": [
+        {
+          "en": "To be told what to do",
+          "hi": "कि उन्हें बताया जाए"
+        },
+        {
+          "en": "To do the telling",
+          "hi": "कि वो बताएँ"
+        },
+        {
+          "en": "To take turns",
+          "hi": "कि बारी-बारी हो"
+        },
+        {
+          "en": "To not decide at all",
+          "hi": "कि तय ही न करना पड़े"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-255",
+      "band": "sensual",
+      "category": "tease",
+      "en": "How long can they be teased before they break?",
+      "hi": "कितनी देर छेड़े जाने पर वो टूट जाते हैं?",
+      "choices": [
+        {
+          "en": "Under a minute",
+          "hi": "एक मिनट से कम"
+        },
+        {
+          "en": "About five minutes",
+          "hi": "लगभग पाँच मिनट"
+        },
+        {
+          "en": "Fifteen minutes",
+          "hi": "पंद्रह मिनट"
+        },
+        {
+          "en": "They never break first",
+          "hi": "वो कभी पहले नहीं टूटते"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-256",
+      "band": "sensual",
+      "category": "gaze",
+      "en": "What do they look at first when you undress?",
+      "hi": "जब तुम कपड़े उतारते हो तो वो पहले क्या देखते हैं?",
+      "choices": [
+        {
+          "en": "Your face",
+          "hi": "तुम्हारा चेहरा"
+        },
+        {
+          "en": "Your chest",
+          "hi": "तुम्हारा सीना"
+        },
+        {
+          "en": "Your hips",
+          "hi": "तुम्हारे कूल्हे"
+        },
+        {
+          "en": "Your hands",
+          "hi": "तुम्हारे हाथ"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-257",
+      "band": "sensual",
+      "category": "marks",
+      "en": "How do they feel about marks the next day?",
+      "hi": "अगले दिन निशानों के बारे में वो क्या सोचते हैं?",
+      "choices": [
+        {
+          "en": "Love them",
+          "hi": "बहुत पसंद"
+        },
+        {
+          "en": "Hide them carefully",
+          "hi": "सावधानी से छुपाते हैं"
+        },
+        {
+          "en": "Secretly proud",
+          "hi": "चुपके से गर्व"
+        },
+        {
+          "en": "Prefer none",
+          "hi": "कोई न हो तो बेहतर"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-258",
+      "band": "sensual",
+      "category": "sound",
+      "en": "What sound of yours do they like most?",
+      "hi": "तुम्हारी कौन सी आवाज़ उन्हें सबसे ज़्यादा पसंद है?",
+      "choices": [
+        {
+          "en": "Your breathing changing",
+          "hi": "तुम्हारी साँस का बदलना"
+        },
+        {
+          "en": "Their name",
+          "hi": "उनका नाम"
+        },
+        {
+          "en": "A quiet gasp",
+          "hi": "हल्की सिसकी"
+        },
+        {
+          "en": "Anything at all",
+          "hi": "कुछ भी हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-259",
+      "band": "sensual",
+      "category": "desire",
+      "en": "When are they most likely to want you?",
+      "hi": "वो तुम्हें सबसे ज़्यादा कब चाहते हैं?",
+      "choices": [
+        {
+          "en": "First thing in the morning",
+          "hi": "सुबह उठते ही"
+        },
+        {
+          "en": "Late at night",
+          "hi": "देर रात"
+        },
+        {
+          "en": "Right after a shower",
+          "hi": "नहाने के तुरंत बाद"
+        },
+        {
+          "en": "When you are busy",
+          "hi": "जब तुम व्यस्त हो"
+        }
+      ]
+    },
+    {
+      "id": "bq-sensual-260",
+      "band": "sensual",
+      "category": "place",
+      "en": "Where outside the bedroom do they want you most?",
+      "hi": "बेडरूम के बाहर वो तुम्हें सबसे ज़्यादा कहाँ चाहते हैं?",
+      "choices": [
+        {
+          "en": "The shower",
+          "hi": "शावर में"
+        },
+        {
+          "en": "The sofa",
+          "hi": "सोफ़े पर"
+        },
+        {
+          "en": "The kitchen",
+          "hi": "रसोई में"
+        },
+        {
+          "en": "A car",
+          "hi": "गाड़ी में"
+        }
+      ]
+    }
+  ]
+}

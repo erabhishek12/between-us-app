@@ -1,0 +1,93 @@
+.wrap {
+min-height: 100vh;
+  min-height: 100svh;
+  display: grid; place-items: center;
+  padding: var(--sp-5);
+  background:
+    radial-gradient(1000px 480px at 50% -10%, var(--pink-100), transparent 70%),
+    var(--screen-bg);
+}
+
+.card {
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-3);
+  width: min(100%, 400px);
+  padding: var(--sp-6) var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-xl);
+  text-align: center;
+}
+
+.title { font-family: var(--font-display); font-size: var(--fs-heading); color: var(--pink-700); }
+.sub { color: var(--text-muted); font-size: var(--fs-body); line-height: 1.5; max-width: 30ch; }
+
+.google {
+  display: flex; align-items: center; justify-content: center; gap: var(--sp-3);
+  width: 100%; min-height: var(--tap-min);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 2px var(--pink-100), var(--sh-sm);
+  font-weight: var(--fw-heading); font-size: var(--fs-body-lg); color: var(--text);
+  margin-top: var(--sp-2);
+}
+.google:active:not(:disabled) { transform: scale(0.98); }
+.google:disabled { opacity: 0.55; }
+
+.gMark {
+  display: grid; place-items: center;
+  width: 22px; height: 22px; border-radius: 50%;
+  background: linear-gradient(135deg, #4285F4, #34A853 45%, #FBBC05 72%, #EA4335);
+  color: #fff; font-weight: 800; font-size: 13px; font-family: var(--font-display);
+}
+
+.or {
+  display: flex; align-items: center; gap: var(--sp-3);
+  width: 100%; color: var(--text-meta); font-size: var(--fs-meta);
+}
+.or::before, .or::after {
+  content: ''; flex: 1; height: 1px; background: var(--pink-100);
+}
+
+.form { display: flex; flex-direction: column; gap: var(--sp-2); width: 100%; }
+
+.input {
+  width: 100%; min-height: var(--tap-min);
+  padding: 0 var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface-tint);
+  font-size: var(--fs-body-lg); color: var(--text);
+  font-family: var(--font-body);
+}
+.input:focus { outline: none; box-shadow: inset 0 0 0 2px var(--accent-soft); }
+
+.error {
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-sm);
+  background: var(--danger-tint, #FFE8EC);
+  color: var(--danger); font-size: var(--fs-meta); line-height: 1.4;
+}
+.notice {
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-sm);
+  background: var(--surface-tint);
+  color: var(--text-muted); font-size: var(--fs-meta); line-height: 1.4;
+}
+
+.links { display: flex; flex-direction: column; gap: 6px; }
+.links button {
+  font-size: var(--fs-meta); color: var(--accent); font-weight: var(--fw-heading);
+}
+@media (hover: hover) and (pointer: fine) {
+  .links button:hover { text-decoration: underline; text-underline-offset: 3px; }
+}
+
+.skip {
+  line-height: 1.5;
+  max-width: 32ch;
+  margin-top: var(--sp-2);
+  font-size: var(--fs-meta); color: var(--text-meta);
+  text-decoration: underline; text-underline-offset: 3px;
+}
+
+/* Dark theme: the error panel tint. */
+:root[data-theme='dark'] .error { background: #3E2029; }

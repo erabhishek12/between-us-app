@@ -1,0 +1,147 @@
+.previewWrap { position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); }
+
+.preview {
+  width: min(52vw, 22vh, 180px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-md);
+  background: var(--surface-sunk);
+}
+
+.pickBtn {
+  display: inline-flex; align-items: center; gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body);
+  box-shadow: var(--sh-sm);
+}
+.pickBtn:active { transform: scale(0.97); }
+
+.gridRow { display: flex; gap: var(--sp-2); flex-wrap: wrap; justify-content: center; }
+
+.board {
+  display: grid;
+  gap: 3px;
+  width: min(90vw, 52vh, 400px);
+  aspect-ratio: 1;
+  padding: var(--sp-2);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-lg);
+}
+
+.piece {
+  border-radius: 6px;
+  background-color: var(--surface-sunk);
+  background-repeat: no-repeat;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5),
+              0 2px 4px -2px rgba(214, 110, 150, 0.4);
+  transition: transform var(--dur-fast) var(--ease-settle),
+              box-shadow var(--dur-fast) var(--ease-standard);
+}
+.piece:active { transform: scale(0.95); }
+
+.picked {
+  transform: scale(1.08);
+  z-index: 2;
+  box-shadow: 0 0 0 3px var(--accent), var(--sh-md);
+}
+
+.correct { box-shadow: inset 0 0 0 1px rgba(127, 209, 168, 0.7); }
+
+.finish {
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-4);
+  width: min(100%, 380px);
+  padding: var(--sp-6) var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-xl);
+}
+.finishImg {
+  width: 140px; aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--r-md);
+  box-shadow: var(--sh-md);
+}
+.statRow { display: flex; gap: var(--sp-8); }
+.stat { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.statV {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-2);
+  font-weight: var(--fw-display);
+  color: var(--accent);
+}
+
+/* Tells the player exactly what happens to their photo. Never hidden. */
+.shareNote {
+  max-width: 34ch;
+  margin: 0 auto;
+  text-align: center;
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  line-height: 1.45;
+}
+
+/* ---------------------------------------------------------------
+   Completion moment.
+
+   The board holds for 900 ms before the summary appears, so the
+   player actually sees the picture they just rebuilt. Solving and
+   being told you solved it are two different feelings; skipping
+   straight to a stats card only delivered the second one.
+   --------------------------------------------------------------- */
+.boardSolved {
+  animation: puzzle-solved 900ms var(--ease-settle) both;
+}
+.boardSolved .piece {
+  box-shadow: inset 0 0 0 1px rgba(127, 209, 168, 0.9);
+}
+
+@keyframes puzzle-solved {
+  0%   { transform: scale(1);    filter: brightness(1); }
+  22%  { transform: scale(1.04); filter: brightness(1.12); }
+  55%  { transform: scale(1);    filter: brightness(1); }
+  100% { transform: scale(1);    filter: brightness(1); }
+}
+
+/* The gaps closing is what reads as "it is one picture again". */
+.boardSolved {
+  gap: 0;
+  transition: gap 420ms var(--ease-settle);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boardSolved { animation: none; gap: 0; transition: none; }
+}
+
+/* ---- built-in scene picker ---- */
+.scenes {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.sceneBtn {
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  border: 2.5px solid transparent;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--surface, #fff);
+  transition: transform 0.14s ease, border-color 0.16s ease;
+}
+
+.sceneBtn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sceneBtn:active { transform: scale(0.93); }
+.sceneBtn[data-on='true'] { border-color: var(--pink-500, #FF2D78); }
+
+/* The scene picker tiles follow the dark surface like every other card. */
+:root[data-theme='dark'] .sceneBtn { background: #2C1F27; }

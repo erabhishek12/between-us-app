@@ -1,0 +1,803 @@
+{
+  "guides": [
+    {
+      "gameId": "between-us",
+      "icon": "ic-cards",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "Pick a level. Each one has its own deck of sixty cards.",
+          "hi": "एक लेवल चुनो। हर लेवल का अपना साठ कार्ड का डेक है।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "Take turns flipping. Whoever flips the card does NOT do the task.",
+          "hi": "बारी-बारी कार्ड पलटो। जो पलटेगा वो टास्क नहीं करेगा।"
+        },
+        {
+          "en": "The other partner performs it. Then swap for the next card.",
+          "hi": "टास्क दूसरा पार्टनर करेगा। फिर अगले कार्ड पर बारी बदल जाएगी।"
+        },
+        {
+          "en": "Condition cards change the rules for a few rounds. They apply to both.",
+          "hi": "शर्त वाले कार्ड कुछ राउंड के लिए नियम बदल देते हैं। दोनों पर लागू।"
+        },
+        {
+          "en": "Pass any card you do not want. It costs nothing.",
+          "hi": "जो कार्ड न पसंद हो पास कर दो। कोई नुक़सान नहीं।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "tic-tac-toe",
+      "icon": "ic-xo",
+      "steps": [
+        {
+          "en": "Take turns placing your mark on the three by three grid.",
+          "hi": "बारी-बारी तीन गुणा तीन की ग्रिड पर अपना निशान लगाओ।",
+          "diagram": "grid-tap",
+          "label": {
+            "en": "Tap any empty square",
+            "hi": "कोई खाली खाना दबाओ"
+          }
+        },
+        {
+          "en": "First to line up three in a row wins the round.",
+          "hi": "जो पहले तीन एक लाइन में कर ले, वो राउंड जीतेगा।"
+        },
+        {
+          "en": "Best of five. The running score sits at the top.",
+          "hi": "पाँच में से जो ज़्यादा जीते। स्कोर ऊपर दिखता रहेगा।"
+        },
+        {
+          "en": "A draw is a draw. Nobody loses anything.",
+          "hi": "बराबरी बराबरी है। किसी का कुछ नहीं जाता।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "heart-match",
+      "icon": "ic-hearts",
+      "steps": [
+        {
+          "en": "All tiles start face down. Flip two on your turn.",
+          "hi": "सारे टाइल उल्टे रहेंगे। अपनी बारी में दो पलटो।",
+          "diagram": "grid-tap",
+          "label": {
+            "en": "Tap a card to flip it",
+            "hi": "कार्ड पलटने के लिए दबाओ"
+          }
+        },
+        {
+          "en": "If the two cards match, they stay face up and you get another turn.",
+          "hi": "अगर दोनों कार्ड एक जैसे हुए तो वो खुले रहेंगे और तुम्हें एक और बारी मिलेगी।"
+        },
+        {
+          "en": "If not, they flip back. Remember where they were.",
+          "hi": "नहीं मिले तो वापस पलट जाएँगे। याद रखो कहाँ थे।"
+        },
+        {
+          "en": "Clear the whole board together. Moves and time are tracked.",
+          "hi": "पूरा बोर्ड साथ में साफ़ करो। चालें और समय गिने जाएँगे।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "know-me",
+      "icon": "ic-quiz",
+      "steps": [
+        {
+          "en": "One of you answers a question about yourself, privately.",
+          "hi": "एक पार्टनर अपने बारे में जवाब देगा, चुपके से।"
+        },
+        {
+          "en": "Pass the device. The other guesses what was written.",
+          "hi": "फ़ोन दूसरे को दो। वो अंदाज़ा लगाएगा कि क्या लिखा है।"
+        },
+        {
+          "en": "Both answers reveal side by side. Then swap roles.",
+          "hi": "दोनों जवाब साथ-साथ खुलेंगे। फिर बारी बदल जाएगी।"
+        },
+        {
+          "en": "The score is just for fun. It is not a compatibility rating.",
+          "hi": "स्कोर सिर्फ़ मज़े के लिए है। ये कोई जोड़ी का माप नहीं।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "would-you-rather",
+      "icon": "ic-fork",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "Two options appear. Both of you pick privately.",
+          "hi": "दो ऑप्शन आएँगे। दोनों अलग-अलग चुनो।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "Answers reveal together. You find out if you matched.",
+          "hi": "जवाब एक साथ खुलेंगे। पता चलेगा मैच हुआ या नहीं।"
+        },
+        {
+          "en": "Talk about any answer that surprised you.",
+          "hi": "जो जवाब चौंकाए, उस पर बात करो।"
+        },
+        {
+          "en": "Tap Next for a new pair whenever you are ready.",
+          "hi": "तैयार हो तो अगली जोड़ी के लिए Next दबाओ।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "truth-or-challenge",
+      "icon": "ic-truth",
+      "steps": [
+        {
+          "en": "Choose Truth or Challenge for your turn.",
+          "hi": "अपनी बारी में Truth या Challenge चुनो।"
+        },
+        {
+          "en": "Truth means answer honestly. Challenge means do the task.",
+          "hi": "Truth मतलब सच बोलो। Challenge मतलब वो काम करो।"
+        },
+        {
+          "en": "Turn passes to the other partner after each one.",
+          "hi": "हर बार के बाद बारी दूसरे पार्टनर की।"
+        },
+        {
+          "en": "Pass is always available and costs nothing.",
+          "hi": "पास करना हमेशा चलेगा, कोई नुक़सान नहीं।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "love-dice",
+      "icon": "ic-dice",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "Tap Roll. Two dice tumble and settle.",
+          "hi": "Roll दबाओ। दोनों पासे घूमकर रुकेंगे।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "One die gives the action, the other gives the place.",
+          "hi": "एक पासा काम बताएगा, दूसरा जगह।"
+        },
+        {
+          "en": "Read the pair as one instruction, then the roller does it.",
+          "hi": "दोनों को मिलाकर पढ़ो, फिर रोल करने वाला वही करेगा।"
+        },
+        {
+          "en": "Roll again to swap who acts.",
+          "hi": "दोबारा रोल करो, बारी बदल जाएगी।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "brain-battle",
+      "icon": "ic-brain",
+      "steps": [
+        {
+          "en": "Questions appear one at a time with a countdown.",
+          "hi": "सवाल एक-एक करके आएँगे, साथ में उल्टी गिनती।"
+        },
+        {
+          "en": "Answer fast for a speed bonus. Streaks add more points.",
+          "hi": "जल्दी जवाब दो तो स्पीड बोनस। लगातार सही पर और पॉइंट।"
+        },
+        {
+          "en": "A wrong answer only resets your streak. No points are lost.",
+          "hi": "ग़लत जवाब से सिर्फ़ स्ट्रीक टूटेगी। पॉइंट नहीं कटेंगे।"
+        },
+        {
+          "en": "It gets harder as you go. It is a game, nothing more.",
+          "hi": "आगे बढ़ने पर मुश्किल होता जाएगा। ये बस एक खेल है।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "couple-puzzle",
+      "icon": "ic-puzzle",
+      "steps": [
+        {
+          "en": "Choose one of the built-in pictures, or use a photo of your own.",
+          "hi": "दी हुई तस्वीरों में से एक चुनो, या अपनी कोई फ़ोटो लगाओ।"
+        },
+        {
+          "en": "Pick a photo and a grid size, from three by three upward.",
+          "hi": "एक फ़ोटो और ग्रिड साइज़ चुनो, तीन गुणा तीन से ऊपर।"
+        },
+        {
+          "en": "Drag the pieces into place. They snap when close.",
+          "hi": "टुकड़ों को खींचकर जगह पर रखो। पास आने पर अपने आप जुड़ेंगे।",
+          "diagram": "grid-tap",
+          "label": {
+            "en": "Tap one piece, then another to swap",
+            "hi": "एक टुकड़ा दबाओ, फिर दूसरा — बदल जाएँगे"
+          }
+        },
+        {
+          "en": "Use one of your own memory photos to make it personal.",
+          "hi": "अपनी कोई याद वाली फ़ोटो लो तो और मज़ा आएगा।"
+        },
+        {
+          "en": "There is no timer. Finish it together.",
+          "hi": "कोई टाइमर नहीं। साथ में पूरा करो।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "draw-together",
+      "icon": "ic-draw",
+      "steps": [
+        {
+          "en": "One of you gets a word. Draw it on the shared canvas.",
+          "hi": "एक को शब्द मिलेगा। साझा कैनवस पर उसे बनाओ।"
+        },
+        {
+          "en": "The other guesses out loud while you draw.",
+          "hi": "दूसरा बनाते-बनाते ज़ोर से अंदाज़ा लगाएगा।"
+        },
+        {
+          "en": "Swap roles after each word. Six colours and three brushes.",
+          "hi": "हर शब्द के बाद बारी बदलो। छह रंग और तीन ब्रश हैं।"
+        },
+        {
+          "en": "This one needs two devices, so it is long-distance only.",
+          "hi": "इसके लिए दो डिवाइस चाहिए, इसलिए ये सिर्फ़ दूर वाले मोड में है।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "confession-cherry",
+      "icon": "ic-never",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "One partner reads the statement aloud from the screen.",
+          "hi": "एक पार्टनर स्क्रीन पर लिखा वाक्य ज़ोर से पढ़ेगा।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "Both of you answer at the same time. Done it, or never.",
+          "hi": "दोनों एक साथ जवाब दो। किया है या कभी नहीं।"
+        },
+        {
+          "en": "Whoever has done it tells the story. That is the whole point.",
+          "hi": "जिसने किया है वो पूरी कहानी सुनाएगा। मज़ा इसी में है।"
+        },
+        {
+          "en": "Tap Next for a new one. Pass anything you do not want to answer.",
+          "hi": "अगले के लिए Next दबाओ। जो न पसंद हो पास कर दो।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "dare-me",
+      "icon": "ic-dare",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "Flip a card. The person who flipped it does NOT perform it.",
+          "hi": "कार्ड पलटो। जिसने पलटा है वो डेयर नहीं करेगा।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "Your partner performs the dare instead.",
+          "hi": "डेयर तुम्हारा पार्टनर करेगा।"
+        },
+        {
+          "en": "Mark it Done or Pass. Both give the same points.",
+          "hi": "Done या Pass दबाओ। दोनों में बराबर पॉइंट।"
+        },
+        {
+          "en": "Turn passes to the other partner.",
+          "hi": "फिर बारी दूसरे की।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "spin-the-heart",
+      "icon": "ic-roulette",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "Tap Spin. The first wheel picks whose turn it is.",
+          "hi": "Spin दबाओ। पहला पहिया बताएगा बारी किसकी है।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "The second picks the action, the third picks the place.",
+          "hi": "दूसरा पहिया काम बताएगा, और तीसरा पहिया जगह बताएगा।"
+        },
+        {
+          "en": "Read the whole line out loud, then do exactly what it says.",
+          "hi": "पूरी लाइन ज़ोर से पढ़ो, फिर ठीक वही करो जो उसमें लिखा है।"
+        },
+        {
+          "en": "Spin again for a new combination whenever you want.",
+          "hi": "जब चाहो दोबारा घुमाकर नया कॉम्बिनेशन लो।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "scene-setter",
+      "icon": "ic-truthdare",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "Draw a scene. It gives a place, a role for each of you, and a first line.",
+          "hi": "एक सीन निकालो। उसमें जगह, दोनों के रोल और पहली लाइन मिलेगी।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "Decide who takes which role, then stay in character.",
+          "hi": "तय करो कौन सा रोल किसका, फिर उसी किरदार में रहो।"
+        },
+        {
+          "en": "Play the scene for as long as it stays fun. No timer.",
+          "hi": "जब तक मज़ा आए सीन चलाओ। कोई टाइमर नहीं।"
+        },
+        {
+          "en": "Draw a new scene whenever you want.",
+          "hi": "जब चाहो नया सीन निकाल लो।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "truth-or-tease",
+      "icon": "ic-kiss",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "The asking partner picks Truth or Tease for the other.",
+          "hi": "पूछने वाला दूसरे के लिए Truth या Tease चुनेगा।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "Truth means answer honestly. Tease means do the action.",
+          "hi": "Truth मतलब सच बोलो। Tease मतलब वो काम करो।"
+        },
+        {
+          "en": "Refusing is allowed, always, and costs nothing.",
+          "hi": "मना करना हमेशा चलेगा, कोई नुक़सान नहीं।"
+        },
+        {
+          "en": "Swap roles every round.",
+          "hi": "हर राउंड में बारी बदलो।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "passion-dice",
+      "icon": "ic-dice",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "Tap Roll. Both dice tumble and settle.",
+          "hi": "Roll दबाओ। दोनों पासे घूमकर रुकेंगे।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "Read the pair as one instruction.",
+          "hi": "दोनों को मिलाकर एक निर्देश बनेगा।"
+        },
+        {
+          "en": "Whoever rolled does it to their partner.",
+          "hi": "जिसने रोल किया, वो अपने पार्टनर के साथ वही करेगा।"
+        },
+        {
+          "en": "Roll again to swap who acts.",
+          "hi": "दोबारा रोल करो और बारी बदल जाएगी।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "blush-quiz",
+      "icon": "ic-hot",
+      "heatBands": [
+        "soft",
+        "sensual",
+        "wild"
+      ],
+      "steps": [
+        {
+          "en": "A question appears with four options. Both answer privately.",
+          "hi": "चार ऑप्शन के साथ सवाल आएगा। दोनों अलग-अलग जवाब दो।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "Answers reveal together. Matching answers score double.",
+          "hi": "जवाब एक साथ खुलेंगे। मैच हुए तो डबल पॉइंट।"
+        },
+        {
+          "en": "Talk about any answer that surprised you. That is the real game.",
+          "hi": "जो जवाब चौंकाए उस पर बात करो। असली खेल यही है।"
+        },
+        {
+          "en": "Ten questions per round.",
+          "hi": "एक राउंड में दस सवाल।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "connect-four",
+      "icon": "ic-connect4",
+      "steps": [
+        {
+          "en": "Tap a column. Your piece drops to the lowest free slot.",
+          "hi": "कोई कॉलम दबाओ। तुम्हारा सिक्का सबसे नीचे खाली जगह पर गिरेगा।",
+          "diagram": "columns",
+          "label": {
+            "en": "Tap the column bar on top",
+            "hi": "ऊपर कॉलम बार दबाओ"
+          }
+        },
+        {
+          "en": "Get four of your colour in a row — across, down, or diagonally.",
+          "hi": "अपने रंग के चार एक लाइन में लाओ — आड़े, खड़े, या तिरछे।"
+        },
+        {
+          "en": "Turns alternate after every drop. If the board fills with no four, it is a draw.",
+          "hi": "हर चाल के बाद बारी बदलती है। बोर्ड भर गया और चार नहीं बने तो बराबरी।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "dots-boxes",
+      "icon": "ic-dots",
+      "steps": [
+        {
+          "en": "Tap the gap between two dots to draw a line there.",
+          "hi": "दो बिंदुओं के बीच की जगह दबाओ, वहाँ लाइन खिंच जाएगी।",
+          "diagram": "grid-tap",
+          "label": {
+            "en": "Tap between two dots",
+            "hi": "दो बिंदुओं के बीच दबाओ"
+          }
+        },
+        {
+          "en": "Draw the fourth side of a box and it becomes yours — and you get another turn.",
+          "hi": "किसी डिब्बे की चौथी लाइन तुमने खींची तो वो डिब्बा तुम्हारा — और एक बारी और मिलेगी।"
+        },
+        {
+          "en": "Your captured boxes show your picture, so the finished board is yours and theirs.",
+          "hi": "जीते हुए डिब्बों पर तुम्हारी फ़ोटो आ जाती है, तो पूरा बोर्ड तुम दोनों का दिखता है।"
+        },
+        {
+          "en": "When every box is closed, whoever has more wins.",
+          "hi": "सारे डिब्बे बंद हो जाने पर जिसके ज़्यादा, वो जीता।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "what-was-there",
+      "icon": "ic-tray",
+      "steps": [
+        {
+          "en": "Pick a level. Easy shows 3 things for 5 seconds, hard shows 6 for 3 seconds.",
+          "hi": "लेवल चुनो। आसान में 3 चीज़ें 5 सेकंड, मुश्किल में 6 चीज़ें 3 सेकंड।",
+          "diagram": "pick-band",
+          "label": {
+            "en": "Tap a level to start",
+            "hi": "शुरू करने के लिए लेवल दबाओ"
+          }
+        },
+        {
+          "en": "A tray appears with a countdown. Look carefully — it disappears when the timer hits zero.",
+          "hi": "ट्रे दिखेगी और गिनती चलेगी। ध्यान से देखो — समय ख़त्म होते ही ग़ायब हो जाएगी।"
+        },
+        {
+          "en": "Then pick out everything you saw from a bigger set of options.",
+          "hi": "फिर ज़्यादा चीज़ों में से वो चुनो जो तुमने देखी थीं।",
+          "diagram": "grid-tap",
+          "label": {
+            "en": "Tap each one you remember",
+            "hi": "जो याद हैं वो सब दबाओ"
+          }
+        },
+        {
+          "en": "A wrong pick cancels a right one, so only choose what you are sure about. Five rounds in all.",
+          "hi": "एक ग़लत चुनाव एक सही को काट देता है, इसलिए वही चुनो जिसका यक़ीन हो। कुल पाँच राउंड।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    },
+    {
+      "gameId": "catch-the-feels",
+      "icon": "ic-catch",
+      "steps": [
+        {
+          "en": "Things fall from the top. Tap each one before it reaches the bottom.",
+          "hi": "ऊपर से चीज़ें गिरेंगी। नीचे पहुँचने से पहले हर एक को दबाओ।",
+          "diagram": "tap-card",
+          "label": {
+            "en": "Tap the falling objects",
+            "hi": "गिरती चीज़ों को दबाओ"
+          }
+        },
+        {
+          "en": "Rarer things are worth more. Five in a row doubles your points, ten in a row triples them.",
+          "hi": "जो कम मिलती हैं उनके ज़्यादा पॉइंट। लगातार पाँच पर दुगुने, दस पर तिगुने।"
+        },
+        {
+          "en": "Never tap a bomb. Each one costs a life and you only have three.",
+          "hi": "बम कभी मत दबाना। हर बम एक जान लेता है और तुम्हारे पास सिर्फ़ तीन हैं।"
+        },
+        {
+          "en": "Missing a good item is free — only bombs hurt. The round lasts 45 seconds.",
+          "hi": "कोई अच्छी चीज़ छूट जाए तो कोई नुक़सान नहीं — सिर्फ़ बम से नुक़सान है। राउंड 45 सेकंड का है।"
+        },
+        {
+          "en": "Long distance: you both get the exact same falling sequence, then compare scores.",
+          "hi": "दूर से खेलो तो दोनों को बिलकुल एक जैसी चीज़ें गिरेंगी, फिर स्कोर मिलाओ।"
+        },
+        {
+          "en": "Send a sticker or a message any time — the two buttons at the bottom right. Your partner sees it instantly.",
+          "hi": "कभी भी स्टिकर या संदेश भेजो — नीचे दाईं तरफ़ दो बटन हैं। पार्टनर को तुरंत दिख जाएगा।",
+          "diagram": "reactions",
+          "label": {
+            "en": "Stickers and messages",
+            "hi": "स्टिकर और संदेश"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "between-us-desktop",
+  "productName": "Between Us",
+  "version": "1.0.0",
+  "description": "Games, notes and moments for two - on your desktop.",
+  "author": {
+    "name": "Abhishek Kumar",
+    "email": "naturelensbyabhi@gmail.com"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "main.cjs",
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "scripts": {
+    "start": "electron .",
+    "start:virtual": "xvfb-run -a --server-args=\"-screen 0 1400x1000x24\" electron . --no-sandbox",
+    "pack:linux": "electron-builder --linux AppImage deb --x64",
+    "pack:win": "electron-builder --win nsis portable --x64"
+  },
+  "build": {
+    "appId": "in.erabhi.betweenus.desktop",
+    "productName": "Between Us",
+    "copyright": "Copyright 2026 Abhishek Kumar",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "desktop.css",
+      "splash.html",
+      "offline.html",
+      "build/icon.png",
+      "app/**/*"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Between Us",
+      "artifactName": "Between-Us-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Between-Us-Portable-${version}.${ext}"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "build/icon.png",
+      "category": "Game",
+      "synopsis": "Games, notes and moments for two.",
+      "description": "Between Us - games, notes and moments for two.",
+      "artifactName": "Between-Us-${version}-${arch}.${ext}",
+      "maintainer": "Abhishek Kumar <naturelensbyabhi@gmail.com>"
+    }
+  },
+  "homepage": "https://beetween-us.netlify.app/"
+}

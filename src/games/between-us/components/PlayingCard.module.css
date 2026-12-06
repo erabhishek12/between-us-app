@@ -1,0 +1,245 @@
+/**
+ * PlayingCard.module.css — the physical card object.
+ *
+ * Rules from 3D.md and CARD-SYSTEM.md:
+ *  - front and back use the SAME image asset (one network request)
+ *  - the back is blurred + masked so nothing leaks before the flip
+ *  - the deck rests showing the BACK, so .card-back is rotateY(0)
+ *  - real edges and a separate shadow element: never animate box-shadow
+ */
+
+.scene {
+  perspective: var(--perspective);
+  perspective-origin: 50% 42%;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.card {
+  position: relative;
+  width: min(78vw, 42vh * 0.667, 340px);
+  aspect-ratio: var(--card-aspect);
+  transform-style: preserve-3d;
+  container-type: inline-size;
+  cursor: pointer;
+  transition: transform var(--dur-base) var(--ease-out-soft);
+}
+
+.card:focus-visible { outline-offset: 8px; }
+
+/* Shadow is its own element so it can be transformed, never box-shadow-animated. */
+.shadow {
+  position: absolute;
+  inset: auto 8% -6% 8%;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(214, 110, 150, 0.42), transparent 72%);
+  filter: blur(9px);
+  transform: translateZ(-40px);
+  transition: opacity var(--dur-base) var(--ease-standard),
+              transform var(--dur-base) var(--ease-standard);
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform var(--dur-flip) var(--ease-card);
+}
+
+/* The deck rests showing the back. Reversing these leaks the challenge. */
+.inner[data-flipped='true'] { transform: rotateY(180deg); }
+
+.face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+  box-shadow: var(--sh-lg);
+}
+
+.back { transform: rotateY(0deg); }
+.front { transform: rotateY(180deg); }
+
+.art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------------------------------------------------------------- back face */
+
+.back .art {
+  filter: blur(14px) saturate(0.55) brightness(1.05) contrast(1.05);
+  transform: scale(1.18);      /* stops blur bleeding at the edges */
+  opacity: 0.55;
+}
+
+.mask {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(78% 62% at 50% 44%,
+      rgba(255, 228, 238, 0.72) 0%,
+      rgba(255, 179, 209, 0.86) 58%,
+      rgba(255, 128, 171, 0.94) 100%),
+    linear-gradient(160deg,
+      color-mix(in oklab, var(--accent) 26%, transparent) 0%,
+      transparent 46%,
+      color-mix(in oklab, var(--pink-600) 40%, transparent) 100%);
+}
+
+/* If blur is unsupported the mask alone must still occlude. */
+@supports not (filter: blur(1px)) {
+  .mask { opacity: 0.98; }
+  .back .art { opacity: 0.2; }
+}
+
+.pattern {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+      45deg, rgba(255, 255, 255, 0.14) 0 2px, transparent 2px 9px),
+    repeating-linear-gradient(
+      -45deg, rgba(255, 255, 255, 0.1) 0 2px, transparent 2px 9px);
+  mix-blend-mode: overlay;
+  opacity: 0.55;
+}
+
+.emblem {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 34cqw;
+  height: 34cqw;
+  object-fit: contain;
+  opacity: 0.92;
+  filter: drop-shadow(0 6px 14px rgba(194, 24, 91, 0.28));
+}
+
+/* --------------------------------------------------------------- front face */
+
+.frame {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--card-radius);
+  border: var(--card-frame-width) solid rgba(255, 255, 255, 0.82);
+  box-shadow: inset 0 0 0 1px rgba(255, 45, 120, 0.18);
+  pointer-events: none;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(58, 31, 43, 0.9) 0%,
+    rgba(58, 31, 43, 0.72) 26%,
+    rgba(58, 31, 43, 0.12) 56%,
+    transparent 78%
+  );
+}
+
+.sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 38%,
+    rgba(255, 255, 255, 0.3) 48%,
+    transparent 58%
+  );
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.content {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: 6cqw;
+  color: #fff;
+}
+
+.topRow {
+  position: absolute;
+  inset: 5cqw 5cqw auto 5cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--pink-700);
+  font-size: 3cqw;
+  font-weight: var(--fw-display);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+  box-shadow: var(--sh-sm);
+}
+
+.number {
+  font-family: var(--font-mono);
+  font-size: 3cqw;
+  font-weight: var(--fw-heading);
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: 6.4cqw;
+  line-height: var(--lh-tight);
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.prompt {
+  font-size: 4.4cqw;
+  font-weight: var(--fw-strong);
+  line-height: 1.42;
+  color: rgba(255, 255, 255, 0.96);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+
+.performer {
+  align-self: flex-start;
+  padding: 3px 9px;
+  border-radius: var(--r-pill);
+  font-size: 3cqw;
+  font-weight: var(--fw-display);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+  color: #fff;
+}
+.performer[data-who='she'] { background: var(--pink-500); }
+.performer[data-who='he']  { background: var(--cyan); }
+.performer[data-who='both'] { background: var(--lilac); }
+
+/* Placeholder while the 180 images are not yet dropped in. */
+.artFallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(120% 90% at 30% 20%, var(--pink-300), transparent 60%),
+    linear-gradient(160deg, var(--pink-200), var(--pink-400));
+}

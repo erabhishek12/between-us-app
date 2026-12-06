@@ -1,0 +1,140 @@
+.wrap { display: flex; flex-direction: column; gap: var(--sp-3); padding-bottom: var(--sp-6); }
+
+.head { display: flex; flex-direction: column; gap: 2px; }
+.title { font-family: var(--font-display); font-size: var(--fs-heading); color: var(--pink-700); }
+.sub { color: var(--text-muted); font-size: var(--fs-body); }
+
+.kicker {
+  font-size: var(--fs-meta); text-transform: uppercase;
+  letter-spacing: var(--tracking-meta); color: var(--text-meta);
+  font-weight: var(--fw-heading);
+}
+
+.card {
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-2);
+  padding: var(--sp-5) var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--surface); box-shadow: var(--sh-sm);
+  text-align: center;
+}
+.card > .kicker { align-self: flex-start; margin-bottom: var(--sp-1); }
+
+/* --------------------------------------------------------------- photo */
+
+.photoRing {
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2), var(--lilac-500, #C79BE8));
+  box-shadow: var(--sh-accent);
+}
+.photo {
+  display: block;
+  width: 132px; height: 132px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--surface);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: var(--fs-heading);
+  color: var(--pink-700);
+  margin-top: var(--sp-2);
+}
+.role { font-size: var(--fs-body); color: var(--accent); font-weight: var(--fw-heading); }
+.place { font-size: var(--fs-meta); color: var(--text-meta); }
+
+.stats {
+  display: flex; gap: var(--sp-5);
+  margin: var(--sp-3) 0 var(--sp-1);
+}
+.stats span {
+  display: flex; flex-direction: column; align-items: center;
+  font-size: var(--fs-meta); color: var(--text-meta);
+}
+.stats b {
+  font-family: var(--font-display); font-size: var(--fs-title);
+  color: var(--accent); line-height: 1.1;
+}
+
+.bio {
+  font-size: var(--fs-body);
+  color: var(--text-muted);
+  line-height: 1.65;
+  text-align: left;
+  margin-top: var(--sp-1);
+}
+
+/* --------------------------------------------------------------- links */
+
+.links { display: flex; flex-direction: column; gap: 2px; width: 100%; }
+
+.link {
+  display: flex; align-items: center; gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-2);
+  border-radius: var(--r-sm);
+  text-align: left;
+}
+@media (hover: hover) and (pointer: fine) {
+  .link:hover { background: var(--surface-tint); }
+}
+.link:active { transform: scale(0.99); }
+
+.linkText { flex: 1; display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.linkText b { font-size: var(--fs-body); color: var(--text); font-weight: var(--fw-heading); }
+.linkText small {
+  font-size: var(--fs-meta); color: var(--text-meta);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* ------------------------------------------------------------ projects */
+
+.projects { display: flex; flex-direction: column; gap: 2px; width: 100%; }
+
+.project {
+  display: flex; flex-direction: column; gap: 1px;
+  padding: var(--sp-3) var(--sp-2);
+  border-radius: var(--r-sm);
+  text-align: left;
+}
+@media (hover: hover) and (pointer: fine) {
+  .project:hover { background: var(--surface-tint); }
+}
+.projName {
+  font-family: var(--font-display); font-size: var(--fs-body);
+  color: var(--pink-700); font-weight: var(--fw-heading);
+}
+.projDesc { font-size: var(--fs-meta); color: var(--text-meta); }
+
+.allLink {
+  align-self: center;
+  margin-top: var(--sp-2);
+  font-size: var(--fs-meta); color: var(--accent);
+  font-weight: var(--fw-heading);
+  text-decoration: underline; text-underline-offset: 3px;
+}
+
+.foot {
+  text-align: center;
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  font-style: italic;
+}
+
+/* Organisation badge under the role. */
+.org {
+  display: inline-block;
+  padding: 3px var(--sp-3);
+  border-radius: var(--r-pill);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-display);
+  letter-spacing: 0.04em;
+  box-shadow: var(--sh-accent);
+}
+
+/* The chibi is a transparent sticker, so it should not be cropped to a
+   circle like a photograph — give it room and a soft tinted backdrop. */
+.photoRing { padding: 6px; }
+.photo { object-fit: contain; background: var(--surface-tint); }

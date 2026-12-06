@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline';" />
+<title>Between Us</title>
+<style>
+  :root {
+    --ink: #3A1F2B;
+    --pink: #FF2D78;
+    --pink-deep: #E22466;
+    --night: #170E13;
+    --blush: #FFF5F8;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; overflow: hidden; }
+  body {
+    background: radial-gradient(120% 90% at 20% 10%, #2A1A22 0%, var(--night) 55%, #120B0F 100%);
+    color: #FFE9F1;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    display: grid;
+    place-items: center;
+    user-select: none;
+    -webkit-app-region: drag;
+  }
+  .wrap { display: grid; place-items: center; gap: 18px; }
+  .mark { width: 96px; height: 96px; filter: drop-shadow(0 14px 30px rgba(255, 45, 120, .35)); }
+  .beat { animation: beat 2.1s ease-in-out infinite; transform-origin: 50% 50%; }
+  @keyframes beat {
+    0%, 100% { transform: scale(1); }
+    12% { transform: scale(1.10); }
+    24% { transform: scale(1); }
+    36% { transform: scale(1.06); }
+    48% { transform: scale(1); }
+  }
+  h1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: .2px;
+    font-weight: 700;
+  }
+  p { margin: 0; font-size: 13px; color: #E8B9CD; letter-spacing: .3px; }
+  .bar {
+    width: 220px; height: 4px; border-radius: 99px;
+    background: rgba(255, 255, 255, .10); overflow: hidden;
+  }
+  .bar i {
+    display: block; height: 100%; width: 40%; border-radius: 99px;
+    background: linear-gradient(90deg, var(--pink-deep), var(--pink));
+    animation: slide 1.15s ease-in-out infinite;
+  }
+  @keyframes slide {
+    0% { transform: translateX(-110%); }
+    100% { transform: translateX(280%); }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FF6BA3" />
+          <stop offset="1" stop-color="#E22466" />
+        </linearGradient>
+      </defs>
+      <g class="beat">
+        <path fill="url(#g)" d="M50 88C24 70 8 56 8 38.5A20.5 20.5 0 0 1 50 29a20.5 20.5 0 0 1 42 9.5C92 56 76 70 50 88Z" />
+      </g>
+    </svg>
+    <div>
+      <h1>Between Us</h1>
+      <p>games, notes and moments for two</p>
+    </div>
+    <div class="bar"><i></i></div>
+  </div>
+</body>
+</html>

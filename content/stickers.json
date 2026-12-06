@@ -1,0 +1,508 @@
+{
+  "_generated": "plugins/stickers-plugin.mjs — do not edit by hand",
+  "dir": "/assets/stickers",
+  "categories": [
+    {
+      "id": "all",
+      "en": "Stickers",
+      "hi": "स्टिकर"
+    },
+    {
+      "id": "romantic",
+      "en": "Romantic",
+      "hi": "रोमांटिक"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "14",
+      "file": "14.webm",
+      "category": "all",
+      "en": "14",
+      "hi": "14",
+      "render": "video",
+      "animated": true,
+      "bytes": 91182
+    },
+    {
+      "id": "41",
+      "file": "41.webm",
+      "category": "all",
+      "en": "41",
+      "hi": "41",
+      "render": "video",
+      "animated": true,
+      "bytes": 46930
+    },
+    {
+      "id": "STK-20250218-WA0052",
+      "file": "STK-20250218-WA0052.webp",
+      "category": "all",
+      "en": "STK 20250218 WA0052",
+      "hi": "STK 20250218 WA0052",
+      "render": "image",
+      "animated": true,
+      "bytes": 13784
+    },
+    {
+      "id": "STK-20250504-WA0013",
+      "file": "STK-20250504-WA0013.webp",
+      "category": "all",
+      "en": "STK 20250504 WA0013",
+      "hi": "STK 20250504 WA0013",
+      "render": "image",
+      "animated": true,
+      "bytes": 186668
+    },
+    {
+      "id": "STK-20250505-WA0028",
+      "file": "STK-20250505-WA0028.webp",
+      "category": "all",
+      "en": "STK 20250505 WA0028",
+      "hi": "STK 20250505 WA0028",
+      "render": "image",
+      "animated": true,
+      "bytes": 68870
+    },
+    {
+      "id": "STK-20250514-WA0036",
+      "file": "STK-20250514-WA0036.webp",
+      "category": "all",
+      "en": "STK 20250514 WA0036",
+      "hi": "STK 20250514 WA0036",
+      "render": "image",
+      "animated": true,
+      "bytes": 30954
+    },
+    {
+      "id": "STK-20250520-WA0018",
+      "file": "STK-20250520-WA0018.webp",
+      "category": "all",
+      "en": "STK 20250520 WA0018",
+      "hi": "STK 20250520 WA0018",
+      "render": "image",
+      "animated": true,
+      "bytes": 53830
+    },
+    {
+      "id": "STK-20250521-WA0006",
+      "file": "STK-20250521-WA0006.webp",
+      "category": "all",
+      "en": "STK 20250521 WA0006",
+      "hi": "STK 20250521 WA0006",
+      "render": "image",
+      "animated": true,
+      "bytes": 175502
+    },
+    {
+      "id": "STK-20250524-WA0054",
+      "file": "STK-20250524-WA0054.webp",
+      "category": "all",
+      "en": "STK 20250524 WA0054",
+      "hi": "STK 20250524 WA0054",
+      "render": "image",
+      "animated": true,
+      "bytes": 23566
+    },
+    {
+      "id": "STK-20251009-WA0003",
+      "file": "STK-20251009-WA0003.webp",
+      "category": "all",
+      "en": "STK 20251009 WA0003",
+      "hi": "STK 20251009 WA0003",
+      "render": "image",
+      "animated": true,
+      "bytes": 100576
+    },
+    {
+      "id": "STK-20251023-WA0002",
+      "file": "STK-20251023-WA0002.webp",
+      "category": "all",
+      "en": "STK 20251023 WA0002",
+      "hi": "STK 20251023 WA0002",
+      "render": "image",
+      "animated": true,
+      "bytes": 88646
+    },
+    {
+      "id": "STK-20260207-WA0030",
+      "file": "STK-20260207-WA0030.webp",
+      "category": "all",
+      "en": "STK 20260207 WA0030",
+      "hi": "STK 20260207 WA0030",
+      "render": "image",
+      "animated": true,
+      "bytes": 55996
+    },
+    {
+      "id": "STK-20260614-WA0001",
+      "file": "STK-20260614-WA0001.webp",
+      "category": "all",
+      "en": "STK 20260614 WA0001",
+      "hi": "STK 20260614 WA0001",
+      "render": "image",
+      "animated": true,
+      "bytes": 167180
+    },
+    {
+      "id": "STK-20260614-WA0002",
+      "file": "STK-20260614-WA0002.webp",
+      "category": "all",
+      "en": "STK 20260614 WA0002",
+      "hi": "STK 20260614 WA0002",
+      "render": "image",
+      "animated": true,
+      "bytes": 166206
+    },
+    {
+      "id": "STK-20260614-WA0004",
+      "file": "STK-20260614-WA0004.webp",
+      "category": "all",
+      "en": "STK 20260614 WA0004",
+      "hi": "STK 20260614 WA0004",
+      "render": "image",
+      "animated": true,
+      "bytes": 160584
+    },
+    {
+      "id": "STK-20260614-WA0005",
+      "file": "STK-20260614-WA0005.webp",
+      "category": "all",
+      "en": "STK 20260614 WA0005",
+      "hi": "STK 20260614 WA0005",
+      "render": "image",
+      "animated": true,
+      "bytes": 295214
+    },
+    {
+      "id": "STK-20260614-WA0006",
+      "file": "STK-20260614-WA0006.webp",
+      "category": "all",
+      "en": "STK 20260614 WA0006",
+      "hi": "STK 20260614 WA0006",
+      "render": "image",
+      "animated": true,
+      "bytes": 210320
+    },
+    {
+      "id": "STK-20260615-WA0007",
+      "file": "STK-20260615-WA0007.webp",
+      "category": "all",
+      "en": "STK 20260615 WA0007",
+      "hi": "STK 20260615 WA0007",
+      "render": "image",
+      "animated": true,
+      "bytes": 245264
+    },
+    {
+      "id": "STK-20260702-WA0028",
+      "file": "STK-20260702-WA0028.webp",
+      "category": "all",
+      "en": "STK 20260702 WA0028",
+      "hi": "STK 20260702 WA0028",
+      "render": "image",
+      "animated": true,
+      "bytes": 228690
+    },
+    {
+      "id": "STK-20260705-WA0020",
+      "file": "STK-20260705-WA0020.webp",
+      "category": "all",
+      "en": "STK 20260705 WA0020",
+      "hi": "STK 20260705 WA0020",
+      "render": "image",
+      "animated": true,
+      "bytes": 574422
+    },
+    {
+      "id": "STK-20260716-WA0072",
+      "file": "STK-20260716-WA0072.webp",
+      "category": "all",
+      "en": "STK 20260716 WA0072",
+      "hi": "STK 20260716 WA0072",
+      "render": "image",
+      "animated": true,
+      "bytes": 146614
+    },
+    {
+      "id": "STK-20260815-WA0042",
+      "file": "STK-20260815-WA0042.webp",
+      "category": "all",
+      "en": "STK 20260815 WA0042",
+      "hi": "STK 20260815 WA0042",
+      "render": "image",
+      "animated": true,
+      "bytes": 882080
+    },
+    {
+      "id": "sticker ()",
+      "file": "sticker ().webm",
+      "category": "all",
+      "en": "Sticker ()",
+      "hi": "Sticker ()",
+      "render": "video",
+      "animated": true,
+      "bytes": 96927
+    },
+    {
+      "id": "sticker",
+      "file": "sticker.webm",
+      "category": "all",
+      "en": "Sticker",
+      "hi": "Sticker",
+      "render": "video",
+      "animated": true,
+      "bytes": 151716
+    },
+    {
+      "id": "romantic/AnimatedSticker (1)",
+      "file": "romantic/AnimatedSticker (1).tgs",
+      "category": "romantic",
+      "en": "AnimatedSticker (1)",
+      "hi": "AnimatedSticker (1)",
+      "render": "lottie",
+      "animated": true,
+      "bytes": 51094
+    },
+    {
+      "id": "romantic/AnimatedSticker (2)",
+      "file": "romantic/AnimatedSticker (2).tgs",
+      "category": "romantic",
+      "en": "AnimatedSticker (2)",
+      "hi": "AnimatedSticker (2)",
+      "render": "lottie",
+      "animated": true,
+      "bytes": 43721
+    },
+    {
+      "id": "romantic/AnimatedSticker (3)",
+      "file": "romantic/AnimatedSticker (3).tgs",
+      "category": "romantic",
+      "en": "AnimatedSticker (3)",
+      "hi": "AnimatedSticker (3)",
+      "render": "lottie",
+      "animated": true,
+      "bytes": 47304
+    },
+    {
+      "id": "romantic/AnimatedSticker (4)",
+      "file": "romantic/AnimatedSticker (4).tgs",
+      "category": "romantic",
+      "en": "AnimatedSticker (4)",
+      "hi": "AnimatedSticker (4)",
+      "render": "lottie",
+      "animated": true,
+      "bytes": 52126
+    },
+    {
+      "id": "romantic/AnimatedSticker",
+      "file": "romantic/AnimatedSticker.tgs",
+      "category": "romantic",
+      "en": "AnimatedSticker",
+      "hi": "AnimatedSticker",
+      "render": "lottie",
+      "animated": true,
+      "bytes": 55862
+    },
+    {
+      "id": "romantic/dfgdf",
+      "file": "romantic/dfgdf.webm",
+      "category": "romantic",
+      "en": "Dfgdf",
+      "hi": "Dfgdf",
+      "render": "video",
+      "animated": true,
+      "bytes": 172984
+    },
+    {
+      "id": "romantic/dfggb",
+      "file": "romantic/dfggb.webm",
+      "category": "romantic",
+      "en": "Dfggb",
+      "hi": "Dfggb",
+      "render": "video",
+      "animated": true,
+      "bytes": 233591
+    },
+    {
+      "id": "romantic/fg",
+      "file": "romantic/fg.webm",
+      "category": "romantic",
+      "en": "Fg",
+      "hi": "Fg",
+      "render": "video",
+      "animated": true,
+      "bytes": 238382
+    },
+    {
+      "id": "romantic/fgdfg",
+      "file": "romantic/fgdfg.webm",
+      "category": "romantic",
+      "en": "Fgdfg",
+      "hi": "Fgdfg",
+      "render": "video",
+      "animated": true,
+      "bytes": 159763
+    },
+    {
+      "id": "romantic/fgfd",
+      "file": "romantic/fgfd.webm",
+      "category": "romantic",
+      "en": "Fgfd",
+      "hi": "Fgfd",
+      "render": "video",
+      "animated": true,
+      "bytes": 150915
+    },
+    {
+      "id": "romantic/sticker (1)",
+      "file": "romantic/sticker (1).webm",
+      "category": "romantic",
+      "en": "Sticker (1)",
+      "hi": "Sticker (1)",
+      "render": "video",
+      "animated": true,
+      "bytes": 34229
+    },
+    {
+      "id": "romantic/sticker (10)",
+      "file": "romantic/sticker (10).webm",
+      "category": "romantic",
+      "en": "Sticker (10)",
+      "hi": "Sticker (10)",
+      "render": "video",
+      "animated": true,
+      "bytes": 111357
+    },
+    {
+      "id": "romantic/sticker (11)",
+      "file": "romantic/sticker (11).webm",
+      "category": "romantic",
+      "en": "Sticker (11)",
+      "hi": "Sticker (11)",
+      "render": "video",
+      "animated": true,
+      "bytes": 158316
+    },
+    {
+      "id": "romantic/sticker (12)",
+      "file": "romantic/sticker (12).webm",
+      "category": "romantic",
+      "en": "Sticker (12)",
+      "hi": "Sticker (12)",
+      "render": "video",
+      "animated": true,
+      "bytes": 162561
+    },
+    {
+      "id": "romantic/sticker (13)",
+      "file": "romantic/sticker (13).webm",
+      "category": "romantic",
+      "en": "Sticker (13)",
+      "hi": "Sticker (13)",
+      "render": "video",
+      "animated": true,
+      "bytes": 160897
+    },
+    {
+      "id": "romantic/sticker (2)",
+      "file": "romantic/sticker (2).webm",
+      "category": "romantic",
+      "en": "Sticker (2)",
+      "hi": "Sticker (2)",
+      "render": "video",
+      "animated": true,
+      "bytes": 122793
+    },
+    {
+      "id": "romantic/sticker (3)",
+      "file": "romantic/sticker (3).webm",
+      "category": "romantic",
+      "en": "Sticker (3)",
+      "hi": "Sticker (3)",
+      "render": "video",
+      "animated": true,
+      "bytes": 102826
+    },
+    {
+      "id": "romantic/sticker (4)",
+      "file": "romantic/sticker (4).webm",
+      "category": "romantic",
+      "en": "Sticker (4)",
+      "hi": "Sticker (4)",
+      "render": "video",
+      "animated": true,
+      "bytes": 50448
+    },
+    {
+      "id": "romantic/sticker (5)",
+      "file": "romantic/sticker (5).webm",
+      "category": "romantic",
+      "en": "Sticker (5)",
+      "hi": "Sticker (5)",
+      "render": "video",
+      "animated": true,
+      "bytes": 34229
+    },
+    {
+      "id": "romantic/sticker (6)",
+      "file": "romantic/sticker (6).webm",
+      "category": "romantic",
+      "en": "Sticker (6)",
+      "hi": "Sticker (6)",
+      "render": "video",
+      "animated": true,
+      "bytes": 122793
+    },
+    {
+      "id": "romantic/sticker (7)",
+      "file": "romantic/sticker (7).webm",
+      "category": "romantic",
+      "en": "Sticker (7)",
+      "hi": "Sticker (7)",
+      "render": "video",
+      "animated": true,
+      "bytes": 102826
+    },
+    {
+      "id": "romantic/sticker (8)",
+      "file": "romantic/sticker (8).webm",
+      "category": "romantic",
+      "en": "Sticker (8)",
+      "hi": "Sticker (8)",
+      "render": "video",
+      "animated": true,
+      "bytes": 101768
+    },
+    {
+      "id": "romantic/sticker (9)",
+      "file": "romantic/sticker (9).webm",
+      "category": "romantic",
+      "en": "Sticker (9)",
+      "hi": "Sticker (9)",
+      "render": "video",
+      "animated": true,
+      "bytes": 48172
+    },
+    {
+      "id": "romantic/sticker",
+      "file": "romantic/sticker.webm",
+      "category": "romantic",
+      "en": "Sticker",
+      "hi": "Sticker",
+      "render": "video",
+      "animated": true,
+      "bytes": 47669
+    },
+    {
+      "id": "romantic/sticker",
+      "file": "romantic/sticker.webp",
+      "category": "romantic",
+      "en": "Sticker",
+      "hi": "Sticker",
+      "render": "image",
+      "animated": true,
+      "bytes": 29376
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+.centered {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-4);
+  height: 100%;
+  padding: var(--sp-5);
+  text-align: center;
+  overflow-y: auto;
+}
+
+.muted { color: var(--text-muted); max-width: 34ch; }
+
+.kicker {
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-display);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+  color: var(--text-meta);
+}
+
+.bandList { display: flex; flex-direction: column; gap: var(--sp-3); width: min(100%, 400px); }
+
+.bandCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-md);
+  transition: transform var(--dur-fast) var(--ease-settle), box-shadow var(--dur-fast) var(--ease-standard);
+}
+@media (hover: hover) and (pointer: fine) {
+  .bandCard:hover { transform: translateY(-3px); box-shadow: var(--sh-lg); }
+}
+.bandCard:active { transform: scale(0.99); }
+
+.bandName {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: var(--fs-heading);
+  color: var(--accent);
+}
+.bandDesc { color: var(--text-muted); font-size: var(--fs-body); }
+.bandAge {
+  position: absolute; top: var(--sp-3); right: var(--sp-3);
+  padding: 2px 8px; border-radius: var(--r-pill);
+  background: var(--accent); color: #fff;
+  font-size: var(--fs-meta); font-weight: var(--fw-display);
+}
+
+/* generic game frame */
+.frame { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+
+.topline {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: var(--sp-3); padding: var(--sp-2) var(--sp-4); flex-shrink: 0;
+}
+
+.score {
+  display: flex; align-items: center; gap: var(--sp-3);
+  font-family: var(--font-mono); font-weight: var(--fw-heading);
+  font-size: var(--fs-body); color: var(--text-muted);
+}
+
+.scoreA { color: var(--player-a); }
+.scoreB { color: var(--player-b); }
+
+.arena { flex: 1; min-height: 0; display: grid; place-items: center; padding: var(--sp-3); }
+
+.actions {
+  display: flex; gap: var(--sp-3); align-items: center;
+  padding: var(--sp-3) var(--sp-4) calc(var(--sp-4) + var(--safe-bottom));
+  flex-shrink: 0;
+}
+.actions > * { flex: 1; }
+.actions > *:last-child:not(:only-child) { flex: 0 0 auto; }
+
+/* prompt card used by all the text games */
+.promptCard {
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-4);
+  width: min(100%, 460px);
+  padding: var(--sp-8) var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-lg);
+  text-align: center;
+}
+
+.promptText {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-heading);
+  line-height: var(--lh-snug);
+  color: var(--text);
+  text-wrap: balance;
+}
+
+.tag {
+  padding: 3px 10px; border-radius: var(--r-pill);
+  background: var(--surface-sunk); color: var(--accent);
+  font-size: var(--fs-meta); font-weight: var(--fw-display);
+  text-transform: uppercase; letter-spacing: var(--tracking-meta);
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Between Us</string>
+    <string name="title_activity_main">Between Us</string>
+    <string name="package_name">in.erabhi.betweenus</string>
+    <string name="custom_url_scheme">in.erabhi.betweenus</string>
+</resources>

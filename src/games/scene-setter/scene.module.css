@@ -1,0 +1,61 @@
+.bandBtn {
+  display: grid; place-items: center;
+  width: 34px; height: 34px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+}
+
+.scene {
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-4);
+  width: min(100%, 460px);
+  padding: var(--sp-6) var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-lg);
+  text-align: center;
+}
+
+.placeTag {
+  padding: 5px 14px;
+  border-radius: var(--r-pill);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-heading);
+  text-wrap: balance;
+}
+
+.roles { display: grid; gap: var(--sp-2); width: 100%; }
+
+.role {
+  display: flex; align-items: center; gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--r-md);
+  background: var(--surface-tint);
+  text-align: left;
+}
+.roleA { box-shadow: inset 3px 0 0 var(--player-a); }
+.roleB { box-shadow: inset 3px 0 0 var(--player-b); }
+
+.roleWho {
+  display: grid; place-items: center;
+  flex-shrink: 0;
+  width: 24px; height: 24px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-display);
+  color: var(--text-muted);
+}
+
+.roleText { font-weight: var(--fw-strong); font-size: var(--fs-body-lg); }
+
+.opener {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-title);
+  color: var(--pink-700);
+  line-height: var(--lh-snug);
+  text-wrap: balance;
+}

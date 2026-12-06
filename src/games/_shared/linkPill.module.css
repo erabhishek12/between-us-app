@@ -1,0 +1,38 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 var(--sp-2);
+  height: 22px;
+  border-radius: var(--r-pill);
+  background: var(--surface-tint);
+  color: var(--text-meta);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  letter-spacing: var(--tracking-meta);
+  white-space: nowrap;
+}
+
+.pill i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-meta);
+  opacity: 0.5;
+}
+
+.on {
+  background: var(--mint-100, #D9F7EC);
+  color: var(--mint-700, #0F7B5A);
+}
+.on i {
+  background: var(--mint-500, #2ECFA0);
+  opacity: 1;
+  animation: linkPulse 1.6s ease-in-out infinite;
+}
+
+@keyframes linkPulse { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .on i { animation: none; } }
+
+/* Dark theme: the connected pill. */
+:root[data-theme='dark'] .on { background: #1F3A30; color: #8FDCB6; }

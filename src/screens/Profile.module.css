@@ -1,0 +1,143 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding-bottom: var(--sp-8);
+}
+
+.head { display: flex; align-items: center; gap: var(--sp-3); }
+.back {
+  display: grid; place-items: center;
+  width: 36px; height: 36px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+}
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-title);
+  font-weight: var(--fw-display);
+  color: var(--ink);
+}
+
+/* ------------------------------------------------------------ hero */
+.hero {
+  display: flex; align-items: center; gap: var(--sp-4);
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  background: linear-gradient(135deg, #FFE8F2, #FFD3E6);
+  box-shadow: var(--sh-md);
+}
+.avatarRing {
+  display: grid; place-items: center;
+  width: 92px; height: 92px;
+  border-radius: var(--r-pill);
+  /* White is right in light mode and glaring in dark; --card is white in
+     one and deep plum in the other, and the avatar art reads on both. */
+  background: var(--card);
+  box-shadow: var(--sh-md);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.avatar { width: 100%; height: 100%; object-fit: cover; }
+.heroText { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.heroName {
+  font-family: var(--font-display);
+  font-size: var(--fs-title);
+  font-weight: var(--fw-display);
+  color: var(--pink-700);
+}
+.heroTag { font-size: var(--fs-meta); color: var(--text-muted); }
+
+/* ------------------------------------------------------------ cards */
+.card {
+  display: flex; flex-direction: column; gap: var(--sp-3);
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+}
+.h2 {
+  font-family: var(--font-display);
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-heading);
+  color: var(--ink);
+}
+.label {
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  color: var(--text-muted);
+}
+.hint { font-size: var(--fs-meta); color: var(--text-muted); line-height: 1.5; }
+
+.input {
+  width: 100%;
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--surface-sunk);
+  font-size: var(--fs-body);
+  color: var(--ink);
+}
+.input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.ok { font-size: var(--fs-meta); color: var(--success, #2E9E6B); font-weight: var(--fw-heading); }
+.err { font-size: var(--fs-meta); color: var(--danger, #C6314B); }
+
+/* ------------------------------------------------------------ photo */
+.photoRow { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
+
+.presetGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: var(--sp-2);
+}
+.presetBtn {
+  display: grid; place-items: center;
+  padding: 4px;
+  border-radius: var(--r-md);
+  background: var(--surface-sunk);
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+.presetBtn:active { transform: scale(0.94); }
+.presetBtn img { border-radius: var(--r-pill); display: block; }
+.presetOn {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+  /* Token, not a literal: #FFE8F2 stayed light in dark mode and put a pale
+     block behind a pale avatar. --accent-tint inverts with the theme. */
+  background: var(--accent-tint);
+}
+
+/* ----------------------------------------------------------- gender */
+.genderRow { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
+.genderBtn {
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface-sunk);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  color: var(--text-muted);
+}
+.genderOn { background: var(--accent); color: #fff; }
+
+/* ---------------------------------------------------------- partner */
+.partnerRow { display: flex; align-items: center; gap: var(--sp-3); }
+.partnerPic {
+  width: 56px; height: 56px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  box-shadow: var(--sh-sm);
+  flex-shrink: 0;
+}
+.partnerText { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.partnerName { font-weight: var(--fw-heading); color: var(--ink); }
+.partnerTag { font-size: var(--fs-meta); color: var(--text-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .presetBtn { transition: none; }
+}
+
+/* Dark theme: hero wash and preset backing. */
+:root[data-theme='dark'] .hero {
+  background: linear-gradient(135deg, #3A2333, #35223A);
+}

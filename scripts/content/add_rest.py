@@ -1,0 +1,175 @@
+# -*- coding: utf-8 -*-
+import json
+
+# ---------------- TRUTH OR CHALLENGE (unbanded, party-safe) ----------------
+TOC=[
+("truth","funny","What is the most childish thing you still do?","सबसे बचकाना काम कौन सा अब भी करते हो?"),
+("truth","funny","What is your most useless talent?","तुम्हारी सबसे बेकार प्रतिभा क्या है?"),
+("truth","funny","What food do you pretend to like?","किस खाने को पसंद करने का नाटक करते हो?"),
+("truth","funny","What is the worst advice you have given?","सबसे बुरी सलाह कौन सी दी है?"),
+("truth","funny","What is the longest you have gone without a shower?","सबसे ज़्यादा कितने दिन बिना नहाए रहे हो?"),
+("truth","funny","What app do you waste the most time on?","किस ऐप पर सबसे ज़्यादा वक्त बर्बाद करते हो?"),
+("truth","funny","What lie do you tell most often?","सबसे ज़्यादा कौन सा झूठ बोलते हो?"),
+("truth","funny","Who is the last person you stalked online?","आखिरी बार ऑनलाइन किसे ढूँढा था?"),
+("truth","personal","What is something you are secretly good at?","किस चीज़ में चुपके से माहिर हो?"),
+("truth","personal","What is your biggest insecurity?","तुम्हारी सबसे बड़ी असुरक्षा क्या है?"),
+("truth","personal","When did you last cry and why?","आखिरी बार कब और क्यों रोए?"),
+("truth","personal","What is a compliment you cannot accept?","कौन सी तारीफ स्वीकार नहीं कर पाते?"),
+("truth","personal","What do you think people misunderstand about you?","लोग तुम्हारे बारे में क्या गलत समझते हैं?"),
+("truth","personal","What are you avoiding right now?","अभी किस चीज़ से बच रहे हो?"),
+("truth","personal","What would younger you be disappointed about?","छोटी उम्र का तुम किस बात से निराश होता?"),
+("truth","personal","What is your worst habit?","तुम्हारी सबसे बुरी आदत क्या है?"),
+("truth","past","What is the biggest trouble you got into as a kid?","बचपन में सबसे बड़ी मुसीबत में कैसे फँसे?"),
+("truth","past","Who was your first crush?","तुम्हारा पहला क्रश कौन था?"),
+("truth","past","What is something you have never told your parents?","माता-पिता को कभी क्या नहीं बताया?"),
+("truth","past","What is your most cringe memory?","सबसे शर्मनाक याद कौन सी है?"),
+("truth","past","What is a friendship you regret losing?","किस दोस्ती के टूटने का अफसोस है?"),
+("truth","opinion","Who in your life gives the worst advice?","तुम्हारे जीवन में सबसे बुरी सलाह कौन देता है?"),
+("truth","opinion","What trend do you not understand?","कौन सा ट्रेंड तुम्हें समझ नहीं आता?"),
+("truth","opinion","What is overrated?","किस चीज़ को ज़रूरत से ज़्यादा आँका जाता है?"),
+("truth","opinion","What is one rule you think is pointless?","कौन सा नियम बेमतलब लगता है?"),
+("truth","opinion","Would you rather be feared or forgotten?","डर पैदा करना पसंद करोगे या भुला दिया जाना?"),
+("truth","future","What do you want to be doing in five years?","पाँच साल में क्या कर रहे होना चाहते हो?"),
+("truth","future","What is on your list that you keep postponing?","तुम्हारी सूची में क्या है जो टालते रहते हो?"),
+("truth","future","What would you do with a free year?","एक साल खाली मिले तो क्या करोगे?"),
+("truth","future","Where do you want to live one day?","एक दिन कहाँ रहना चाहते हो?"),
+("challenge","physical","Do twenty jumping jacks right now.","अभी बीस जंपिंग जैक करो।"),
+("challenge","physical","Hold a plank for thirty seconds.","तीस सेकंड प्लैंक पकड़ो।"),
+("challenge","physical","Balance on one leg for a minute.","एक मिनट एक पैर पर संतुलन बनाओ।"),
+("challenge","physical","Do your best cartwheel or attempt one.","अपना सबसे अच्छा कार्टव्हील करो या कोशिश करो।"),
+("challenge","physical","Carry someone across the room.","किसी को उठाकर कमरे के उस पार ले जाओ।"),
+("challenge","silly","Speak only in questions for two minutes.","दो मिनट सिर्फ सवालों में बात करो।"),
+("challenge","silly","Talk in an accent until your next turn.","अगली बारी तक किसी लहजे में बोलो।"),
+("challenge","silly","Let someone draw on your face.","किसी को अपने चेहरे पर बनाने दो।"),
+("challenge","silly","Do a dramatic reading of the last text you got.","आखिरी आए मैसेज को नाटकीय अंदाज़ में पढ़ो।"),
+("challenge","silly","Pretend to be a news anchor describing this room.","न्यूज़ एंकर बनकर इस कमरे का वर्णन करो।"),
+("challenge","silly","Imitate someone in this room until they guess.","इस कमरे में किसी की नकल करो जब तक वो पहचान न लें।"),
+("challenge","silly","Sing your answer to the next question.","अगले सवाल का जवाब गाकर दो।"),
+("challenge","silly","Wear something backwards for three rounds.","तीन दौर तक कुछ उल्टा पहनो।"),
+("challenge","social","Text the third person in your recents something nice.","हाल की सूची में तीसरे व्यक्ति को कुछ अच्छा भेजो।"),
+("challenge","social","Post the last photo in your gallery. No caption.","गैलरी की आखिरी फोटो पोस्ट करो। कोई कैप्शन नहीं।"),
+("challenge","social","Call someone and sing happy birthday.","किसी को कॉल करके हैप्पी बर्थडे गाओ।"),
+("challenge","social","Let the group send one message from your phone.","समूह को अपने फोन से एक मैसेज भेजने दो।"),
+("challenge","social","Give everyone here a genuine compliment.","यहाँ मौजूद सबकी सच्ची तारीफ करो।"),
+("challenge","skill","Say the alphabet backwards.","उल्टा वर्णमाला बोलो।"),
+("challenge","skill","Name ten countries in twenty seconds.","बीस सेकंड में दस देशों के नाम लो।"),
+("challenge","skill","Draw the person on your left in thirty seconds.","तीस सेकंड में बाईं ओर वाले का चित्र बनाओ।"),
+("challenge","skill","Make up a four line poem about someone here.","यहाँ किसी पर चार लाइन की कविता बनाओ।"),
+("challenge","skill","Tell a story where each sentence starts with the next letter.","ऐसी कहानी सुनाओ जिसका हर वाक्य अगले अक्षर से शुरू हो।"),
+("challenge","skill","Keep a straight face while everyone tries to make you laugh.","सब हँसाने की कोशिश करेंगे, तुम्हें गंभीर रहना है।"),
+("challenge","skill","Recite something from memory.","याद से कुछ सुनाओ।"),
+("challenge","food","Eat something with no hands.","बिना हाथ लगाए कुछ खाओ।"),
+("challenge","food","Let someone else choose your next drink.","अगला पेय किसी और को चुनने दो।"),
+("challenge","food","Describe your favourite food so well everyone gets hungry.","अपना पसंदीदा खाना ऐसे बताओ कि सबको भूख लग जाए।"),
+("challenge","silly","Swap one item of clothing with someone.","किसी के साथ एक कपड़ा बदलो।"),
+]
+
+# ---------------- DRAW TOGETHER WORDS ----------------
+DW=[
+("object",1,"Ladder","सीढ़ी"),("object",1,"Kite","पतंग"),("object",1,"Bucket","बाल्टी"),
+("object",1,"Comb","कंघी"),("object",1,"Ring","अंगूठी"),("object",1,"Lamp","दीपक"),
+("object",2,"Telescope","दूरबीन"),("object",2,"Typewriter","टाइपराइटर"),("object",2,"Hourglass","रेत घड़ी"),
+("object",2,"Chandelier","झूमर"),("object",2,"Sewing machine","सिलाई मशीन"),("object",3,"Gramophone","ग्रामोफोन"),
+("object",3,"Kaleidoscope","बहुरूपदर्शक"),("object",3,"Sundial","धूप घड़ी"),
+("animal",1,"Duck","बत्तख"),("animal",1,"Frog","मेंढक"),("animal",1,"Crab","केकड़ा"),
+("animal",1,"Owl","उल्लू"),("animal",1,"Snail","घोंघा"),("animal",2,"Peacock","मोर"),
+("animal",2,"Kangaroo","कंगारू"),("animal",2,"Octopus","ऑक्टोपस"),("animal",2,"Flamingo","राजहंस"),
+("animal",3,"Chameleon","गिरगिट"),("animal",3,"Platypus","प्लैटिपस"),("animal",3,"Armadillo","आर्मडिलो"),
+("food",1,"Samosa","समोसा"),("food",1,"Mango","आम"),("food",1,"Noodles","नूडल्स"),
+("food",1,"Laddoo","लड्डू"),("food",1,"Chai","चाय"),("food",2,"Biryani","बिरयानी"),
+("food",2,"Golgappa","गोलगप्पा"),("food",2,"Ice cream cone","आइसक्रीम कोन"),("food",2,"Dosa","डोसा"),
+("food",3,"Wedding cake","शादी का केक"),("food",3,"Thali","थाली"),
+("place",1,"Beach","समुद्र तट"),("place",1,"Bridge","पुल"),("place",1,"Temple","मंदिर"),
+("place",2,"Train station","रेलवे स्टेशन"),("place",2,"Lighthouse","प्रकाश स्तंभ"),("place",2,"Market","बाज़ार"),
+("place",3,"Airport terminal","हवाई अड्डा टर्मिनल"),("place",3,"Amusement park","मनोरंजन पार्क"),
+("action",1,"Sleeping","सोना"),("action",1,"Running","दौड़ना"),("action",1,"Crying","रोना"),
+("action",2,"Juggling","करतब दिखाना"),("action",2,"Whispering","फुसफुसाना"),("action",2,"Tripping","ठोकर खाना"),
+("action",3,"Proposing","प्रस्ताव रखना"),("action",3,"Arguing","बहस करना"),("action",3,"Sneaking out","चुपके से निकलना"),
+("romance",1,"Heart hands","दिल बनाते हाथ"),("romance",1,"Rose","गुलाब"),("romance",1,"Love letter","प्रेम पत्र"),
+("romance",2,"First date","पहली मुलाकात"),("romance",2,"Slow dance","धीमा नृत्य"),("romance",2,"Holding hands","हाथ थामना"),
+("romance",3,"Long distance call","लंबी दूरी की कॉल"),("romance",3,"Airport goodbye","हवाई अड्डे पर विदाई"),
+("romance",3,"Anniversary dinner","सालगिरह का खाना"),
+("feeling",2,"Jealousy","जलन"),("feeling",2,"Relief","राहत"),("feeling",2,"Homesick","घर की याद"),
+("feeling",3,"Nostalgia","पुरानी यादें"),("feeling",3,"Butterflies","दिल की घबराहट"),("feeling",3,"Awkward silence","अजीब खामोशी"),
+("nature",1,"Rainbow","इंद्रधनुष"),("nature",1,"Cactus","नागफनी"),("nature",1,"Waterfall","झरना"),
+("nature",2,"Thunderstorm","आँधी-तूफान"),("nature",2,"Sunflower field","सूरजमुखी का खेत"),
+("nature",3,"Northern lights","ध्रुवीय ज्योति"),("nature",3,"Solar eclipse","सूर्य ग्रहण"),
+("object",1,"Suitcase","सूटकेस"),("object",2,"Camera","कैमरा"),("object",2,"Guitar","गिटार"),
+("action",2,"Cooking together","साथ खाना बनाना"),("action",2,"Video call","वीडियो कॉल"),
+("place",2,"Rooftop","छत"),("food",2,"Street food cart","ठेला"),("animal",1,"Butterfly","तितली"),
+("romance",2,"Sharing an umbrella","एक छाते में"),("feeling",2,"Surprised","हैरान"),
+]
+
+# ---------------- KNOW ME QUESTIONS ----------------
+KM=[
+("favourites","text","What is their go-to order at a restaurant?","रेस्तराँ में उनका पक्का ऑर्डर क्या होता है?"),
+("favourites","text","What colour do they wear most?","वो सबसे ज़्यादा कौन सा रंग पहनते हैं?"),
+("favourites","text","What is their favourite film they have rewatched?","कौन सी फिल्म उन्होंने बार-बार देखी है?"),
+("favourites","text","What is their favourite season?","उनका पसंदीदा मौसम कौन सा है?"),
+("favourites","text","What is their comfort drink?","उनका आरामदायक पेय क्या है?"),
+("favourites","text","Which festival do they enjoy most?","उन्हें कौन सा त्योहार सबसे अच्छा लगता है?"),
+("favourites","text","What is their favourite thing about their own city?","अपने शहर की कौन सी बात उन्हें सबसे पसंद है?"),
+("habits","text","What time do they actually wake up?","वो असल में कितने बजे उठते हैं?"),
+("habits","text","What do they do when they are bored?","बोर होने पर वो क्या करते हैं?"),
+("habits","text","What do they always leave lying around?","वो हमेशा क्या इधर-उधर छोड़ देते हैं?"),
+("habits","text","How many alarms do they set?","वो कितने अलार्म लगाते हैं?"),
+("habits","text","Do they make the bed?","क्या वो बिस्तर ठीक करते हैं?"),
+("habits","text","What do they do first when they wake up?","उठते ही सबसे पहले क्या करते हैं?"),
+("history","text","What city were they born in?","उनका जन्म किस शहर में हुआ?"),
+("history","text","What was their first job?","उनकी पहली नौकरी क्या थी?"),
+("history","text","What subject did they hate at school?","स्कूल में कौन सा विषय उन्हें बिल्कुल पसंद नहीं था?"),
+("history","text","Who was their childhood best friend?","बचपन का सबसे अच्छा दोस्त कौन था?"),
+("history","text","What was their first phone?","उनका पहला फोन कौन सा था?"),
+("history","text","What is the furthest they have travelled?","सबसे दूर वो कहाँ तक गए हैं?"),
+("feelings","text","What makes them anxious?","किस बात से उन्हें बेचैनी होती है?"),
+("feelings","text","What instantly cheers them up?","किस चीज़ से उनका मूड तुरंत ठीक हो जाता है?"),
+("feelings","text","What do they need when they are upset?","परेशान होने पर उन्हें क्या चाहिए?"),
+("feelings","text","What are they secretly proud of?","किस बात पर उन्हें चुपके से गर्व है?"),
+("feelings","text","What do they find hardest to say?","उन्हें सबसे मुश्किल क्या कहना लगता है?"),
+("feelings","text","What compliment do they never believe?","कौन सी तारीफ पर वो कभी यकीन नहीं करते?"),
+("future","text","What is on their bucket list?","उनकी इच्छा-सूची में क्या है?"),
+("future","text","What would they do with a lot of money?","बहुत पैसा मिले तो वो क्या करेंगे?"),
+("future","text","What skill do they want to learn?","कौन सा हुनर सीखना चाहते हैं?"),
+("future","text","Where do they want to travel next?","अगली बार वो कहाँ जाना चाहते हैं?"),
+("future","text","What kind of home do they picture?","वो कैसा घर सोचते हैं?"),
+("us","text","What was their first impression of you?","तुम्हारे बारे में उनकी पहली राय क्या थी?"),
+("us","text","What do they think you are best at?","वो क्या सोचते हैं तुम किसमें सबसे अच्छे हो?"),
+("us","text","What annoys them about you, honestly?","सच में तुम्हारी कौन सी बात उन्हें चिढ़ाती है?"),
+("us","text","What is their favourite thing you cook or make?","तुम्हारी बनाई कौन सी चीज़ उन्हें सबसे पसंद है?"),
+("us","text","What would they say is our best day?","वो हमारा सबसे अच्छा दिन कौन सा बताएँगे?"),
+("us","text","What do they want more of from us?","हमसे वो किस चीज़ की ज़्यादा चाहत रखते हैं?"),
+("quirks","text","What is their weirdest fear?","उनका सबसे अजीब डर क्या है?"),
+("quirks","text","What sound do they hate?","उन्हें कौन सी आवाज़ से नफरत है?"),
+("quirks","text","What is their strangest food combination?","उनका सबसे अजीब खाने का मेल क्या है?"),
+("quirks","text","What do they do when nobody is watching?","कोई न देखे तो वो क्या करते हैं?"),
+("quirks","text","What superstition do they secretly follow?","कौन सा अंधविश्वास वो चुपके से मानते हैं?"),
+("quirks","text","What is their most repeated phrase?","उनका सबसे ज़्यादा दोहराया वाक्य क्या है?"),
+("favourites","text","What is their favourite way to spend a Sunday?","रविवार बिताने का उनका पसंदीदा तरीका क्या है?"),
+("habits","text","How do they organise their phone home screen?","फोन की होम स्क्रीन वो कैसे जमाते हैं?"),
+("history","text","What is a story from their childhood they retell?","बचपन की कौन सी कहानी वो बार-बार सुनाते हैं?"),
+("feelings","text","When did they last feel really proud?","आखिरी बार उन्हें कब सच में गर्व हुआ?"),
+("future","text","What do they want to be remembered for?","वो किस बात के लिए याद किए जाना चाहते हैं?"),
+("us","text","What do they miss most when you are apart?","दूर होने पर उन्हें सबसे ज़्यादा क्या याद आता है?"),
+("quirks","text","What is the pettiest thing they care about?","सबसे छोटी कौन सी बात उन्हें मायने रखती है?"),
+("habits","text","Do they read the instructions or wing it?","वो निर्देश पढ़ते हैं या अंदाज़ से करते हैं?"),
+]
+
+def add(path, key, prefix, rows, pad=3):
+    d=json.load(open(path,encoding='utf-8'))
+    arr=d[key]; s=len(arr)
+    for i,row in enumerate(rows):
+        n=s+i+1
+        it={"id":f"{prefix}-{n:0{pad}d}"}
+        if prefix=='toc':
+            kind,cat,en,hi=row; it.update({"kind":kind,"category":cat,"en":en,"hi":hi})
+        elif prefix=='dw':
+            cat,diff,en,hi=row; it.update({"category":cat,"difficulty":diff,"en":en,"hi":hi})
+        else:
+            cat,at,en,hi=row; it.update({"category":cat,"answerType":at,"en":en,"hi":hi})
+        arr.append(it)
+    json.dump(d,open(path,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+    print(path.split('/')[-1], s,'->',len(arr))
+
+add('content/truth-or-challenge.json','items','toc',TOC)
+add('content/draw-together.words.json','words','dw',DW)
+add('content/know-me.questions.json','questions','km',KM)

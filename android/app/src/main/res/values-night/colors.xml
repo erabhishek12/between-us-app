@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mirror of values/colors.xml: —surface-top in dark mode. -->
+    <color name="surface">#1A1017</color>
+    <color name="surface_bottom">#1D131C</color>
+    <color name="colorPrimary">#FF5C96</color>
+    <color name="colorPrimaryDark">#FF7FAE</color>
+    <color name="colorAccent">#FF5C96</color>
+    <color name="splash_background">#1A1017</color>
+</resources>

@@ -1,0 +1,368 @@
+/*
+ * Chat — a full-height column: fixed header, scrolling log, fixed composer.
+ * The log is the only thing that scrolls, so the composer never walks off
+ * the bottom on a phone keyboard.
+ */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  /* Fill the viewport minus the app chrome, so the composer pins to the
+     bottom rather than following the message list. */
+  height: calc(100vh - var(--hud-height) - var(--tabbar-height) - var(--safe-bottom));
+  height: calc(100dvh - var(--hud-height) - var(--tabbar-height) - var(--safe-bottom));
+  min-height: 380px;
+  gap: var(--sp-3);
+}
+
+/* ------------------------------------------------------------- header */
+.head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding-bottom: var(--sp-2);
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+.back {
+  display: grid;
+  place-items: center;
+  width: 36px; height: 36px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  flex-shrink: 0;
+}
+.headPic {
+  width: 40px; height: 40px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  box-shadow: var(--sh-sm);
+  flex-shrink: 0;
+}
+.headText { display: flex; flex-direction: column; min-width: 0; }
+.headText b {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body);
+  color: var(--pink-700);
+}
+.online, .offline { font-size: var(--fs-meta); }
+.online  { color: var(--success); }
+.offline { color: var(--text-meta); }
+
+/* ---------------------------------------------------------------- log */
+.log {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-1) 2px;
+}
+
+.empty {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+  text-align: center;
+  color: var(--text-muted);
+  opacity: 0.7;
+  max-width: 26ch;
+  font-size: var(--fs-body);
+}
+
+/* ------------------------------------------------------------ bubbles */
+.row {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--sp-2);
+  max-width: 86%;
+  animation: pop var(--dur-base) var(--ease-out-soft);
+}
+.rowMine { align-self: flex-end; flex-direction: row; }
+
+@keyframes pop {
+  from { opacity: 0; transform: translateY(8px) scale(0.97); }
+  to   { opacity: 1; transform: none; }
+}
+
+.bubblePic {
+  width: 26px; height: 26px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.bubble {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-lg);
+  font-size: var(--fs-body);
+  line-height: var(--lh-snug);
+  word-break: break-word;
+}
+.theirs {
+  background: var(--surface);
+  color: var(--text);
+  border-bottom-left-radius: var(--r-xs);
+  box-shadow: var(--sh-sm);
+}
+.mine {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  border-bottom-right-radius: var(--r-xs);
+  box-shadow: var(--sh-accent);
+}
+.stamp {
+  font-size: 10.5px;
+  opacity: 0.7;
+  align-self: flex-end;
+}
+
+/* ------------------------------------------------------------- nudges */
+.nudgeRow { display: flex; justify-content: center; }
+.nudgeCard {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface-sunk);
+  color: var(--pink-700);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  animation: nudgeIn var(--dur-slow) var(--ease-settle);
+}
+.nudgeCard small { opacity: 0.6; font-weight: var(--fw-body); }
+
+@keyframes nudgeIn {
+  0%   { transform: scale(0.9); opacity: 0; }
+  55%  { transform: scale(1.06); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* ---------------------------------------------------------- composer */
+.composer {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-shrink: 0;
+  padding-top: var(--sp-2);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: var(--btn-height);
+  padding: 0 var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface-sunk);
+  font-size: var(--fs-body);
+  color: var(--text);
+}
+.input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.sendBtn, .missBtn {
+  display: grid;
+  place-items: center;
+  width: var(--btn-height);
+  height: var(--btn-height);
+  border-radius: var(--r-pill);
+  flex-shrink: 0;
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+.sendBtn {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: var(--sh-accent);
+}
+.sendBtn:disabled { opacity: 0.4; box-shadow: none; }
+.sendBtn:active:not(:disabled) { transform: scale(0.92); }
+
+/* The miss button pulses when it is available, so it reads as the thing to
+   press. It goes flat and quiet during the cooldown. */
+.missBtn {
+  position: relative;
+  background: linear-gradient(135deg, #FF7BAC, #FF3D86);
+  color: #fff;
+  box-shadow: var(--sh-accent);
+  animation: missPulse 2.8s var(--ease-settle) infinite;
+}
+.missBtn:active:not(:disabled) { transform: scale(0.9); }
+.missBtn:disabled {
+  background: var(--surface-sunk);
+  color: var(--text-meta);
+  box-shadow: none;
+  animation: none;
+}
+@keyframes missPulse {
+  0%, 82%, 100% { transform: scale(1); }
+  88%           { transform: scale(1.1); }
+  94%           { transform: scale(1.02); }
+}
+
+.cool {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+  background: var(--surface-sunk);
+  border-radius: var(--r-pill);
+  color: var(--text-meta);
+}
+
+/* ------------------------------------------------------------- misc */
+.err {
+  font-size: var(--fs-meta);
+  color: var(--danger);
+  text-align: center;
+  flex-shrink: 0;
+}
+.note {
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row, .nudgeCard, .missBtn { animation: none; }
+  .sendBtn, .missBtn { transition: none; }
+}
+
+/* --------------------------------------------- stickers, photos, buttons */
+
+.hiddenFile {
+  display: none;
+}
+
+.iconBtn {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  background: var(--pink-50);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.iconBtn:active { transform: scale(0.92); }
+.iconOn { background: var(--pink-200); }
+
+/*
+ * The picker is docked above the composer rather than inside it: on a phone
+ * the keyboard already owns the bottom half of the screen, and a grid nested
+ * in the input row got squashed to two visible rows.
+ */
+.stickerDock {
+  padding: 0 10px 8px;
+}
+
+/* A sticker is sent bare — wrapping a transparent PNG in a chat bubble looks
+   wrong and visually halves the sticker. */
+.stickerMsg {
+  display: grid;
+  gap: 2px;
+  justify-items: center;
+}
+
+.stickerMsg img {
+  width: 104px;
+  height: 104px;
+  object-fit: contain;
+}
+
+.stampBare {
+  font-size: 0.66rem;
+  color: var(--ink);
+  opacity: 0.5;
+}
+
+/* Photo bubbles hug the image instead of padding it like text. */
+.photoBubble {
+  padding: 5px;
+  overflow: hidden;
+}
+
+/* --------------------------------------------- delete for everyone */
+
+/*
+ * A withdrawn message. Kept in the log as a tombstone rather than removed:
+ * a message that silently vanishes reads like a sync failure, and both
+ * people should see the same thing.
+ */
+.tombstone {
+  font-style: italic;
+  opacity: 0.6;
+}
+
+.actionScrim {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  align-items: end;
+  padding: 16px;
+  background: rgba(30, 12, 20, 0.45);
+  animation: actionIn 0.15s ease;
+}
+
+@keyframes actionIn {
+  from { opacity: 0; }
+}
+
+.actionCard {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: 0 16px 44px rgba(58, 31, 43, 0.26);
+}
+
+.actionNote {
+  margin: 0 0 2px;
+  font-size: 0.9rem;
+  color: var(--ink);
+  text-align: center;
+  opacity: 0.7;
+}
+
+.actionDanger,
+.actionCancel {
+  width: 100%;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.actionDanger {
+  color: #fff;
+  background: var(--coral);
+}
+
+.actionCancel {
+  color: var(--ink);
+  background: var(--pink-50);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .actionScrim { animation: none; }
+}

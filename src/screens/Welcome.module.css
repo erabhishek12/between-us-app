@@ -1,0 +1,168 @@
+.wrap {
+  position: relative;
+min-height: 100vh;
+  min-height: 100svh;
+  display: grid; place-items: center;
+  padding: var(--sp-5) var(--sp-4);
+  background:
+    radial-gradient(900px 460px at 50% -8%, var(--pink-100), transparent 70%),
+    var(--screen-bg);
+}
+
+.langCorner {
+  position: absolute;
+  top: calc(var(--sp-3) + var(--safe-top, 0px));
+  right: var(--sp-4);
+}
+
+.card {
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-4);
+  width: min(100%, 420px);
+  padding: var(--sp-6) var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-xl);
+  text-align: center;
+}
+
+.art { width: 160px; height: 160px; object-fit: contain; }
+
+/* The dogesh scene is a wide three-character composition, not an icon. */
+.artWide {
+  width: min(100%, 300px);
+  height: auto;
+  object-fit: contain;
+}
+
+/* A small comic wobble, once, on the roast screen. */
+.artShake { animation: wobble 700ms var(--ease-settle) 1; }
+@keyframes wobble {
+  0%, 100% { transform: rotate(0deg); }
+  20%  { transform: rotate(-7deg) scale(1.04); }
+  45%  { transform: rotate(6deg) scale(1.04); }
+  70%  { transform: rotate(-3deg); }
+}
+@media (prefers-reduced-motion: reduce) { .artShake { animation: none; } }
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--fs-heading);
+  color: var(--pink-700);
+  line-height: 1.15;
+}
+.titleFun {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-2);
+  color: var(--accent);
+  line-height: 1.1;
+}
+
+.sub { color: var(--text-muted); font-size: var(--fs-body); line-height: 1.55; max-width: 30ch; }
+
+/* ------------------------------------------------------------- choices */
+
+.choices { display: flex; flex-direction: column; gap: var(--sp-3); width: 100%; }
+
+.choice {
+  display: flex; flex-direction: column; gap: 3px;
+  padding: var(--sp-4);
+  border-radius: var(--r-md);
+  text-align: left;
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+.choice:active { transform: scale(0.98); }
+
+.choiceLove {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  box-shadow: var(--sh-accent);
+}
+.choiceSolo {
+  background: var(--surface-tint);
+  color: var(--text);
+  box-shadow: inset 0 0 0 2px var(--pink-100);
+}
+
+.choiceMain { font-family: var(--font-display); font-size: var(--fs-body-lg); font-weight: var(--fw-display); }
+.choiceSub { font-size: var(--fs-meta); opacity: 0.85; }
+
+/* ------------------------------------------------------ the cute note */
+
+.noteCard {
+  position: relative;
+  width: 100%;
+  padding: var(--sp-5) var(--sp-4) var(--sp-4);
+  border-radius: var(--r-md);
+  background: linear-gradient(170deg, #FFF0F6, #FFE3EF);
+  box-shadow: var(--sh-sm);
+  /* A torn-notepaper feel without an image. */
+  rotate: -1.2deg;
+}
+
+.noteTape {
+  position: absolute;
+  top: -10px; left: 50%; translate: -50% 0;
+  width: 88px; height: 20px;
+  border-radius: 3px;
+  background: rgba(199, 155, 232, 0.55);
+  rotate: -2deg;
+}
+
+.noteText {
+  font-size: var(--fs-body-lg);
+  line-height: 1.6;
+  color: var(--pink-700);
+}
+
+.noteSign {
+  display: block;
+  margin-top: var(--sp-3);
+  font-family: var(--font-display);
+  font-size: var(--fs-body);
+  color: var(--accent);
+}
+
+/* ----------------------------------------------------------- the roast */
+
+.roastCard {
+  position: relative;
+  display: flex; flex-direction: column; gap: var(--sp-3);
+  width: 100%;
+  padding: var(--sp-5) var(--sp-4) var(--sp-4);
+  border-radius: var(--r-md);
+  background: linear-gradient(170deg, #FFF6E8, #FFEFDC);
+  box-shadow: var(--sh-sm);
+  rotate: 1deg;
+}
+
+.roastText { font-size: var(--fs-body); line-height: 1.6; color: var(--text); }
+
+.roastTape {
+  position: absolute;
+  top: -10px; left: 50%; translate: -50% 0;
+  width: 76px; height: 18px;
+  border-radius: 3px;
+  background: rgba(255, 159, 28, 0.5);
+  rotate: 2.5deg;
+}
+
+/* The disclaimer. Quiet, but never omitted. */
+.roastSign {
+  display: block;
+  padding-top: var(--sp-2);
+  border-top: 1px dashed var(--pink-100);
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  font-style: italic;
+}
+
+.backLink {
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Dark theme: the two onboarding cards are literal pastels. */
+:root[data-theme='dark'] .coupleCard { background: linear-gradient(170deg, #3A2530, #43283A); }
+:root[data-theme='dark'] .singleCard { background: linear-gradient(170deg, #3A3222, #453A26); }

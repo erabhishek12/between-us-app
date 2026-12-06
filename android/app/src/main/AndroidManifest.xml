@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      NOTE ON PERMISSIONS
+
+      INTERNET               — the app syncs with Supabase.
+      VIBRATE                — haptics; navigator.vibrate() is a no-op without it.
+      POST_NOTIFICATIONS     — Android 13+ requires this be declared AND requested
+                               at runtime before LocalNotifications can post.
+      WRITE_EXTERNAL_STORAGE — only ever needed on API <= 29. Scoped storage on
+                               Android 11+ lets us write our own files to
+                               Documents with no permission at all, and declaring
+                               it unconditionally is a Play review flag.
+      READ_MEDIA_IMAGES      — lets the user pick a photo for the puzzle/memories.
+                               Android 13 split READ_EXTERNAL_STORAGE into
+                               per-type permissions; both are declared so the
+                               same APK works from Android 7 to 16.
+      USE_BIOMETRIC / CAMERA are NOT declared — the app never takes a photo
+      directly, it uses the system picker, which needs no permission.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="false"
+        android:hardwareAccelerated="true"
+        android:largeHeap="false"
+        android:enableOnBackInvokedCallback="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:label="@string/title_activity_main"
+            android:theme="@style/AppTheme.NoActionBarLaunch"
+            android:launchMode="singleTask"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize"
+            android:screenOrientation="unspecified"
+            android:resizeableActivity="true"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode|navigation|density|fontScale">
+
+            <!-- Launcher -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!--
+              AUTH DEEP LINK (PKCE return path)
+
+              Google refuses to run OAuth inside an embedded WebView
+              (disallowed_useragent), so sign-in happens in a Custom Tab and
+              comes back through this scheme. Both the callback and the
+              /join/<code> invite link land here.
+            -->
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="betweenus" android:host="auth-callback" />
+            </intent-filter>
+
+            <!-- Invite links: betweenus://join/ABC123 -->
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="betweenus" android:host="join" />
+            </intent-filter>
+
+            <!--
+              APP LINKS (https). These only take effect once
+              https://<your-domain>/.well-known/assetlinks.json lists this
+              app's SHA-256 signing fingerprint and autoVerify is flipped to
+              true. Until then a tapped link opens the browser, which is the
+              correct, non-broken behaviour.
+            -->
+            <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="betweenus.app" android:pathPrefix="/join" />
+            </intent-filter>
+
+        </activity>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+    <!--
+      queries: Android 11+ hides installed apps unless asked for explicitly.
+      The Custom Tab and the share sheet both need to be able to see a browser
+      and receivers, otherwise Browser.open() silently does nothing.
+    -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+            <data android:mimeType="*/*" />
+        </intent>
+    </queries>
+
+</manifest>

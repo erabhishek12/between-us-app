@@ -1,0 +1,118 @@
+/*
+ * dotsBoxes.module.css
+ *
+ * The grid alternates thin (dot/edge) and thick (box) tracks, set inline as
+ * `repeat(4, 1fr 4fr) 1fr`. Everything below just fills those cells.
+ */
+
+.turnRow {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 0 4px 6px;
+}
+.seat {
+  font-size: 0.86rem; font-weight: 700; opacity: 0.5;
+  color: var(--text-muted, #7A5A66);
+  max-width: 34%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+.seat[data-on='true'] { opacity: 1; color: var(--text, #3A1F2B); }
+
+.board {
+  display: grid;
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 18px;
+  background: var(--surface, #fff);
+  box-shadow: 0 6px 22px rgba(194, 24, 91, 0.12);
+  place-items: stretch;
+}
+
+.dot {
+  border-radius: 50%;
+  background: var(--pink-700, #C2185B);
+  align-self: center;
+  justify-self: center;
+  width: 7px;
+  height: 7px;
+}
+
+/*
+ * Edges are buttons with a generous hit area but a thin visible line.
+ * A 4px-tall tap target is unusable on a phone, so the button fills its
+ * track and the ::after draws the line.
+ */
+.hEdge, .vEdge {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  position: relative;
+}
+
+.hEdge:disabled, .vEdge:disabled { cursor: default; }
+
+.hEdge::after, .vEdge::after {
+  content: '';
+  position: absolute;
+  border-radius: 3px;
+  background: var(--pink-100, #FFE4EE);
+  transition: background 0.18s ease;
+}
+
+.hEdge::after {
+  left: 2px; right: 2px; top: 50%;
+  height: 5px; transform: translateY(-50%);
+}
+
+.vEdge::after {
+  top: 2px; bottom: 2px; left: 50%;
+  width: 5px; transform: translateX(-50%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hEdge:hover:not(:disabled)::after,
+  .vEdge:hover:not(:disabled)::after { background: var(--pink-300, #FFB3D1); }
+}
+
+.hEdge[data-on='true']::after,
+.vEdge[data-on='true']::after { background: var(--pink-700, #C2185B); }
+
+.box {
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  margin: 1px;
+  background: transparent;
+  transition: background 0.25s ease;
+}
+
+.box[data-owner='A'] { background: rgba(224, 30, 98, 0.16); }
+.box[data-owner='B'] { background: rgba(27, 159, 196, 0.16); }
+
+.box[data-pop='true'] { animation: pop 0.32s cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+@keyframes pop {
+  from { transform: scale(0.4); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+/* The captured box wears the owner's avatar, so the finished board is
+   personal rather than two blocks of colour. */
+.face {
+  width: 78%;
+  height: 78%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+:root[data-theme='dark'] .board { background: #2C1F27; }
+:root[data-theme='dark'] .hEdge::after,
+:root[data-theme='dark'] .vEdge::after { background: #3E2A34; }
+:root[data-theme='dark'] .dot { background: #FFA8C8; }
+
+@media (prefers-reduced-motion: reduce) {
+  .box[data-pop='true'] { animation: none; }
+}

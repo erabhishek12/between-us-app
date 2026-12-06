@@ -1,0 +1,102 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-2);
+  width: min(84vw, 46vh, 360px);
+  aspect-ratio: 1;
+  padding: var(--sp-2);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-lg);
+}
+
+.cell {
+  display: grid;
+  place-items: center;
+  border-radius: var(--r-md);
+  background: var(--surface-tint);
+  transition: background var(--dur-fast) var(--ease-standard),
+              transform var(--dur-instant) var(--ease-standard);
+}
+@media (hover: hover) and (pointer: fine) {
+  .cell:hover:not(:disabled) { background: var(--pink-100); }
+}
+.cell:active:not(:disabled) { transform: scale(0.96); }
+.cell:disabled { cursor: default; }
+
+.cellWin {
+  background: var(--pink-100);
+  animation: winPulse 700ms var(--ease-settle) 2;
+}
+@keyframes winPulse {
+  50% { background: var(--accent-soft); transform: scale(1.04); }
+}
+
+.mark {
+  font-size: clamp(30px, 11vw, 56px);
+  font-weight: var(--fw-display);
+  line-height: 1;
+}
+.markA { color: var(--player-a); }
+.markB { color: var(--player-b); }
+
+.turnRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-3);
+  padding-bottom: var(--sp-1);
+  flex-shrink: 0;
+}
+
+.turnTag {
+  display: grid;
+  place-items: center;
+  width: 30px; height: 30px;
+  border-radius: var(--r-pill);
+  background: var(--surface-sunk);
+  color: var(--text-meta);
+  font-weight: var(--fw-display);
+  font-size: var(--fs-body);
+  transition: all var(--dur-base) var(--ease-settle);
+}
+.turnOnA { background: var(--player-a); color: #fff; transform: scale(1.12); box-shadow: var(--sh-md); }
+.turnOnB { background: var(--player-b); color: #fff; transform: scale(1.12); box-shadow: var(--sh-accent); }
+
+.finish {
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-4);
+  width: min(100%, 380px);
+  padding: var(--sp-8) var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-xl);
+}
+
+.finalScore {
+  display: flex; align-items: center; gap: var(--sp-3);
+  font-family: var(--font-display);
+  font-size: var(--fs-display-1);
+  font-weight: var(--fw-display);
+}
+.dash { color: var(--text-meta); }
+
+/* ---------------------------------------------------------------
+   Waiting for the partner's move.
+
+   Previously the board looked identical whether or not it was your
+   turn, so a correctly-ignored tap was indistinguishable from a
+   broken game. Now the board visibly stands down.
+   --------------------------------------------------------------- */
+.boardWaiting {
+  opacity: 0.55;
+  filter: saturate(0.7);
+  transition: opacity var(--dur-fast) var(--ease-standard),
+              filter var(--dur-fast) var(--ease-standard);
+}
+.boardWaiting .cell {
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boardWaiting { transition: none; }
+}

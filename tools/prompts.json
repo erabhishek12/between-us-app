@@ -1,0 +1,536 @@
+{
+  "_readme": "Assembled as SYSTEM BLOCK + SUBJECT + (extra) + NEGATIVES by tools/generate.py. Never paraphrase the system blocks.",
+  "systems": {
+    "A": "Glossy 3D sticker icon, candy-gloss plastic finish, soft white specular highlight, gentle drop shadow, thick chunky rounded forms, cute premium mobile-app icon style. Bright saturated candy palette: hot pink #FF2D78, blush #FFB3D1, magenta #E01E63, lilac #C79BE8, coral #FF6B6B, tangerine, lemon, sky cyan #46B8CE, mint #7FD1A8. Centered on a plain flat pure white background with generous margin. NO text, NO letters, NO numbers, NO words anywhere.",
+    "B": "Modern romantic Manhwa webtoon illustration, Korean graphic-novel panel art style. Clean even-weight ink linework, soft cel-shaded colouring with smooth gradients, glossy hair rendering with strand highlights, luminous skin with warm subsurface glow, rosy blush on cheeks, ears, nose and knuckles.\n\nBRIGHT HIGH-KEY LIGHTING. Airy, sunlit, cheerful. Soft diffused light with gentle shadows. NOT dark, NOT moody, NOT dim.\n\nBackground: soft candy-pink and cream wash (#FFE4EE, #FFF3F7, #FFD6E4), warm peach and blush tones, occasional mint or lilac accent. Clean simple backgrounds with soft bokeh, never black, never deep navy.\n\nTWO FIXED CHARACTERS, identical in every image:\n\nMAYA - 19-year-old young adult Indian woman. Long wavy jet-black hair. Sharp defined jawline, soft rounded cheeks, large dark brown almond eyes, full lips, elegant collarbone. Warm golden-brown Indian skin tone. Slim build.\n\nARJUN - 20-year-old young adult Indian man. Styled messy dark black hair, modern undercut. Structured athletic jawline, defined brows, dark brown eyes, completely clean-shaven with no beard, moustache or stubble. Warm medium-brown Indian skin tone. Slim athletic build, broad shoulders.\n\nBoth unmistakably Indian in features and complexion. Natural warm skin tones, never grey, never washed out, never tinted a single colour. Fully clothed in soft pastel casuals.\n\nPortrait orientation, 2:3 aspect ratio. Top area kept visually quiet with generous empty space for a title. No text anywhere in the image."
+  },
+  "negatives": {
+    "A": "text, letters, numbers, words, watermark, signature, logo type, emoji, photorealism, real photo, dark background, coloured background, grey background, gradient background, busy background, multiple separate objects scattered, drop shadow touching the frame edge, cream white or off-white as the main body colour of the subject",
+    "B": "monochromatic, purple overlay, purple tint, blue cast, single colour wash, dark, dim, gloomy, murky, night, photo, 3d render, photorealism, CGI, sketch, rough drawing, messy line art, bad hands, deformed fingers, extra limbs, bad anatomy, flat colours, washed out, low resolution, text, watermark, logo, signature, emoji, chibi, beard, moustache, stubble, facial hair on the man, wrinkles, forehead lines, eye bags, middle-aged faces, grey hair, children, minors, teenagers, school uniforms, crowd, third person, inconsistent character faces, nudity, explicit"
+  },
+  "assets": {
+    "marks": {
+      "mark": {
+        "system": "A",
+        "subject": "A plump heart shape fused with a roulette spinner wheel, viewed straight on. The heart body is hot pink and magenta with candy-gloss finish. Around its outer edge, alternating radial segments like a spin wheel in blush pink and deep magenta, with a small glossy pointer arrow at the top centre.",
+        "size": "1024x1024"
+      },
+      "logo": {
+        "system": "A",
+        "subject": "Two overlapping plump hearts, one hot pink in front and one soft blush pink behind, smooth candy-gloss finish, soft white specular highlights on each.",
+        "size": "1024x1024"
+      }
+    },
+    "icons": {
+      "ic-cards": {
+        "system": "A",
+        "subject": "A small fanned stack of three thick rounded playing cards, the top card is blush pink showing a single glossy hot pink heart in its centre, the cards behind are lilac and magenta.",
+        "size": "1024x1024"
+      },
+      "ic-xo": {
+        "system": "A",
+        "subject": "A tic-tac-toe grid made of four thick rounded blush pink bars, with one chunky glossy hot pink X mark and one chunky glossy cyan O mark placed in two of the squares.",
+        "size": "1024x1024"
+      },
+      "ic-hearts": {
+        "system": "A",
+        "subject": "Two chunky rounded hearts side by side and slightly overlapping, tilted toward each other, one hot pink and one coral pink, both with strong candy-gloss shine.",
+        "size": "1024x1024"
+      },
+      "ic-quiz": {
+        "system": "A",
+        "subject": "A plump rounded speech bubble in blush pink with a chunky glossy hot pink question mark punctuation shape floating inside it.",
+        "size": "1024x1024"
+      },
+      "ic-fork": {
+        "system": "A",
+        "subject": "A forked road sign post in blush pink with two thick rounded arrow blades pointing left and right, one arrow hot pink and one lilac.",
+        "size": "1024x1024"
+      },
+      "ic-truth": {
+        "system": "A",
+        "subject": "A plump rounded speech bubble in lilac with a small glossy hot pink heart inside it.",
+        "size": "1024x1024"
+      },
+      "ic-dice": {
+        "system": "A",
+        "subject": "A pair of chunky rounded-corner dice tilted at a playful angle, one hot pink and one soft blush pink, with glossy lemon yellow pips on their faces.",
+        "size": "1024x1024"
+      },
+      "ic-brain": {
+        "system": "A",
+        "subject": "A cute rounded brain shape with soft chunky folds, bubblegum pink with lilac shading in the crevices, high candy gloss.",
+        "size": "1024x1024"
+      },
+      "ic-puzzle": {
+        "system": "A",
+        "subject": "Two interlocking jigsaw puzzle pieces with thick rounded edges, one hot pink and one mint green, fitting together.",
+        "size": "1024x1024"
+      },
+      "ic-draw": {
+        "system": "A",
+        "subject": "A chunky rounded paintbrush tilted diagonally, lilac handle with a hot pink ferrule, and a glossy blob of magenta paint at its tip.",
+        "size": "1024x1024"
+      },
+      "ic-photo": {
+        "system": "A",
+        "subject": "A chunky rounded retro camera body in blush pink with a hot pink lens ring, a magenta shutter button and a small cyan viewfinder.",
+        "size": "1024x1024"
+      },
+      "ic-gear": {
+        "system": "A",
+        "subject": "A thick rounded gear cog with soft chunky teeth, hot pink body with a lilac centre hole, strong candy gloss.",
+        "size": "1024x1024"
+      },
+      "ic-never": {
+        "system": "A",
+        "subject": "A cute chunky rounded cartoon hand with the index finger raised pointing straight up, warm peach skin tone with a hot pink sleeve cuff.",
+        "size": "1024x1024"
+      },
+      "ic-dare": {
+        "system": "A",
+        "subject": "A cute chunky rounded cartoon hand pointing forward directly out of the frame toward the viewer, warm peach skin tone with a magenta sleeve cuff.",
+        "size": "1024x1024"
+      },
+      "ic-roulette": {
+        "system": "A",
+        "subject": "A round spinning wheel viewed straight on, divided into alternating radial wedge segments of hot pink, blush and lilac, with a thick glossy magenta rim and a chunky pointer arrow at the top.",
+        "size": "1024x1024"
+      },
+      "ic-truthdare": {
+        "system": "A",
+        "subject": "A pair of theatre drama masks overlapping, one smiling mask in hot pink and one neutral mask in lilac, thick rounded forms with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ic-kiss": {
+        "system": "A",
+        "subject": "A lipstick tube standing upright at a slight angle, magenta base with a hot pink extended lipstick bullet, high candy gloss.",
+        "size": "1024x1024"
+      },
+      "ic-hot": {
+        "system": "A",
+        "subject": "A chunky rounded flame shape in coral and tangerine gradient, with a small glossy hot pink heart nestled in its centre.",
+        "size": "1024x1024"
+      },
+      "ic-ice": {
+        "system": "A",
+        "subject": "A chunky rounded translucent ice cube in pale sky cyan with a single glossy water droplet resting on its top corner.",
+        "size": "1024x1024"
+      },
+      "ic-lock": {
+        "system": "A",
+        "subject": "An open padlock whose shackle is shaped like a heart, hot pink body with a magenta heart-shaped shackle swung open, small lilac keyhole.",
+        "size": "1024x1024"
+      },
+      "ic-connect4": {
+        "system": "A",
+        "subject": "A Connect Four board fragment seen straight on, a rounded grid of circular holes in a lilac purple frame, with one hot pink disc and one cyan disc resting in the slots and a third pink disc mid-drop above."
+      },
+      "ic-dots": {
+        "system": "A",
+        "subject": "A small grid of grey dots connected by thick hot pink and cyan lines forming two completed squares, dots and boxes paper game, clean and geometric."
+      },
+      "ic-tray": {
+        "system": "A",
+        "subject": "A golden serving tray seen at a slight angle holding a pink rose, a gold star and a small gift box, with a soft pink question mark floating above it. Memory and recall theme on a hot pink rounded tile."
+      },
+      "ic-catch": {
+        "system": "A",
+        "subject": "A pair of open cupped pink hands catching small falling objects — a red heart, a gold star and a strawberry — with soft motion streaks above showing them falling, on a lilac purple rounded tile."
+      }
+    },
+    "ui": {
+      "ui-home": {
+        "system": "A",
+        "subject": "A simple house shape with a pitched roof, thick rounded forms, hot pink body with a blush pink door.",
+        "size": "1024x1024"
+      },
+      "ui-play": {
+        "system": "A",
+        "subject": "A rounded triangular play button pointing right, hot pink, sitting inside a soft blush pink rounded square.",
+        "size": "1024x1024"
+      },
+      "ui-us": {
+        "system": "A",
+        "subject": "Two chunky rounded person silhouettes standing shoulder to shoulder, one hot pink and one lilac, heads as simple circles.",
+        "size": "1024x1024"
+      },
+      "ui-memories": {
+        "system": "A",
+        "subject": "A stack of two slightly rotated rounded photo frames, the top one blush pink with a tiny magenta heart in its centre.",
+        "size": "1024x1024"
+      },
+      "ui-profile": {
+        "system": "A",
+        "subject": "A single chunky rounded person silhouette bust, circular head and rounded shoulders, hot pink with a lighter blush rim.",
+        "size": "1024x1024"
+      },
+      "ui-settings": {
+        "system": "A",
+        "subject": "A thick rounded gear cog with six soft chunky teeth and a lilac circular centre, hot pink body.",
+        "size": "1024x1024"
+      },
+      "ui-pause": {
+        "system": "A",
+        "subject": "Two thick rounded vertical bars side by side, hot pink, with strong candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-close": {
+        "system": "A",
+        "subject": "A thick rounded X cross made of two crossing bars, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-back": {
+        "system": "A",
+        "subject": "A thick rounded chevron arrow pointing left, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-forward": {
+        "system": "A",
+        "subject": "A thick rounded chevron arrow pointing right, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-check": {
+        "system": "A",
+        "subject": "A thick rounded tick check mark, mint green with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-cross": {
+        "system": "A",
+        "subject": "A thick rounded X cross made of two crossing bars, coral red with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-plus": {
+        "system": "A",
+        "subject": "A thick rounded plus sign made of two crossing bars, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-minus": {
+        "system": "A",
+        "subject": "A single thick rounded horizontal bar, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-lock": {
+        "system": "A",
+        "subject": "A closed padlock with a thick rounded body and a closed shackle, magenta body with a hot pink shackle and a lilac keyhole.",
+        "size": "1024x1024"
+      },
+      "ui-unlock": {
+        "system": "A",
+        "subject": "An open padlock with a thick rounded body and the shackle swung open to one side, mint green body with a hot pink shackle.",
+        "size": "1024x1024"
+      },
+      "ui-sound-on": {
+        "system": "A",
+        "subject": "A chunky rounded speaker shape with two curved sound waves radiating to the right, hot pink speaker and lilac waves.",
+        "size": "1024x1024"
+      },
+      "ui-sound-off": {
+        "system": "A",
+        "subject": "A chunky rounded speaker shape with a thick diagonal slash bar across it, hot pink speaker and coral red slash.",
+        "size": "1024x1024"
+      },
+      "ui-info": {
+        "system": "A",
+        "subject": "A plump rounded circle in lilac with a thick vertical bar and a separate dot above it in white forming an information mark.",
+        "size": "1024x1024"
+      },
+      "ui-refresh": {
+        "system": "A",
+        "subject": "A thick rounded circular arrow forming almost a full loop with a chunky arrowhead, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-share": {
+        "system": "A",
+        "subject": "Three plump rounded dots connected by two thick bars in a branching share shape, hot pink dots and lilac connectors.",
+        "size": "1024x1024"
+      },
+      "ui-trash": {
+        "system": "A",
+        "subject": "A chunky rounded rubbish bin with a separate lid on top and two vertical grooves, coral red body with a magenta lid.",
+        "size": "1024x1024"
+      },
+      "ui-edit": {
+        "system": "A",
+        "subject": "A chunky rounded pencil tilted diagonally, lilac barrel with a hot pink tip and a magenta eraser end.",
+        "size": "1024x1024"
+      },
+      "ui-camera": {
+        "system": "A",
+        "subject": "A chunky rounded camera body with a large circular lens and a small flash bump, blush pink body with a hot pink lens.",
+        "size": "1024x1024"
+      },
+      "ui-calendar": {
+        "system": "A",
+        "subject": "A rounded square calendar page with two small tabs on top and a soft grid of dots inside, blush pink page with a hot pink header band.",
+        "size": "1024x1024"
+      },
+      "ui-clock": {
+        "system": "A",
+        "subject": "A plump round clock face in blush pink with a thick magenta rim and two chunky hot pink hands.",
+        "size": "1024x1024"
+      },
+      "ui-star": {
+        "system": "A",
+        "subject": "A plump rounded five pointed star with thick soft points, lemon yellow with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-heart-outline": {
+        "system": "A",
+        "subject": "A heart shape drawn as a thick rounded outline ring only, hollow in the middle, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-link": {
+        "system": "A",
+        "subject": "Two interlocking rounded chain links at a diagonal, one hot pink and one lilac.",
+        "size": "1024x1024"
+      },
+      "ui-copy": {
+        "system": "A",
+        "subject": "Two overlapping rounded rectangle sheets, the back one lilac and the front one blush pink, offset diagonally.",
+        "size": "1024x1024"
+      },
+      "ui-wifi-off": {
+        "system": "A",
+        "subject": "Three stacked curved signal arcs with a plump dot below, in blush pink, with a thick coral red diagonal slash across them.",
+        "size": "1024x1024"
+      },
+      "ui-spinner": {
+        "system": "A",
+        "subject": "A thick rounded circular ring that is open at one quarter, with a tapered end, hot pink fading to blush pink.",
+        "size": "1024x1024"
+      },
+      "ui-chevron": {
+        "system": "A",
+        "subject": "A thick rounded chevron arrow pointing down, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-menu": {
+        "system": "A",
+        "subject": "Three thick rounded horizontal bars stacked evenly, hot pink with candy gloss.",
+        "size": "1024x1024"
+      },
+      "ui-search": {
+        "system": "A",
+        "subject": "A chunky rounded magnifying glass, a thick lilac ring with a hot pink handle at the lower right.",
+        "size": "1024x1024"
+      },
+      "ui-note": "a folded paper note card with a soft turned-down corner, blush pink paper with a magenta ribbon strip across the top, three short lilac ink lines suggesting handwriting",
+      "ui-pin": "a chunky push pin seen at a three quarter angle, glossy hot pink round head with a soft highlight, short lilac metal spike",
+      "ui-chat": {
+        "system": "A",
+        "subject": "A simple rounded speech bubble with a small tail at the bottom left, solid magenta pink, flat pictogram."
+      },
+      "ui-send": {
+        "system": "A",
+        "subject": "A paper plane pointing to the upper right, solid magenta pink, flat pictogram."
+      }
+    },
+    "reactions": {
+      "rx-heart": {
+        "system": "A",
+        "subject": "A single plump glossy heart, hot pink with a bright specular highlight, slightly tilted.",
+        "size": "1024x1024"
+      },
+      "rx-flame": {
+        "system": "A",
+        "subject": "A single chunky rounded flame in coral and tangerine gradient with a lemon yellow core.",
+        "size": "1024x1024"
+      },
+      "rx-sparkle": {
+        "system": "A",
+        "subject": "A four pointed sparkle star burst with long tapered points and one smaller sparkle beside it, lemon yellow and blush pink.",
+        "size": "1024x1024"
+      },
+      "rx-kiss": {
+        "system": "A",
+        "subject": "A pair of plump glossy lips forming a kiss mark shape, magenta with a bright specular highlight.",
+        "size": "1024x1024"
+      },
+      "rx-note": {
+        "system": "A",
+        "subject": "A single chunky rounded musical note with a plump oval head and a thick stem with a flag, lilac with candy gloss.",
+        "size": "1024x1024"
+      },
+      "rx-drop": {
+        "system": "A",
+        "subject": "A single plump teardrop shaped water droplet, sky cyan and translucent with a bright specular highlight.",
+        "size": "1024x1024"
+      },
+      "rx-bolt": {
+        "system": "A",
+        "subject": "A chunky rounded lightning bolt zigzag, lemon yellow with a tangerine edge and candy gloss.",
+        "size": "1024x1024"
+      },
+      "rx-flower": {
+        "system": "A",
+        "subject": "A simple five petal blossom flower with plump rounded petals, blush pink petals with a lemon yellow centre.",
+        "size": "1024x1024"
+      }
+    },
+    "emblems": {
+      "em-soft": {
+        "system": "A",
+        "subject": "An emblem badge: a plump rounded heart with two small curved leaf sprigs on either side, soft blush pink and rose, gentle and delicate, enclosed in a thin rounded ring.",
+        "size": "1024x1024"
+      },
+      "em-sensual": {
+        "system": "A",
+        "subject": "An emblem badge: a plump rounded heart with a small flame rising from its top notch, hot pink heart with a coral flame, enclosed in a thin rounded ring.",
+        "size": "1024x1024"
+      },
+      "em-wild": {
+        "system": "A",
+        "subject": "An emblem badge: a plump rounded heart crossed by a chunky lightning bolt, deep magenta heart with a lemon yellow bolt, enclosed in a thin rounded ring.",
+        "size": "1024x1024"
+      },
+      "em-rings": {
+        "system": "A",
+        "subject": "An emblem badge: two interlocking rounded rings side by side, one hot pink and one lilac, with a tiny glossy heart where they overlap.",
+        "size": "1024x1024"
+      },
+      "pat-guilloche": {
+        "system": "A",
+        "subject": "A seamless repeating decorative pattern of fine interlocking curved guilloche lines forming rosette shapes, drawn in soft blush pink line work on a plain flat pure white background, evenly tiled edge to edge, flat and delicate, no gloss, no 3D, fills the entire square frame.",
+        "size": "1024x1024"
+      },
+      "pat-linen": {
+        "system": "A",
+        "subject": "A seamless repeating fine woven linen texture of subtle crosshatch threads in very pale blush pink on a plain flat pure white background, evenly tiled edge to edge, flat, no gloss, no 3D, fills the entire square frame.",
+        "size": "1024x1024"
+      },
+      "pat-noise": {
+        "system": "A",
+        "subject": "A seamless repeating fine grain speckle texture of tiny soft dots in very pale warm pink on a plain flat pure white background, evenly distributed, flat, no gloss, no 3D, fills the entire square frame.",
+        "size": "1024x1024"
+      }
+    },
+    "keyart": {
+      "key-between-us": {
+        "system": "B",
+        "subject": "Maya and Arjun sitting close on a bed, a fan of pink cards spread between them, she is flipping one over, both laughing.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-tic-tac-toe": {
+        "system": "B",
+        "subject": "Maya and Arjun sitting cross-legged on a rug facing each other, a big pink tic-tac-toe grid drawn on paper between them, she looks smug, he is thinking with a hand on his chin.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-heart-match": {
+        "system": "B",
+        "subject": "Face-down pink cards spread across a table, Maya and Arjun both reaching for the same card, their hands touching, both glancing up at each other.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-know-me": {
+        "system": "B",
+        "subject": "Maya and Arjun sitting back to back on the floor, each holding a small answer board, both grinning.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-would-you-rather": {
+        "system": "B",
+        "subject": "Maya and Arjun facing each other, one pointing left and the other pointing right, laughing at the disagreement.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-truth-or-challenge": {
+        "system": "B",
+        "subject": "Maya leaning in whispering to Arjun, he reacts with wide eyes and a laugh.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-love-dice": {
+        "system": "B",
+        "subject": "Two oversized pink dice mid-tumble on a bed, Maya and Arjun leaning in watching them land.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-brain-battle": {
+        "system": "B",
+        "subject": "Maya and Arjun racing side by side on a shared puzzle sheet, heads close together, competitive grins.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-couple-puzzle": {
+        "system": "B",
+        "subject": "Maya and Arjun both leaning over a half-finished jigsaw on a table, one puzzle piece held up between them.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-draw-together": {
+        "system": "B",
+        "subject": "Maya and Arjun each holding a drawing tablet, sketching, turning the screens to show each other and laughing.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-confession-cherry": {
+        "system": "B",
+        "subject": "Maya covering her mouth mid-laugh, Arjun pointing at her, catching her out, both delighted.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-dare-me": {
+        "system": "B",
+        "subject": "Arjun holding up a single card with a challenging smile, Maya raising one eyebrow at him.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-spin-the-heart": {
+        "system": "B",
+        "subject": "A big pink spinner wheel on a table between Maya and Arjun, both watching the pointer slow down.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-scene-setter": {
+        "system": "B",
+        "subject": "Maya and Arjun play-acting a scene, she has a coat draped over her shoulders like a costume, both fully in character.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-truth-or-tease": {
+        "system": "B",
+        "subject": "Maya and Arjun very close, foreheads almost touching, she is smirking and he looks flustered.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-passion-dice": {
+        "system": "B",
+        "subject": "Maya holding two dice in her open palm held out toward Arjun, eye contact between them, teasing expression.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      },
+      "key-blush-quiz": {
+        "system": "B",
+        "subject": "Maya and Arjun both blushing hard, hands half over their faces, laughing at a question.",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "size": "1024x1536"
+      }
+    },
+    "hero": {
+      "hero-login": {
+        "system": "B",
+        "size": "1024x1536",
+        "extra": "Bright candy-pink background, cheerful and wholesome, fully clothed in soft pastel casuals, waist-up composition, generous empty space at the top for a title. Portrait 2:3, no text.",
+        "subject": "Maya and Arjun sitting close together on a soft couch, shoulders touching, both looking out at the viewer with warm happy smiles, a scatter of small pink hearts floating in the air around them. Welcoming and romantic."
+      },
+      "hearts": {
+        "system": "A",
+        "subject": "A loose scatter of glossy 3D hearts of many different sizes in hot pink, blush, coral and rose, arranged around the outer edges of the square frame with a completely empty clear white centre.",
+        "size": "1024x1024"
+      },
+      "empty-memories": {
+        "system": "B",
+        "size": "1024x1024",
+        "subject": "A single empty rounded photo frame in blush pink resting at a slight angle, with two tiny hearts floating above it, drawn in flat soft manhwa style on a plain cream background. No people. Simple, gentle, spacious."
+      },
+      "empty-offline": {
+        "system": "B",
+        "size": "1024x1024",
+        "subject": "A small pink paper aeroplane drifting downward with a dotted trail behind it, drawn in flat soft manhwa style on a plain cream background. No people. Simple, gentle, spacious."
+      }
+    }
+  }
+}

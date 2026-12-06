@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "soft-01",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 1,
+  "cardNumber": 1,
+  "asset": "card-01",
+  "title": "Sweet Compliment"
+ },
+ {
+  "id": "soft-02",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 2,
+  "cardNumber": 2,
+  "asset": "card-02",
+  "title": "Eye Contact"
+ },
+ {
+  "id": "soft-03",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 3,
+  "cardNumber": 3,
+  "asset": "card-03",
+  "title": "First Date Memory"
+ },
+ {
+  "id": "soft-04",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 4,
+  "cardNumber": 4,
+  "asset": "card-04",
+  "title": "Slow Dance"
+ },
+ {
+  "id": "soft-05",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 5,
+  "cardNumber": 5,
+  "asset": "card-05",
+  "title": "Neck Scent"
+ },
+ {
+  "id": "soft-06",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 6,
+  "cardNumber": 6,
+  "asset": "card-06",
+  "title": "Adoration"
+ },
+ {
+  "id": "soft-07",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 7,
+  "cardNumber": 7,
+  "asset": "card-07",
+  "title": "Lip Tease Distance"
+ },
+ {
+  "id": "soft-08",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 8,
+  "cardNumber": 8,
+  "asset": "card-08",
+  "title": "Warm Breath"
+ },
+ {
+  "id": "soft-09",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 9,
+  "cardNumber": 9,
+  "asset": "card-09",
+  "title": "Dream Sharing"
+ },
+ {
+  "id": "soft-10",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 10,
+  "cardNumber": 10,
+  "asset": "card-10",
+  "title": "Jawline Trace"
+ },
+ {
+  "id": "soft-11",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 11,
+  "cardNumber": 11,
+  "asset": "card-11",
+  "title": "Shoulder Massage"
+ },
+ {
+  "id": "soft-12",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 12,
+  "cardNumber": 12,
+  "asset": "card-12",
+  "title": "Hair Stroke"
+ },
+ {
+  "id": "soft-13",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 13,
+  "cardNumber": 13,
+  "asset": "card-13",
+  "title": "Hand Kiss"
+ },
+ {
+  "id": "soft-14",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 14,
+  "cardNumber": 14,
+  "asset": "card-14",
+  "title": "Back Caress"
+ },
+ {
+  "id": "soft-15",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 15,
+  "cardNumber": 15,
+  "asset": "card-15",
+  "title": "Couch Cuddle"
+ },
+ {
+  "id": "soft-16",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 16,
+  "cardNumber": 16,
+  "asset": "card-16",
+  "title": "Arm Stroke"
+ },
+ {
+  "id": "soft-17",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 17,
+  "cardNumber": 17,
+  "asset": "card-17",
+  "title": "60-Sec Hug"
+ },
+ {
+  "id": "soft-18",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 18,
+  "cardNumber": 18,
+  "asset": "card-18",
+  "title": "Waist Pull"
+ },
+ {
+  "id": "soft-19",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 19,
+  "cardNumber": 19,
+  "asset": "card-19",
+  "title": "Foot Massage"
+ },
+ {
+  "id": "soft-20",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 20,
+  "cardNumber": 20,
+  "asset": "card-20",
+  "title": "Palm Heart Trace"
+ },
+ {
+  "id": "soft-21",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 21,
+  "cardNumber": 21,
+  "asset": "card-21",
+  "title": "Face Kisses"
+ },
+ {
+  "id": "soft-22",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 22,
+  "cardNumber": 22,
+  "asset": "card-22",
+  "title": "Collarbone Trail"
+ },
+ {
+  "id": "soft-23",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 23,
+  "cardNumber": 23,
+  "asset": "card-23",
+  "title": "Eyelid Kiss"
+ },
+ {
+  "id": "soft-24",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 24,
+  "cardNumber": 24,
+  "asset": "card-24",
+  "title": "Slow Lip Kiss"
+ },
+ {
+  "id": "soft-25",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 25,
+  "cardNumber": 25,
+  "asset": "card-25",
+  "title": "Behind Ear Kiss"
+ },
+ {
+  "id": "soft-26",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 26,
+  "cardNumber": 26,
+  "asset": "card-26",
+  "title": "Chin to Lip Kiss"
+ },
+ {
+  "id": "soft-27",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 27,
+  "cardNumber": 27,
+  "asset": "card-27",
+  "title": "Shoulder Kiss"
+ },
+ {
+  "id": "soft-28",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 28,
+  "cardNumber": 28,
+  "asset": "card-28",
+  "title": "Interlocked Hands Kiss"
+ },
+ {
+  "id": "soft-29",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 29,
+  "cardNumber": 29,
+  "asset": "card-29",
+  "title": "Neck Side Kisses"
+ },
+ {
+  "id": "soft-30",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 30,
+  "cardNumber": 30,
+  "asset": "card-30",
+  "title": "Cupped Face Kiss"
+ },
+ {
+  "id": "soft-31",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 31,
+  "cardNumber": 31,
+  "asset": "card-31",
+  "title": "Legs Intertwined"
+ },
+ {
+  "id": "soft-32",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 32,
+  "cardNumber": 32,
+  "asset": "card-32",
+  "title": "Heartbeat Listen"
+ },
+ {
+  "id": "soft-33",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 33,
+  "cardNumber": 33,
+  "asset": "card-33",
+  "title": "Unbuttoning Top"
+ },
+ {
+  "id": "soft-34",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 34,
+  "cardNumber": 34,
+  "asset": "card-34",
+  "title": "Blanket Cocoon"
+ },
+ {
+  "id": "soft-35",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 35,
+  "cardNumber": 35,
+  "asset": "card-35",
+  "title": "Synced Breathing"
+ },
+ {
+  "id": "soft-36",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 36,
+  "cardNumber": 36,
+  "asset": "card-36",
+  "title": "Feeding Fruit"
+ },
+ {
+  "id": "soft-37",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 37,
+  "cardNumber": 37,
+  "asset": "card-37",
+  "title": "Shoulder Rest"
+ },
+ {
+  "id": "soft-38",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 38,
+  "cardNumber": 38,
+  "asset": "card-38",
+  "title": "Stomach Circles"
+ },
+ {
+  "id": "soft-39",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 39,
+  "cardNumber": 39,
+  "asset": "card-39",
+  "title": "Back Hug Sway"
+ },
+ {
+  "id": "soft-40",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 40,
+  "cardNumber": 40,
+  "asset": "card-40",
+  "title": "Floor Cuddle"
+ },
+ {
+  "id": "soft-41",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 41,
+  "cardNumber": 41,
+  "asset": "card-41",
+  "title": "1-Min Deep Kiss"
+ },
+ {
+  "id": "soft-42",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 42,
+  "cardNumber": 42,
+  "asset": "card-42",
+  "title": "Promises"
+ },
+ {
+  "id": "soft-43",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 43,
+  "cardNumber": 43,
+  "asset": "card-43",
+  "title": "Silent Gaze"
+ },
+ {
+  "id": "soft-44",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 44,
+  "cardNumber": 44,
+  "asset": "card-44",
+  "title": "Jaw to Chest Trail"
+ },
+ {
+  "id": "soft-45",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 45,
+  "cardNumber": 45,
+  "asset": "card-45",
+  "title": "Safe Embrace"
+ },
+ {
+  "id": "soft-46",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 46,
+  "cardNumber": 46,
+  "asset": "card-46",
+  "title": "Body Heat"
+ },
+ {
+  "id": "soft-47",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 47,
+  "cardNumber": 47,
+  "asset": "card-47",
+  "title": "Deep Whisper"
+ },
+ {
+  "id": "soft-48",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 48,
+  "cardNumber": 48,
+  "asset": "card-48",
+  "title": "Closed Lip Trace"
+ },
+ {
+  "id": "soft-49",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 49,
+  "cardNumber": 49,
+  "asset": "card-49",
+  "title": "Lap Rest"
+ },
+ {
+  "id": "soft-50",
+  "mode": "soft",
+  "type": "challenge",
+  "index": 50,
+  "cardNumber": 50,
+  "asset": "card-50",
+  "title": "Neck Kiss Dream"
+ },
+ {
+  "id": "soft-51",
+  "mode": "soft",
+  "type": "condition",
+  "index": 51,
+  "cardNumber": 51,
+  "asset": "card-51",
+  "title": "Smiling Rule"
+ },
+ {
+  "id": "soft-52",
+  "mode": "soft",
+  "type": "condition",
+  "index": 52,
+  "cardNumber": 52,
+  "asset": "card-52",
+  "title": "Locked Hands"
+ },
+ {
+  "id": "soft-53",
+  "mode": "soft",
+  "type": "condition",
+  "index": 53,
+  "cardNumber": 53,
+  "asset": "card-53",
+  "title": "Whisper Only"
+ },
+ {
+  "id": "soft-54",
+  "mode": "soft",
+  "type": "condition",
+  "index": 54,
+  "cardNumber": 54,
+  "asset": "card-54",
+  "title": "Eye Lock"
+ },
+ {
+  "id": "soft-55",
+  "mode": "soft",
+  "type": "condition",
+  "index": 55,
+  "cardNumber": 55,
+  "asset": "card-55",
+  "title": "Cheek Kiss Penalty"
+ },
+ {
+  "id": "soft-56",
+  "mode": "soft",
+  "type": "condition",
+  "index": 56,
+  "cardNumber": 56,
+  "asset": "card-56",
+  "title": "No Phones"
+ },
+ {
+  "id": "soft-57",
+  "mode": "soft",
+  "type": "condition",
+  "index": 57,
+  "cardNumber": 57,
+  "asset": "card-57",
+  "title": "Zero Space"
+ },
+ {
+  "id": "soft-58",
+  "mode": "soft",
+  "type": "condition",
+  "index": 58,
+  "cardNumber": 58,
+  "asset": "card-58",
+  "title": "Thank You Kiss"
+ },
+ {
+  "id": "soft-59",
+  "mode": "soft",
+  "type": "condition",
+  "index": 59,
+  "cardNumber": 59,
+  "asset": "card-59",
+  "title": "Eyes Closed Task"
+ },
+ {
+  "id": "soft-60",
+  "mode": "soft",
+  "type": "condition",
+  "index": 60,
+  "cardNumber": 60,
+  "asset": "card-60",
+  "title": "Deep Breaths"
+ },
+ {
+  "id": "sensual-01",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 1,
+  "cardNumber": 61,
+  "asset": "card-61",
+  "title": "Naughty Whisper"
+ },
+ {
+  "id": "sensual-02",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 2,
+  "cardNumber": 62,
+  "asset": "card-62",
+  "title": "Earlobe Nibble"
+ },
+ {
+  "id": "sensual-03",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 3,
+  "cardNumber": 63,
+  "asset": "card-63",
+  "title": "Ice Glide"
+ },
+ {
+  "id": "sensual-04",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 4,
+  "cardNumber": 64,
+  "asset": "card-64",
+  "title": "45-Sec Near Kiss"
+ },
+ {
+  "id": "sensual-05",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 5,
+  "cardNumber": 65,
+  "asset": "card-65",
+  "title": "Outfit Desire"
+ },
+ {
+  "id": "sensual-06",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 6,
+  "cardNumber": 66,
+  "asset": "card-66",
+  "title": "No-Hands Jaw Trace"
+ },
+ {
+  "id": "sensual-07",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 7,
+  "cardNumber": 67,
+  "asset": "card-67",
+  "title": "Inner Arm Stroke"
+ },
+ {
+  "id": "sensual-08",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 8,
+  "cardNumber": 68,
+  "asset": "card-68",
+  "title": "Lip Bite"
+ },
+ {
+  "id": "sensual-09",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 9,
+  "cardNumber": 69,
+  "asset": "card-69",
+  "title": "Head-to-Toe Gaze"
+ },
+ {
+  "id": "sensual-10",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 10,
+  "cardNumber": 70,
+  "asset": "card-70",
+  "title": "Sensitive Spot Touch"
+ },
+ {
+  "id": "sensual-11",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 11,
+  "cardNumber": 71,
+  "asset": "card-71",
+  "title": "Passionate French Kiss"
+ },
+ {
+  "id": "sensual-12",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 12,
+  "cardNumber": 72,
+  "asset": "card-72",
+  "title": "Lower Lip Nibble"
+ },
+ {
+  "id": "sensual-13",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 13,
+  "cardNumber": 73,
+  "asset": "card-73",
+  "title": "Neck Mark Kiss"
+ },
+ {
+  "id": "sensual-14",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 14,
+  "cardNumber": 74,
+  "asset": "card-74",
+  "title": "Full Face Kiss Finale"
+ },
+ {
+  "id": "sensual-15",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 15,
+  "cardNumber": 75,
+  "asset": "card-75",
+  "title": "Warm Breath Tease"
+ },
+ {
+  "id": "sensual-16",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 16,
+  "cardNumber": 76,
+  "asset": "card-76",
+  "title": "Teeth Unbuttoning"
+ },
+ {
+  "id": "sensual-17",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 17,
+  "cardNumber": 77,
+  "asset": "card-77",
+  "title": "Stomach to Belt Kiss"
+ },
+ {
+  "id": "sensual-18",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 18,
+  "cardNumber": 78,
+  "asset": "card-78",
+  "title": "Tongue & Peck Alternate"
+ },
+ {
+  "id": "sensual-19",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 19,
+  "cardNumber": 79,
+  "asset": "card-79",
+  "title": "Nape Pull Kiss"
+ },
+ {
+  "id": "sensual-20",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 20,
+  "cardNumber": 80,
+  "asset": "card-80",
+  "title": "Wrist Kiss Gaze"
+ },
+ {
+  "id": "sensual-21",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 21,
+  "cardNumber": 81,
+  "asset": "card-81",
+  "title": "Slow Strip Gaze"
+ },
+ {
+  "id": "sensual-22",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 22,
+  "cardNumber": 82,
+  "asset": "card-82",
+  "title": "One-Hand Shirt Removal"
+ },
+ {
+  "id": "sensual-23",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 23,
+  "cardNumber": 83,
+  "asset": "card-83",
+  "title": "Strip to Underwear"
+ },
+ {
+  "id": "sensual-24",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 24,
+  "cardNumber": 84,
+  "asset": "card-84",
+  "title": "Mirror Reflection Underwear"
+ },
+ {
+  "id": "sensual-25",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 25,
+  "cardNumber": 85,
+  "asset": "card-85",
+  "title": "Teeth Bra Unclasp"
+ },
+ {
+  "id": "sensual-26",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 26,
+  "cardNumber": 86,
+  "asset": "card-86",
+  "title": "Hand Under Waistband"
+ },
+ {
+  "id": "sensual-27",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 27,
+  "cardNumber": 87,
+  "asset": "card-87",
+  "title": "Kiss While Undressing"
+ },
+ {
+  "id": "sensual-28",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 28,
+  "cardNumber": 88,
+  "asset": "card-88",
+  "title": "Seductive Walk"
+ },
+ {
+  "id": "sensual-29",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 29,
+  "cardNumber": 89,
+  "asset": "card-89",
+  "title": "Garment Drop"
+ },
+ {
+  "id": "sensual-30",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 30,
+  "cardNumber": 90,
+  "asset": "card-90",
+  "title": "Mutual Undress"
+ },
+ {
+  "id": "sensual-31",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 31,
+  "cardNumber": 91,
+  "asset": "card-91",
+  "title": "Oil Back Massage"
+ },
+ {
+  "id": "sensual-32",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 32,
+  "cardNumber": 92,
+  "asset": "card-92",
+  "title": "Hands on Ribs"
+ },
+ {
+  "id": "sensual-33",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 33,
+  "cardNumber": 93,
+  "asset": "card-93",
+  "title": "Inner Thigh Stroke"
+ },
+ {
+  "id": "sensual-34",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 34,
+  "cardNumber": 94,
+  "asset": "card-94",
+  "title": "Ice & Warm Hands"
+ },
+ {
+  "id": "sensual-35",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 35,
+  "cardNumber": 95,
+  "asset": "card-95",
+  "title": "Hair Trail on Chest"
+ },
+ {
+  "id": "sensual-36",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 36,
+  "cardNumber": 96,
+  "asset": "card-96",
+  "title": "Hip & Glute Massage"
+ },
+ {
+  "id": "sensual-37",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 37,
+  "cardNumber": 97,
+  "asset": "card-97",
+  "title": "Lap Straddle Grind"
+ },
+ {
+  "id": "sensual-38",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 38,
+  "cardNumber": 98,
+  "asset": "card-98",
+  "title": "Navel Wet Kisses"
+ },
+ {
+  "id": "sensual-39",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 39,
+  "cardNumber": 99,
+  "asset": "card-99",
+  "title": "Full Body Heat"
+ },
+ {
+  "id": "sensual-40",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 40,
+  "cardNumber": 100,
+  "asset": "card-100",
+  "title": "Back of Thigh Trace"
+ },
+ {
+  "id": "sensual-41",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 41,
+  "cardNumber": 101,
+  "asset": "card-101",
+  "title": "Over-Fabric Tease"
+ },
+ {
+  "id": "sensual-42",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 42,
+  "cardNumber": 102,
+  "asset": "card-102",
+  "title": "Dry Humping Grind"
+ },
+ {
+  "id": "sensual-43",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 43,
+  "cardNumber": 103,
+  "asset": "card-103",
+  "title": "Climax Whisper"
+ },
+ {
+  "id": "sensual-44",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 44,
+  "cardNumber": 104,
+  "asset": "card-104",
+  "title": "Full Trail of Kisses"
+ },
+ {
+  "id": "sensual-45",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 45,
+  "cardNumber": 105,
+  "asset": "card-105",
+  "title": "Edging Touch"
+ },
+ {
+  "id": "sensual-46",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 46,
+  "cardNumber": 106,
+  "asset": "card-106",
+  "title": "Pinned Hands Kiss"
+ },
+ {
+  "id": "sensual-47",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 47,
+  "cardNumber": 107,
+  "asset": "card-107",
+  "title": "Moan in Ear"
+ },
+ {
+  "id": "sensual-48",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 48,
+  "cardNumber": 108,
+  "asset": "card-108",
+  "title": "Naked Dim Light"
+ },
+ {
+  "id": "sensual-49",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 49,
+  "cardNumber": 109,
+  "asset": "card-109",
+  "title": "Lips & Tongue Only"
+ },
+ {
+  "id": "sensual-50",
+  "mode": "sensual",
+  "type": "challenge",
+  "index": 50,
+  "cardNumber": 110,
+  "asset": "card-110",
+  "title": "Teeth Underwear Pull"
+ },
+ {
+  "id": "sensual-51",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 51,
+  "cardNumber": 111,
+  "asset": "card-111",
+  "title": "Silk Blindfold"
+ },
+ {
+  "id": "sensual-52",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 52,
+  "cardNumber": 112,
+  "asset": "card-112",
+  "title": "No Hands Task"
+ },
+ {
+  "id": "sensual-53",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 53,
+  "cardNumber": 113,
+  "asset": "card-113",
+  "title": "Silence/Moans Only"
+ },
+ {
+  "id": "sensual-54",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 54,
+  "cardNumber": 114,
+  "asset": "card-114",
+  "title": "Freeze Command"
+ },
+ {
+  "id": "sensual-55",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 55,
+  "cardNumber": 115,
+  "asset": "card-115",
+  "title": "Cold Water Sip"
+ },
+ {
+  "id": "sensual-56",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 56,
+  "cardNumber": 116,
+  "asset": "card-116",
+  "title": "Permission Check"
+ },
+ {
+  "id": "sensual-57",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 57,
+  "cardNumber": 117,
+  "asset": "card-117",
+  "title": "Slow Motion"
+ },
+ {
+  "id": "sensual-58",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 58,
+  "cardNumber": 118,
+  "asset": "card-118",
+  "title": "Mirror Reflection Action"
+ },
+ {
+  "id": "sensual-59",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 59,
+  "cardNumber": 119,
+  "asset": "card-119",
+  "title": "Strip Penalty"
+ },
+ {
+  "id": "sensual-60",
+  "mode": "sensual",
+  "type": "condition",
+  "index": 60,
+  "cardNumber": 120,
+  "asset": "card-120",
+  "title": "Hands Behind Back"
+ },
+ {
+  "id": "wild-01",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 1,
+  "cardNumber": 121,
+  "asset": "card-121",
+  "title": "Raw Desire Talk"
+ },
+ {
+  "id": "wild-02",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 2,
+  "cardNumber": 122,
+  "asset": "card-122",
+  "title": "Kneeling Command"
+ },
+ {
+  "id": "wild-03",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 3,
+  "cardNumber": 123,
+  "asset": "card-123",
+  "title": "Passionate Bite"
+ },
+ {
+  "id": "wild-04",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 4,
+  "cardNumber": 124,
+  "asset": "card-124",
+  "title": "Tongue Line to Navel"
+ },
+ {
+  "id": "wild-05",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 5,
+  "cardNumber": 125,
+  "asset": "card-125",
+  "title": "Wild Fantasy"
+ },
+ {
+  "id": "wild-06",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 6,
+  "cardNumber": 126,
+  "asset": "card-126",
+  "title": "Hair Pull Rough Kiss"
+ },
+ {
+  "id": "wild-07",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 7,
+  "cardNumber": 127,
+  "asset": "card-127",
+  "title": "Verbal Tasting Plan"
+ },
+ {
+  "id": "wild-08",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 8,
+  "cardNumber": 128,
+  "asset": "card-128",
+  "title": "Hand Press Private"
+ },
+ {
+  "id": "wild-09",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 9,
+  "cardNumber": 129,
+  "asset": "card-129",
+  "title": "Full Striptease"
+ },
+ {
+  "id": "wild-10",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 10,
+  "cardNumber": 130,
+  "asset": "card-130",
+  "title": "Non-Stop Dirty Talk"
+ },
+ {
+  "id": "wild-11",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 11,
+  "cardNumber": 131,
+  "asset": "card-131",
+  "title": "Inner Thigh Licking"
+ },
+ {
+  "id": "wild-12",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 12,
+  "cardNumber": 132,
+  "asset": "card-132",
+  "title": "Teeth Strip Underwear"
+ },
+ {
+  "id": "wild-13",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 13,
+  "cardNumber": 133,
+  "asset": "card-133",
+  "title": "3-Min Oral Pleasure"
+ },
+ {
+  "id": "wild-14",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 14,
+  "cardNumber": 134,
+  "asset": "card-134",
+  "title": "Finger Stimulation"
+ },
+ {
+  "id": "wild-15",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 15,
+  "cardNumber": 135,
+  "asset": "card-135",
+  "title": "Full Body Licking"
+ },
+ {
+  "id": "wild-16",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 16,
+  "cardNumber": 136,
+  "asset": "card-136",
+  "title": "Breath & Lick Alternate"
+ },
+ {
+  "id": "wild-17",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 17,
+  "cardNumber": 137,
+  "asset": "card-137",
+  "title": "Guiding Head"
+ },
+ {
+  "id": "wild-18",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 18,
+  "cardNumber": 138,
+  "asset": "card-138",
+  "title": "Manual Edging"
+ },
+ {
+  "id": "wild-19",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 19,
+  "cardNumber": 139,
+  "asset": "card-139",
+  "title": "Simultaneous Touch Kiss"
+ },
+ {
+  "id": "wild-20",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 20,
+  "cardNumber": 140,
+  "asset": "card-140",
+  "title": "Syrup Lick Off Chest"
+ },
+ {
+  "id": "wild-21",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 21,
+  "cardNumber": 141,
+  "asset": "card-141",
+  "title": "Doggy Setup Spank"
+ },
+ {
+  "id": "wild-22",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 22,
+  "cardNumber": 142,
+  "asset": "card-142",
+  "title": "Naked Straddle Grind"
+ },
+ {
+  "id": "wild-23",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 23,
+  "cardNumber": 143,
+  "asset": "card-143",
+  "title": "Pillow Elevation Angle"
+ },
+ {
+  "id": "wild-24",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 24,
+  "cardNumber": 144,
+  "asset": "card-144",
+  "title": "Tied to Bedposts"
+ },
+ {
+  "id": "wild-25",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 25,
+  "cardNumber": 145,
+  "asset": "card-145",
+  "title": "69 Oral Position"
+ },
+ {
+  "id": "wild-26",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 26,
+  "cardNumber": 146,
+  "asset": "card-146",
+  "title": "Full Dominance Control"
+ },
+ {
+  "id": "wild-27",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 27,
+  "cardNumber": 147,
+  "asset": "card-147",
+  "title": "Full Body Oil Slide"
+ },
+ {
+  "id": "wild-28",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 28,
+  "cardNumber": 148,
+  "asset": "card-148",
+  "title": "Finger Preparation"
+ },
+ {
+  "id": "wild-29",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 29,
+  "cardNumber": 149,
+  "asset": "card-149",
+  "title": "Begging for Entry"
+ },
+ {
+  "id": "wild-30",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 30,
+  "cardNumber": 150,
+  "asset": "card-150",
+  "title": "Mirror Naked Watch"
+ },
+ {
+  "id": "wild-31",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 31,
+  "cardNumber": 151,
+  "asset": "card-151",
+  "title": "Missionary Eye Contact"
+ },
+ {
+  "id": "wild-32",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 32,
+  "cardNumber": 152,
+  "asset": "card-152",
+  "title": "Fast Doggy Style"
+ },
+ {
+  "id": "wild-33",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 33,
+  "cardNumber": 153,
+  "asset": "card-153",
+  "title": "Cowgirl Riding"
+ },
+ {
+  "id": "wild-34",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 34,
+  "cardNumber": 154,
+  "asset": "card-154",
+  "title": "Standing Against Wall"
+ },
+ {
+  "id": "wild-35",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 35,
+  "cardNumber": 155,
+  "asset": "card-155",
+  "title": "3-Position Switch"
+ },
+ {
+  "id": "wild-36",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 36,
+  "cardNumber": 156,
+  "asset": "card-156",
+  "title": "Penetration Edging"
+ },
+ {
+  "id": "wild-37",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 37,
+  "cardNumber": 157,
+  "asset": "card-157",
+  "title": "Pinned Hands Thrust"
+ },
+ {
+  "id": "wild-38",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 38,
+  "cardNumber": 158,
+  "asset": "card-158",
+  "title": "Spooning Position"
+ },
+ {
+  "id": "wild-39",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 39,
+  "cardNumber": 159,
+  "asset": "card-159",
+  "title": "Legs on Shoulders"
+ },
+ {
+  "id": "wild-40",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 40,
+  "cardNumber": 160,
+  "asset": "card-160",
+  "title": "Rhythmic Circles"
+ },
+ {
+  "id": "wild-41",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 41,
+  "cardNumber": 161,
+  "asset": "card-161",
+  "title": "Simultaneous Climax"
+ },
+ {
+  "id": "wild-42",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 42,
+  "cardNumber": 162,
+  "asset": "card-162",
+  "title": "Uninhibited Moan"
+ },
+ {
+  "id": "wild-43",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 43,
+  "cardNumber": 163,
+  "asset": "card-163",
+  "title": "Dark Wild Sex"
+ },
+ {
+  "id": "wild-44",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 44,
+  "cardNumber": 164,
+  "asset": "card-164",
+  "title": "Post-Climax Pulse"
+ },
+ {
+  "id": "wild-45",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 45,
+  "cardNumber": 165,
+  "asset": "card-165",
+  "title": "Climax Kiss"
+ },
+ {
+  "id": "wild-46",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 46,
+  "cardNumber": 166,
+  "asset": "card-166",
+  "title": "Commanded Release"
+ },
+ {
+  "id": "wild-47",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 47,
+  "cardNumber": 167,
+  "asset": "card-167",
+  "title": "Back Grip Spasm"
+ },
+ {
+  "id": "wild-48",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 48,
+  "cardNumber": 168,
+  "asset": "card-168",
+  "title": "Breathless Collapse"
+ },
+ {
+  "id": "wild-49",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 49,
+  "cardNumber": 169,
+  "asset": "card-169",
+  "title": "Post-Release Whisper"
+ },
+ {
+  "id": "wild-50",
+  "mode": "wild",
+  "type": "challenge",
+  "index": 50,
+  "cardNumber": 170,
+  "asset": "card-170",
+  "title": "10-Min Naked Cuddle"
+ },
+ {
+  "id": "wild-51",
+  "mode": "wild",
+  "type": "condition",
+  "index": 51,
+  "cardNumber": 171,
+  "asset": "card-171",
+  "title": "Forbidden Moan"
+ },
+ {
+  "id": "wild-52",
+  "mode": "wild",
+  "type": "condition",
+  "index": 52,
+  "cardNumber": 172,
+  "asset": "card-172",
+  "title": "Full Blindfold Sex"
+ },
+ {
+  "id": "wild-53",
+  "mode": "wild",
+  "type": "condition",
+  "index": 53,
+  "cardNumber": 173,
+  "asset": "card-173",
+  "title": "Partner First Rule"
+ },
+ {
+  "id": "wild-54",
+  "mode": "wild",
+  "type": "condition",
+  "index": 54,
+  "cardNumber": 174,
+  "asset": "card-174",
+  "title": "60-Sec Timer Alarm"
+ },
+ {
+  "id": "wild-55",
+  "mode": "wild",
+  "type": "condition",
+  "index": 55,
+  "cardNumber": 175,
+  "asset": "card-175",
+  "title": "Tied Hands Restriction"
+ },
+ {
+  "id": "wild-56",
+  "mode": "wild",
+  "type": "condition",
+  "index": 56,
+  "cardNumber": 176,
+  "asset": "card-176",
+  "title": "Continuous Dirty Talk"
+ },
+ {
+  "id": "wild-57",
+  "mode": "wild",
+  "type": "condition",
+  "index": 57,
+  "cardNumber": 177,
+  "asset": "card-177",
+  "title": "Freeze in Motion"
+ },
+ {
+  "id": "wild-58",
+  "mode": "wild",
+  "type": "condition",
+  "index": 58,
+  "cardNumber": 178,
+  "asset": "card-178",
+  "title": "100% Pace Control"
+ },
+ {
+  "id": "wild-59",
+  "mode": "wild",
+  "type": "condition",
+  "index": 59,
+  "cardNumber": 179,
+  "asset": "card-179",
+  "title": "5-Min Oral Prerequisite"
+ },
+ {
+  "id": "wild-60",
+  "mode": "wild",
+  "type": "condition",
+  "index": 60,
+  "cardNumber": 180,
+  "asset": "card-180",
+  "title": "15-Min Skin-to-Skin"
+ }
+]

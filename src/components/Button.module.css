@@ -1,0 +1,62 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: var(--btn-height);
+  min-width: var(--tap-min);
+  padding: 0 var(--sp-6);
+  border-radius: var(--r-pill);
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body-lg);
+  letter-spacing: 0.01em;
+  transition:
+    transform var(--dur-instant) var(--ease-standard),
+    box-shadow var(--dur-fast) var(--ease-standard),
+    background-color var(--dur-fast) var(--ease-standard),
+    opacity var(--dur-fast) var(--ease-standard);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Press feedback fires on down, not up — that is what feels responsive. */
+.btn:active:not(:disabled) { transform: scale(0.985); }
+.btn:disabled { opacity: 0.42; }
+
+.primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: var(--text-on-accent);
+  box-shadow: var(--sh-accent);
+}
+@media (hover: hover) and (pointer: fine) {
+  .primary:hover:not(:disabled) { box-shadow: var(--sh-lg); }
+}
+
+.secondary {
+  background: var(--surface);
+  color: var(--pink-700);
+  box-shadow: var(--sh-sm);
+}
+@media (hover: hover) and (pointer: fine) {
+  .secondary:hover:not(:disabled) { box-shadow: var(--sh-md); }
+}
+
+.ghost { background: transparent; color: var(--text-muted); }
+@media (hover: hover) and (pointer: fine) {
+  .ghost:hover:not(:disabled) { background: var(--surface-sunk); }
+}
+
+.danger {
+  background: var(--danger);
+  color: #fff;
+  box-shadow: var(--sh-md);
+}
+
+.sm {
+  min-height: var(--btn-height-sm);
+  padding: 0 var(--sp-4);
+  font-size: var(--fs-body);
+}
+
+.full { width: 100%; }

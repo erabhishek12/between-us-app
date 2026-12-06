@@ -1,0 +1,208 @@
+/**
+ * base.css — reset, document ground, and the no-scroll gameplay rule.
+ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+* { margin: 0; padding: 0; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/*
+ * Stop the app feeling like a web page.
+ *
+ * A long press on a phone was starting a text selection and popping the
+ * browser's selection handles and "Copy / Share" bar over the UI — during a
+ * game that is both ugly and disruptive, because holding a tile is a normal
+ * gesture. Native apps do not behave that way.
+ *
+ * Selection is disabled by default and re-enabled below for the places
+ * where a user genuinely wants to select: real text inputs, and anything
+ * explicitly marked selectable (the room code).
+ */
+body {
+  -webkit-user-select: none;
+  user-select: none;
+  /* Stops the iOS callout menu appearing on long press. */
+  -webkit-touch-callout: none;
+  min-height: 100vh; /* fallback for WebViews without svh */
+  min-height: 100svh;
+  font-family: var(--font-body);
+  font-weight: var(--fw-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text);
+  background: var(--screen-bg);
+  /*
+   * background-attachment: fixed forces a full-viewport repaint on every
+   * scroll frame in the Android WebView — a constant tax on a mid-range
+   * phone. The gradient already sits on a fixed z-index:-1 layer, so on
+   * touch we simply drop it.
+   */
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior-y: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body { background-attachment: fixed; }
+}
+
+/* Three blurred colour blobs give the flat gradient some depth. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(38vmax 38vmax at 12% 8%,  rgba(255, 128, 171, 0.34), transparent 62%),
+    radial-gradient(32vmax 32vmax at 88% 22%, rgba(199, 155, 232, 0.28), transparent 60%),
+    radial-gradient(42vmax 42vmax at 50% 104%, rgba(255, 179, 209, 0.36), transparent 64%);
+}
+
+#root { min-height: 100vh; min-height: 100svh; isolation: isolate; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  line-height: var(--lh-tight);
+  color: var(--pink-700);
+  text-wrap: balance;
+}
+h1 { font-size: var(--fs-display-1); }
+h2 { font-size: var(--fs-display-2); }
+h3 { font-size: var(--fs-heading); }
+h4 { font-size: var(--fs-title); }
+
+p { text-wrap: pretty; }
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+button { background: none; border: none; cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+
+img { display: block; max-width: 100%; }
+
+a { color: var(--accent); text-decoration: none; }
+
+ul, ol { list-style: none; }
+
+/* Focus is always visible and never removed. */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: var(--r-xs);
+}
+:focus:not(:focus-visible) { outline: none; }
+
+/* Screen-reader-only text */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/**
+ * The no-scroll rule.
+ * Gameplay fills the viewport exactly. Applied by the game shell only.
+ * min-height:0 on the flex child is what actually stops the overflow.
+ */
+.no-scroll-root {
+  height: 100vh;   /* oldest WebViews */
+  height: 100svh;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--safe-top);
+  padding-bottom: var(--safe-bottom);
+}
+.no-scroll-stage {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* --------------------------------------------------------- native shell */
+
+/*
+ * Capacitor only (the class is set by src/native.ts before React mounts).
+ *
+ * 1. touch-action: manipulation removes the double-tap-zoom gesture that
+ *    survives maximum-scale on a few OEM WebView builds.
+ * 2. Text inflation stays off, or Android reflows type and every layout
+ *    measured at design time goes wrong.
+ * 3. Nothing is draggable; a long-press must never start a link/image drag.
+ */
+.is-native {
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+.is-native * { -webkit-user-drag: none; }
+.is-native img { -webkit-touch-callout: none; }
+
+/* System-bar colour and the WebView's own background must be one colour. */
+.is-native,
+.is-native body { background-color: var(--surface-top); }
+
+/* No native scrollbar ring on the app shell. */
+.is-native ::-webkit-scrollbar { width: 0; height: 0; }
+
+/* ------------------------------------------------------- selection policy */
+
+/*
+ * Inputs must stay selectable or a user cannot correct a typo, and on iOS a
+ * non-selectable input cannot receive the caret at all.
+ */
+input,
+textarea,
+[contenteditable='true'],
+.selectable {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+
+/*
+ * The room code is the one piece of text people legitimately want to select
+ * and copy by hand, so it opts back in even though a copy button exists.
+ */
+.select-text {
+  -webkit-user-select: all;
+  user-select: all;
+  -webkit-touch-callout: default;
+}
+
+/*
+ * Interactive surfaces should not show a text cursor or drag as an image.
+ */
+button,
+a,
+[role='button'],
+img {
+  -webkit-user-drag: none;
+  -webkit-user-select: none;
+  user-select: none;
+}

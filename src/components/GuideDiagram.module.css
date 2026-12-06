@@ -1,0 +1,60 @@
+/*
+ * GuideDiagram.module.css
+ *
+ * The pulsing ring is what makes "press THIS" read instantly. It animates
+ * opacity and transform only, so it never causes layout work.
+ */
+
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.svg {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  filter: drop-shadow(0 6px 16px rgba(194, 24, 91, 0.14));
+}
+
+.caption {
+  margin: 0;
+  text-align: center;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text, #3A1F2B);
+  max-width: 280px;
+  line-height: 1.45;
+}
+
+/*
+ * Global, not module-scoped: these classes are set with the plain `className`
+ * attribute inside the SVG, so CSS-modules hashing would never match them.
+ */
+:global(.gdRing) {
+  animation: gdPulse 1.6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+:global(.gdArrow) {
+  animation: gdBob 1.2s ease-in-out infinite;
+}
+
+@keyframes gdPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.55; transform: scale(1.045); }
+}
+
+@keyframes gdBob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-4px); }
+}
+
+:root[data-theme='dark'] .caption { color: #C7AEBA; }
+
+@media (prefers-reduced-motion: reduce) {
+  :global(.gdRing), :global(.gdArrow) { animation: none; }
+}

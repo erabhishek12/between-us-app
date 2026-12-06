@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches the app's tile tint, not the status-bar colour: the icon sits
+         next to other apps on a launcher, not under a status bar. -->
+    <color name="ic_launcher_background">#FFF6F9</color>
+</resources>

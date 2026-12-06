@@ -1,0 +1,3827 @@
+{
+  "version": 1,
+  "gameId": "know-me",
+  "_note": "A answers about themselves, B guesses, then swap. No heat bands. Never call the result a compatibility score.",
+  "questions": [
+    {
+      "id": "km-001",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their comfort food when they are sad?",
+      "hi": "उदास होने पर वो क्या खाना पसंद करते हैं?"
+    },
+    {
+      "id": "km-002",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite way to spend a free evening?",
+      "hi": "खाली शाम बिताने का उनका पसंदीदा तरीक़ा क्या है?"
+    },
+    {
+      "id": "km-003",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which song do they never skip?",
+      "hi": "कौन सा गाना वो कभी स्किप नहीं करते?"
+    },
+    {
+      "id": "km-004",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite thing about their own face?",
+      "hi": "अपने चेहरे में उन्हें सबसे अच्छा क्या लगता है?"
+    },
+    {
+      "id": "km-005",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Tea or coffee, and how exactly?",
+      "hi": "चाय या कॉफ़ी, और ठीक कैसे?"
+    },
+    {
+      "id": "km-006",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite season and why?",
+      "hi": "उनका पसंदीदा मौसम कौन सा है और क्यों?"
+    },
+    {
+      "id": "km-007",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which film could they watch a hundred times?",
+      "hi": "कौन सी फ़िल्म वो सौ बार देख सकते हैं?"
+    },
+    {
+      "id": "km-008",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their go-to order at a restaurant?",
+      "hi": "रेस्टोरेंट में उनका तय ऑर्डर क्या होता है?"
+    },
+    {
+      "id": "km-009",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What colour do they wear most often?",
+      "hi": "वो सबसे ज़्यादा कौन सा रंग पहनते हैं?"
+    },
+    {
+      "id": "km-010",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite smell?",
+      "hi": "उनकी पसंदीदा ख़ुशबू क्या है?"
+    },
+    {
+      "id": "km-011",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which app do they open first every morning?",
+      "hi": "हर सुबह वो सबसे पहले कौन सा ऐप खोलते हैं?"
+    },
+    {
+      "id": "km-012",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite thing you cook or order?",
+      "hi": "तुम्हारा बनाया या मँगाया क्या उन्हें सबसे पसंद है?"
+    },
+    {
+      "id": "km-013",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Beach, mountains, or city?",
+      "hi": "बीच, पहाड़, या शहर?",
+      "choices": [
+        {
+          "en": "Beach",
+          "hi": "बीच"
+        },
+        {
+          "en": "Mountains",
+          "hi": "पहाड़"
+        },
+        {
+          "en": "City",
+          "hi": "शहर"
+        }
+      ]
+    },
+    {
+      "id": "km-014",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite thing about weekends?",
+      "hi": "वीकेंड में उन्हें सबसे अच्छा क्या लगता है?"
+    },
+    {
+      "id": "km-015",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Sweet or spicy?",
+      "hi": "मीठा या चटपटा?",
+      "choices": [
+        {
+          "en": "Sweet",
+          "hi": "मीठा"
+        },
+        {
+          "en": "Spicy",
+          "hi": "चटपटा"
+        }
+      ]
+    },
+    {
+      "id": "km-016",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is the one snack they always want?",
+      "hi": "वो कौन सा स्नैक है जो उन्हें हमेशा चाहिए?"
+    },
+    {
+      "id": "km-017",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which of your outfits do they like most?",
+      "hi": "तुम्हारा कौन सा पहनावा उन्हें सबसे पसंद है?"
+    },
+    {
+      "id": "km-018",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite way to be woken up?",
+      "hi": "उन्हें जगाने का सबसे अच्छा तरीक़ा क्या है?"
+    },
+    {
+      "id": "km-019",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite place in your city?",
+      "hi": "तुम्हारे शहर में उनकी पसंदीदा जगह कौन सी है?"
+    },
+    {
+      "id": "km-020",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which festival do they enjoy most?",
+      "hi": "कौन सा त्योहार उन्हें सबसे अच्छा लगता है?"
+    },
+    {
+      "id": "km-021",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their comfort show to rewatch?",
+      "hi": "दोबारा देखने के लिए उनका पसंदीदा शो कौन सा है?"
+    },
+    {
+      "id": "km-022",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Would they rather sleep in or wake up early?",
+      "hi": "वो देर तक सोना पसंद करेंगे या जल्दी उठना?",
+      "choices": [
+        {
+          "en": "Sleep in",
+          "hi": "देर तक सोना"
+        },
+        {
+          "en": "Wake early",
+          "hi": "जल्दी उठना"
+        }
+      ]
+    },
+    {
+      "id": "km-023",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite compliment to receive?",
+      "hi": "उन्हें कौन सी तारीफ़ सबसे अच्छी लगती है?"
+    },
+    {
+      "id": "km-024",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite thing about you?",
+      "hi": "तुम्हारी कौन सी बात उन्हें सबसे अच्छी लगती है?"
+    },
+    {
+      "id": "km-025",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Which side of the bed do they sleep on?",
+      "hi": "वो बिस्तर के किस तरफ़ सोते हैं?"
+    },
+    {
+      "id": "km-026",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How long do they actually take to get ready?",
+      "hi": "तैयार होने में वो असल में कितना समय लेते हैं?"
+    },
+    {
+      "id": "km-027",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they make the bed every morning?",
+      "hi": "क्या वो रोज़ सुबह बिस्तर ठीक करते हैं?",
+      "choices": [
+        {
+          "en": "Always",
+          "hi": "हमेशा"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी-कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-028",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What do they do when they cannot sleep?",
+      "hi": "नींद न आए तो वो क्या करते हैं?"
+    },
+    {
+      "id": "km-029",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How many alarms do they set?",
+      "hi": "वो कितने अलार्म लगाते हैं?"
+    },
+    {
+      "id": "km-030",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they text back fast or slow?",
+      "hi": "वो जल्दी जवाब देते हैं या देर से?",
+      "choices": [
+        {
+          "en": "Instantly",
+          "hi": "तुरंत"
+        },
+        {
+          "en": "After a while",
+          "hi": "थोड़ी देर बाद"
+        },
+        {
+          "en": "Hours later",
+          "hi": "घंटों बाद"
+        }
+      ]
+    },
+    {
+      "id": "km-031",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What is the first thing they do after coming home?",
+      "hi": "घर आते ही वो सबसे पहले क्या करते हैं?"
+    },
+    {
+      "id": "km-032",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they leave things on the floor?",
+      "hi": "क्या वो चीज़ें फ़र्श पर छोड़ देते हैं?"
+    },
+    {
+      "id": "km-033",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How do they hold their phone while lying down?",
+      "hi": "लेटे हुए वो फ़ोन कैसे पकड़ते हैं?"
+    },
+    {
+      "id": "km-034",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What do they always forget?",
+      "hi": "वो हमेशा क्या भूल जाते हैं?"
+    },
+    {
+      "id": "km-035",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they eat slowly or quickly?",
+      "hi": "वो धीरे खाते हैं या जल्दी?",
+      "choices": [
+        {
+          "en": "Slowly",
+          "hi": "धीरे"
+        },
+        {
+          "en": "Quickly",
+          "hi": "जल्दी"
+        }
+      ]
+    },
+    {
+      "id": "km-036",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What is their nervous habit?",
+      "hi": "घबराने पर उनकी क्या आदत है?"
+    },
+    {
+      "id": "km-037",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How many tabs are open on their phone right now?",
+      "hi": "अभी उनके फ़ोन में कितने टैब खुले होंगे?"
+    },
+    {
+      "id": "km-038",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they sing in the shower?",
+      "hi": "क्या वो नहाते हुए गाते हैं?"
+    },
+    {
+      "id": "km-039",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What do they do when they are bored?",
+      "hi": "बोर होने पर वो क्या करते हैं?"
+    },
+    {
+      "id": "km-040",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they plan ahead or decide last minute?",
+      "hi": "वो पहले से प्लान करते हैं या आख़िरी वक़्त पर तय?",
+      "choices": [
+        {
+          "en": "Plan ahead",
+          "hi": "पहले से प्लान"
+        },
+        {
+          "en": "Last minute",
+          "hi": "आख़िरी वक़्त"
+        }
+      ]
+    },
+    {
+      "id": "km-041",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How do they react when they are hungry?",
+      "hi": "भूख लगने पर उनका क्या हाल होता है?"
+    },
+    {
+      "id": "km-042",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What is always in their bag or pocket?",
+      "hi": "उनके बैग या जेब में हमेशा क्या रहता है?"
+    },
+    {
+      "id": "km-043",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they read the messages and reply later?",
+      "hi": "क्या वो मैसेज पढ़कर बाद में जवाब देते हैं?"
+    },
+    {
+      "id": "km-044",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "How do they take their photos, front or back camera?",
+      "hi": "वो फ़ोटो कैसे लेते हैं, फ़्रंट या बैक कैमरा?",
+      "choices": [
+        {
+          "en": "Front",
+          "hi": "फ़्रंट"
+        },
+        {
+          "en": "Back",
+          "hi": "बैक"
+        }
+      ]
+    },
+    {
+      "id": "km-045",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What time do they actually fall asleep?",
+      "hi": "वो असल में कितने बजे सोते हैं?"
+    },
+    {
+      "id": "km-046",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they walk fast or slow?",
+      "hi": "वो तेज़ चलते हैं या धीरे?",
+      "choices": [
+        {
+          "en": "Fast",
+          "hi": "तेज़"
+        },
+        {
+          "en": "Slow",
+          "hi": "धीरे"
+        }
+      ]
+    },
+    {
+      "id": "km-047",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What do they do first when they wake up?",
+      "hi": "जागते ही वो सबसे पहले क्या करते हैं?"
+    },
+    {
+      "id": "km-048",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How do they handle a long queue?",
+      "hi": "लंबी लाइन में वो कैसे रहते हैं?"
+    },
+    {
+      "id": "km-049",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What were they wearing the first time you met?",
+      "hi": "पहली बार मिले तब उन्होंने क्या पहना था?"
+    },
+    {
+      "id": "km-050",
+      "category": "memories",
+      "answerType": "text",
+      "en": "Where was your first proper conversation?",
+      "hi": "तुम्हारी पहली ढंग की बातचीत कहाँ हुई थी?"
+    },
+    {
+      "id": "km-051",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What was the first thing they said to you?",
+      "hi": "उन्होंने तुमसे सबसे पहले क्या कहा था?"
+    },
+    {
+      "id": "km-052",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What is the funniest thing that happened to you two?",
+      "hi": "तुम दोनों के साथ सबसे मज़ेदार क्या हुआ था?"
+    },
+    {
+      "id": "km-053",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What was your first gift to each other?",
+      "hi": "एक-दूसरे को पहला गिफ़्ट क्या दिया था?"
+    },
+    {
+      "id": "km-054",
+      "category": "memories",
+      "answerType": "text",
+      "en": "Which trip do they talk about most?",
+      "hi": "किस सफ़र का ज़िक्र वो सबसे ज़्यादा करते हैं?"
+    },
+    {
+      "id": "km-055",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What is their favourite memory of you two?",
+      "hi": "तुम दोनों की उनकी सबसे पसंदीदा याद कौन सी है?"
+    },
+    {
+      "id": "km-056",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What was your worst shared meal?",
+      "hi": "साथ में खाया सबसे बेकार खाना कौन सा था?"
+    },
+    {
+      "id": "km-057",
+      "category": "memories",
+      "answerType": "text",
+      "en": "When did they first realise they liked you?",
+      "hi": "उन्हें पहली बार कब लगा कि तुम पसंद हो?"
+    },
+    {
+      "id": "km-058",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What was the first film you watched together?",
+      "hi": "साथ में पहली फ़िल्म कौन सी देखी थी?"
+    },
+    {
+      "id": "km-059",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What is the longest you have gone without seeing each other?",
+      "hi": "सबसे लंबा कितना वक़्त बिना मिले बीता है?"
+    },
+    {
+      "id": "km-060",
+      "category": "memories",
+      "answerType": "text",
+      "en": "Which photo of you two is their favourite?",
+      "hi": "तुम दोनों की कौन सी फ़ोटो उन्हें सबसे पसंद है?"
+    },
+    {
+      "id": "km-061",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What made them laugh hardest recently?",
+      "hi": "हाल में उन्हें सबसे ज़्यादा किस बात पर हँसी आई?"
+    },
+    {
+      "id": "km-062",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What was your first argument about?",
+      "hi": "तुम्हारी पहली बहस किस बात पर हुई थी?"
+    },
+    {
+      "id": "km-063",
+      "category": "memories",
+      "answerType": "text",
+      "en": "Where did you first hold hands?",
+      "hi": "तुमने पहली बार हाथ कहाँ पकड़ा था?"
+    },
+    {
+      "id": "km-064",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What was the last thing that surprised them?",
+      "hi": "आख़िरी बार उन्हें किस बात ने चौंकाया था?"
+    },
+    {
+      "id": "km-065",
+      "category": "memories",
+      "answerType": "text",
+      "en": "Which day would they relive if they could?",
+      "hi": "कौन सा दिन वो दोबारा जीना चाहेंगे?"
+    },
+    {
+      "id": "km-066",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What is a small moment they still remember?",
+      "hi": "कौन सा छोटा पल उन्हें अब तक याद है?"
+    },
+    {
+      "id": "km-067",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What did you do on your last birthday together?",
+      "hi": "पिछले बर्थडे पर साथ में क्या किया था?"
+    },
+    {
+      "id": "km-068",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What was the most difficult day you got through together?",
+      "hi": "सबसे मुश्किल दिन कौन सा था जो साथ में पार किया?"
+    },
+    {
+      "id": "km-069",
+      "category": "memories",
+      "answerType": "text",
+      "en": "Which of your habits did they notice first?",
+      "hi": "तुम्हारी कौन सी आदत उन्होंने सबसे पहले नोटिस की?"
+    },
+    {
+      "id": "km-070",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What is the nicest thing you have ever done for them?",
+      "hi": "तुमने उनके लिए सबसे अच्छा क्या किया है?"
+    },
+    {
+      "id": "km-071",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What is the nicest thing they have done for you?",
+      "hi": "उन्होंने तुम्हारे लिए सबसे अच्छा क्या किया है?"
+    },
+    {
+      "id": "km-072",
+      "category": "memories",
+      "answerType": "text",
+      "en": "Where did you take your first photo together?",
+      "hi": "साथ में पहली फ़ोटो कहाँ खींची थी?"
+    },
+    {
+      "id": "km-073",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Would they rather receive a gift or an experience?",
+      "hi": "उन्हें गिफ़्ट चाहिए या कोई अनुभव?",
+      "choices": [
+        {
+          "en": "Gift",
+          "hi": "गिफ़्ट"
+        },
+        {
+          "en": "Experience",
+          "hi": "अनुभव"
+        }
+      ]
+    },
+    {
+      "id": "km-074",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they prefer surprises or knowing in advance?",
+      "hi": "उन्हें सरप्राइज़ पसंद है या पहले से पता होना?",
+      "choices": [
+        {
+          "en": "Surprise",
+          "hi": "सरप्राइज़"
+        },
+        {
+          "en": "Know first",
+          "hi": "पहले पता"
+        }
+      ]
+    },
+    {
+      "id": "km-075",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Big party or small gathering?",
+      "hi": "बड़ी पार्टी या छोटी महफ़िल?",
+      "choices": [
+        {
+          "en": "Big party",
+          "hi": "बड़ी पार्टी"
+        },
+        {
+          "en": "Small gathering",
+          "hi": "छोटी महफ़िल"
+        }
+      ]
+    },
+    {
+      "id": "km-076",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "How do they prefer to be comforted when upset?",
+      "hi": "परेशान होने पर उन्हें कैसे संभाला जाना पसंद है?"
+    },
+    {
+      "id": "km-077",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they like being complimented in public?",
+      "hi": "क्या उन्हें सबके सामने तारीफ़ पसंद है?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Only in private",
+          "hi": "सिर्फ़ अकेले में"
+        }
+      ]
+    },
+    {
+      "id": "km-078",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Would they rather talk it out or take space first?",
+      "hi": "वो तुरंत बात करना चाहेंगे या पहले थोड़ी जगह?",
+      "choices": [
+        {
+          "en": "Talk now",
+          "hi": "अभी बात"
+        },
+        {
+          "en": "Space first",
+          "hi": "पहले जगह"
+        }
+      ]
+    },
+    {
+      "id": "km-079",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they prefer giving or receiving gifts?",
+      "hi": "उन्हें गिफ़्ट देना पसंद है या लेना?",
+      "choices": [
+        {
+          "en": "Giving",
+          "hi": "देना"
+        },
+        {
+          "en": "Receiving",
+          "hi": "लेना"
+        }
+      ]
+    },
+    {
+      "id": "km-080",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Loud music or quiet background?",
+      "hi": "तेज़ म्यूज़िक या हल्का बैकग्राउंड?",
+      "choices": [
+        {
+          "en": "Loud",
+          "hi": "तेज़"
+        },
+        {
+          "en": "Quiet",
+          "hi": "हल्का"
+        }
+      ]
+    },
+    {
+      "id": "km-081",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "What kind of affection do they like most?",
+      "hi": "उन्हें किस तरह का प्यार जताना सबसे पसंद है?"
+    },
+    {
+      "id": "km-082",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they want advice or just to be heard?",
+      "hi": "उन्हें सलाह चाहिए या बस सुना जाना?",
+      "choices": [
+        {
+          "en": "Advice",
+          "hi": "सलाह"
+        },
+        {
+          "en": "Just listen",
+          "hi": "बस सुनो"
+        }
+      ]
+    },
+    {
+      "id": "km-083",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Window or aisle seat?",
+      "hi": "खिड़की वाली सीट या गलियारे वाली?",
+      "choices": [
+        {
+          "en": "Window",
+          "hi": "खिड़की"
+        },
+        {
+          "en": "Aisle",
+          "hi": "गलियारा"
+        }
+      ]
+    },
+    {
+      "id": "km-084",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Would they rather host or be a guest?",
+      "hi": "वो मेज़बान बनना पसंद करेंगे या मेहमान?",
+      "choices": [
+        {
+          "en": "Host",
+          "hi": "मेज़बान"
+        },
+        {
+          "en": "Guest",
+          "hi": "मेहमान"
+        }
+      ]
+    },
+    {
+      "id": "km-085",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "How do they like their space kept, tidy or lived-in?",
+      "hi": "उन्हें अपनी जगह कैसी पसंद है, साफ़ या बिखरी हुई?",
+      "choices": [
+        {
+          "en": "Tidy",
+          "hi": "साफ़"
+        },
+        {
+          "en": "Lived-in",
+          "hi": "बिखरी हुई"
+        }
+      ]
+    },
+    {
+      "id": "km-086",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they prefer texting or calling?",
+      "hi": "उन्हें मैसेज पसंद है या कॉल?",
+      "choices": [
+        {
+          "en": "Texting",
+          "hi": "मैसेज"
+        },
+        {
+          "en": "Calling",
+          "hi": "कॉल"
+        }
+      ]
+    },
+    {
+      "id": "km-087",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "What is their ideal date, in one line?",
+      "hi": "एक लाइन में उनकी परफ़ेक्ट डेट क्या है?"
+    },
+    {
+      "id": "km-088",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Would they rather be early or fashionably late?",
+      "hi": "वो जल्दी पहुँचना पसंद करेंगे या थोड़ा लेट?",
+      "choices": [
+        {
+          "en": "Early",
+          "hi": "जल्दी"
+        },
+        {
+          "en": "Late",
+          "hi": "लेट"
+        }
+      ]
+    },
+    {
+      "id": "km-089",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they like planning trips or going with the flow?",
+      "hi": "उन्हें सफ़र प्लान करना पसंद है या बहाव में जाना?",
+      "choices": [
+        {
+          "en": "Plan",
+          "hi": "प्लान"
+        },
+        {
+          "en": "Go with flow",
+          "hi": "बहाव में"
+        }
+      ]
+    },
+    {
+      "id": "km-090",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "What is their love language, in your opinion?",
+      "hi": "तुम्हारे हिसाब से उनकी प्यार जताने की भाषा क्या है?"
+    },
+    {
+      "id": "km-091",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Would they rather cook or clean?",
+      "hi": "वो खाना बनाना पसंद करेंगे या सफ़ाई?",
+      "choices": [
+        {
+          "en": "Cook",
+          "hi": "खाना बनाना"
+        },
+        {
+          "en": "Clean",
+          "hi": "सफ़ाई"
+        }
+      ]
+    },
+    {
+      "id": "km-092",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they enjoy being photographed?",
+      "hi": "क्या उन्हें फ़ोटो खिंचवाना पसंद है?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Not really",
+          "hi": "ज़्यादा नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-093",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "How do they prefer to apologise?",
+      "hi": "वो माफ़ी कैसे माँगना पसंद करते हैं?"
+    },
+    {
+      "id": "km-094",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Would they rather stay in on a Friday or go out?",
+      "hi": "शुक्रवार को वो घर रहना चाहेंगे या बाहर जाना?",
+      "choices": [
+        {
+          "en": "Stay in",
+          "hi": "घर"
+        },
+        {
+          "en": "Go out",
+          "hi": "बाहर"
+        }
+      ]
+    },
+    {
+      "id": "km-095",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "What do they want more of from you?",
+      "hi": "वो तुमसे और क्या चाहते हैं?"
+    },
+    {
+      "id": "km-096",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they prefer routine or spontaneity?",
+      "hi": "उन्हें तय दिनचर्या पसंद है या अचानक वाले प्लान?",
+      "choices": [
+        {
+          "en": "Routine",
+          "hi": "दिनचर्या"
+        },
+        {
+          "en": "Spontaneity",
+          "hi": "अचानक"
+        }
+      ]
+    },
+    {
+      "id": "km-097",
+      "category": "future",
+      "answerType": "text",
+      "en": "Where do they want to travel next?",
+      "hi": "वो अगली बार कहाँ घूमना चाहते हैं?"
+    },
+    {
+      "id": "km-098",
+      "category": "future",
+      "answerType": "text",
+      "en": "What skill do they want to learn?",
+      "hi": "वो कौन सा हुनर सीखना चाहते हैं?"
+    },
+    {
+      "id": "km-099",
+      "category": "future",
+      "answerType": "text",
+      "en": "What does their ideal home look like?",
+      "hi": "उनका सपनों का घर कैसा है?"
+    },
+    {
+      "id": "km-100",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is one thing they want to do this year?",
+      "hi": "इस साल वो एक क्या करना चाहते हैं?"
+    },
+    {
+      "id": "km-101",
+      "category": "future",
+      "answerType": "choice",
+      "en": "Do they want to live in a city or somewhere quiet?",
+      "hi": "वो शहर में रहना चाहते हैं या किसी शांत जगह?",
+      "choices": [
+        {
+          "en": "City",
+          "hi": "शहर"
+        },
+        {
+          "en": "Somewhere quiet",
+          "hi": "शांत जगह"
+        }
+      ]
+    },
+    {
+      "id": "km-102",
+      "category": "future",
+      "answerType": "text",
+      "en": "What are they most looking forward to?",
+      "hi": "वो सबसे ज़्यादा किस बात का इंतज़ार कर रहे हैं?"
+    },
+    {
+      "id": "km-103",
+      "category": "future",
+      "answerType": "text",
+      "en": "What would they do with a completely free month?",
+      "hi": "पूरा एक महीना फ़्री मिले तो वो क्या करेंगे?"
+    },
+    {
+      "id": "km-104",
+      "category": "future",
+      "answerType": "text",
+      "en": "What tradition do they want you two to start?",
+      "hi": "वो चाहते हैं तुम दोनों कौन सी परंपरा शुरू करो?"
+    },
+    {
+      "id": "km-105",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is a small dream they have not told many people?",
+      "hi": "उनका कौन सा छोटा सपना है जो ज़्यादा लोगों को नहीं पता?"
+    },
+    {
+      "id": "km-106",
+      "category": "future",
+      "answerType": "text",
+      "en": "Where do they see themselves in five years?",
+      "hi": "पाँच साल बाद वो ख़ुद को कहाँ देखते हैं?"
+    },
+    {
+      "id": "km-107",
+      "category": "future",
+      "answerType": "text",
+      "en": "What kind of celebration do they want next birthday?",
+      "hi": "अगले बर्थडे पर वो कैसा जश्न चाहते हैं?"
+    },
+    {
+      "id": "km-108",
+      "category": "future",
+      "answerType": "text",
+      "en": "Which country is at the top of their list?",
+      "hi": "उनकी लिस्ट में सबसे ऊपर कौन सा देश है?"
+    },
+    {
+      "id": "km-109",
+      "category": "future",
+      "answerType": "text",
+      "en": "What do they want to be better at?",
+      "hi": "वो किस चीज़ में बेहतर होना चाहते हैं?"
+    },
+    {
+      "id": "km-110",
+      "category": "future",
+      "answerType": "text",
+      "en": "What would they change about their daily routine?",
+      "hi": "वो अपनी दिनचर्या में क्या बदलना चाहेंगे?"
+    },
+    {
+      "id": "km-111",
+      "category": "future",
+      "answerType": "text",
+      "en": "What do they hope stays the same between you two?",
+      "hi": "तुम दोनों के बीच वो क्या वैसा ही रखना चाहते हैं?"
+    },
+    {
+      "id": "km-112",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is one thing they want to own someday?",
+      "hi": "एक चीज़ जो वो किसी दिन अपनी करना चाहते हैं?"
+    },
+    {
+      "id": "km-113",
+      "category": "future",
+      "answerType": "text",
+      "en": "What kind of work would they do if money did not matter?",
+      "hi": "पैसे की चिंता न हो तो वो कौन सा काम करेंगे?"
+    },
+    {
+      "id": "km-114",
+      "category": "future",
+      "answerType": "text",
+      "en": "What habit do they want to build?",
+      "hi": "वो कौन सी आदत बनाना चाहते हैं?"
+    },
+    {
+      "id": "km-115",
+      "category": "future",
+      "answerType": "text",
+      "en": "What do they want to do together that you have not yet?",
+      "hi": "वो साथ में क्या करना चाहते हैं जो अब तक नहीं किया?"
+    },
+    {
+      "id": "km-116",
+      "category": "future",
+      "answerType": "text",
+      "en": "How do they picture an ordinary perfect day, years from now?",
+      "hi": "सालों बाद उनका एक आम परफ़ेक्ट दिन कैसा होगा?"
+    },
+    {
+      "id": "km-117",
+      "category": "future",
+      "answerType": "text",
+      "en": "What would they name a pet?",
+      "hi": "वो किसी पालतू का क्या नाम रखेंगे?"
+    },
+    {
+      "id": "km-118",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is something they want to stop worrying about?",
+      "hi": "वो किस बात की चिंता छोड़ना चाहते हैं?"
+    },
+    {
+      "id": "km-119",
+      "category": "future",
+      "answerType": "text",
+      "en": "What kind of parent or partner do they hope to be?",
+      "hi": "वो कैसे पार्टनर या माता-पिता बनना चाहते हैं?"
+    },
+    {
+      "id": "km-120",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is one promise they would make to you?",
+      "hi": "वो तुमसे कौन सा एक वादा करेंगे?"
+    },
+    {
+      "id": "km-121",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Tea or coffee?",
+      "hi": "चाय या कॉफ़ी?",
+      "choices": [
+        {
+          "en": "Tea",
+          "hi": "चाय"
+        },
+        {
+          "en": "Coffee",
+          "hi": "कॉफ़ी"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-122",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Morning person or night owl?",
+      "hi": "सुबह वाले या रात वाले?",
+      "choices": [
+        {
+          "en": "Morning",
+          "hi": "सुबह"
+        },
+        {
+          "en": "Night",
+          "hi": "रात"
+        },
+        {
+          "en": "Depends",
+          "hi": "निर्भर करता है"
+        }
+      ]
+    },
+    {
+      "id": "km-123",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Comedy, thriller, or romance?",
+      "hi": "कॉमेडी, थ्रिलर, या रोमांस?",
+      "choices": [
+        {
+          "en": "Comedy",
+          "hi": "कॉमेडी"
+        },
+        {
+          "en": "Thriller",
+          "hi": "थ्रिलर"
+        },
+        {
+          "en": "Romance",
+          "hi": "रोमांस"
+        }
+      ]
+    },
+    {
+      "id": "km-124",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Window seat or aisle seat?",
+      "hi": "खिड़की या गलियारा?",
+      "choices": [
+        {
+          "en": "Window",
+          "hi": "खिड़की"
+        },
+        {
+          "en": "Aisle",
+          "hi": "गलियारा"
+        },
+        {
+          "en": "No preference",
+          "hi": "कोई फ़र्क़ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-125",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Rain or snow?",
+      "hi": "बारिश या बर्फ़?",
+      "choices": [
+        {
+          "en": "Rain",
+          "hi": "बारिश"
+        },
+        {
+          "en": "Snow",
+          "hi": "बर्फ़"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-126",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Books or films?",
+      "hi": "किताबें या फ़िल्में?",
+      "choices": [
+        {
+          "en": "Books",
+          "hi": "किताबें"
+        },
+        {
+          "en": "Films",
+          "hi": "फ़िल्में"
+        },
+        {
+          "en": "Both equally",
+          "hi": "दोनों बराबर"
+        }
+      ]
+    },
+    {
+      "id": "km-127",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Dogs or cats?",
+      "hi": "कुत्ते या बिल्लियाँ?",
+      "choices": [
+        {
+          "en": "Dogs",
+          "hi": "कुत्ते"
+        },
+        {
+          "en": "Cats",
+          "hi": "बिल्लियाँ"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        }
+      ]
+    },
+    {
+      "id": "km-128",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Street food or restaurant?",
+      "hi": "स्ट्रीट फ़ूड या रेस्तराँ?",
+      "choices": [
+        {
+          "en": "Street food",
+          "hi": "स्ट्रीट फ़ूड"
+        },
+        {
+          "en": "Restaurant",
+          "hi": "रेस्तराँ"
+        },
+        {
+          "en": "Home food",
+          "hi": "घर का खाना"
+        }
+      ]
+    },
+    {
+      "id": "km-129",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Beach holiday or mountain trek?",
+      "hi": "बीच या पहाड़ की ट्रेक?",
+      "choices": [
+        {
+          "en": "Beach",
+          "hi": "बीच"
+        },
+        {
+          "en": "Mountains",
+          "hi": "पहाड़"
+        },
+        {
+          "en": "City break",
+          "hi": "शहर"
+        }
+      ]
+    },
+    {
+      "id": "km-130",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Text or call?",
+      "hi": "मैसेज या कॉल?",
+      "choices": [
+        {
+          "en": "Text",
+          "hi": "मैसेज"
+        },
+        {
+          "en": "Call",
+          "hi": "कॉल"
+        },
+        {
+          "en": "Voice note",
+          "hi": "वॉइस नोट"
+        }
+      ]
+    },
+    {
+      "id": "km-131",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Planned trip or spontaneous?",
+      "hi": "प्लान वाला या अचानक?",
+      "choices": [
+        {
+          "en": "Planned",
+          "hi": "प्लान वाला"
+        },
+        {
+          "en": "Spontaneous",
+          "hi": "अचानक"
+        },
+        {
+          "en": "Mix of both",
+          "hi": "दोनों"
+        }
+      ]
+    },
+    {
+      "id": "km-132",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Salty snacks or sweet?",
+      "hi": "नमकीन या मीठा?",
+      "choices": [
+        {
+          "en": "Salty",
+          "hi": "नमकीन"
+        },
+        {
+          "en": "Sweet",
+          "hi": "मीठा"
+        },
+        {
+          "en": "Sour",
+          "hi": "खट्टा"
+        }
+      ]
+    },
+    {
+      "id": "km-133",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Music loud or quiet?",
+      "hi": "संगीत तेज़ या धीमा?",
+      "choices": [
+        {
+          "en": "Loud",
+          "hi": "तेज़"
+        },
+        {
+          "en": "Quiet",
+          "hi": "धीमा"
+        },
+        {
+          "en": "Silence",
+          "hi": "चुप्पी"
+        }
+      ]
+    },
+    {
+      "id": "km-134",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Summer or winter?",
+      "hi": "गर्मी या सर्दी?",
+      "choices": [
+        {
+          "en": "Summer",
+          "hi": "गर्मी"
+        },
+        {
+          "en": "Winter",
+          "hi": "सर्दी"
+        },
+        {
+          "en": "Monsoon",
+          "hi": "बारिश"
+        }
+      ]
+    },
+    {
+      "id": "km-135",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Cinema hall or home screen?",
+      "hi": "सिनेमा हॉल या घर?",
+      "choices": [
+        {
+          "en": "Cinema",
+          "hi": "सिनेमा"
+        },
+        {
+          "en": "Home",
+          "hi": "घर"
+        },
+        {
+          "en": "Either",
+          "hi": "दोनों"
+        }
+      ]
+    },
+    {
+      "id": "km-136",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Early flight or late train?",
+      "hi": "सुबह की फ़्लाइट या रात की ट्रेन?",
+      "choices": [
+        {
+          "en": "Flight",
+          "hi": "फ़्लाइट"
+        },
+        {
+          "en": "Train",
+          "hi": "ट्रेन"
+        },
+        {
+          "en": "Road trip",
+          "hi": "सड़क से"
+        }
+      ]
+    },
+    {
+      "id": "km-137",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Chai with ginger or plain?",
+      "hi": "अदरक वाली चाय या सादी?",
+      "choices": [
+        {
+          "en": "Ginger",
+          "hi": "अदरक वाली"
+        },
+        {
+          "en": "Plain",
+          "hi": "सादी"
+        },
+        {
+          "en": "Masala",
+          "hi": "मसाला"
+        }
+      ]
+    },
+    {
+      "id": "km-138",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Crowded party or small gathering?",
+      "hi": "बड़ी पार्टी या छोटी महफ़िल?",
+      "choices": [
+        {
+          "en": "Big party",
+          "hi": "बड़ी पार्टी"
+        },
+        {
+          "en": "Small gathering",
+          "hi": "छोटी महफ़िल"
+        },
+        {
+          "en": "Just us two",
+          "hi": "सिर्फ़ हम दोनों"
+        }
+      ]
+    },
+    {
+      "id": "km-139",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Sunrise or sunset?",
+      "hi": "सूर्योदय या सूर्यास्त?",
+      "choices": [
+        {
+          "en": "Sunrise",
+          "hi": "सूर्योदय"
+        },
+        {
+          "en": "Sunset",
+          "hi": "सूर्यास्त"
+        },
+        {
+          "en": "Midnight",
+          "hi": "आधी रात"
+        }
+      ]
+    },
+    {
+      "id": "km-140",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Gold or silver?",
+      "hi": "सोना या चाँदी?",
+      "choices": [
+        {
+          "en": "Gold",
+          "hi": "सोना"
+        },
+        {
+          "en": "Silver",
+          "hi": "चाँदी"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-141",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Sneakers or sandals?",
+      "hi": "जूते या चप्पल?",
+      "choices": [
+        {
+          "en": "Sneakers",
+          "hi": "जूते"
+        },
+        {
+          "en": "Sandals",
+          "hi": "चप्पल"
+        },
+        {
+          "en": "Barefoot",
+          "hi": "नंगे पाँव"
+        }
+      ]
+    },
+    {
+      "id": "km-142",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Handwritten note or long message?",
+      "hi": "हाथ से लिखी चिट्ठी या लंबा मैसेज?",
+      "choices": [
+        {
+          "en": "Handwritten",
+          "hi": "हाथ से लिखी"
+        },
+        {
+          "en": "Message",
+          "hi": "मैसेज"
+        },
+        {
+          "en": "Said out loud",
+          "hi": "बोलकर"
+        }
+      ]
+    },
+    {
+      "id": "km-143",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Ice cream or cake?",
+      "hi": "आइसक्रीम या केक?",
+      "choices": [
+        {
+          "en": "Ice cream",
+          "hi": "आइसक्रीम"
+        },
+        {
+          "en": "Cake",
+          "hi": "केक"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-144",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Loud laugh or quiet smile?",
+      "hi": "खुलकर हँसी या हल्की मुस्कान?",
+      "choices": [
+        {
+          "en": "Loud laugh",
+          "hi": "खुलकर हँसी"
+        },
+        {
+          "en": "Quiet smile",
+          "hi": "हल्की मुस्कान"
+        },
+        {
+          "en": "Both",
+          "hi": "दोनों"
+        }
+      ]
+    },
+    {
+      "id": "km-145",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "New places or familiar ones?",
+      "hi": "नई जगहें या जानी पहचानी?",
+      "choices": [
+        {
+          "en": "New",
+          "hi": "नई"
+        },
+        {
+          "en": "Familiar",
+          "hi": "जानी पहचानी"
+        },
+        {
+          "en": "Depends on mood",
+          "hi": "मूड पर"
+        }
+      ]
+    },
+    {
+      "id": "km-146",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Aisle of a bookshop or a music store?",
+      "hi": "किताब की दुकान या संगीत की?",
+      "choices": [
+        {
+          "en": "Bookshop",
+          "hi": "किताब"
+        },
+        {
+          "en": "Music store",
+          "hi": "संगीत"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-147",
+      "category": "favourites",
+      "answerType": "choice",
+      "en": "Talking or listening?",
+      "hi": "बोलना या सुनना?",
+      "choices": [
+        {
+          "en": "Talking",
+          "hi": "बोलना"
+        },
+        {
+          "en": "Listening",
+          "hi": "सुनना"
+        },
+        {
+          "en": "Depends",
+          "hi": "निर्भर करता है"
+        }
+      ]
+    },
+    {
+      "id": "km-148",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they hit snooze?",
+      "hi": "क्या वो स्नूज़ दबाते हैं?",
+      "choices": [
+        {
+          "en": "Every time",
+          "hi": "हर बार"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-149",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they make the bed?",
+      "hi": "क्या वो बिस्तर ठीक करते हैं?",
+      "choices": [
+        {
+          "en": "Always",
+          "hi": "हमेशा"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-150",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "How do they handle a queue?",
+      "hi": "लाइन में वो कैसे रहते हैं?",
+      "choices": [
+        {
+          "en": "Patient",
+          "hi": "धैर्य से"
+        },
+        {
+          "en": "Restless",
+          "hi": "बेचैन"
+        },
+        {
+          "en": "They leave",
+          "hi": "चले जाते हैं"
+        }
+      ]
+    },
+    {
+      "id": "km-151",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they reply to messages fast?",
+      "hi": "क्या वो जल्दी जवाब देते हैं?",
+      "choices": [
+        {
+          "en": "Instantly",
+          "hi": "तुरंत"
+        },
+        {
+          "en": "Eventually",
+          "hi": "देर से"
+        },
+        {
+          "en": "Rarely",
+          "hi": "कभी कभार"
+        }
+      ]
+    },
+    {
+      "id": "km-152",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they overthink before sleeping?",
+      "hi": "क्या वो सोने से पहले ज़्यादा सोचते हैं?",
+      "choices": [
+        {
+          "en": "Every night",
+          "hi": "हर रात"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-153",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Are they early or late?",
+      "hi": "वो जल्दी आते हैं या देर से?",
+      "choices": [
+        {
+          "en": "Always early",
+          "hi": "हमेशा जल्दी"
+        },
+        {
+          "en": "Right on time",
+          "hi": "बिल्कुल समय पर"
+        },
+        {
+          "en": "Always late",
+          "hi": "हमेशा देर"
+        }
+      ]
+    },
+    {
+      "id": "km-154",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they finish what they start?",
+      "hi": "क्या वो शुरू किया काम पूरा करते हैं?",
+      "choices": [
+        {
+          "en": "Always",
+          "hi": "हमेशा"
+        },
+        {
+          "en": "Usually",
+          "hi": "अक्सर"
+        },
+        {
+          "en": "Rarely",
+          "hi": "कभी कभार"
+        }
+      ]
+    },
+    {
+      "id": "km-155",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Phone at the dinner table?",
+      "hi": "खाने की मेज़ पर फ़ोन?",
+      "choices": [
+        {
+          "en": "Always",
+          "hi": "हमेशा"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-156",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "How do they pack for a trip?",
+      "hi": "वो सफ़र के लिए कैसे पैक करते हैं?",
+      "choices": [
+        {
+          "en": "Weeks early",
+          "hi": "हफ़्तों पहले"
+        },
+        {
+          "en": "Night before",
+          "hi": "एक रात पहले"
+        },
+        {
+          "en": "Last minute",
+          "hi": "आख़िरी वक़्त"
+        }
+      ]
+    },
+    {
+      "id": "km-157",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they read the ending first?",
+      "hi": "क्या वो पहले अंत पढ़ लेते हैं?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        },
+        {
+          "en": "Only if nervous",
+          "hi": "घबराहट में"
+        }
+      ]
+    },
+    {
+      "id": "km-158",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they talk to themselves?",
+      "hi": "क्या वो ख़ुद से बात करते हैं?",
+      "choices": [
+        {
+          "en": "Often",
+          "hi": "अक्सर"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-159",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they keep old receipts?",
+      "hi": "क्या वो पुरानी रसीदें रखते हैं?",
+      "choices": [
+        {
+          "en": "All of them",
+          "hi": "सब"
+        },
+        {
+          "en": "A few",
+          "hi": "कुछ"
+        },
+        {
+          "en": "None",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-160",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "How do they take criticism?",
+      "hi": "आलोचना वो कैसे लेते हैं?",
+      "choices": [
+        {
+          "en": "Calmly",
+          "hi": "शांति से"
+        },
+        {
+          "en": "Defensively",
+          "hi": "बचाव में"
+        },
+        {
+          "en": "Quietly upset",
+          "hi": "चुपचाप बुरा लगता है"
+        }
+      ]
+    },
+    {
+      "id": "km-161",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they remember birthdays?",
+      "hi": "क्या उन्हें जन्मदिन याद रहते हैं?",
+      "choices": [
+        {
+          "en": "Always",
+          "hi": "हमेशा"
+        },
+        {
+          "en": "With reminders",
+          "hi": "याद दिलाने पर"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-162",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "How do they drink chai?",
+      "hi": "वो चाय कैसे पीते हैं?",
+      "choices": [
+        {
+          "en": "Very hot",
+          "hi": "बहुत गरम"
+        },
+        {
+          "en": "Slowly",
+          "hi": "धीरे धीरे"
+        },
+        {
+          "en": "In one go",
+          "hi": "एक बार में"
+        }
+      ]
+    },
+    {
+      "id": "km-163",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they clean when stressed?",
+      "hi": "तनाव में क्या वो सफ़ाई करते हैं?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "Opposite, they mess up",
+          "hi": "उल्टा, फैला देते हैं"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-164",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they take photos of food?",
+      "hi": "क्या वो खाने की फ़ोटो लेते हैं?",
+      "choices": [
+        {
+          "en": "Always",
+          "hi": "हमेशा"
+        },
+        {
+          "en": "Sometimes",
+          "hi": "कभी कभी"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-165",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they argue or go quiet?",
+      "hi": "झगड़े में वो बोलते हैं या चुप हो जाते हैं?",
+      "choices": [
+        {
+          "en": "Argue",
+          "hi": "बोलते हैं"
+        },
+        {
+          "en": "Go quiet",
+          "hi": "चुप हो जाते हैं"
+        },
+        {
+          "en": "Leave the room",
+          "hi": "कमरे से निकल जाते हैं"
+        }
+      ]
+    },
+    {
+      "id": "km-166",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they lose things often?",
+      "hi": "क्या वो चीज़ें खोते रहते हैं?",
+      "choices": [
+        {
+          "en": "Constantly",
+          "hi": "लगातार"
+        },
+        {
+          "en": "Occasionally",
+          "hi": "कभी कभार"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-167",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they follow recipes exactly?",
+      "hi": "क्या वो रेसिपी बिल्कुल फ़ॉलो करते हैं?",
+      "choices": [
+        {
+          "en": "To the letter",
+          "hi": "बिल्कुल"
+        },
+        {
+          "en": "Roughly",
+          "hi": "मोटे तौर पर"
+        },
+        {
+          "en": "They improvise",
+          "hi": "अपने हिसाब से"
+        }
+      ]
+    },
+    {
+      "id": "km-168",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "Do they nap in the afternoon?",
+      "hi": "क्या वो दोपहर में सोते हैं?",
+      "choices": [
+        {
+          "en": "Daily",
+          "hi": "रोज़"
+        },
+        {
+          "en": "Weekends only",
+          "hi": "सिर्फ़ छुट्टी में"
+        },
+        {
+          "en": "Never",
+          "hi": "कभी नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-169",
+      "category": "habits",
+      "answerType": "choice",
+      "en": "How do they enter cold water?",
+      "hi": "ठंडे पानी में वो कैसे उतरते हैं?",
+      "choices": [
+        {
+          "en": "All at once",
+          "hi": "एक बार में"
+        },
+        {
+          "en": "Slowly",
+          "hi": "धीरे धीरे"
+        },
+        {
+          "en": "They don't",
+          "hi": "उतरते ही नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-170",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "What do they remember better?",
+      "hi": "उन्हें क्या ज़्यादा याद रहता है?",
+      "choices": [
+        {
+          "en": "Faces",
+          "hi": "चेहरे"
+        },
+        {
+          "en": "Names",
+          "hi": "नाम"
+        },
+        {
+          "en": "Neither",
+          "hi": "कोई नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-171",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Their favourite memory of us is from?",
+      "hi": "हमारी सबसे अच्छी याद कब की है?",
+      "choices": [
+        {
+          "en": "The beginning",
+          "hi": "शुरुआत की"
+        },
+        {
+          "en": "Recently",
+          "hi": "हाल की"
+        },
+        {
+          "en": "A trip",
+          "hi": "किसी सफ़र की"
+        }
+      ]
+    },
+    {
+      "id": "km-172",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "What did they think when we first met?",
+      "hi": "पहली मुलाक़ात पर वो क्या सोचे थे?",
+      "choices": [
+        {
+          "en": "Interested",
+          "hi": "दिलचस्पी"
+        },
+        {
+          "en": "Nervous",
+          "hi": "घबराए"
+        },
+        {
+          "en": "Nothing much",
+          "hi": "कुछ ख़ास नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-173",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Which do they replay in their head?",
+      "hi": "वो किस पल को बार बार सोचते हैं?",
+      "choices": [
+        {
+          "en": "A happy one",
+          "hi": "ख़ुशी वाला"
+        },
+        {
+          "en": "An embarrassing one",
+          "hi": "शर्मिंदगी वाला"
+        },
+        {
+          "en": "An argument",
+          "hi": "झगड़े वाला"
+        }
+      ]
+    },
+    {
+      "id": "km-174",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Their childhood was mostly?",
+      "hi": "उनका बचपन ज़्यादातर कैसा था?",
+      "choices": [
+        {
+          "en": "Outdoors",
+          "hi": "बाहर"
+        },
+        {
+          "en": "Indoors",
+          "hi": "घर में"
+        },
+        {
+          "en": "Moving around",
+          "hi": "इधर उधर"
+        }
+      ]
+    },
+    {
+      "id": "km-175",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "First thing they remember about my home?",
+      "hi": "मेरे घर के बारे में उन्हें सबसे पहले क्या याद आता है?",
+      "choices": [
+        {
+          "en": "The smell",
+          "hi": "ख़ुशबू"
+        },
+        {
+          "en": "The noise",
+          "hi": "आवाज़"
+        },
+        {
+          "en": "The people",
+          "hi": "लोग"
+        }
+      ]
+    },
+    {
+      "id": "km-176",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Best gift they ever received?",
+      "hi": "सबसे अच्छा तोहफ़ा जो मिला?",
+      "choices": [
+        {
+          "en": "Something handmade",
+          "hi": "हाथ से बना"
+        },
+        {
+          "en": "Something expensive",
+          "hi": "महँगा"
+        },
+        {
+          "en": "Something unexpected",
+          "hi": "अनपेक्षित"
+        }
+      ]
+    },
+    {
+      "id": "km-177",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Their most repeated story is about?",
+      "hi": "उनकी सबसे दोहराई कहानी किस बारे में?",
+      "choices": [
+        {
+          "en": "School",
+          "hi": "स्कूल"
+        },
+        {
+          "en": "A trip",
+          "hi": "सफ़र"
+        },
+        {
+          "en": "Family",
+          "hi": "परिवार"
+        }
+      ]
+    },
+    {
+      "id": "km-178",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Do they remember our first fight?",
+      "hi": "क्या उन्हें हमारा पहला झगड़ा याद है?",
+      "choices": [
+        {
+          "en": "Clearly",
+          "hi": "साफ़ साफ़"
+        },
+        {
+          "en": "Vaguely",
+          "hi": "धुँधला सा"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-179",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Which trip would they repeat?",
+      "hi": "कौन सा सफ़र वो दोबारा करेंगे?",
+      "choices": [
+        {
+          "en": "The first one",
+          "hi": "पहला"
+        },
+        {
+          "en": "The messy one",
+          "hi": "गड़बड़ वाला"
+        },
+        {
+          "en": "The quiet one",
+          "hi": "शांत वाला"
+        }
+      ]
+    },
+    {
+      "id": "km-180",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Their school days were?",
+      "hi": "उनके स्कूल के दिन कैसे थे?",
+      "choices": [
+        {
+          "en": "The best",
+          "hi": "सबसे अच्छे"
+        },
+        {
+          "en": "Forgettable",
+          "hi": "भूलने लायक"
+        },
+        {
+          "en": "Complicated",
+          "hi": "उलझे हुए"
+        }
+      ]
+    },
+    {
+      "id": "km-181",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "What do they miss most from before?",
+      "hi": "पहले की क्या चीज़ सबसे ज़्यादा याद आती है?",
+      "choices": [
+        {
+          "en": "Free time",
+          "hi": "खाली वक़्त"
+        },
+        {
+          "en": "Friends",
+          "hi": "दोस्त"
+        },
+        {
+          "en": "A place",
+          "hi": "एक जगह"
+        }
+      ]
+    },
+    {
+      "id": "km-182",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "The song that takes them back?",
+      "hi": "कौन सा गाना उन्हें पीछे ले जाता है?",
+      "choices": [
+        {
+          "en": "An old film song",
+          "hi": "पुरानी फ़िल्म का"
+        },
+        {
+          "en": "Something from school",
+          "hi": "स्कूल का"
+        },
+        {
+          "en": "Our song",
+          "hi": "हमारा गाना"
+        }
+      ]
+    },
+    {
+      "id": "km-183",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "Their happiest ordinary day?",
+      "hi": "सबसे ख़ुशनुमा साधारण दिन?",
+      "choices": [
+        {
+          "en": "A lazy Sunday",
+          "hi": "आलसी रविवार"
+        },
+        {
+          "en": "A rainy day",
+          "hi": "बारिश का दिन"
+        },
+        {
+          "en": "A day with family",
+          "hi": "परिवार का दिन"
+        }
+      ]
+    },
+    {
+      "id": "km-184",
+      "category": "memories",
+      "answerType": "choice",
+      "en": "What still embarrasses them?",
+      "hi": "किस बात पर अब भी शर्म आती है?",
+      "choices": [
+        {
+          "en": "Something at school",
+          "hi": "स्कूल की कोई बात"
+        },
+        {
+          "en": "Something they said",
+          "hi": "कही हुई बात"
+        },
+        {
+          "en": "Nothing",
+          "hi": "कुछ नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-185",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Gift they would rather get?",
+      "hi": "कौन सा तोहफ़ा पसंद करेंगे?",
+      "choices": [
+        {
+          "en": "A surprise",
+          "hi": "सरप्राइज़"
+        },
+        {
+          "en": "Something they chose",
+          "hi": "अपनी पसंद का"
+        },
+        {
+          "en": "An experience",
+          "hi": "कोई अनुभव"
+        }
+      ]
+    },
+    {
+      "id": "km-186",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "How should a fight end?",
+      "hi": "झगड़ा कैसे ख़त्म होना चाहिए?",
+      "choices": [
+        {
+          "en": "Talk it out now",
+          "hi": "अभी बात करके"
+        },
+        {
+          "en": "Space first",
+          "hi": "पहले थोड़ी जगह"
+        },
+        {
+          "en": "A hug",
+          "hi": "गले लगकर"
+        }
+      ]
+    },
+    {
+      "id": "km-187",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Their ideal weekend?",
+      "hi": "उनका आदर्श सप्ताहांत?",
+      "choices": [
+        {
+          "en": "Out and about",
+          "hi": "बाहर घूमना"
+        },
+        {
+          "en": "Home and quiet",
+          "hi": "घर पर शांति"
+        },
+        {
+          "en": "Mix of both",
+          "hi": "दोनों"
+        }
+      ]
+    },
+    {
+      "id": "km-188",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Compliment they like most?",
+      "hi": "कौन सी तारीफ़ सबसे अच्छी लगती है?",
+      "choices": [
+        {
+          "en": "On their looks",
+          "hi": "शक्ल पर"
+        },
+        {
+          "en": "On their mind",
+          "hi": "समझ पर"
+        },
+        {
+          "en": "On their effort",
+          "hi": "मेहनत पर"
+        }
+      ]
+    },
+    {
+      "id": "km-189",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "How do they like being woken?",
+      "hi": "उन्हें कैसे जगाया जाना पसंद है?",
+      "choices": [
+        {
+          "en": "Gently",
+          "hi": "धीरे से"
+        },
+        {
+          "en": "With chai",
+          "hi": "चाय के साथ"
+        },
+        {
+          "en": "Not at all",
+          "hi": "बिल्कुल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-190",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Public affection?",
+      "hi": "सबके सामने प्यार जताना?",
+      "choices": [
+        {
+          "en": "Love it",
+          "hi": "बहुत पसंद"
+        },
+        {
+          "en": "A little",
+          "hi": "थोड़ा सा"
+        },
+        {
+          "en": "Prefer private",
+          "hi": "अकेले में बेहतर"
+        }
+      ]
+    },
+    {
+      "id": "km-191",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Surprise party for them?",
+      "hi": "उनके लिए सरप्राइज़ पार्टी?",
+      "choices": [
+        {
+          "en": "Yes please",
+          "hi": "हाँ ज़रूर"
+        },
+        {
+          "en": "Small one",
+          "hi": "छोटी सी"
+        },
+        {
+          "en": "Please no",
+          "hi": "बिल्कुल नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-192",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "When upset they want?",
+      "hi": "परेशान होने पर उन्हें क्या चाहिए?",
+      "choices": [
+        {
+          "en": "To be held",
+          "hi": "गले लगना"
+        },
+        {
+          "en": "To be left alone",
+          "hi": "अकेला छोड़ना"
+        },
+        {
+          "en": "To be distracted",
+          "hi": "ध्यान बँटाना"
+        }
+      ]
+    },
+    {
+      "id": "km-193",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Their ideal date?",
+      "hi": "उनकी आदर्श डेट?",
+      "choices": [
+        {
+          "en": "A long walk",
+          "hi": "लंबी सैर"
+        },
+        {
+          "en": "Good food",
+          "hi": "अच्छा खाना"
+        },
+        {
+          "en": "Staying in",
+          "hi": "घर पर रहना"
+        }
+      ]
+    },
+    {
+      "id": "km-194",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "How much planning do they want?",
+      "hi": "कितनी प्लानिंग चाहिए?",
+      "choices": [
+        {
+          "en": "Everything planned",
+          "hi": "सब कुछ तय"
+        },
+        {
+          "en": "Loose plan",
+          "hi": "हल्का प्लान"
+        },
+        {
+          "en": "No plan",
+          "hi": "कोई प्लान नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-195",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Do they want advice or listening?",
+      "hi": "सलाह चाहिए या सुनने वाला?",
+      "choices": [
+        {
+          "en": "Advice",
+          "hi": "सलाह"
+        },
+        {
+          "en": "Just listening",
+          "hi": "सिर्फ़ सुनना"
+        },
+        {
+          "en": "Depends",
+          "hi": "निर्भर करता है"
+        }
+      ]
+    },
+    {
+      "id": "km-196",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Flowers, food, or a note?",
+      "hi": "फूल, खाना, या चिट्ठी?",
+      "choices": [
+        {
+          "en": "Flowers",
+          "hi": "फूल"
+        },
+        {
+          "en": "Food",
+          "hi": "खाना"
+        },
+        {
+          "en": "A note",
+          "hi": "चिट्ठी"
+        }
+      ]
+    },
+    {
+      "id": "km-197",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "How do they prefer to travel?",
+      "hi": "सफ़र कैसे पसंद है?",
+      "choices": [
+        {
+          "en": "Light and fast",
+          "hi": "हल्का और तेज़"
+        },
+        {
+          "en": "Slow and full",
+          "hi": "धीरे और भरपूर"
+        },
+        {
+          "en": "However it happens",
+          "hi": "जैसे हो जाए"
+        }
+      ]
+    },
+    {
+      "id": "km-198",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Their favourite way to spend money?",
+      "hi": "पैसे ख़र्च करने का पसंदीदा तरीका?",
+      "choices": [
+        {
+          "en": "On food",
+          "hi": "खाने पर"
+        },
+        {
+          "en": "On travel",
+          "hi": "सफ़र पर"
+        },
+        {
+          "en": "On others",
+          "hi": "दूसरों पर"
+        }
+      ]
+    },
+    {
+      "id": "km-199",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "Loud celebration or quiet one?",
+      "hi": "शोर वाला जश्न या शांत?",
+      "choices": [
+        {
+          "en": "Loud",
+          "hi": "शोर वाला"
+        },
+        {
+          "en": "Quiet",
+          "hi": "शांत"
+        },
+        {
+          "en": "No celebration",
+          "hi": "कोई जश्न नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-200",
+      "category": "preferences",
+      "answerType": "choice",
+      "en": "How do they like their space at home?",
+      "hi": "घर पर उन्हें कैसी जगह पसंद?",
+      "choices": [
+        {
+          "en": "Tidy",
+          "hi": "साफ़ सुथरी"
+        },
+        {
+          "en": "Lived in",
+          "hi": "इस्तेमाल वाली"
+        },
+        {
+          "en": "They don't notice",
+          "hi": "ध्यान नहीं देते"
+        }
+      ]
+    },
+    {
+      "id": "km-201",
+      "category": "future",
+      "answerType": "choice",
+      "en": "Where do they see us in five years?",
+      "hi": "पाँच साल में हम कहाँ होंगे?",
+      "choices": [
+        {
+          "en": "Same city",
+          "hi": "इसी शहर में"
+        },
+        {
+          "en": "New city",
+          "hi": "नए शहर में"
+        },
+        {
+          "en": "Another country",
+          "hi": "दूसरे देश में"
+        }
+      ]
+    },
+    {
+      "id": "km-202",
+      "category": "future",
+      "answerType": "choice",
+      "en": "City or small town later?",
+      "hi": "आगे शहर या छोटा कस्बा?",
+      "choices": [
+        {
+          "en": "Big city",
+          "hi": "बड़ा शहर"
+        },
+        {
+          "en": "Small town",
+          "hi": "छोटा कस्बा"
+        },
+        {
+          "en": "Somewhere green",
+          "hi": "हरियाली वाली जगह"
+        }
+      ]
+    },
+    {
+      "id": "km-203",
+      "category": "future",
+      "answerType": "choice",
+      "en": "Would they take a risky job?",
+      "hi": "क्या वो जोखिम वाली नौकरी लेंगे?",
+      "choices": [
+        {
+          "en": "In a heartbeat",
+          "hi": "बिना सोचे"
+        },
+        {
+          "en": "If it is safe enough",
+          "hi": "अगर सुरक्षित हो"
+        },
+        {
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "km-204",
+      "category": "future",
+      "answerType": "choice",
+      "en": "One trip they must take?",
+      "hi": "एक सफ़र जो ज़रूर करना है?",
+      "choices": [
+        {
+          "en": "Mountains",
+          "hi": "पहाड़"
+        },
+        {
+          "en": "Abroad",
+          "hi": "विदेश"
+        },
+        {
+          "en": "Road trip",
+          "hi": "सड़क का सफ़र"
+        }
+      ]
+    },
+    {
+      "id": "km-205",
+      "category": "future",
+      "answerType": "choice",
+      "en": "Do they want a quiet life or busy?",
+      "hi": "शांत ज़िंदगी या व्यस्त?",
+      "choices": [
+        {
+          "en": "Quiet",
+          "hi": "शांत"
+        },
+        {
+          "en": "Busy",
+          "hi": "व्यस्त"
+        },
+        {
+          "en": "Something in between",
+          "hi": "बीच का"
+        }
+      ]
+    },
+    {
+      "id": "km-206",
+      "category": "future",
+      "answerType": "choice",
+      "en": "What would they do with a free year?",
+      "hi": "खाली एक साल में क्या करेंगे?",
+      "choices": [
+        {
+          "en": "Travel",
+          "hi": "घूमना"
+        },
+        {
+          "en": "Learn something",
+          "hi": "कुछ सीखना"
+        },
+        {
+          "en": "Rest",
+          "hi": "आराम"
+        }
+      ]
+    },
+    {
+      "id": "km-207",
+      "category": "future",
+      "answerType": "choice",
+      "en": "How do they picture a perfect home?",
+      "hi": "एकदम सही घर कैसा होगा?",
+      "choices": [
+        {
+          "en": "Near the sea",
+          "hi": "समुद्र के पास"
+        },
+        {
+          "en": "In the hills",
+          "hi": "पहाड़ों में"
+        },
+        {
+          "en": "In the middle of everything",
+          "hi": "सब के बीच"
+        }
+      ]
+    },
+    {
+      "id": "km-208",
+      "category": "future",
+      "answerType": "choice",
+      "en": "Would they move for me?",
+      "hi": "क्या वो मेरे लिए शिफ़्ट होंगे?",
+      "choices": [
+        {
+          "en": "Yes",
+          "hi": "हाँ"
+        },
+        {
+          "en": "If we planned it",
+          "hi": "अगर प्लान हो"
+        },
+        {
+          "en": "Hard to say",
+          "hi": "कहना मुश्किल"
+        }
+      ]
+    },
+    {
+      "id": "km-209",
+      "category": "future",
+      "answerType": "choice",
+      "en": "What worries them about later?",
+      "hi": "आगे को लेकर क्या चिंता है?",
+      "choices": [
+        {
+          "en": "Money",
+          "hi": "पैसा"
+        },
+        {
+          "en": "Health",
+          "hi": "सेहत"
+        },
+        {
+          "en": "Distance",
+          "hi": "दूरी"
+        }
+      ]
+    },
+    {
+      "id": "km-210",
+      "category": "future",
+      "answerType": "choice",
+      "en": "What are they most excited for?",
+      "hi": "सबसे ज़्यादा किस बात का उत्साह?",
+      "choices": [
+        {
+          "en": "Something planned",
+          "hi": "तय की हुई बात"
+        },
+        {
+          "en": "The unknown",
+          "hi": "अनजान"
+        },
+        {
+          "en": "Just more time together",
+          "hi": "बस और वक़्त साथ"
+        }
+      ]
+    },
+    {
+      "id": "km-211",
+      "category": "future",
+      "answerType": "choice",
+      "en": "Big wedding or small?",
+      "hi": "बड़ी शादी या छोटी?",
+      "choices": [
+        {
+          "en": "Big",
+          "hi": "बड़ी"
+        },
+        {
+          "en": "Small",
+          "hi": "छोटी"
+        },
+        {
+          "en": "Just sign the papers",
+          "hi": "बस कागज़ पर"
+        }
+      ]
+    },
+    {
+      "id": "km-212",
+      "category": "future",
+      "answerType": "choice",
+      "en": "Save or spend?",
+      "hi": "बचाना या ख़र्च करना?",
+      "choices": [
+        {
+          "en": "Save",
+          "hi": "बचाना"
+        },
+        {
+          "en": "Spend",
+          "hi": "ख़र्च"
+        },
+        {
+          "en": "Balanced",
+          "hi": "संतुलित"
+        }
+      ]
+    },
+    {
+      "id": "km-213",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is the one food they would never share?",
+      "hi": "वो कौन सा खाना कभी नहीं बाँटेंगे?"
+    },
+    {
+      "id": "km-214",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which season makes them happiest and why?",
+      "hi": "कौन सा मौसम उन्हें सबसे ख़ुश करता है और क्यों?"
+    },
+    {
+      "id": "km-215",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What is the first thing they do after waking up?",
+      "hi": "उठने के बाद वो सबसे पहले क्या करते हैं?"
+    },
+    {
+      "id": "km-216",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What is a small habit of theirs that I notice?",
+      "hi": "उनकी कौन सी छोटी आदत मुझे दिखती है?"
+    },
+    {
+      "id": "km-217",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What do they always forget to do?",
+      "hi": "वो हमेशा क्या करना भूल जाते हैं?"
+    },
+    {
+      "id": "km-218",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What is a moment they wish they could relive?",
+      "hi": "कौन सा पल वो दोबारा जीना चाहेंगे?"
+    },
+    {
+      "id": "km-219",
+      "category": "memories",
+      "answerType": "text",
+      "en": "What is the kindest thing someone did for them?",
+      "hi": "किसी ने उनके लिए सबसे अच्छी क्या बात की?"
+    },
+    {
+      "id": "km-220",
+      "category": "memories",
+      "answerType": "text",
+      "en": "Which place from their childhood still matters?",
+      "hi": "बचपन की कौन सी जगह अब भी मायने रखती है?"
+    },
+    {
+      "id": "km-221",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "What makes them feel most loved?",
+      "hi": "उन्हें सबसे ज़्यादा प्यार कब महसूस होता है?"
+    },
+    {
+      "id": "km-222",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "What is one thing they wish I did more?",
+      "hi": "वो क्या चाहते हैं कि मैं ज़्यादा करूँ?"
+    },
+    {
+      "id": "km-223",
+      "category": "preferences",
+      "answerType": "text",
+      "en": "What kind of day makes them feel rested?",
+      "hi": "कैसा दिन उन्हें तरोताज़ा करता है?"
+    },
+    {
+      "id": "km-224",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is one thing they want to learn?",
+      "hi": "वो क्या सीखना चाहते हैं?"
+    },
+    {
+      "id": "km-225",
+      "category": "future",
+      "answerType": "text",
+      "en": "What does a good life look like to them?",
+      "hi": "अच्छी ज़िंदगी उनके लिए क्या है?"
+    },
+    {
+      "id": "km-226",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is one promise they want from me?",
+      "hi": "वो मुझसे कौन सा वादा चाहते हैं?"
+    },
+    {
+      "id": "km-227",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their go-to order at a restaurant?",
+      "hi": "रेस्तराँ में उनका पक्का ऑर्डर क्या होता है?"
+    },
+    {
+      "id": "km-228",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What colour do they wear most?",
+      "hi": "वो सबसे ज़्यादा कौन सा रंग पहनते हैं?"
+    },
+    {
+      "id": "km-229",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite film they have rewatched?",
+      "hi": "कौन सी फिल्म उन्होंने बार-बार देखी है?"
+    },
+    {
+      "id": "km-230",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite season?",
+      "hi": "उनका पसंदीदा मौसम कौन सा है?"
+    },
+    {
+      "id": "km-231",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their comfort drink?",
+      "hi": "उनका आरामदायक पेय क्या है?"
+    },
+    {
+      "id": "km-232",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which festival do they enjoy most?",
+      "hi": "उन्हें कौन सा त्योहार सबसे अच्छा लगता है?"
+    },
+    {
+      "id": "km-233",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite thing about their own city?",
+      "hi": "अपने शहर की कौन सी बात उन्हें सबसे पसंद है?"
+    },
+    {
+      "id": "km-234",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What time do they actually wake up?",
+      "hi": "वो असल में कितने बजे उठते हैं?"
+    },
+    {
+      "id": "km-235",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What do they do when they are bored?",
+      "hi": "बोर होने पर वो क्या करते हैं?"
+    },
+    {
+      "id": "km-236",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What do they always leave lying around?",
+      "hi": "वो हमेशा क्या इधर-उधर छोड़ देते हैं?"
+    },
+    {
+      "id": "km-237",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How many alarms do they set?",
+      "hi": "वो कितने अलार्म लगाते हैं?"
+    },
+    {
+      "id": "km-238",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they make the bed?",
+      "hi": "क्या वो बिस्तर ठीक करते हैं?"
+    },
+    {
+      "id": "km-239",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What do they do first when they wake up?",
+      "hi": "उठते ही सबसे पहले क्या करते हैं?"
+    },
+    {
+      "id": "km-240",
+      "category": "history",
+      "answerType": "text",
+      "en": "What city were they born in?",
+      "hi": "उनका जन्म किस शहर में हुआ?"
+    },
+    {
+      "id": "km-241",
+      "category": "history",
+      "answerType": "text",
+      "en": "What was their first job?",
+      "hi": "उनकी पहली नौकरी क्या थी?"
+    },
+    {
+      "id": "km-242",
+      "category": "history",
+      "answerType": "text",
+      "en": "What subject did they hate at school?",
+      "hi": "स्कूल में कौन सा विषय उन्हें बिल्कुल पसंद नहीं था?"
+    },
+    {
+      "id": "km-243",
+      "category": "history",
+      "answerType": "text",
+      "en": "Who was their childhood best friend?",
+      "hi": "बचपन का सबसे अच्छा दोस्त कौन था?"
+    },
+    {
+      "id": "km-244",
+      "category": "history",
+      "answerType": "text",
+      "en": "What was their first phone?",
+      "hi": "उनका पहला फोन कौन सा था?"
+    },
+    {
+      "id": "km-245",
+      "category": "history",
+      "answerType": "text",
+      "en": "What is the furthest they have travelled?",
+      "hi": "सबसे दूर वो कहाँ तक गए हैं?"
+    },
+    {
+      "id": "km-246",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What makes them anxious?",
+      "hi": "किस बात से उन्हें बेचैनी होती है?"
+    },
+    {
+      "id": "km-247",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What instantly cheers them up?",
+      "hi": "किस चीज़ से उनका मूड तुरंत ठीक हो जाता है?"
+    },
+    {
+      "id": "km-248",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What do they need when they are upset?",
+      "hi": "परेशान होने पर उन्हें क्या चाहिए?"
+    },
+    {
+      "id": "km-249",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What are they secretly proud of?",
+      "hi": "किस बात पर उन्हें चुपके से गर्व है?"
+    },
+    {
+      "id": "km-250",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What do they find hardest to say?",
+      "hi": "उन्हें सबसे मुश्किल क्या कहना लगता है?"
+    },
+    {
+      "id": "km-251",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What compliment do they never believe?",
+      "hi": "कौन सी तारीफ पर वो कभी यकीन नहीं करते?"
+    },
+    {
+      "id": "km-252",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is on their bucket list?",
+      "hi": "उनकी इच्छा-सूची में क्या है?"
+    },
+    {
+      "id": "km-253",
+      "category": "future",
+      "answerType": "text",
+      "en": "What would they do with a lot of money?",
+      "hi": "बहुत पैसा मिले तो वो क्या करेंगे?"
+    },
+    {
+      "id": "km-254",
+      "category": "future",
+      "answerType": "text",
+      "en": "What skill do they want to learn?",
+      "hi": "कौन सा हुनर सीखना चाहते हैं?"
+    },
+    {
+      "id": "km-255",
+      "category": "future",
+      "answerType": "text",
+      "en": "Where do they want to travel next?",
+      "hi": "अगली बार वो कहाँ जाना चाहते हैं?"
+    },
+    {
+      "id": "km-256",
+      "category": "future",
+      "answerType": "text",
+      "en": "What kind of home do they picture?",
+      "hi": "वो कैसा घर सोचते हैं?"
+    },
+    {
+      "id": "km-257",
+      "category": "us",
+      "answerType": "text",
+      "en": "What was their first impression of you?",
+      "hi": "तुम्हारे बारे में उनकी पहली राय क्या थी?"
+    },
+    {
+      "id": "km-258",
+      "category": "us",
+      "answerType": "text",
+      "en": "What do they think you are best at?",
+      "hi": "वो क्या सोचते हैं तुम किसमें सबसे अच्छे हो?"
+    },
+    {
+      "id": "km-259",
+      "category": "us",
+      "answerType": "text",
+      "en": "What annoys them about you, honestly?",
+      "hi": "सच में तुम्हारी कौन सी बात उन्हें चिढ़ाती है?"
+    },
+    {
+      "id": "km-260",
+      "category": "us",
+      "answerType": "text",
+      "en": "What is their favourite thing you cook or make?",
+      "hi": "तुम्हारी बनाई कौन सी चीज़ उन्हें सबसे पसंद है?"
+    },
+    {
+      "id": "km-261",
+      "category": "us",
+      "answerType": "text",
+      "en": "What would they say is our best day?",
+      "hi": "वो हमारा सबसे अच्छा दिन कौन सा बताएँगे?"
+    },
+    {
+      "id": "km-262",
+      "category": "us",
+      "answerType": "text",
+      "en": "What do they want more of from us?",
+      "hi": "हमसे वो किस चीज़ की ज़्यादा चाहत रखते हैं?"
+    },
+    {
+      "id": "km-263",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What is their weirdest fear?",
+      "hi": "उनका सबसे अजीब डर क्या है?"
+    },
+    {
+      "id": "km-264",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What sound do they hate?",
+      "hi": "उन्हें कौन सी आवाज़ से नफरत है?"
+    },
+    {
+      "id": "km-265",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What is their strangest food combination?",
+      "hi": "उनका सबसे अजीब खाने का मेल क्या है?"
+    },
+    {
+      "id": "km-266",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What do they do when nobody is watching?",
+      "hi": "कोई न देखे तो वो क्या करते हैं?"
+    },
+    {
+      "id": "km-267",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What superstition do they secretly follow?",
+      "hi": "कौन सा अंधविश्वास वो चुपके से मानते हैं?"
+    },
+    {
+      "id": "km-268",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What is their most repeated phrase?",
+      "hi": "उनका सबसे ज़्यादा दोहराया वाक्य क्या है?"
+    },
+    {
+      "id": "km-269",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their favourite way to spend a Sunday?",
+      "hi": "रविवार बिताने का उनका पसंदीदा तरीका क्या है?"
+    },
+    {
+      "id": "km-270",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How do they organise their phone home screen?",
+      "hi": "फोन की होम स्क्रीन वो कैसे जमाते हैं?"
+    },
+    {
+      "id": "km-271",
+      "category": "history",
+      "answerType": "text",
+      "en": "What is a story from their childhood they retell?",
+      "hi": "बचपन की कौन सी कहानी वो बार-बार सुनाते हैं?"
+    },
+    {
+      "id": "km-272",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "When did they last feel really proud?",
+      "hi": "आखिरी बार उन्हें कब सच में गर्व हुआ?"
+    },
+    {
+      "id": "km-273",
+      "category": "future",
+      "answerType": "text",
+      "en": "What do they want to be remembered for?",
+      "hi": "वो किस बात के लिए याद किए जाना चाहते हैं?"
+    },
+    {
+      "id": "km-274",
+      "category": "us",
+      "answerType": "text",
+      "en": "What do they miss most when you are apart?",
+      "hi": "दूर होने पर उन्हें सबसे ज़्यादा क्या याद आता है?"
+    },
+    {
+      "id": "km-275",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What is the pettiest thing they care about?",
+      "hi": "सबसे छोटी कौन सी बात उन्हें मायने रखती है?"
+    },
+    {
+      "id": "km-276",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they read the instructions or wing it?",
+      "hi": "वो निर्देश पढ़ते हैं या अंदाज़ से करते हैं?"
+    },
+    {
+      "id": "km-277",
+      "category": "habits",
+      "answerType": "text",
+      "en": "What is the first thing they reach for in the morning?",
+      "hi": "सुबह उठते ही वो सबसे पहले किस चीज़ की तरफ़ हाथ बढ़ाते हैं?"
+    },
+    {
+      "id": "km-278",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What do they always order at their usual restaurant?",
+      "hi": "अपने हमेशा वाले रेस्तराँ में वो क्या ऑर्डर करते हैं?"
+    },
+    {
+      "id": "km-279",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which colour do they wear most often without noticing?",
+      "hi": "वो बिना ध्यान दिए सबसे ज़्यादा कौन सा रंग पहनते हैं?"
+    },
+    {
+      "id": "km-280",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How do they take their tea or coffee?",
+      "hi": "वो अपनी चाय या कॉफ़ी कैसे पीते हैं?"
+    },
+    {
+      "id": "km-281",
+      "category": "history",
+      "answerType": "text",
+      "en": "Which subject did they hate most at school?",
+      "hi": "स्कूल में उन्हें कौन सा विषय सबसे ज़्यादा नापसंद था?"
+    },
+    {
+      "id": "km-282",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What sound or noise genuinely irritates them?",
+      "hi": "कौन सी आवाज़ उन्हें सच में चिढ़ाती है?"
+    },
+    {
+      "id": "km-283",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they make the bed every day or never?",
+      "hi": "क्या वो रोज़ बिस्तर ठीक करते हैं या कभी नहीं?"
+    },
+    {
+      "id": "km-284",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which film could they watch again right now?",
+      "hi": "कौन सी फ़िल्म वो अभी दोबारा देख सकते हैं?"
+    },
+    {
+      "id": "km-285",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What makes them cry that they would not admit?",
+      "hi": "किस बात पर उन्हें रोना आता है जो वो मानेंगे नहीं?"
+    },
+    {
+      "id": "km-286",
+      "category": "history",
+      "answerType": "text",
+      "en": "What was the name of their childhood best friend?",
+      "hi": "बचपन के सबसे अच्छे दोस्त का नाम क्या था?"
+    },
+    {
+      "id": "km-287",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What do they do when they are bored in a queue?",
+      "hi": "लाइन में ऊबने पर वो क्या करते हैं?"
+    },
+    {
+      "id": "km-288",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "What is their comfort food after a bad day?",
+      "hi": "बुरे दिन के बाद उनका दिल बहलाने वाला खाना क्या है?"
+    },
+    {
+      "id": "km-289",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they read the news in the morning or avoid it?",
+      "hi": "क्या वो सुबह ख़बरें पढ़ते हैं या टालते हैं?"
+    },
+    {
+      "id": "km-290",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What compliment do they secretly want to hear?",
+      "hi": "वो चुपके से कौन सी तारीफ़ सुनना चाहते हैं?"
+    },
+    {
+      "id": "km-291",
+      "category": "history",
+      "answerType": "text",
+      "en": "Which city have they always wanted to visit?",
+      "hi": "वो हमेशा से कौन सा शहर देखना चाहते रहे हैं?"
+    },
+    {
+      "id": "km-292",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "Do they fold clothes or leave them on the chair?",
+      "hi": "क्या वो कपड़े तह करते हैं या कुर्सी पर छोड़ देते हैं?"
+    },
+    {
+      "id": "km-293",
+      "category": "us",
+      "answerType": "text",
+      "en": "What was the first thing you two did together?",
+      "hi": "तुम दोनों ने पहली बार साथ में क्या किया था?"
+    },
+    {
+      "id": "km-294",
+      "category": "us",
+      "answerType": "text",
+      "en": "Which of you apologises first, usually?",
+      "hi": "आम तौर पर तुम दोनों में पहले माफ़ी कौन माँगता है?"
+    },
+    {
+      "id": "km-295",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which song do they know every word of?",
+      "hi": "कौन सा गाना उन्हें शब्द-दर-शब्द याद है?"
+    },
+    {
+      "id": "km-296",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What do they do when they are angry but pretending not to be?",
+      "hi": "गुस्सा होने पर, पर न दिखाने पर, वो क्या करते हैं?"
+    },
+    {
+      "id": "km-297",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they answer calls immediately or let them ring?",
+      "hi": "क्या वो फ़ोन तुरंत उठाते हैं या बजने देते हैं?"
+    },
+    {
+      "id": "km-298",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What is a food they refuse to eat, and why?",
+      "hi": "वो कौन सा खाना खाने से मना करते हैं, और क्यों?"
+    },
+    {
+      "id": "km-299",
+      "category": "history",
+      "answerType": "text",
+      "en": "What is the longest they have lived in one place?",
+      "hi": "सबसे लंबे समय तक वो एक जगह कितने वक़्त रहे हैं?"
+    },
+    {
+      "id": "km-300",
+      "category": "future",
+      "answerType": "text",
+      "en": "What would they do first if they never had to work again?",
+      "hi": "अगर कभी काम न करना पड़े तो वो सबसे पहले क्या करेंगे?"
+    },
+    {
+      "id": "km-301",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Which app do they open without thinking?",
+      "hi": "वो बिना सोचे कौन सा ऐप खोल लेते हैं?"
+    },
+    {
+      "id": "km-302",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What makes them feel most looked after?",
+      "hi": "किस बात से उन्हें सबसे ज़्यादा लगता है कि उनका ख़याल रखा जा रहा है?"
+    },
+    {
+      "id": "km-303",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Sweet or salty when they snack late at night?",
+      "hi": "देर रात के नाश्ते में मीठा या नमकीन?"
+    },
+    {
+      "id": "km-304",
+      "category": "us",
+      "answerType": "text",
+      "en": "What is a phrase they say that you have started saying too?",
+      "hi": "उनका कहा कौन सा जुमला अब तुम भी कहने लगे हो?"
+    },
+    {
+      "id": "km-305",
+      "category": "history",
+      "answerType": "text",
+      "en": "Who were they closest to growing up?",
+      "hi": "बड़े होते वक़्त वो किसके सबसे क़रीब थे?"
+    },
+    {
+      "id": "km-306",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they shower in the morning or at night?",
+      "hi": "वो सुबह नहाते हैं या रात को?"
+    },
+    {
+      "id": "km-307",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What is their biggest fear that has nothing to do with danger?",
+      "hi": "उनका सबसे बड़ा डर क्या है जिसका ख़तरे से कोई लेना-देना नहीं?"
+    },
+    {
+      "id": "km-308",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which season do they actually like best?",
+      "hi": "असल में उन्हें कौन सा मौसम सबसे अच्छा लगता है?"
+    },
+    {
+      "id": "km-309",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "What do they always lose?",
+      "hi": "वो हमेशा क्या खो देते हैं?"
+    },
+    {
+      "id": "km-310",
+      "category": "future",
+      "answerType": "text",
+      "en": "Do they want a quiet life or a busy one?",
+      "hi": "वो शांत ज़िंदगी चाहते हैं या भागदौड़ वाली?"
+    },
+    {
+      "id": "km-311",
+      "category": "habits",
+      "answerType": "text",
+      "en": "Do they plan their day or take it as it comes?",
+      "hi": "क्या वो अपना दिन तय करते हैं या जैसा आए वैसा लेते हैं?"
+    },
+    {
+      "id": "km-312",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Which one photo of themselves do they actually like?",
+      "hi": "अपनी कौन सी एक तस्वीर उन्हें सच में पसंद है?"
+    },
+    {
+      "id": "km-313",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "How do they behave when they are nervous?",
+      "hi": "घबराए हुए होने पर वो कैसे व्यवहार करते हैं?"
+    },
+    {
+      "id": "km-314",
+      "category": "history",
+      "answerType": "text",
+      "en": "What is something they were very good at as a child?",
+      "hi": "बचपन में वो किस चीज़ में बहुत अच्छे थे?"
+    },
+    {
+      "id": "km-315",
+      "category": "quirks",
+      "answerType": "text",
+      "en": "Do they talk to animals in a different voice?",
+      "hi": "क्या वो जानवरों से अलग आवाज़ में बात करते हैं?"
+    },
+    {
+      "id": "km-316",
+      "category": "habits",
+      "answerType": "text",
+      "en": "How do they eat a plate of food, one thing at a time or mixed?",
+      "hi": "वो थाली कैसे खाते हैं, एक-एक चीज़ या मिलाकर?"
+    },
+    {
+      "id": "km-317",
+      "category": "us",
+      "answerType": "text",
+      "en": "What do they think you worry about too much?",
+      "hi": "उनके हिसाब से तुम किस बात की ज़रूरत से ज़्यादा चिंता करते हो?"
+    },
+    {
+      "id": "km-318",
+      "category": "future",
+      "answerType": "text",
+      "en": "What is one thing they want to learn but keep postponing?",
+      "hi": "वो क्या सीखना चाहते हैं पर टालते रहते हैं?"
+    },
+    {
+      "id": "km-319",
+      "category": "favourites",
+      "answerType": "text",
+      "en": "Who is the person they call when something good happens?",
+      "hi": "कुछ अच्छा होने पर वो सबसे पहले किसे फ़ोन करते हैं?"
+    },
+    {
+      "id": "km-320",
+      "category": "feelings",
+      "answerType": "text",
+      "en": "What makes them laugh even when they are in a bad mood?",
+      "hi": "बुरे मूड में भी उन्हें क्या हँसा देता है?"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+/* ProfilePrompt.module.css — bottom sheet asking for a name and picture. */
+
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(42, 26, 34, 0.42);
+  backdrop-filter: blur(2px);
+  animation: fade 0.2s ease;
+  padding: 0 0 env(safe-area-inset-bottom);
+}
+
+.sheet {
+  width: min(100%, 460px);
+  background: var(--surface, #fff);
+  border-radius: 26px 26px 0 0;
+  padding: 24px 22px calc(22px + env(safe-area-inset-bottom));
+  box-shadow: 0 -10px 40px rgba(194, 24, 91, 0.2);
+  animation: up 0.28s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.art {
+  display: grid;
+  place-items: center;
+  height: 104px;
+  margin-bottom: 16px;
+  border-radius: 20px;
+  background: var(--pink-50, #FFF3F7);
+}
+
+.title { margin: 0 0 6px; font-size: 1.28rem; color: var(--text, #2A1A22); }
+.body  { margin: 0 0 20px; font-size: 0.95rem; line-height: 1.55; color: var(--text-muted, #6B5A63); }
+
+.actions { display: flex; gap: 10px; }
+.actions > * { flex: 1; }
+
+@keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes up   { from { transform: translateY(100%) } to { transform: translateY(0) } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scrim, .sheet { animation: none; }
+}
+
+/* Dark theme — the sheet and its art panel follow the dark surface. */
+:root[data-theme='dark'] .sheet { background: #2C1F27; }
+:root[data-theme='dark'] .art   { background: #3A2831; }

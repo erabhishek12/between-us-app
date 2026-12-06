@@ -1,0 +1,76 @@
+/* Dice pips sit on a coloured die face, so white is correct in BOTH
+   themes. Intentionally white in BOTH themes. */
+/* --half is set from JS at runtime via style.setProperty. */
+.scene {
+  position: relative;
+  perspective: 800px;
+  display: grid;
+  place-items: center;
+}
+
+.die {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 1400ms cubic-bezier(0.18, 0.9, 0.24, 1);
+}
+
+.rolling { animation: diceHop 1400ms var(--ease-card); }
+@keyframes diceHop {
+  0%   { translate: 0 0; }
+  30%  { translate: 0 -22%; }
+  55%  { translate: 0 4%; }
+  75%  { translate: 0 -8%; }
+  100% { translate: 0 0; }
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 6px;
+  border-radius: 16px;
+  background: linear-gradient(150deg, #fff, var(--pink-100));
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.9),
+              inset 0 -8px 18px -8px rgba(214, 110, 150, 0.5);
+  backface-visibility: visible;
+}
+
+.die[data-tone='b'] .face {
+  background: linear-gradient(150deg, var(--pink-200), var(--pink-400));
+}
+
+.face span {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: 11px;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--pink-700);
+  text-wrap: balance;
+}
+.die[data-tone='b'] .face span { color: #fff; }
+
+.f0 { transform: translateZ(var(--half)); }
+.f1 { transform: rotateY(90deg) translateZ(var(--half)); }
+.f2 { transform: rotateX(90deg) translateZ(var(--half)); }
+.f3 { transform: rotateX(-90deg) translateZ(var(--half)); }
+.f4 { transform: rotateY(-90deg) translateZ(var(--half)); }
+.f5 { transform: rotateY(180deg) translateZ(var(--half)); }
+
+.shadow {
+  position: absolute;
+  bottom: -14%;
+  width: 74%;
+  height: 12px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(214, 110, 150, 0.42), transparent 70%);
+  filter: blur(7px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .die { transition-duration: 120ms; }
+  .rolling { animation: none; }
+}

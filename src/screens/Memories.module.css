@@ -1,0 +1,239 @@
+.wrap { display: flex; flex-direction: column; gap: var(--sp-3); padding-bottom: var(--sp-6); }
+
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--sp-3); }
+.title { font-family: var(--font-display); font-size: var(--fs-heading); color: var(--pink-700); }
+.sub { color: var(--text-muted); font-size: var(--fs-body); margin-top: 2px; }
+
+.newBtn {
+  display: inline-flex; align-items: center; gap: var(--sp-2);
+  min-height: var(--tap-min); padding: 0 var(--sp-4);
+  border-radius: var(--r-pill);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff; font-weight: var(--fw-display); font-size: var(--fs-body);
+  box-shadow: var(--sh-accent); flex-shrink: 0;
+}
+.newBtn:active { transform: scale(0.96); }
+.newBtn img { filter: brightness(0) invert(1); }
+
+.uploading {
+  display: flex; align-items: center; gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3); border-radius: var(--r-sm);
+  background: var(--surface-tint); color: var(--text-meta); font-size: var(--fs-meta);
+}
+
+/* ----------------------------------------------------------- composer */
+
+.composer {
+  display: flex; flex-direction: column; gap: var(--sp-2);
+  padding: var(--sp-4); border-radius: var(--r-lg);
+  background: var(--surface); box-shadow: var(--sh-md);
+}
+
+.strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+.stripImg {
+  width: 74px; height: 74px; object-fit: cover;
+  border-radius: var(--r-sm); flex-shrink: 0;
+}
+
+.photoBtn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-2);
+  min-height: 42px; border-radius: var(--r-pill);
+  background: var(--surface-tint); color: var(--accent);
+  font-weight: var(--fw-heading); font-size: var(--fs-body);
+}
+
+.input, .dateInput, .area {
+  width: 100%; padding: var(--sp-3);
+  border-radius: var(--r-md); background: var(--surface-tint);
+  font-family: var(--font-body); font-size: var(--fs-body-lg); color: var(--text);
+}
+.input, .dateInput { min-height: 44px; padding: 0 var(--sp-3); }
+.area { line-height: 1.55; resize: vertical; }
+.input:focus, .dateInput:focus, .area:focus {
+  outline: none; box-shadow: inset 0 0 0 2px var(--accent-soft);
+}
+
+.row { display: flex; gap: var(--sp-2); }
+.row .dateInput { flex: 0 0 46%; font-size: var(--fs-body); }
+
+.composerActions { display: flex; align-items: center; justify-content: flex-end; gap: var(--sp-2); }
+.cancel { padding: 0 var(--sp-3); min-height: 36px; color: var(--text-meta); font-size: var(--fs-body); }
+
+/* ------------------------------------------------------------ filters */
+
+.filters { display: flex; gap: 5px; }
+.fChip {
+  padding: 5px var(--sp-3); border-radius: var(--r-pill);
+  background: var(--surface); color: var(--text-muted);
+  font-size: var(--fs-meta); font-weight: var(--fw-heading); box-shadow: var(--sh-sm);
+}
+.fOn { background: var(--accent); color: #fff; box-shadow: var(--sh-accent); }
+
+/* --------------------------------------------------------------- list */
+
+.list { display: flex; flex-direction: column; gap: var(--sp-2); }
+
+.card {
+  display: flex; gap: var(--sp-1);
+  border-radius: var(--r-md); background: var(--surface);
+  box-shadow: var(--sh-sm); overflow: hidden;
+}
+
+.cardMain { flex: 1; display: flex; gap: var(--sp-3); padding: var(--sp-2); text-align: left; min-width: 0; }
+
+.cover { position: relative; flex-shrink: 0; }
+.cover img {
+  width: 76px; height: 76px; object-fit: cover;
+  border-radius: var(--r-sm); display: block;
+}
+.count {
+  position: absolute; right: 4px; bottom: 4px;
+  padding: 1px 6px; border-radius: var(--r-pill);
+  background: rgba(58,31,43,0.72); color: #fff; font-size: 10px; font-weight: 700;
+}
+
+.meta { display: flex; flex-direction: column; gap: 3px; justify-content: center; min-width: 0; }
+.date { font-size: var(--fs-meta); color: var(--text-meta); }
+.cardTitle {
+  font-family: var(--font-display); font-weight: var(--fw-heading);
+  font-size: var(--fs-body-lg); color: var(--pink-700);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.place {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: var(--fs-meta); color: var(--text-muted);
+}
+
+.cardActions { display: flex; flex-direction: column; justify-content: center; gap: 2px; padding-right: var(--sp-2); }
+.cardActions button {
+  display: grid; place-items: center; width: 30px; height: 30px;
+  border-radius: var(--r-sm); opacity: 0.4;
+}
+@media (hover: hover) and (pointer: fine) {
+  .cardActions button:hover { opacity: 1; background: var(--surface-tint); }
+}
+.cardActions .on { opacity: 1; }
+
+/* -------------------------------------------------------------- empty */
+
+.empty {
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-3);
+  padding: var(--sp-8) var(--sp-4); text-align: center; color: var(--text-muted);
+}
+.empty p { max-width: 30ch; line-height: 1.5; }
+.hint { font-size: var(--fs-meta); color: var(--text-meta); }
+
+/* ------------------------------------------------------------- reader */
+
+.scrim {
+  position: fixed; inset: 0; z-index: var(--layer-sheet);
+  background: rgba(58,31,43,0.34);
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+}
+
+.reader {
+  position: fixed; left: 50%; top: 50%; translate: -50% -50%;
+  z-index: var(--layer-modal);
+  display: flex; flex-direction: column; align-items: center; gap: var(--sp-2);
+  width: min(calc(100vw - var(--sp-5)), 460px);
+  max-height: 86svh; overflow-y: auto;
+  padding: var(--sp-5) var(--sp-4);
+  border-radius: var(--r-lg); background: var(--surface);
+  box-shadow: var(--sh-xl); text-align: center;
+}
+.readerClose {
+  position: absolute; top: var(--sp-3); right: var(--sp-3);
+  display: grid; place-items: center; width: 30px; height: 30px;
+  border-radius: 50%; background: var(--surface-tint); z-index: 1;
+}
+
+.gallery { display: flex; flex-direction: column; gap: var(--sp-2); width: 100%; }
+.gallery img { width: 100%; border-radius: var(--r-md); display: block; }
+
+.readerTitle { font-family: var(--font-display); font-size: var(--fs-title); color: var(--pink-700); }
+.readerText {
+  font-size: var(--fs-body); line-height: 1.65; color: var(--text);
+  white-space: pre-wrap; text-align: left; width: 100%;
+}
+
+/* ------------------------------------------- edit / delete sheets */
+
+/*
+ * Modal sheet used by the edit form and the delete confirmation.
+ *
+ * Deliberately a separate overlay from .scrim/.reader: those size themselves
+ * around a photo gallery, and reusing them here made the form stretch to the
+ * width of an image.
+ */
+.sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(30, 12, 20, 0.55);
+  backdrop-filter: blur(3px);
+  animation: sheetIn 0.16s ease;
+}
+
+@keyframes sheetIn {
+  from { opacity: 0; }
+}
+
+.sheetCard {
+  display: grid;
+  gap: 10px;
+  width: min(100%, 420px);
+  max-height: 88vh;
+  padding: 20px;
+  overflow-y: auto;
+  background: var(--card);
+  border-radius: 22px;
+  box-shadow: 0 20px 60px rgba(58, 31, 43, 0.28);
+}
+
+.sheetCard h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+/* Inputs inside the sheet. 16px minimum or iOS zooms the page on focus. */
+.field {
+  width: 100%;
+  padding: 11px 13px;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--pink-50);
+  border: 1.5px solid transparent;
+  border-radius: 13px;
+  outline: none;
+  resize: vertical;
+}
+
+.field:focus {
+  border-color: var(--pink-300);
+  /* Themed, not #fff: a hardcoded white field stays white in dark mode
+     while the text inverts to light, making it unreadable. */
+  background: var(--card);
+}
+
+.sheetActions {
+  display: grid;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.muted {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink);
+  opacity: 0.66;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheet { animation: none; }
+}

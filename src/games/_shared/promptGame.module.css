@@ -1,0 +1,57 @@
+.bandBtn {
+  display: grid; place-items: center;
+  width: 34px; height: 34px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  transition: transform var(--dur-instant) var(--ease-standard);
+}
+.bandBtn:active { transform: scale(0.92); }
+
+.turnRow {
+  display: flex; align-items: center; justify-content: center;
+  gap: var(--sp-2);
+  padding: 0 var(--sp-4) var(--sp-1);
+  flex-shrink: 0;
+}
+
+.turnPill {
+  display: grid; place-items: center;
+  width: 26px; height: 26px;
+  border-radius: var(--r-pill);
+  background: var(--surface-sunk);
+  color: var(--text-meta);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-display);
+  transition: all var(--dur-base) var(--ease-settle);
+}
+.turnOn {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  transform: scale(1.14);
+  box-shadow: var(--sh-accent);
+}
+
+.duration {
+  padding: 3px 10px;
+  border-radius: var(--r-pill);
+  background: var(--surface-sunk);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-heading);
+}
+
+.notice {
+  position: absolute;
+  left: 50%; bottom: 22%;
+  translate: -50% 0;
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-md);
+  color: var(--text-muted);
+  font-size: var(--fs-body);
+  max-width: 80%;
+  text-align: center;
+}

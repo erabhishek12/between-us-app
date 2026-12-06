@@ -1,0 +1,232 @@
+/*
+ * WinnerBanner styles.
+ *
+ * Confetti is transform+opacity only so it stays on the compositor, and it
+ * is pointer-events:none so it can never swallow a tap on the buttons
+ * underneath.
+ */
+
+.wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ------------------------------------------------------------- confetti */
+
+.confetti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.piece {
+  position: absolute;
+  top: -6%;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  opacity: 0;
+  animation-name: fall;
+  animation-timing-function: cubic-bezier(0.25, 0.6, 0.4, 1);
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+/* Alternating candy colours, cycled by position so it looks scattered. */
+.piece:nth-child(5n + 1) { background: var(--pink-500); }
+.piece:nth-child(5n + 2) { background: var(--sunny); }
+.piece:nth-child(5n + 3) { background: var(--cyan); }
+.piece:nth-child(5n + 4) { background: var(--lilac); }
+.piece:nth-child(5n + 5) { background: var(--mint); }
+
+.piece:nth-child(3n) { width: 7px; height: 7px; border-radius: 50%; }
+.piece:nth-child(4n) { width: 12px; height: 6px; }
+
+@keyframes fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+  }
+  12% { opacity: 1; }
+  85% { opacity: 1; }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--drift, 14px), 105vh, 0) rotate(680deg);
+  }
+}
+
+.piece:nth-child(2n) { --drift: -26px; }
+.piece:nth-child(3n) { --drift: 34px; }
+.piece:nth-child(7n) { --drift: -48px; }
+
+/* --------------------------------------------------------------- card */
+
+.card {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  width: min(92%, 400px);
+  padding: 26px 22px 22px;
+  text-align: center;
+  background: var(--card);
+  border-radius: 26px;
+  box-shadow: 0 18px 50px rgba(58, 31, 43, 0.18);
+}
+
+.crownRow {
+  display: grid;
+  place-items: center;
+  margin-bottom: 2px;
+}
+
+.avatarRing {
+  display: grid;
+  place-items: center;
+  padding: 5px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--sunny),
+    var(--pink-400),
+    var(--lilac),
+    var(--cyan),
+    var(--sunny)
+  );
+  animation: ringSpin 5.5s linear infinite;
+}
+
+.ringDraw {
+  background: linear-gradient(135deg, var(--pink-200), var(--cyan));
+  animation: none;
+}
+
+@keyframes ringSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* Counter-rotate so the face itself stays upright. */
+.dp,
+.drawPair {
+  animation: ringSpin 5.5s linear infinite reverse;
+}
+
+.ringDraw .drawPair { animation: none; }
+
+.dp {
+  display: block;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--pink-50);
+  border: 4px solid var(--card);
+}
+
+.drawPair {
+  display: flex;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--card);
+  background: var(--pink-50);
+}
+
+.miniDp {
+  width: 48px;
+  height: 96px;
+  object-fit: cover;
+}
+
+.headline {
+  margin: 0;
+  font-family: var(--font-display, inherit);
+  font-size: 1.6rem;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.sub {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink);
+  opacity: 0.66;
+}
+
+/* -------------------------------------------------------------- score */
+
+.scoreBox {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 10px;
+  background: var(--pink-50);
+  border-radius: 16px;
+}
+
+.scoreLabel {
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink);
+  opacity: 0.5;
+}
+
+.scoreRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.scoreSide {
+  display: grid;
+  justify-items: center;
+  gap: 1px;
+  min-width: 74px;
+}
+
+.scoreVal {
+  font-family: var(--font-display, inherit);
+  font-size: 1.9rem;
+  line-height: 1;
+  color: var(--pink-600);
+}
+
+.scoreName {
+  max-width: 96px;
+  overflow: hidden;
+  font-size: 0.74rem;
+  color: var(--ink);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0.7;
+}
+
+.dash {
+  font-size: 1.2rem;
+  color: var(--ink);
+  opacity: 0.3;
+}
+
+.actions {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* Respect a user who asked for less motion: keep the result, drop the show. */
+@media (prefers-reduced-motion: reduce) {
+  .confetti { display: none; }
+  .avatarRing,
+  .dp,
+  .drawPair { animation: none; }
+}

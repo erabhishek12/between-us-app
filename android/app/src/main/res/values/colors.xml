@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      These values are the Android-side copy of src/styles/tokens.css.
+      There is no way for XML to read a CSS custom property, so they are
+      duplicated deliberately — and tools/native-acceptance.mjs fails the
+      build if they ever disagree with the tokens.
+
+      surface      == —surface-top, the flat top of the app's gradient.
+                      splash bg == status bar == nav bar == window bg == this.
+    -->
+    <color name="surface">#FFE9F1</color>
+    <color name="surface_bottom">#FFF9FB</color>
+    <color name="colorPrimary">#FF2D78</color>
+    <color name="colorPrimaryDark">#C2185B</color>
+    <color name="colorAccent">#FF2D78</color>
+    <color name="splash_background">#FFE9F1</color>
+</resources>

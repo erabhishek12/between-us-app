@@ -1,0 +1,241 @@
+.stage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  width: 100%;
+  height: 100%;
+  padding: var(--sp-3);
+}
+
+.topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.clock {
+  font-family: var(--font-mono);
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-display);
+  font-variant-numeric: tabular-nums;
+  color: var(--pink-700);
+}
+.clockLow { color: var(--danger); animation: tick 1s steps(2) infinite; }
+@keyframes tick { 50% { opacity: 0.45; } }
+
+/* ----------------------------------------------------------- the word bar */
+
+.wordBar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-height: 52px;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--surface-tint);
+  text-align: center;
+}
+
+.wordLabel {
+  font-size: var(--fs-meta);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+  color: var(--text-meta);
+  font-weight: var(--fw-heading);
+}
+
+.word {
+  font-family: var(--font-display);
+  font-size: var(--fs-title);
+  font-weight: var(--fw-display);
+  color: var(--accent);
+  align-items: center;
+}
+
+.hint {
+  font-size: var(--fs-body);
+  color: var(--text-meta);
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+}
+
+/* ------------------------------------------------------------- the canvas */
+
+.canvasWrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  border-radius: var(--r-md);
+  /* Intentionally white in BOTH themes. The strokes are dark ink; a plum
+     canvas in dark mode would hide every line drawn so far. This is a
+     drawing surface, not a UI surface. */
+  background: #fff;
+  box-shadow: var(--sh-sm), inset 0 0 0 2px var(--pink-100);
+  overflow: hidden;
+}
+
+.canvas { display: block; width: 100%; height: 100%; }
+
+.waiting {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--text-meta);
+  font-size: var(--fs-body);
+  pointer-events: none;
+}
+
+.verdict {
+  position: absolute;
+  left: 50%;
+  bottom: var(--sp-4);
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-md);
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  color: var(--pink-700);
+}
+
+/* --------------------------------------------------------- drawing tools */
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.swatches { display: flex; gap: 6px; }
+
+.swatch {
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  box-shadow: var(--sh-sm);
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+.swatch:active { transform: scale(0.88); }
+.swatchOn { transform: scale(1.18); box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--accent); }
+
+.widths { display: flex; gap: 4px; }
+
+.widthBtn {
+  display: grid; place-items: center;
+  width: 34px; height: 34px;
+  border-radius: var(--r-sm);
+  background: var(--surface-tint);
+}
+.widthBtn i { display: block; border-radius: 50%; }
+.widthOn { box-shadow: inset 0 0 0 2px var(--accent); }
+
+.toolBtns { display: flex; gap: 4px; margin-left: auto; }
+
+.toolBtn {
+  display: grid; place-items: center;
+  width: 34px; height: 34px;
+  border-radius: var(--r-sm);
+  background: var(--surface-tint);
+}
+.toolBtn:disabled { opacity: 0.35; }
+.toolBtn:active:not(:disabled) { transform: scale(0.9); }
+
+/* ------------------------------------------------------------- guessing */
+
+.guessRow { display: flex; gap: var(--sp-2); }
+
+.guessInput {
+  flex: 1;
+  min-height: var(--tap-min);
+  padding: 0 var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 2px var(--pink-100);
+  font-size: var(--fs-body-lg);
+  color: var(--text);
+}
+.guessInput:focus { outline: none; box-shadow: inset 0 0 0 2px var(--accent); }
+
+.guessBtn {
+  min-height: var(--tap-min);
+  padding: 0 var(--sp-5);
+  border-radius: var(--r-pill);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  font-weight: var(--fw-display);
+  font-size: var(--fs-body);
+  box-shadow: var(--sh-accent);
+}
+.guessBtn:disabled { opacity: 0.45; box-shadow: none; }
+
+.guessList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: center;
+  min-height: 26px;
+}
+
+.bubble {
+  padding: 3px var(--sp-3);
+  border-radius: var(--r-pill);
+  background: var(--surface-tint);
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+}
+.mine { background: var(--accent-tint); color: var(--accent); }
+.close { box-shadow: inset 0 0 0 1.5px var(--warning, #FF9F1C); }
+
+.giveUp {
+  align-self: center;
+  padding: var(--sp-1) var(--sp-3);
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* -------------------------------------------------------- ready / summary */
+
+.done {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-3);
+  text-align: center;
+  padding: var(--sp-6) var(--sp-5);
+}
+
+.doneTitle {
+  font-family: var(--font-display);
+  font-size: var(--fs-heading);
+  color: var(--pink-700);
+}
+
+.doneLine { color: var(--text-muted); max-width: 30ch; line-height: 1.5; }
+
+.warn {
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-sm);
+  background: var(--surface-tint);
+  color: var(--text-meta);
+  font-size: var(--fs-meta);
+  max-width: 32ch;
+}
+
+.finalScore { display: flex; gap: var(--sp-5); }
+.finalScore span { display: flex; flex-direction: column; font-size: var(--fs-meta); color: var(--text-meta); }
+.finalScore b {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-2);
+  color: var(--accent);
+  line-height: 1;
+}

@@ -1,0 +1,149 @@
+/*
+ * Tour.module.css — the first-run walkthrough.
+ *
+ * Both languages sit on one card, so the card is tall. It scrolls rather
+ * than clipping, because Hindi wraps to more lines than English and a fixed
+ * height would cut the last sentence off on a small phone.
+ */
+
+.wrap {
+min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px 18px calc(20px + env(safe-area-inset-bottom));
+  background:
+    radial-gradient(1100px 520px at 15% -10%, var(--pink-100, #FFE4EE), transparent 60%),
+    radial-gradient(900px 460px at 110% 8%, #EDE0FB, transparent 62%),
+    var(--bg, #FFF8FB);
+}
+
+.skip {
+  align-self: flex-end;
+  border: none;
+  background: transparent;
+  color: var(--text-muted, #7A6A72);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 8px 4px;
+  cursor: pointer;
+}
+
+.card {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  background: var(--surface, #fff);
+  border-radius: 26px;
+  padding: 26px 22px;
+  box-shadow: 0 12px 40px rgba(194, 24, 91, 0.13);
+  animation: slideIn 0.3s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(18px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.art {
+  margin-bottom: 18px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--tint, var(--pink-50, #FFF3F7));
+  aspect-ratio: 4 / 3;
+}
+
+.artImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.card[data-tint='rose']  .art { background: #FFE4EE; }
+.card[data-tint='lilac'] .art { background: #EFE2FB; }
+.card[data-tint='sunny'] .art { background: var(--warn-bg, #FFF0D2); }
+.card[data-tint='mint']  .art { background: #DDF5EA; }
+.card[data-tint='cyan']  .art { background: #DCF0F5; }
+
+.title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--text, #2A1A22);
+}
+
+.body {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: var(--text-muted, #6B5A63);
+}
+
+.rule {
+  height: 1px;
+  margin: 18px 0;
+  background: linear-gradient(90deg, var(--pink-100, #FFE4EE), transparent);
+}
+
+.titleHi {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  color: var(--pink-700, #C2185B);
+}
+
+.bodyHi {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-muted, #6B5A63);
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--pink-200, #FCCAD5);
+  transition: width 0.22s ease, background 0.22s ease;
+}
+
+/* The active dot is a wider pill. A slightly larger circle is invisible at
+   this size. */
+.dot[data-on='true'] {
+  width: 22px;
+  background: var(--pink-500, #FF2D78);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions > * { flex: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card { animation: none; }
+}
+
+/*
+ * Dark theme. The card and the pastel art panels are light by design; in
+ * dark mode they must drop to the dark surface or the text on them vanishes.
+ */
+:root[data-theme='dark'] .card { background: #2C1F27; }
+:root[data-theme='dark'] .art  { background: #3A2831; }
+:root[data-theme='dark'] .card[data-tint='rose']  .art { background: #45222F; }
+:root[data-theme='dark'] .card[data-tint='lilac'] .art { background: #362A47; }
+:root[data-theme='dark'] .card[data-tint='sunny'] .art { background: #453723; }
+:root[data-theme='dark'] .card[data-tint='mint']  .art { background: #234036; }
+:root[data-theme='dark'] .card[data-tint='cyan']  .art { background: #21383F; }
+:root[data-theme='dark'] .dot { background: #4A3540; }
+:root[data-theme='dark'] .dot[data-on='true'] { background: #FFA8C8; }

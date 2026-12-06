@@ -1,0 +1,3092 @@
+[
+  {
+    "id": "soft-01",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 1,
+    "cardNumber": 1,
+    "asset": "card-01",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "she",
+    "title": "Sweet Compliment",
+    "prompt": {
+      "en": "Whisper into his ear what you like most about his smile.",
+      "hi": "उसके कान में धीरे से बोलो कि उसकी स्माइल में तुम्हें सबसे अच्छा क्या लगता है।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-02",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 2,
+    "cardNumber": 2,
+    "asset": "card-02",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "he",
+    "title": "Eye Contact",
+    "prompt": {
+      "en": "Whisper into her ear one thing about her that you can never stop noticing.",
+      "hi": "उसके कान में बोलो कि उसकी ऐसी कौन सी बात है जिस पर तुम्हारी नज़र हमेशा जाती है।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-03",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 3,
+    "cardNumber": 3,
+    "asset": "card-03",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "she",
+    "title": "First Date Memory",
+    "prompt": {
+      "en": "Hold both his hands and look straight into his eyes for one full minute. No talking.",
+      "hi": "उसके दोनों हाथ पकड़ो और पूरे एक मिनट सीधे आँखों में देखो। एक शब्द नहीं बोलना।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-04",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 4,
+    "cardNumber": 4,
+    "asset": "card-04",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "he",
+    "title": "Slow Dance",
+    "prompt": {
+      "en": "Tell her the exact moment you realised you had real feelings for her.",
+      "hi": "उसे बताओ कि वो कौन सा पल था जब तुम्हें पहली बार लगा कि बात सीरियस है।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-05",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 5,
+    "cardNumber": 5,
+    "asset": "card-05",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "she",
+    "title": "Neck Scent",
+    "prompt": {
+      "en": "Put on a slow song and pull him close for a dance.",
+      "hi": "कोई धीमा गाना लगाओ और उसे पास खींचकर डांस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-06",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 6,
+    "cardNumber": 6,
+    "asset": "card-06",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "he",
+    "title": "Adoration",
+    "prompt": {
+      "en": "Lean into her neck, breathe in, and describe how she smells in one word.",
+      "hi": "उसकी गर्दन के पास जाकर साँस लो और एक शब्द में बताओ कि खुशबू कैसी है।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-07",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 7,
+    "cardNumber": 7,
+    "asset": "card-07",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "she",
+    "title": "Lip Tease Distance",
+    "prompt": {
+      "en": "Tell him three habits of his that you genuinely love.",
+      "hi": "उसे उसकी तीन ऐसी आदतें बताओ जो तुम्हें सच में पसंद हैं।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-08",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 8,
+    "cardNumber": 8,
+    "asset": "card-08",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "he",
+    "title": "Warm Breath",
+    "prompt": {
+      "en": "Bring your lips within an inch of hers and hold there for thirty seconds without touching.",
+      "hi": "अपने होंठ उसके होंठों से एक इंच दूर लाओ और तीस सेकंड वहीं रोके रखो — छूना नहीं है।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-09",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 9,
+    "cardNumber": 9,
+    "asset": "card-09",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "she",
+    "title": "Dream Sharing",
+    "prompt": {
+      "en": "Blow a soft warm breath on the side of his neck and watch his reaction.",
+      "hi": "उसकी गर्दन पर हल्की गर्म फूँक मारो और देखो वो क्या रिएक्शन देता है।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-10",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 10,
+    "cardNumber": 10,
+    "asset": "card-10",
+    "base": 1,
+    "baseTitle": "Sweet Whispers (मीठी बातें)",
+    "performer": "he",
+    "title": "Jawline Trace",
+    "prompt": {
+      "en": "Trace her jawline slowly with one fingertip, from ear to chin.",
+      "hi": "एक उँगली से उसके जॉलाइन पर कान से ठुड्डी तक धीरे-धीरे लकीर खींचो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-11",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 11,
+    "cardNumber": 11,
+    "asset": "card-11",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "she",
+    "title": "Shoulder Massage",
+    "prompt": {
+      "en": "Stand behind him and give his shoulders a two-minute massage.",
+      "hi": "उसके पीछे खड़े होकर दो मिनट तक उसके कंधों की मालिश करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-12",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 12,
+    "cardNumber": 12,
+    "asset": "card-12",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "he",
+    "title": "Hair Stroke",
+    "prompt": {
+      "en": "Run your fingers slowly through her hair for a full minute.",
+      "hi": "पूरे एक मिनट तक उसके बालों में धीरे-धीरे उँगलियाँ फिराओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-13",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 13,
+    "cardNumber": 13,
+    "asset": "card-13",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "she",
+    "title": "Hand Kiss",
+    "prompt": {
+      "en": "Pick up his hand and kiss the back of it, then his wrist.",
+      "hi": "उसका हाथ उठाओ और पहले हथेली के पीछे, फिर कलाई पर किस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-14",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 14,
+    "cardNumber": 14,
+    "asset": "card-14",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "he",
+    "title": "Back Caress",
+    "prompt": {
+      "en": "Slide your hand along her upper back and rub slow circles between her shoulder blades.",
+      "hi": "उसकी पीठ के ऊपरी हिस्से पर हाथ रखो और कंधों के बीच धीरे-धीरे गोल-गोल घुमाओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-15",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 15,
+    "cardNumber": 15,
+    "asset": "card-15",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "she",
+    "title": "Couch Cuddle",
+    "prompt": {
+      "en": "Curl up against him on the couch with your head on his shoulder for two minutes.",
+      "hi": "सोफे पर उससे चिपककर बैठो और दो मिनट सिर उसके कंधे पर रखे रहो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-16",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 16,
+    "cardNumber": 16,
+    "asset": "card-16",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "he",
+    "title": "Arm Stroke",
+    "prompt": {
+      "en": "Stroke her bare arm from shoulder to wrist, as slowly as you can.",
+      "hi": "उसकी नंगी बाँह पर कंधे से कलाई तक जितना धीरे हो सके, हाथ फिराओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-17",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 17,
+    "cardNumber": 17,
+    "asset": "card-17",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "she",
+    "title": "60-Sec Hug",
+    "prompt": {
+      "en": "Hug him tightly, full body, for sixty seconds without letting go.",
+      "hi": "उसे पूरी तरह कसकर गले लगाओ और साठ सेकंड तक छोड़ना मत।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-18",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 18,
+    "cardNumber": 18,
+    "asset": "card-18",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "he",
+    "title": "Waist Pull",
+    "prompt": {
+      "en": "Put both hands on her waist and pull her flush against you.",
+      "hi": "दोनों हाथ उसकी कमर पर रखो और उसे अपने साथ बिल्कुल चिपका लो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-19",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 19,
+    "cardNumber": 19,
+    "asset": "card-19",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "she",
+    "title": "Foot Massage",
+    "prompt": {
+      "en": "Massage his feet for three minutes while he lies back.",
+      "hi": "वो आराम से लेटे और तुम तीन मिनट तक उसके पैरों की मालिश करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-20",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 20,
+    "cardNumber": 20,
+    "asset": "card-20",
+    "base": 2,
+    "baseTitle": "Gentle Touches (कोमल स्पर्श)",
+    "performer": "he",
+    "title": "Palm Heart Trace",
+    "prompt": {
+      "en": "Draw a heart on her open palm with your fingertip and make her guess the shape.",
+      "hi": "उसकी खुली हथेली पर उँगली से दिल बनाओ और उससे पूछो कि क्या बनाया।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-21",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 21,
+    "cardNumber": 21,
+    "asset": "card-21",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "she",
+    "title": "Face Kisses",
+    "prompt": {
+      "en": "Kiss his forehead, both cheeks, and the tip of his nose.",
+      "hi": "उसके माथे, दोनों गालों और नाक की नोक पर किस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-22",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 22,
+    "cardNumber": 22,
+    "asset": "card-22",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "he",
+    "title": "Collarbone Trail",
+    "prompt": {
+      "en": "Kiss slowly along her collarbone from one shoulder to the other.",
+      "hi": "उसकी कॉलरबोन पर एक कंधे से दूसरे कंधे तक धीरे-धीरे किस करते जाओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-23",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 23,
+    "cardNumber": 23,
+    "asset": "card-23",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "she",
+    "title": "Eyelid Kiss",
+    "prompt": {
+      "en": "Ask him to close his eyes, then kiss each eyelid.",
+      "hi": "उससे आँखें बंद करने को कहो और फिर दोनों पलकों पर किस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-24",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 24,
+    "cardNumber": 24,
+    "asset": "card-24",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "he",
+    "title": "Slow Lip Kiss",
+    "prompt": {
+      "en": "Give her one slow kiss on the lips that lasts thirty seconds.",
+      "hi": "उसके होंठों पर एक धीमा किस करो जो पूरे तीस सेकंड चले।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-25",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 25,
+    "cardNumber": 25,
+    "asset": "card-25",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "she",
+    "title": "Behind Ear Kiss",
+    "prompt": {
+      "en": "Kiss the spot right behind his ear and see how he reacts.",
+      "hi": "उसके कान के ठीक पीछे वाली जगह पर किस करो और देखो क्या होता है।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-26",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 26,
+    "cardNumber": 26,
+    "asset": "card-26",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "he",
+    "title": "Chin to Lip Kiss",
+    "prompt": {
+      "en": "Start at her chin and kiss upward until you reach her lower lip.",
+      "hi": "उसकी ठुड्डी से शुरू करो और किस करते-करते नीचे वाले होंठ तक पहुँचो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-27",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 27,
+    "cardNumber": 27,
+    "asset": "card-27",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "she",
+    "title": "Shoulder Kiss",
+    "prompt": {
+      "en": "Kiss his bare shoulder from behind while resting your chin there after.",
+      "hi": "पीछे से उसके नंगे कंधे पर किस करो और फिर वहीं ठुड्डी टिका दो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-28",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 28,
+    "cardNumber": 28,
+    "asset": "card-28",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "he",
+    "title": "Interlocked Hands Kiss",
+    "prompt": {
+      "en": "Interlock your fingers with hers and kiss her while your hands stay locked.",
+      "hi": "उसकी उँगलियों में उँगलियाँ फँसाओ और हाथ पकड़े-पकड़े ही किस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-29",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 29,
+    "cardNumber": 29,
+    "asset": "card-29",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "she",
+    "title": "Neck Side Kisses",
+    "prompt": {
+      "en": "Place three separate kisses down the side of his neck.",
+      "hi": "उसकी गर्दन के एक तरफ़ ऊपर से नीचे तीन अलग-अलग किस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-30",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 30,
+    "cardNumber": 30,
+    "asset": "card-30",
+    "base": 3,
+    "baseTitle": "Warm Kisses (प्यारे किस)",
+    "performer": "he",
+    "title": "Cupped Face Kiss",
+    "prompt": {
+      "en": "Hold her face in both hands and kiss her properly, taking your time.",
+      "hi": "उसका चेहरा दोनों हाथों में लो और आराम से, ठीक से किस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-31",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 31,
+    "cardNumber": 31,
+    "asset": "card-31",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "she",
+    "title": "Legs Intertwined",
+    "prompt": {
+      "en": "Lie face to face with him and tangle your legs together.",
+      "hi": "उसके सामने लेट जाओ और अपनी टाँगें उसकी टाँगों में फँसा लो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-32",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 32,
+    "cardNumber": 32,
+    "asset": "card-32",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "he",
+    "title": "Heartbeat Listen",
+    "prompt": {
+      "en": "Pull her head onto your chest and let her listen to your heartbeat.",
+      "hi": "उसका सिर अपने सीने पर रखो और उसे अपनी धड़कन सुनने दो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-33",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 33,
+    "cardNumber": 33,
+    "asset": "card-33",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "she",
+    "title": "Unbuttoning Top",
+    "prompt": {
+      "en": "Undo the top two buttons of his shirt while looking straight at him.",
+      "hi": "उसकी आँखों में देखते हुए उसकी शर्ट के ऊपर के दो बटन खोलो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-34",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 34,
+    "cardNumber": 34,
+    "asset": "card-34",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "he",
+    "title": "Blanket Cocoon",
+    "prompt": {
+      "en": "Wrap both of you inside one blanket so only your faces show.",
+      "hi": "एक ही कंबल में दोनों ऐसे लिपट जाओ कि सिर्फ़ चेहरे बाहर रहें।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-35",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 35,
+    "cardNumber": 35,
+    "asset": "card-35",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "she",
+    "title": "Synced Breathing",
+    "prompt": {
+      "en": "Press your forehead to his, close your eyes, and match his breathing for one minute.",
+      "hi": "अपना माथा उसके माथे से लगाओ, आँखें बंद करो और एक मिनट उसकी साँस के साथ साँस लो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-36",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 36,
+    "cardNumber": 36,
+    "asset": "card-36",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "he",
+    "title": "Feeding Fruit",
+    "prompt": {
+      "en": "Feed her a piece of fruit or chocolate with your own hand.",
+      "hi": "अपने हाथ से उसे फल या चॉकलेट का एक टुकड़ा खिलाओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-37",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 37,
+    "cardNumber": 37,
+    "asset": "card-37",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "she",
+    "title": "Shoulder Rest",
+    "prompt": {
+      "en": "Come up behind him, rest your chin on his shoulder, and whisper something in his ear.",
+      "hi": "पीछे से आकर उसके कंधे पर ठुड्डी रखो और कान में कुछ फुसफुसाओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-38",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 38,
+    "cardNumber": 38,
+    "asset": "card-38",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "he",
+    "title": "Stomach Circles",
+    "prompt": {
+      "en": "Rest your palm flat on her stomach over her clothes and rub slow circles.",
+      "hi": "कपड़ों के ऊपर से ही उसके पेट पर हथेली रखो और धीरे-धीरे गोल घुमाओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-39",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 39,
+    "cardNumber": 39,
+    "asset": "card-39",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "she",
+    "title": "Back Hug Sway",
+    "prompt": {
+      "en": "Hug him from behind around the waist and sway together for a minute.",
+      "hi": "पीछे से उसकी कमर पकड़कर गले लगो और एक मिनट साथ में झूमो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-40",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 40,
+    "cardNumber": 40,
+    "asset": "card-40",
+    "base": 4,
+    "baseTitle": "Close Embrace (नज़दीकियाँ)",
+    "performer": "he",
+    "title": "Floor Cuddle",
+    "prompt": {
+      "en": "Sit on the floor with her, shoulders touching, and share one hot drink.",
+      "hi": "उसके साथ ज़मीन पर बैठो, कंधे से कंधा सटाकर, और एक ही कप से गरम ड्रिंक पियो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-41",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 41,
+    "cardNumber": 41,
+    "asset": "card-41",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "she",
+    "title": "1-Min Deep Kiss",
+    "prompt": {
+      "en": "Kiss him for one full minute without stopping.",
+      "hi": "पूरे एक मिनट तक बिना रुके उसे किस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-42",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 42,
+    "cardNumber": 42,
+    "asset": "card-42",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "he",
+    "title": "Promises",
+    "prompt": {
+      "en": "Hold both her hands against your chest and tell her one promise you mean.",
+      "hi": "उसके दोनों हाथ अपने सीने से लगाओ और एक वादा करो जो तुम सच में निभाओगे।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-43",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 43,
+    "cardNumber": 43,
+    "asset": "card-43",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "she",
+    "title": "Silent Gaze",
+    "prompt": {
+      "en": "Lie beside him on the pillow and just look at each other quietly for two minutes.",
+      "hi": "तकिये पर उसके बगल में लेटो और दो मिनट बस चुपचाप एक-दूसरे को देखो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-44",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 44,
+    "cardNumber": 44,
+    "asset": "card-44",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "he",
+    "title": "Jaw to Chest Trail",
+    "prompt": {
+      "en": "Kiss a slow line from her jaw down to the middle of her collarbone.",
+      "hi": "उसके जबड़े से शुरू करके कॉलरबोन के बीच तक धीरे-धीरे किस करते जाओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-45",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 45,
+    "cardNumber": 45,
+    "asset": "card-45",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "she",
+    "title": "Safe Embrace",
+    "prompt": {
+      "en": "Bury your face in his chest and let him hold you tight for a minute.",
+      "hi": "अपना चेहरा उसके सीने में छुपा लो और उसे एक मिनट कसकर पकड़े रहने दो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-46",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 46,
+    "cardNumber": 46,
+    "asset": "card-46",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "he",
+    "title": "Body Heat",
+    "prompt": {
+      "en": "Hug her with your whole body, chest to chest, and stay still.",
+      "hi": "पूरे शरीर से उसे गले लगाओ, सीने से सीना, और बिल्कुल रुक जाओ।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-47",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 47,
+    "cardNumber": 47,
+    "asset": "card-47",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "she",
+    "title": "Deep Whisper",
+    "prompt": {
+      "en": "Say \"I love you\" against his lips, so close that he feels the words.",
+      "hi": "उसके होंठों से इतने पास होकर \"आई लव यू\" बोलो कि उसे लफ़्ज़ महसूस हों।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-48",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 48,
+    "cardNumber": 48,
+    "asset": "card-48",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "he",
+    "title": "Closed Lip Trace",
+    "prompt": {
+      "en": "Brush your closed lips across hers without actually kissing her.",
+      "hi": "अपने बंद होंठ उसके होंठों पर हल्के से फिराओ, पर किस मत करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-49",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 49,
+    "cardNumber": 49,
+    "asset": "card-49",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "she",
+    "title": "Lap Rest",
+    "prompt": {
+      "en": "Let him put his head in your lap and stroke his hair until he relaxes.",
+      "hi": "उसका सिर अपनी गोद में लो और बालों में हाथ फेरते रहो जब तक वो रिलैक्स न हो जाए।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-50",
+    "mode": "soft",
+    "type": "challenge",
+    "index": 50,
+    "cardNumber": 50,
+    "asset": "card-50",
+    "base": 5,
+    "baseTitle": "Heartfelt Connection (गहरा जुड़ाव)",
+    "performer": "he",
+    "title": "Neck Kiss Dream",
+    "prompt": {
+      "en": "Kiss her neck softly while holding her waist with both hands.",
+      "hi": "दोनों हाथों से उसकी कमर पकड़कर उसकी गर्दन पर हल्के किस करो।"
+    },
+    "intensity": 1
+  },
+  {
+    "id": "soft-51",
+    "mode": "soft",
+    "type": "condition",
+    "index": 51,
+    "cardNumber": 51,
+    "asset": "card-51",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Smiling Rule",
+    "prompt": {
+      "en": "For the next three cards, both of you must smile every time your eyes meet.",
+      "hi": "अगले तीन कार्ड तक जब भी नज़रें मिलें, दोनों को मुस्कुराना है।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-52",
+    "mode": "soft",
+    "type": "condition",
+    "index": 52,
+    "cardNumber": 52,
+    "asset": "card-52",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Locked Hands",
+    "prompt": {
+      "en": "Hold hands and do not let go until two more cards are done.",
+      "hi": "हाथ पकड़ लो और अगले दो कार्ड पूरे होने तक छोड़ना नहीं है।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-53",
+    "mode": "soft",
+    "type": "condition",
+    "index": 53,
+    "cardNumber": 53,
+    "asset": "card-53",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Whisper Only",
+    "prompt": {
+      "en": "For the next five minutes, both of you can only talk in a whisper.",
+      "hi": "अगले पाँच मिनट दोनों सिर्फ़ फुसफुसाकर बात करेंगे।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-54",
+    "mode": "soft",
+    "type": "condition",
+    "index": 54,
+    "cardNumber": 54,
+    "asset": "card-54",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Eye Lock",
+    "prompt": {
+      "en": "Whenever one of you speaks, the other must hold eye contact.",
+      "hi": "जब भी कोई एक बोले, दूसरे को आँखों में देखते रहना है।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-55",
+    "mode": "soft",
+    "type": "condition",
+    "index": 55,
+    "cardNumber": 55,
+    "asset": "card-55",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Cheek Kiss Penalty",
+    "prompt": {
+      "en": "After every card from now on, give each other a kiss on the cheek.",
+      "hi": "अब से हर कार्ड के बाद दोनों एक-दूसरे के गाल पर किस करेंगे।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-56",
+    "mode": "soft",
+    "type": "condition",
+    "index": 56,
+    "cardNumber": 56,
+    "asset": "card-56",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "No Phones",
+    "prompt": {
+      "en": "Phones face down and out of reach for the rest of this level.",
+      "hi": "इस लेवल के खत्म होने तक दोनों के फ़ोन उल्टे और दूर रखे रहेंगे।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-57",
+    "mode": "soft",
+    "type": "condition",
+    "index": 57,
+    "cardNumber": 57,
+    "asset": "card-57",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Zero Space",
+    "prompt": {
+      "en": "Sit close enough that your shoulders and knees stay touching.",
+      "hi": "इतने पास बैठो कि कंधे और घुटने लगातार टच होते रहें।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-58",
+    "mode": "soft",
+    "type": "condition",
+    "index": 58,
+    "cardNumber": 58,
+    "asset": "card-58",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Thank You Kiss",
+    "prompt": {
+      "en": "Say a proper thank you every time your partner finishes a task.",
+      "hi": "जब भी पार्टनर कोई टास्क पूरा करे, ठीक से थैंक यू बोलना है।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-59",
+    "mode": "soft",
+    "type": "condition",
+    "index": 59,
+    "cardNumber": 59,
+    "asset": "card-59",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Eyes Closed Task",
+    "prompt": {
+      "en": "The next task must be done with eyes fully closed.",
+      "hi": "अगला टास्क पूरी तरह आँखें बंद करके करना है।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "soft-60",
+    "mode": "soft",
+    "type": "condition",
+    "index": 60,
+    "cardNumber": 60,
+    "asset": "card-60",
+    "base": 6,
+    "baseTitle": "Playful Conditions (हल्की शर्तें)",
+    "performer": "both",
+    "title": "Deep Breaths",
+    "prompt": {
+      "en": "Take three deep breaths together before the next card is flipped.",
+      "hi": "अगला कार्ड पलटने से पहले दोनों साथ में तीन गहरी साँसें लो।"
+    },
+    "intensity": 1,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-01",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 1,
+    "cardNumber": 61,
+    "asset": "card-61",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "she",
+    "title": "Naughty Whisper",
+    "prompt": {
+      "en": "Lean into his ear and tell him one thing you want him to do to you tonight.",
+      "hi": "उसके कान में झुककर बोलो कि आज रात तुम उससे क्या करवाना चाहती हो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-02",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 2,
+    "cardNumber": 62,
+    "asset": "card-62",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "he",
+    "title": "Earlobe Nibble",
+    "prompt": {
+      "en": "Hold her earlobe gently between your teeth for a few seconds.",
+      "hi": "उसके कान की लौ को कुछ सेकंड हल्के से दाँतों के बीच पकड़े रखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-03",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 3,
+    "cardNumber": 63,
+    "asset": "card-63",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "she",
+    "title": "Ice Glide",
+    "prompt": {
+      "en": "Run an ice cube down his neck and chest, then follow the wet trail with your lips.",
+      "hi": "बर्फ़ का टुकड़ा उसकी गर्दन से सीने तक फिराओ, फिर उसी गीली लकीर पर होंठ फिराओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-04",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 4,
+    "cardNumber": 64,
+    "asset": "card-64",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "he",
+    "title": "45-Sec Near Kiss",
+    "prompt": {
+      "en": "Hold her face an inch from yours and stay there for forty-five seconds without kissing.",
+      "hi": "उसका चेहरा अपने से एक इंच दूर पकड़ो और पैंतालीस सेकंड बिना किस किए वहीं रुके रहो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-05",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 5,
+    "cardNumber": 65,
+    "asset": "card-65",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "she",
+    "title": "Outfit Desire",
+    "prompt": {
+      "en": "Change into something you know he likes and walk back in slowly.",
+      "hi": "कुछ ऐसा पहनकर आओ जो तुम्हें पता है उसे पसंद है, और धीरे-धीरे चलकर वापस आओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-06",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 6,
+    "cardNumber": 66,
+    "asset": "card-66",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "he",
+    "title": "No-Hands Jaw Trace",
+    "prompt": {
+      "en": "Trace her jaw and neck using only your lips. Keep both hands behind your back.",
+      "hi": "सिर्फ़ होंठों से उसके जबड़े और गर्दन पर लकीर खींचो। दोनों हाथ पीछे बाँधे रखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-07",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 7,
+    "cardNumber": 67,
+    "asset": "card-67",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "she",
+    "title": "Inner Arm Stroke",
+    "prompt": {
+      "en": "Drag your fingertips up the inside of his arm, wrist to shoulder, until he reacts.",
+      "hi": "उसकी बाँह के अंदरूनी हिस्से पर कलाई से कंधे तक उँगलियाँ फिराओ, जब तक वो रिएक्ट न करे।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-08",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 8,
+    "cardNumber": 68,
+    "asset": "card-68",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "he",
+    "title": "Lip Bite",
+    "prompt": {
+      "en": "Hold her gaze and bite your lower lip. Do not look away first.",
+      "hi": "उसकी आँखों में देखते हुए अपना निचला होंठ काटो। पहले नज़र मत हटाना।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-09",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 9,
+    "cardNumber": 69,
+    "asset": "card-69",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "she",
+    "title": "Head-to-Toe Gaze",
+    "prompt": {
+      "en": "Look him over slowly from head to toe, then tell him exactly what you liked.",
+      "hi": "उसे सिर से पैर तक धीरे-धीरे देखो, फिर बताओ कि क्या-क्या अच्छा लगा।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-10",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 10,
+    "cardNumber": 70,
+    "asset": "card-70",
+    "base": 1,
+    "baseTitle": "Seductive Tease (कातिलाना टीज़)",
+    "performer": "he",
+    "title": "Sensitive Spot Touch",
+    "prompt": {
+      "en": "Let her take your hand and place it wherever she wants it.",
+      "hi": "अपना हाथ उसे दे दो और उसे जहाँ रखना है रखने दो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-11",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 11,
+    "cardNumber": 71,
+    "asset": "card-71",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "she",
+    "title": "Passionate French Kiss",
+    "prompt": {
+      "en": "Kiss him deeply with your fingers gripping the back of his hair.",
+      "hi": "उसके बालों को पीछे से पकड़कर उसे गहरा किस करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-12",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 12,
+    "cardNumber": 72,
+    "asset": "card-72",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "he",
+    "title": "Lower Lip Nibble",
+    "prompt": {
+      "en": "While kissing her, catch her lower lip between your teeth and tug gently.",
+      "hi": "किस करते हुए उसका निचला होंठ दाँतों में लो और हल्का सा खींचो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-13",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 13,
+    "cardNumber": 73,
+    "asset": "card-73",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "she",
+    "title": "Neck Mark Kiss",
+    "prompt": {
+      "en": "Kiss his neck hard enough to leave a mark, in a spot only you two will see.",
+      "hi": "उसकी गर्दन पर ऐसी जगह निशान पड़ने तक किस करो जो सिर्फ़ तुम दोनों देखोगे।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-14",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 14,
+    "cardNumber": 74,
+    "asset": "card-74",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "he",
+    "title": "Full Face Kiss Finale",
+    "prompt": {
+      "en": "Kiss every part of her face one by one, and kiss her mouth last.",
+      "hi": "उसके चेहरे के हर हिस्से पर बारी-बारी किस करो, और सबसे आखिर में होंठों पर।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-15",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 15,
+    "cardNumber": 75,
+    "asset": "card-75",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "she",
+    "title": "Warm Breath Tease",
+    "prompt": {
+      "en": "Breathe warm air along his neck without your lips ever touching him.",
+      "hi": "उसकी गर्दन पर गर्म साँसें छोड़ो, पर होंठ बिल्कुल मत छुआओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-16",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 16,
+    "cardNumber": 76,
+    "asset": "card-76",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "he",
+    "title": "Teeth Unbuttoning",
+    "prompt": {
+      "en": "Undo her top using only your teeth. No hands allowed.",
+      "hi": "सिर्फ़ दाँतों से उसका ऊपरी कपड़ा खोलो। हाथ नहीं लगाने हैं।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-17",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 17,
+    "cardNumber": 77,
+    "asset": "card-77",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "she",
+    "title": "Stomach to Belt Kiss",
+    "prompt": {
+      "en": "Kiss down his stomach until you reach his waistband, then stop and look up.",
+      "hi": "उसके पेट पर नीचे तक किस करते जाओ, कमरबंद तक पहुँचकर रुको और ऊपर देखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-18",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 18,
+    "cardNumber": 78,
+    "asset": "card-78",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "he",
+    "title": "Tongue & Peck Alternate",
+    "prompt": {
+      "en": "Alternate between deep kisses and short teasing pecks for one minute.",
+      "hi": "एक मिनट तक बारी-बारी से गहरा किस और छोटे चिढ़ाने वाले किस करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-19",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 19,
+    "cardNumber": 79,
+    "asset": "card-79",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "she",
+    "title": "Nape Pull Kiss",
+    "prompt": {
+      "en": "Grab the back of his neck and pull him into a kiss on your terms.",
+      "hi": "उसकी गर्दन पीछे से पकड़ो और अपने हिसाब से खींचकर किस करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-20",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 20,
+    "cardNumber": 80,
+    "asset": "card-80",
+    "base": 2,
+    "baseTitle": "Deep Kisses (गहरे किस)",
+    "performer": "he",
+    "title": "Wrist Kiss Gaze",
+    "prompt": {
+      "en": "Kiss the inside of her wrist while keeping your eyes locked on hers.",
+      "hi": "उसकी कलाई के अंदरूनी हिस्से पर किस करो और नज़र उसकी आँखों पर टिकाए रखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-21",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 21,
+    "cardNumber": 81,
+    "asset": "card-81",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "she",
+    "title": "Slow Strip Gaze",
+    "prompt": {
+      "en": "Slide one strap off your shoulder while holding his gaze.",
+      "hi": "उसकी आँखों में देखते हुए अपने कंधे से एक स्ट्रैप नीचे सरकाओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-22",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 22,
+    "cardNumber": 82,
+    "asset": "card-82",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "he",
+    "title": "One-Hand Shirt Removal",
+    "prompt": {
+      "en": "Take off her top using one hand only.",
+      "hi": "सिर्फ़ एक हाथ से उसकी ऊपर वाली शर्ट उतारो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-23",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 23,
+    "cardNumber": 83,
+    "asset": "card-83",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "she",
+    "title": "Strip to Underwear",
+    "prompt": {
+      "en": "Take off one item of his clothing and drop it on the floor.",
+      "hi": "उसका कोई एक कपड़ा उतारो और ज़मीन पर गिरा दो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-24",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 24,
+    "cardNumber": 84,
+    "asset": "card-84",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "he",
+    "title": "Mirror Reflection Underwear",
+    "prompt": {
+      "en": "Stand behind her in front of a mirror, hands on her hips, and watch her watch you.",
+      "hi": "शीशे के सामने उसके पीछे खड़े हो, हाथ उसकी कमर पर रखो, और उसे तुम्हें देखते हुए देखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-25",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 25,
+    "cardNumber": 85,
+    "asset": "card-85",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "she",
+    "title": "Teeth Bra Unclasp",
+    "prompt": {
+      "en": "Unhook his belt with your teeth if you can, hands if you cannot.",
+      "hi": "दाँतों से उसकी बेल्ट खोलो, न हो पाए तो हाथ से खोल दो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-26",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 26,
+    "cardNumber": 86,
+    "asset": "card-86",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "he",
+    "title": "Hand Under Waistband",
+    "prompt": {
+      "en": "Slip your hand under her waistband and rest it on her bare hip.",
+      "hi": "अपना हाथ उसके कमरबंद के अंदर डालो और नंगे कूल्हे पर रखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-27",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 27,
+    "cardNumber": 87,
+    "asset": "card-87",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "she",
+    "title": "Kiss While Undressing",
+    "prompt": {
+      "en": "Kiss him hard while pushing his shirt off his shoulders.",
+      "hi": "उसे ज़ोर से किस करते हुए उसकी शर्ट कंधों से नीचे सरकाओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-28",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 28,
+    "cardNumber": 88,
+    "asset": "card-88",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "he",
+    "title": "Seductive Walk",
+    "prompt": {
+      "en": "Ask her to walk across the room in what she is wearing while you just watch.",
+      "hi": "उससे कहो कि वो जो पहने है उसी में कमरे में चलकर दिखाए, और तुम बस देखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-29",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 29,
+    "cardNumber": 89,
+    "asset": "card-89",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "she",
+    "title": "Garment Drop",
+    "prompt": {
+      "en": "Take off the last piece of clothing you are wearing, looking into his eyes the whole time.",
+      "hi": "अपना आखिरी कपड़ा उतारो, और उतारते समय पूरे वक्त उसकी आँखों में देखते रहो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-30",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 30,
+    "cardNumber": 90,
+    "asset": "card-90",
+    "base": 3,
+    "baseTitle": "Removing Layers (कपड़े उतरना)",
+    "performer": "he",
+    "title": "Mutual Undress",
+    "prompt": {
+      "en": "Help each other out of whatever is left, one piece at a time.",
+      "hi": "जो कुछ बचा है, एक-एक करके दोनों एक-दूसरे का उतारने में मदद करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-31",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 31,
+    "cardNumber": 91,
+    "asset": "card-91",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "she",
+    "title": "Oil Back Massage",
+    "prompt": {
+      "en": "Give his back a three-minute oil massage, pressing properly.",
+      "hi": "तेल लगाकर तीन मिनट उसकी पीठ की ठीक से दबाकर मालिश करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-32",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 32,
+    "cardNumber": 92,
+    "asset": "card-92",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "he",
+    "title": "Hands on Ribs",
+    "prompt": {
+      "en": "Slide both hands under her top and stroke her bare waist and ribs.",
+      "hi": "दोनों हाथ उसके टॉप के अंदर डालकर उसकी नंगी कमर और पसलियाँ सहलाओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-33",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 33,
+    "cardNumber": 93,
+    "asset": "card-93",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "she",
+    "title": "Inner Thigh Stroke",
+    "prompt": {
+      "en": "Stroke his inner thighs slowly, moving upward and stopping just short.",
+      "hi": "उसकी अंदरूनी जाँघों को धीरे-धीरे ऊपर की तरफ़ सहलाओ और ऐन पहले रुक जाओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-34",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 34,
+    "cardNumber": 94,
+    "asset": "card-94",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "he",
+    "title": "Ice & Warm Hands",
+    "prompt": {
+      "en": "Blindfold her and alternate ice and your warm palm across her bare skin.",
+      "hi": "उसकी आँखों पर पट्टी बाँधो और उसकी नंगी स्किन पर कभी बर्फ़, कभी गर्म हथेली रखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-35",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 35,
+    "cardNumber": 95,
+    "asset": "card-95",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "she",
+    "title": "Hair Trail on Chest",
+    "prompt": {
+      "en": "Drag your hair slowly across his bare chest and stomach.",
+      "hi": "अपने बाल उसके नंगे सीने और पेट पर धीरे-धीरे फिराओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-36",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 36,
+    "cardNumber": 96,
+    "asset": "card-96",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "he",
+    "title": "Hip & Glute Massage",
+    "prompt": {
+      "en": "Massage her hips and lower back firmly with oil.",
+      "hi": "तेल लगाकर उसके कूल्हों और कमर के निचले हिस्से की अच्छी तरह मालिश करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-37",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 37,
+    "cardNumber": 97,
+    "asset": "card-97",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "she",
+    "title": "Lap Straddle Grind",
+    "prompt": {
+      "en": "Sit on his lap facing him and move your hips slowly against his.",
+      "hi": "उसकी गोद में उसके सामने बैठो और अपनी कमर धीरे-धीरे उसकी कमर से रगड़ो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-38",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 38,
+    "cardNumber": 98,
+    "asset": "card-98",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "he",
+    "title": "Navel Wet Kisses",
+    "prompt": {
+      "en": "Place wet kisses around her navel and hip bones.",
+      "hi": "उसकी नाभि और कूल्हे की हड्डियों के चारों तरफ़ गीले किस करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-39",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 39,
+    "cardNumber": 99,
+    "asset": "card-99",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "she",
+    "title": "Full Body Heat",
+    "prompt": {
+      "en": "Lie on top of him, skin to skin, and stay still for one minute.",
+      "hi": "उसके ऊपर लेट जाओ, स्किन से स्किन, और एक मिनट बिल्कुल रुकी रहो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-40",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 40,
+    "cardNumber": 100,
+    "asset": "card-100",
+    "base": 4,
+    "baseTitle": "Sensual Touch (सेंसुअल टच)",
+    "performer": "he",
+    "title": "Back of Thigh Trace",
+    "prompt": {
+      "en": "Run your fingertips up the back of her thighs from knee to hip.",
+      "hi": "उसकी जाँघों के पिछले हिस्से पर घुटने से कूल्हे तक उँगलियाँ फिराओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-41",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 41,
+    "cardNumber": 101,
+    "asset": "card-101",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "she",
+    "title": "Over-Fabric Tease",
+    "prompt": {
+      "en": "Tease him with your hand over his underwear until his breathing changes.",
+      "hi": "अंडरवियर के ऊपर से ही हाथ से उसे तब तक छेड़ो जब तक उसकी साँस न बदल जाए।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-42",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 42,
+    "cardNumber": 102,
+    "asset": "card-102",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "he",
+    "title": "Dry Humping Grind",
+    "prompt": {
+      "en": "Press your body against hers and move together while kissing, clothes still on.",
+      "hi": "कपड़े पहने-पहने ही अपना शरीर उससे चिपकाओ और किस करते हुए साथ में हिलो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-43",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 43,
+    "cardNumber": 103,
+    "asset": "card-103",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "she",
+    "title": "Climax Whisper",
+    "prompt": {
+      "en": "Whisper in his ear exactly how you want tonight to end.",
+      "hi": "उसके कान में बताओ कि आज की रात तुम कैसे ख़त्म करना चाहती हो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-44",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 44,
+    "cardNumber": 104,
+    "asset": "card-104",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "he",
+    "title": "Full Trail of Kisses",
+    "prompt": {
+      "en": "Kiss a continuous line from her lips, down her chest and stomach, to her thighs.",
+      "hi": "उसके होंठों से शुरू करके सीने, पेट होते हुए जाँघों तक लगातार किस करते जाओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-45",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 45,
+    "cardNumber": 105,
+    "asset": "card-105",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "she",
+    "title": "Edging Touch",
+    "prompt": {
+      "en": "Touch him with your hands until he is close, then stop completely and wait.",
+      "hi": "हाथों से उसे तब तक छुओ जब तक वो बहुत करीब न आ जाए, फिर पूरी तरह रुक जाओ और इंतज़ार करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-46",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 46,
+    "cardNumber": 106,
+    "asset": "card-106",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "he",
+    "title": "Pinned Hands Kiss",
+    "prompt": {
+      "en": "Pin her wrists above her head and kiss her deeply while she cannot move.",
+      "hi": "उसकी कलाइयाँ सिर के ऊपर दबा दो और जब वो हिल न सके तब गहरा किस करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-47",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 47,
+    "cardNumber": 107,
+    "asset": "card-107",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "she",
+    "title": "Moan in Ear",
+    "prompt": {
+      "en": "Let out the sounds you normally hold back, right against his ear.",
+      "hi": "जो आवाज़ें तुम आम तौर पर रोक लेती हो, वो उसके कान के पास निकालो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-48",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 48,
+    "cardNumber": 108,
+    "asset": "card-108",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "he",
+    "title": "Naked Dim Light",
+    "prompt": {
+      "en": "Lie together with nothing on, one candle lit, and touch nothing for a minute.",
+      "hi": "बिना कपड़ों के साथ लेटो, एक मोमबत्ती जलाओ, और एक मिनट कुछ मत छुओ।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-49",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 49,
+    "cardNumber": 109,
+    "asset": "card-109",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "she",
+    "title": "Lips & Tongue Only",
+    "prompt": {
+      "en": "Use only your lips and tongue on his chest and stomach. Hands behind your back.",
+      "hi": "सिर्फ़ होंठ और ज़बान से उसके सीने और पेट पर काम करो। हाथ पीछे बाँधे रखो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-50",
+    "mode": "sensual",
+    "type": "challenge",
+    "index": 50,
+    "cardNumber": 110,
+    "asset": "card-110",
+    "base": 5,
+    "baseTitle": "Passionate Foreplay (हॉट फ़ोरप्ले)",
+    "performer": "he",
+    "title": "Teeth Underwear Pull",
+    "prompt": {
+      "en": "Pull the side of her underwear down with your teeth and kiss her hip.",
+      "hi": "दाँतों से उसके अंडरवियर का किनारा नीचे खींचो और कूल्हे पर किस करो।"
+    },
+    "intensity": 2
+  },
+  {
+    "id": "sensual-51",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 51,
+    "cardNumber": 111,
+    "asset": "card-111",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Silk Blindfold",
+    "prompt": {
+      "en": "One of you wears a blindfold for the next two cards. Decide who.",
+      "hi": "अगले दो कार्ड तक एक की आँखों पर पट्टी रहेगी। तय कर लो किसकी।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-52",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 52,
+    "cardNumber": 112,
+    "asset": "card-112",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "No Hands Task",
+    "prompt": {
+      "en": "The next task must be done without using hands at all.",
+      "hi": "अगला टास्क बिना हाथ लगाए पूरा करना है।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-53",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 53,
+    "cardNumber": 113,
+    "asset": "card-113",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Silence/Moans Only",
+    "prompt": {
+      "en": "No words for the next three minutes. Sounds are allowed.",
+      "hi": "अगले तीन मिनट कोई बात नहीं। आवाज़ें निकाल सकते हो।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-54",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 54,
+    "cardNumber": 114,
+    "asset": "card-114",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Freeze Command",
+    "prompt": {
+      "en": "Either of you can say \"freeze\" once, and the other must stop instantly.",
+      "hi": "कोई भी एक बार \"फ़्रीज़\" बोल सकता है, दूसरे को उसी पल रुकना होगा।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-55",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 55,
+    "cardNumber": 115,
+    "asset": "card-115",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Cold Water Sip",
+    "prompt": {
+      "en": "Take a sip of something cold before the next kiss.",
+      "hi": "अगला किस करने से पहले कुछ ठंडा एक घूँट पियो।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-56",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 56,
+    "cardNumber": 116,
+    "asset": "card-116",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Permission Check",
+    "prompt": {
+      "en": "Before touching anywhere new, ask first and wait for a yes.",
+      "hi": "किसी नई जगह छूने से पहले पूछो और हाँ का इंतज़ार करो।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-57",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 57,
+    "cardNumber": 117,
+    "asset": "card-117",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Slow Motion",
+    "prompt": {
+      "en": "The next task must be done at half speed.",
+      "hi": "अगला टास्क आधी रफ़्तार से करना है।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-58",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 58,
+    "cardNumber": 118,
+    "asset": "card-118",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Mirror Reflection Action",
+    "prompt": {
+      "en": "Whatever one does to the other, the other repeats back exactly.",
+      "hi": "एक जो भी करे, दूसरा हूबहू वही वापस करेगा।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-59",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 59,
+    "cardNumber": 119,
+    "asset": "card-119",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Strip Penalty",
+    "prompt": {
+      "en": "Loser of the next playful bet removes one item of clothing.",
+      "hi": "अगली छोटी शर्त जो हारे, वो एक कपड़ा उतारेगा।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "sensual-60",
+    "mode": "sensual",
+    "type": "condition",
+    "index": 60,
+    "cardNumber": 120,
+    "asset": "card-120",
+    "base": 6,
+    "baseTitle": "Kinky Conditions (मस्त शर्तें)",
+    "performer": "both",
+    "title": "Hands Behind Back",
+    "prompt": {
+      "en": "For the next card, the receiver keeps their hands behind their back.",
+      "hi": "अगले कार्ड में जो टास्क झेल रहा है, वो अपने हाथ पीछे रखेगा।"
+    },
+    "intensity": 2,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-01",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 1,
+    "cardNumber": 121,
+    "asset": "card-121",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "she",
+    "title": "Raw Desire Talk",
+    "prompt": {
+      "en": "Hold his jaw, bring your mouth to his, and tell him plainly what you want.",
+      "hi": "उसका जबड़ा पकड़ो, अपना मुँह उसके मुँह के पास लाओ और साफ़-साफ़ बोलो कि क्या चाहिए।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-02",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 2,
+    "cardNumber": 122,
+    "asset": "card-122",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "he",
+    "title": "Kneeling Command",
+    "prompt": {
+      "en": "Sit back, crook one finger, and tell her to come to you.",
+      "hi": "पीछे बैठ जाओ, एक उँगली से इशारा करो और बोलो कि पास आए।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-03",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 3,
+    "cardNumber": 123,
+    "asset": "card-123",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "she",
+    "title": "Passionate Bite",
+    "prompt": {
+      "en": "Bite down where his neck meets his shoulder, hard enough to leave a mark.",
+      "hi": "जहाँ उसकी गर्दन कंधे से मिलती है, वहाँ इतना काटो कि निशान पड़ जाए।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-04",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 4,
+    "cardNumber": 124,
+    "asset": "card-124",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "he",
+    "title": "Tongue Line to Navel",
+    "prompt": {
+      "en": "Run your tongue in one slow line from her collarbone down to her navel.",
+      "hi": "उसकी कॉलरबोन से नाभि तक ज़बान से एक धीमी लकीर खींचो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-05",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 5,
+    "cardNumber": 125,
+    "asset": "card-125",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "she",
+    "title": "Wild Fantasy",
+    "prompt": {
+      "en": "Lie tangled with him and tell him the wildest thing you have thought about.",
+      "hi": "उससे लिपटकर लेटो और बताओ कि तुमने सबसे बेबाक क्या सोचा है।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-06",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 6,
+    "cardNumber": 126,
+    "asset": "card-126",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "he",
+    "title": "Hair Pull Rough Kiss",
+    "prompt": {
+      "en": "Fist your hand in her hair, tilt her head back, and kiss her hard.",
+      "hi": "उसके बाल मुट्ठी में लो, सिर पीछे करो और ज़ोर से किस करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-07",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 7,
+    "cardNumber": 127,
+    "asset": "card-127",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "she",
+    "title": "Verbal Tasting Plan",
+    "prompt": {
+      "en": "Look him over and tell him out loud which part you plan to taste first.",
+      "hi": "उसे ऊपर से नीचे देखो और बोलकर बताओ कि सबसे पहले किस हिस्से का स्वाद लोगी।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-08",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 8,
+    "cardNumber": 128,
+    "asset": "card-128",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "he",
+    "title": "Hand Press Private",
+    "prompt": {
+      "en": "Take her hand and place it flat on the part of your body you most want touched.",
+      "hi": "उसका हाथ पकड़ो और अपने शरीर के उस हिस्से पर रखो जहाँ तुम सबसे ज़्यादा छुआ जाना चाहते हो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-09",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 9,
+    "cardNumber": 129,
+    "asset": "card-129",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "she",
+    "title": "Full Striptease",
+    "prompt": {
+      "en": "Undress completely, slowly, while he stays on the bed and only watches.",
+      "hi": "पूरे कपड़े धीरे-धीरे उतारो, वो बिस्तर पर बैठा सिर्फ़ देखेगा।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-10",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 10,
+    "cardNumber": 130,
+    "asset": "card-130",
+    "base": 1,
+    "baseTitle": "Dirty Talk & Command (बेबाक बातें और हुक्म)",
+    "performer": "he",
+    "title": "Non-Stop Dirty Talk",
+    "prompt": {
+      "en": "Talk into her ear without stopping while she grips the sheets.",
+      "hi": "उसके कान में बिना रुके बोलते रहो जब तक वो चादर मुट्ठी में न भींच ले।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-11",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 11,
+    "cardNumber": 131,
+    "asset": "card-131",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "she",
+    "title": "Inner Thigh Licking",
+    "prompt": {
+      "en": "Kiss and lick his inner thighs, getting close to the centre and stopping there.",
+      "hi": "उसकी अंदरूनी जाँघों को चूमो और चाटो, बीच के क़रीब जाकर वहीं रुक जाओ।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-12",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 12,
+    "cardNumber": 132,
+    "asset": "card-132",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "he",
+    "title": "Teeth Strip Underwear",
+    "prompt": {
+      "en": "Pull her underwear off with your teeth and throw it across the room.",
+      "hi": "दाँतों से उसका अंडरवियर उतारो और कमरे के उस पार फेंक दो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-13",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 13,
+    "cardNumber": 133,
+    "asset": "card-133",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "she",
+    "title": "3-Min Oral Pleasure",
+    "prompt": {
+      "en": "Give him three minutes of oral, pausing each time his breathing breaks.",
+      "hi": "उसे तीन मिनट ओरल दो, और जब भी उसकी साँस उखड़े, थोड़ा रुक जाओ।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-14",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 14,
+    "cardNumber": 134,
+    "asset": "card-134",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "he",
+    "title": "Finger Stimulation",
+    "prompt": {
+      "en": "Use your fingers on her properly, watching her face the whole time.",
+      "hi": "उँगलियों से उसे ठीक से सहलाओ, और पूरे वक़्त उसका चेहरा देखते रहो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-15",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 15,
+    "cardNumber": 135,
+    "asset": "card-135",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "she",
+    "title": "Full Body Licking",
+    "prompt": {
+      "en": "Push him flat, sit over him, and kiss every inch of him from neck to hip.",
+      "hi": "उसे सीधा लिटाओ, ऊपर बैठो और गर्दन से कूल्हे तक हर इंच पर किस करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-16",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 16,
+    "cardNumber": 136,
+    "asset": "card-136",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "he",
+    "title": "Breath & Lick Alternate",
+    "prompt": {
+      "en": "Switch between warm breath, tongue, and blowing on her most sensitive spot.",
+      "hi": "उसकी सबसे नाज़ुक जगह पर बारी-बारी से गर्म साँस, ज़बान और फूँक चलाओ।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-17",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 17,
+    "cardNumber": 137,
+    "asset": "card-137",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "she",
+    "title": "Guiding Head",
+    "prompt": {
+      "en": "Take his head in your hands and guide him exactly where you want him.",
+      "hi": "उसका सिर अपने हाथों में लो और ठीक वहाँ ले जाओ जहाँ तुम्हें चाहिए।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-18",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 18,
+    "cardNumber": 138,
+    "asset": "card-138",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "he",
+    "title": "Manual Edging",
+    "prompt": {
+      "en": "Touch her with your hand until she is very close, then stop. Repeat once more.",
+      "hi": "हाथ से उसे तब तक छुओ जब तक वो बहुत करीब न आ जाए, फिर रुक जाओ। एक बार और दोहराओ।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-19",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 19,
+    "cardNumber": 139,
+    "asset": "card-139",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "she",
+    "title": "Simultaneous Touch Kiss",
+    "prompt": {
+      "en": "Kiss him deeply while both of you use your hands on each other at once.",
+      "hi": "उसे गहरा किस करो और साथ-साथ दोनों एक-दूसरे पर हाथ चलाओ।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-20",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 20,
+    "cardNumber": 140,
+    "asset": "card-140",
+    "base": 2,
+    "baseTitle": "Oral Pleasure & Deep Tease (ओरल और गहरी छेड़)",
+    "performer": "he",
+    "title": "Syrup Lick Off Chest",
+    "prompt": {
+      "en": "Pour something sweet on her chest and stomach and lick it clean.",
+      "hi": "उसके सीने और पेट पर कुछ मीठा डालो और ज़बान से साफ़ करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-21",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 21,
+    "cardNumber": 141,
+    "asset": "card-141",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "she",
+    "title": "Doggy Setup Spank",
+    "prompt": {
+      "en": "Get him on all fours, smack once, and kiss down his spine.",
+      "hi": "उसे घुटनों और हाथों के बल करो, एक बार थपकी दो और रीढ़ पर नीचे तक किस करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-22",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 22,
+    "cardNumber": 142,
+    "asset": "card-142",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "he",
+    "title": "Naked Straddle Grind",
+    "prompt": {
+      "en": "Ask her to sit on top of you with no clothes on and move slowly, looking at you the whole time.",
+      "hi": "उससे कहो कि बिना कपड़ों के तुम्हारे ऊपर बैठे और धीरे-धीरे हिले, पूरे समय तुम्हें देखते हुए।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-23",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 23,
+    "cardNumber": 143,
+    "asset": "card-143",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "she",
+    "title": "Pillow Elevation Angle",
+    "prompt": {
+      "en": "Put pillows under his hips and kneel between his legs.",
+      "hi": "उसके कूल्हों के नीचे तकिये लगाओ और उसकी टाँगों के बीच घुटनों पर बैठो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-24",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 24,
+    "cardNumber": 144,
+    "asset": "card-144",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "he",
+    "title": "Tied to Bedposts",
+    "prompt": {
+      "en": "Tie her wrists to the headboard with something soft and blindfold her.",
+      "hi": "किसी मुलायम चीज़ से उसकी कलाइयाँ पलंग से बाँधो और आँखों पर पट्टी लगाओ।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-25",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 25,
+    "cardNumber": 145,
+    "asset": "card-145",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "she",
+    "title": "69 Oral Position",
+    "prompt": {
+      "en": "Get into sixty-nine and take the lead on the pace.",
+      "hi": "सिक्सटी-नाइन में आओ और रफ़्तार तुम तय करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-26",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 26,
+    "cardNumber": 146,
+    "asset": "card-146",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "he",
+    "title": "Full Dominance Control",
+    "prompt": {
+      "en": "Pin both her hands down and tell her how to breathe and when to move.",
+      "hi": "उसके दोनों हाथ दबा दो और बोलो कि कैसे साँस ले और कब हिले।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-27",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 27,
+    "cardNumber": 147,
+    "asset": "card-147",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "she",
+    "title": "Full Body Oil Slide",
+    "prompt": {
+      "en": "Oil both your bodies and slide against him on the sheets.",
+      "hi": "दोनों के शरीर पर तेल लगाओ और चादर पर उससे रगड़ खाते हुए फिसलो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-28",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 28,
+    "cardNumber": 148,
+    "asset": "card-148",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "he",
+    "title": "Finger Preparation",
+    "prompt": {
+      "en": "Get her ready slowly with your fingers, keeping eye contact throughout.",
+      "hi": "उँगलियों से उसे आराम से तैयार करो, और पूरे वक़्त आँखों में देखते रहो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-29",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 29,
+    "cardNumber": 149,
+    "asset": "card-149",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "she",
+    "title": "Begging for Entry",
+    "prompt": {
+      "en": "Look up at him and ask him out loud for what you want next.",
+      "hi": "उसकी तरफ़ देखो और बोलकर माँगो कि अब आगे क्या चाहिए।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-30",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 30,
+    "cardNumber": 150,
+    "asset": "card-150",
+    "base": 3,
+    "baseTitle": "Naked Dominance (नंगी हुकूमत)",
+    "performer": "he",
+    "title": "Mirror Naked Watch",
+    "prompt": {
+      "en": "Stand her in front of the mirror and touch her from behind while you both watch.",
+      "hi": "उसे शीशे के सामने खड़ा करो और पीछे से छुओ, दोनों देखते रहो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-31",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 31,
+    "cardNumber": 151,
+    "asset": "card-151",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "she",
+    "title": "Missionary Eye Contact",
+    "prompt": {
+      "en": "Go slow and face to face, and do not break eye contact once.",
+      "hi": "आमने-सामने धीरे-धीरे करो, और एक बार भी नज़र मत हटाओ।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-32",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 32,
+    "cardNumber": 152,
+    "asset": "card-152",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "he",
+    "title": "Fast Doggy Style",
+    "prompt": {
+      "en": "Have sex with her from behind, holding her hips, and go faster.",
+      "hi": "उसके साथ पीछे से सेक्स करो, उसके कूल्हे पकड़े रखो और रफ़्तार तेज़ करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-33",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 33,
+    "cardNumber": 153,
+    "asset": "card-153",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "she",
+    "title": "Cowgirl Riding",
+    "prompt": {
+      "en": "Sit on top of him during sex and control the speed, the depth and how long it lasts.",
+      "hi": "सेक्स के दौरान उसके ऊपर बैठो और रफ़्तार, गहराई और कितनी देर चलेगा — सब तुम तय करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-34",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 34,
+    "cardNumber": 154,
+    "asset": "card-154",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "he",
+    "title": "Standing Against Wall",
+    "prompt": {
+      "en": "Lift her against the wall with her legs around you.",
+      "hi": "उसे दीवार से लगाकर उठाओ, उसकी टाँगें तुम्हारे चारों तरफ़ रहें।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-35",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 35,
+    "cardNumber": 155,
+    "asset": "card-155",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "she",
+    "title": "3-Position Switch",
+    "prompt": {
+      "en": "Change position three times without stopping in between.",
+      "hi": "बिना रुके तीन बार पोज़ीशन बदलो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-36",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 36,
+    "cardNumber": 156,
+    "asset": "card-156",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "he",
+    "title": "Penetration Edging",
+    "prompt": {
+      "en": "Stop the moment you are about to finish, stay completely still, then start again.",
+      "hi": "जैसे ही लगे कि पूरा होने वाला है, रुक जाओ, बिल्कुल स्थिर रहो, फिर दोबारा शुरू करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-37",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 37,
+    "cardNumber": 157,
+    "asset": "card-157",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "she",
+    "title": "Pinned Hands Thrust",
+    "prompt": {
+      "en": "Hold his wrists above his head and have sex with him hard.",
+      "hi": "उसकी कलाइयाँ सिर के ऊपर पकड़कर रखो और उसके साथ ज़ोर से सेक्स करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-38",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 38,
+    "cardNumber": 158,
+    "asset": "card-158",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "he",
+    "title": "Spooning Position",
+    "prompt": {
+      "en": "Lie behind her, wrap her up, and go slow and deep.",
+      "hi": "उसके पीछे लेटो, उसे बाँहों में भर लो और धीरे-धीरे गहरा करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-39",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 39,
+    "cardNumber": 159,
+    "asset": "card-159",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "she",
+    "title": "Legs on Shoulders",
+    "prompt": {
+      "en": "Put your legs over his shoulders and let him go as deep as he can.",
+      "hi": "अपनी टाँगें उसके कंधों पर रखो और उसे जितना गहरा हो सके जाने दो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-40",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 40,
+    "cardNumber": 160,
+    "asset": "card-160",
+    "base": 4,
+    "baseTitle": "Positions (पोज़ीशन्स)",
+    "performer": "he",
+    "title": "Rhythmic Circles",
+    "prompt": {
+      "en": "Hold her tight against you and move in slow circles instead of thrusts.",
+      "hi": "उसे कसकर पकड़ो और धक्कों की जगह धीमे गोल घुमाव में हिलो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-41",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 41,
+    "cardNumber": 161,
+    "asset": "card-161",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "she",
+    "title": "Simultaneous Climax",
+    "prompt": {
+      "en": "Try to finish together, holding each other as tight as you can.",
+      "hi": "साथ में ख़त्म करने की कोशिश करो, एक-दूसरे को जितना कसकर पकड़ सको पकड़ो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-42",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 42,
+    "cardNumber": 162,
+    "asset": "card-162",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "he",
+    "title": "Uninhibited Moan",
+    "prompt": {
+      "en": "Kiss her throat while she lets herself be as loud as she wants.",
+      "hi": "उसकी गर्दन पर किस करो और उसे जितनी तेज़ आवाज़ निकालनी है निकालने दो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-43",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 43,
+    "cardNumber": 163,
+    "asset": "card-163",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "she",
+    "title": "Dark Wild Sex",
+    "prompt": {
+      "en": "Turn every light off and finish in complete darkness.",
+      "hi": "सारी लाइटें बंद करो और पूरे अँधेरे में ख़त्म करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-44",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 44,
+    "cardNumber": 164,
+    "asset": "card-164",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "he",
+    "title": "Post-Climax Pulse",
+    "prompt": {
+      "en": "Stay inside her afterward, forehead to forehead, until both of you settle.",
+      "hi": "बाद में उसी हालत में रहो, माथे से माथा लगाकर, जब तक दोनों की साँस न ठहरे।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-45",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 45,
+    "cardNumber": 165,
+    "asset": "card-165",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "she",
+    "title": "Climax Kiss",
+    "prompt": {
+      "en": "Kiss him at the exact moment you finish.",
+      "hi": "जिस पल तुम ख़त्म करो, ठीक उसी पल उसे किस करो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-46",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 46,
+    "cardNumber": 166,
+    "asset": "card-166",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "he",
+    "title": "Commanded Release",
+    "prompt": {
+      "en": "Tell her when to let go, and hold her through it.",
+      "hi": "उसे बोलो कि कब छोड़ना है, और पूरे वक़्त उसे थामे रखो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-47",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 47,
+    "cardNumber": 167,
+    "asset": "card-167",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "she",
+    "title": "Back Grip Spasm",
+    "prompt": {
+      "en": "Dig your nails into his back and do not hold back.",
+      "hi": "उसकी पीठ में नाख़ून गड़ा दो और बिल्कुल मत रुको।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-48",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 48,
+    "cardNumber": 168,
+    "asset": "card-168",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "he",
+    "title": "Breathless Collapse",
+    "prompt": {
+      "en": "Collapse on the sheets together and lie there without moving.",
+      "hi": "दोनों चादर पर गिर पड़ो और बिना हिले वहीं पड़े रहो।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-49",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 49,
+    "cardNumber": 169,
+    "asset": "card-169",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "she",
+    "title": "Post-Release Whisper",
+    "prompt": {
+      "en": "Whisper something in his ear the second it is over.",
+      "hi": "जैसे ही सब ख़त्म हो, उसके कान में कुछ फुसफुसाओ।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-50",
+    "mode": "wild",
+    "type": "challenge",
+    "index": 50,
+    "cardNumber": 170,
+    "asset": "card-170",
+    "base": 5,
+    "baseTitle": "Explosive Climax (चरम)",
+    "performer": "he",
+    "title": "10-Min Naked Cuddle",
+    "prompt": {
+      "en": "Hold her skin to skin for ten minutes with nothing on and no phones.",
+      "hi": "दस मिनट उसे बिना कपड़ों के, स्किन से स्किन थामे रहो — कोई फ़ोन नहीं।"
+    },
+    "intensity": 3
+  },
+  {
+    "id": "wild-51",
+    "mode": "wild",
+    "type": "condition",
+    "index": 51,
+    "cardNumber": 171,
+    "asset": "card-171",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "Forbidden Moan",
+    "prompt": {
+      "en": "For the next card, whoever is receiving must stay completely silent.",
+      "hi": "अगले कार्ड में जो झेल रहा है, उसे बिल्कुल चुप रहना है।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-52",
+    "mode": "wild",
+    "type": "condition",
+    "index": 52,
+    "cardNumber": 172,
+    "asset": "card-172",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "Full Blindfold Sex",
+    "prompt": {
+      "en": "The next card is done with one of you blindfolded throughout.",
+      "hi": "अगला कार्ड पूरा होने तक एक की आँखों पर पट्टी बँधी रहेगी।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-53",
+    "mode": "wild",
+    "type": "condition",
+    "index": 53,
+    "cardNumber": 173,
+    "asset": "card-173",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "Partner First Rule",
+    "prompt": {
+      "en": "The one who flipped this card must finish last, no matter what.",
+      "hi": "जिसने ये कार्ड पलटा है, वो चाहे कुछ हो जाए, बाद में ख़त्म करेगा।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-54",
+    "mode": "wild",
+    "type": "condition",
+    "index": 54,
+    "cardNumber": 174,
+    "asset": "card-174",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "60-Sec Timer Alarm",
+    "prompt": {
+      "en": "Set a sixty-second timer. Change position when it goes off.",
+      "hi": "साठ सेकंड का टाइमर लगाओ। बजते ही पोज़ीशन बदलनी है।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-55",
+    "mode": "wild",
+    "type": "condition",
+    "index": 55,
+    "cardNumber": 175,
+    "asset": "card-175",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "Tied Hands Restriction",
+    "prompt": {
+      "en": "Hands stay tied or held down for the whole of the next card.",
+      "hi": "अगले पूरे कार्ड में हाथ बँधे या दबे रहेंगे।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-56",
+    "mode": "wild",
+    "type": "condition",
+    "index": 56,
+    "cardNumber": 176,
+    "asset": "card-176",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "Continuous Dirty Talk",
+    "prompt": {
+      "en": "Whoever is giving must keep talking through the entire next card.",
+      "hi": "अगले पूरे कार्ड में जो कर रहा है, वो बोलता रहेगा।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-57",
+    "mode": "wild",
+    "type": "condition",
+    "index": 57,
+    "cardNumber": 177,
+    "asset": "card-177",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "Freeze in Motion",
+    "prompt": {
+      "en": "Either of you can freeze the other mid-action once. Hold for ten seconds.",
+      "hi": "कोई भी एक बार दूसरे को बीच में रोक सकता है। दस सेकंड रुकना होगा।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-58",
+    "mode": "wild",
+    "type": "condition",
+    "index": 58,
+    "cardNumber": 178,
+    "asset": "card-178",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "100% Pace Control",
+    "prompt": {
+      "en": "For the next card, only one of you decides the pace. The other follows.",
+      "hi": "अगले कार्ड में रफ़्तार सिर्फ़ एक तय करेगा। दूसरा उसी के हिसाब से चलेगा।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-59",
+    "mode": "wild",
+    "type": "condition",
+    "index": 59,
+    "cardNumber": 179,
+    "asset": "card-179",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "5-Min Oral Prerequisite",
+    "prompt": {
+      "en": "No going further until at least five minutes of oral have happened.",
+      "hi": "जब तक कम से कम पाँच मिनट ओरल न हो जाए, आगे नहीं बढ़ना।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  },
+  {
+    "id": "wild-60",
+    "mode": "wild",
+    "type": "condition",
+    "index": 60,
+    "cardNumber": 180,
+    "asset": "card-180",
+    "base": 6,
+    "baseTitle": "Hardcore Conditions (कड़ी शर्तें)",
+    "performer": "both",
+    "title": "15-Min Skin-to-Skin",
+    "prompt": {
+      "en": "End the night with fifteen minutes of skin to skin, no phones, no talking about anything else.",
+      "hi": "रात का अंत पंद्रह मिनट स्किन-टू-स्किन के साथ करो — कोई फ़ोन नहीं, कोई और बात नहीं।"
+    },
+    "intensity": 3,
+    "appliesFor": 3
+  }
+]

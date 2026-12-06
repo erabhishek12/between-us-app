@@ -1,0 +1,97 @@
+/*
+ * Countdown — a row of digit cells that share one rhythm.
+ *
+ * The days cell is deliberately larger than the rest: the hours, minutes and
+ * seconds are texture, but the day count is the number people actually
+ * quote to each other.
+ */
+
+.grid {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: var(--sp-2);
+}
+
+.cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 54px;
+  padding: var(--sp-2) var(--sp-2);
+  border-radius: var(--r-md);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(4px);
+}
+:root[data-theme='dark'] .cell { background: rgba(255, 255, 255, 0.07); }
+
+.cell b {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: var(--fs-heading);
+  line-height: 1;
+  color: var(--pink-700);
+  font-variant-numeric: tabular-nums;
+  /* Keyed on the value in the JSX, so this replays only on change. */
+  animation: flip var(--dur-base) var(--ease-out-soft);
+}
+.cell small {
+  margin-top: 3px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+  color: var(--pink-700);
+  opacity: 0.62;
+}
+
+.cellBig { min-width: 84px; }
+.cellBig b { font-size: 40px; letter-spacing: -0.02em; }
+
+@keyframes flip {
+  from { opacity: 0.35; transform: translateY(-4px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ------------------------------------------------------------ compact */
+.compact {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--sp-2);
+}
+.compact b {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: var(--fs-title);
+  color: var(--pink-700);
+  font-variant-numeric: tabular-nums;
+}
+.compact small {
+  font-size: var(--fs-meta);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+  color: var(--pink-700);
+  opacity: 0.66;
+}
+
+/* ------------------------------------------------------- anniversary */
+.anniv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.annivHead {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body);
+  color: var(--pink-700);
+  text-align: center;
+}
+.annivDate {
+  font-size: var(--fs-meta);
+  color: var(--text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cell b { animation: none; }
+}

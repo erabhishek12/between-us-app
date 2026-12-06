@@ -1,0 +1,49 @@
+.flyLayer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--layer-toast);
+}
+
+.fly {
+  position: absolute;
+  bottom: 22%;
+  width: 44px; height: 44px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 14px rgba(214, 110, 150, 0.4));
+}
+
+.tray { display: flex; align-items: center; }
+
+.toggle, .close {
+  display: grid;
+  place-items: center;
+  width: var(--tap-min); height: var(--tap-min);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-sm);
+  transition: transform var(--dur-instant) var(--ease-standard);
+}
+.toggle:active, .close:active { transform: scale(0.92); }
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-md);
+}
+
+.reaction {
+  display: grid;
+  place-items: center;
+  width: 40px; height: 40px;
+  border-radius: var(--r-pill);
+  transition: transform var(--dur-fast) var(--ease-settle);
+}
+@media (hover: hover) and (pointer: fine) {
+  .reaction:hover { transform: scale(1.18) translateY(-2px); }
+}
+.reaction:active { transform: scale(0.9); }

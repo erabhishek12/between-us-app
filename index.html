@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      maximum-scale=1 + user-scalable=no: without these a double-tap on a
+      game tile pinch-zooms the whole app, and a zoomed WebView never quite
+      recovers its layout. In an APK this is a constraint, not a preference.
+      viewport-fit=cover is what makes env(safe-area-inset-*) report real
+      values on notched phones instead of 0.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no" />
+    <!-- Must equal --surface-top: splash, status bar and first pixel agree. -->
+    <meta name="theme-color" content="#FFE9F1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/png" href="/assets/ui/mark.png" />
+    <link rel="apple-touch-icon" href="/assets/ui/mark.png" />
+    <title>Between Us</title>
+    <!--
+      Set the theme BEFORE first paint.
+
+      If this ran in React instead, a dark-mode user would get a full white
+      screen for one frame while the bundle parses. Inline and synchronous is
+      the only way to avoid that flash, so this small duplication of
+      services/theme.ts is deliberate.
+    -->
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('bu:v1:theme-pref');
+          var pref = raw ? JSON.parse(raw) : 'system';
+          var dark = pref === 'dark' ||
+            (pref === 'system' &&
+             window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var m = document.querySelector('meta[name="theme-color"]');
+          // Kept identical to --surface-top in tokens.css. A mismatch here
+          // is the classic one-pixel colour seam under the status bar.
+          if (m) m.setAttribute('content', dark ? '#1A1017' : '#FFE9F1');
+        } catch (e) { /* private mode: light is a safe default */ }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

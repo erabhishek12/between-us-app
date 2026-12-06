@@ -1,0 +1,1552 @@
+{
+  "version": 1,
+  "_note": "Slot templates, not fixed paragraphs. See ENDLESS-CONTENT.md 3.5",
+  "template": {
+    "en": "You are {roleA} and I am {roleB}. We are {place}. {opener}",
+    "hi": "तुम हो {roleA} और मैं हूँ {roleB}। हम हैं {place}। {opener}"
+  },
+  "bands": {
+    "soft": {
+      "rolePairs": [
+        {
+          "id": "scene-soft-r01",
+          "a": {
+            "en": "a nervous first-date",
+            "hi": "एक घबराया हुआ पहला डेट वाला"
+          },
+          "b": {
+            "en": "the one who arrived early",
+            "hi": "जो पहले आ गया"
+          }
+        },
+        {
+          "id": "scene-soft-r02",
+          "a": {
+            "en": "a barista",
+            "hi": "एक बरिस्ता"
+          },
+          "b": {
+            "en": "a regular customer",
+            "hi": "रोज़ आने वाला ग्राहक"
+          }
+        },
+        {
+          "id": "scene-soft-r03",
+          "a": {
+            "en": "a tourist who is lost",
+            "hi": "रास्ता भटका टूरिस्ट"
+          },
+          "b": {
+            "en": "a local giving directions",
+            "hi": "रास्ता बताने वाला लोकल"
+          }
+        },
+        {
+          "id": "scene-soft-r04",
+          "a": {
+            "en": "an old school crush",
+            "hi": "स्कूल का पुराना क्रश"
+          },
+          "b": {
+            "en": "the one who never noticed",
+            "hi": "जिसने कभी ध्यान ही नहीं दिया"
+          }
+        },
+        {
+          "id": "scene-soft-r05",
+          "a": {
+            "en": "a wedding guest",
+            "hi": "शादी का मेहमान"
+          },
+          "b": {
+            "en": "another guest at the same table",
+            "hi": "उसी टेबल पर बैठा दूसरा मेहमान"
+          }
+        },
+        {
+          "id": "scene-soft-r06",
+          "a": {
+            "en": "a bookshop owner",
+            "hi": "किताब की दुकान वाला"
+          },
+          "b": {
+            "en": "someone hiding from the rain",
+            "hi": "बारिश से बचता हुआ कोई"
+          }
+        },
+        {
+          "id": "scene-soft-r07",
+          "a": {
+            "en": "a neighbour with a parcel",
+            "hi": "पार्सल लेकर आया पड़ोसी"
+          },
+          "b": {
+            "en": "the one who ordered it",
+            "hi": "जिसने ऑर्डर किया था"
+          }
+        },
+        {
+          "id": "scene-soft-r08",
+          "a": {
+            "en": "a photographer",
+            "hi": "एक फ़ोटोग्राफ़र"
+          },
+          "b": {
+            "en": "a very shy model",
+            "hi": "बहुत शर्मीला मॉडल"
+          }
+        },
+        {
+          "id": "scene-soft-r09",
+          "a": {
+            "en": "someone stuck in a lift",
+            "hi": "लिफ़्ट में फँसा कोई"
+          },
+          "b": {
+            "en": "the only other person in it",
+            "hi": "उसी लिफ़्ट में मौजूद दूसरा इंसान"
+          }
+        },
+        {
+          "id": "scene-soft-r10",
+          "a": {
+            "en": "a chef",
+            "hi": "एक शेफ़"
+          },
+          "b": {
+            "en": "a customer who complained",
+            "hi": "शिकायत करने वाला ग्राहक"
+          }
+        },
+        {
+          "id": "scene-soft-r11",
+          "a": {
+            "en": "a dance teacher",
+            "hi": "डांस टीचर"
+          },
+          "b": {
+            "en": "a student with two left feet",
+            "hi": "जिसे नाचना बिलकुल नहीं आता"
+          }
+        },
+        {
+          "id": "scene-soft-r12",
+          "a": {
+            "en": "a childhood best friend",
+            "hi": "बचपन का सबसे अच्छा दोस्त"
+          },
+          "b": {
+            "en": "the one who moved away",
+            "hi": "जो दूर चला गया था"
+          }
+        },
+        {
+          "id": "scene-soft-r13",
+          "a": {
+            "en": "an old friend visiting after years",
+            "hi": "सालों बाद आया पुराना दोस्त"
+          },
+          "b": {
+            "en": "the one who never left town",
+            "hi": "जो कभी शहर से गया ही नहीं"
+          }
+        },
+        {
+          "id": "scene-soft-r14",
+          "a": {
+            "en": "someone stuck in a lift",
+            "hi": "लिफ्ट में फँसा हुआ कोई"
+          },
+          "b": {
+            "en": "the only other person in it",
+            "hi": "उसमें मौजूद इकलौता दूसरा शख्स"
+          }
+        },
+        {
+          "id": "scene-soft-r15",
+          "a": {
+            "en": "a photographer",
+            "hi": "एक फोटोग्राफर"
+          },
+          "b": {
+            "en": "someone who hates being photographed",
+            "hi": "जिसे फोटो खिंचवाना पसंद नहीं"
+          }
+        },
+        {
+          "id": "scene-soft-r16",
+          "a": {
+            "en": "a new neighbour",
+            "hi": "नया पड़ोसी"
+          },
+          "b": {
+            "en": "the one who knocked first",
+            "hi": "जिसने पहले दस्तक दी"
+          }
+        },
+        {
+          "id": "scene-soft-r17",
+          "a": {
+            "en": "a language tutor",
+            "hi": "भाषा सिखाने वाला"
+          },
+          "b": {
+            "en": "a hopeless student",
+            "hi": "एक नाकाम छात्र"
+          }
+        },
+        {
+          "id": "scene-soft-r18",
+          "a": {
+            "en": "someone at a wedding they did not want to attend",
+            "hi": "शादी में आया अनिच्छुक मेहमान"
+          },
+          "b": {
+            "en": "the only other bored guest",
+            "hi": "इकलौता दूसरा ऊबा मेहमान"
+          }
+        },
+        {
+          "id": "scene-soft-r19",
+          "a": {
+            "en": "a traveller who missed the last train",
+            "hi": "जिसकी आख़िरी ट्रेन छूट गई"
+          },
+          "b": {
+            "en": "the stranger who offers a place to wait",
+            "hi": "जो इंतज़ार करने की जगह देता है"
+          }
+        },
+        {
+          "id": "scene-soft-r20",
+          "a": {
+            "en": "someone writing a letter they will never send",
+            "hi": "जो ऐसी चिट्ठी लिख रहा है जो कभी भेजेगा नहीं"
+          },
+          "b": {
+            "en": "the person the letter is about",
+            "hi": "जिसके बारे में वो चिट्ठी है"
+          }
+        },
+        {
+          "id": "scene-soft-r21",
+          "a": {
+            "en": "a shy customer ordering for the first time",
+            "hi": "पहली बार ऑर्डर करता शर्मीला ग्राहक"
+          },
+          "b": {
+            "en": "the one behind the counter who noticed them",
+            "hi": "काउंटर के पीछे वाला, जिसने उन्हें देख लिया"
+          }
+        },
+        {
+          "id": "scene-soft-r22",
+          "a": {
+            "en": "someone who forgot their umbrella",
+            "hi": "जो अपना छाता भूल गया"
+          },
+          "b": {
+            "en": "the one who offers to share theirs",
+            "hi": "जो अपना छाता बाँटने की पेशकश करता है"
+          }
+        },
+        {
+          "id": "scene-soft-r23",
+          "a": {
+            "en": "a person who fell asleep on a shoulder",
+            "hi": "जो किसी के कंधे पर सो गया"
+          },
+          "b": {
+            "en": "the shoulder that did not move",
+            "hi": "वो कंधा जो हिला ही नहीं"
+          }
+        },
+        {
+          "id": "scene-soft-r24",
+          "a": {
+            "en": "someone returning something borrowed years ago",
+            "hi": "जो सालों पहले ली हुई चीज़ लौटा रहा है"
+          },
+          "b": {
+            "en": "the one who had forgotten about it",
+            "hi": "जो उसे भूल चुका था"
+          }
+        },
+        {
+          "id": "scene-soft-r25",
+          "a": {
+            "en": "a nervous person about to confess",
+            "hi": "जो कुछ कहने वाला है और घबराया हुआ है"
+          },
+          "b": {
+            "en": "the one who already guessed",
+            "hi": "जो पहले ही समझ चुका है"
+          }
+        },
+        {
+          "id": "scene-soft-r26",
+          "a": {
+            "en": "someone who saved a seat all evening",
+            "hi": "जिसने पूरी शाम एक सीट रोके रखी"
+          },
+          "b": {
+            "en": "the person it was saved for",
+            "hi": "जिसके लिए वो सीट रखी थी"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "scene-soft-pl01",
+          "en": "in a small café in the rain",
+          "hi": "बारिश में एक छोटे से कैफ़े में"
+        },
+        {
+          "id": "scene-soft-pl02",
+          "en": "on a long train journey",
+          "hi": "एक लंबे ट्रेन सफ़र में"
+        },
+        {
+          "id": "scene-soft-pl03",
+          "en": "on a rooftop at sunset",
+          "hi": "छत पर, सूरज ढलते वक़्त"
+        },
+        {
+          "id": "scene-soft-pl04",
+          "en": "in a bookshop at closing time",
+          "hi": "बंद होते वक़्त किताब की दुकान में"
+        },
+        {
+          "id": "scene-soft-pl05",
+          "en": "at a wedding neither of you knows anyone at",
+          "hi": "एक शादी में जहाँ कोई जान-पहचान नहीं"
+        },
+        {
+          "id": "scene-soft-pl06",
+          "en": "in a park bench in winter",
+          "hi": "सर्दियों में पार्क की बेंच पर"
+        },
+        {
+          "id": "scene-soft-pl07",
+          "en": "stuck in a lift between floors",
+          "hi": "दो मंज़िलों के बीच अटकी लिफ़्ट में"
+        },
+        {
+          "id": "scene-soft-pl08",
+          "en": "on a beach at night",
+          "hi": "रात को समंदर किनारे"
+        },
+        {
+          "id": "scene-soft-pl09",
+          "en": "in a kitchen making a mess",
+          "hi": "किचन में, सब बिखेरते हुए"
+        },
+        {
+          "id": "scene-soft-pl10",
+          "en": "at a bus stop after everyone has gone",
+          "hi": "सबके जाने के बाद बस स्टॉप पर"
+        },
+        {
+          "id": "scene-soft-pl11",
+          "en": "in an empty cinema hall",
+          "hi": "खाली सिनेमा हॉल में"
+        },
+        {
+          "id": "scene-soft-pl12",
+          "en": "on a slow ferris wheel",
+          "hi": "धीरे घूमते झूले पर"
+        },
+        {
+          "id": "scene-soft-pl13",
+          "en": "in a bookshop that is about to close",
+          "hi": "बंद होने वाली किताब की दुकान में"
+        },
+        {
+          "id": "scene-soft-pl14",
+          "en": "on a bench in the rain",
+          "hi": "बारिश में एक बेंच पर"
+        },
+        {
+          "id": "scene-soft-pl15",
+          "en": "in a queue that is not moving",
+          "hi": "न सरकती हुई कतार में"
+        },
+        {
+          "id": "scene-soft-pl16",
+          "en": "at a bus stop at dawn",
+          "hi": "सुबह-सुबह बस स्टॉप पर"
+        },
+        {
+          "id": "scene-soft-pl17",
+          "en": "in a kitchen full of guests",
+          "hi": "मेहमानों से भरी रसोई में"
+        },
+        {
+          "id": "scene-soft-pl18",
+          "en": "on a rooftop with the city below",
+          "hi": "नीचे शहर वाली छत पर"
+        },
+        {
+          "id": "scene-soft-pl19",
+          "en": "on a bench nobody else is using",
+          "hi": "ऐसी बेंच पर जिस पर और कोई नहीं"
+        },
+        {
+          "id": "scene-soft-pl20",
+          "en": "in a kitchen at two in the morning",
+          "hi": "रात दो बजे रसोई में"
+        },
+        {
+          "id": "scene-soft-pl21",
+          "en": "under a staircase during a party",
+          "hi": "पार्टी के दौरान सीढ़ियों के नीचे"
+        },
+        {
+          "id": "scene-soft-pl22",
+          "en": "on a terrace with the city below",
+          "hi": "छत पर, नीचे पूरा शहर"
+        },
+        {
+          "id": "scene-soft-pl23",
+          "en": "in a car that has not started yet",
+          "hi": "उस गाड़ी में जो अभी चली नहीं"
+        },
+        {
+          "id": "scene-soft-pl24",
+          "en": "beside a window while it rains",
+          "hi": "बारिश के वक़्त खिड़की के पास"
+        }
+      ],
+      "openers": [
+        {
+          "id": "scene-soft-op01",
+          "en": "You start. Say the first thing that comes to mind.",
+          "hi": "तुम शुरू करो। जो पहले दिमाग़ में आए वही बोलो।"
+        },
+        {
+          "id": "scene-soft-op02",
+          "en": "Start with: I have been hoping to run into you.",
+          "hi": "इससे शुरू करो: मैं तो चाहता ही था कि तुमसे टकराऊँ।"
+        },
+        {
+          "id": "scene-soft-op03",
+          "en": "Start with: Do I know you from somewhere?",
+          "hi": "इससे शुरू करो: क्या हम पहले कहीं मिले हैं?"
+        },
+        {
+          "id": "scene-soft-op04",
+          "en": "Start by pretending you have never met before.",
+          "hi": "ऐसे शुरू करो जैसे कभी मिले ही न हों।"
+        },
+        {
+          "id": "scene-soft-op05",
+          "en": "Start with a compliment neither of you means at first.",
+          "hi": "एक तारीफ़ से शुरू करो जो शुरू में झूठी लगे।"
+        },
+        {
+          "id": "scene-soft-op06",
+          "en": "Start with an apology for something small.",
+          "hi": "किसी छोटी बात की माफ़ी से शुरू करो।"
+        },
+        {
+          "id": "scene-soft-op07",
+          "en": "Start with: I only have ten minutes.",
+          "hi": "इससे शुरू करो: मेरे पास सिर्फ़ दस मिनट हैं।"
+        },
+        {
+          "id": "scene-soft-op08",
+          "en": "Start in the middle of an argument about nothing.",
+          "hi": "किसी बेमतलब बहस के बीच से शुरू करो।"
+        },
+        {
+          "id": "scene-soft-op09",
+          "en": "Start with: I was told to find you.",
+          "hi": "इससे शुरू करो: मुझे कहा गया था कि तुम्हें ढूँढूँ।"
+        },
+        {
+          "id": "scene-soft-op10",
+          "en": "Start without any words at all for thirty seconds.",
+          "hi": "तीस सेकंड बिना कुछ बोले शुरू करो।"
+        },
+        {
+          "id": "scene-soft-op11",
+          "en": "Start with: I did not think you would come.",
+          "hi": "इससे शुरू करो: मुझे नहीं लगा था तुम आओगे।"
+        },
+        {
+          "id": "scene-soft-op12",
+          "en": "Start with: Can I ask you something odd?",
+          "hi": "इससे शुरू करो: कुछ अजीब सा पूछ सकता हूँ?"
+        },
+        {
+          "id": "scene-soft-op13",
+          "en": "Start with a laugh at nothing.",
+          "hi": "बेवजह हँसकर शुरू करो।"
+        },
+        {
+          "id": "scene-soft-op14",
+          "en": "Start with: You look different.",
+          "hi": "इससे शुरू करो: तुम अलग लग रहे हो।"
+        },
+        {
+          "id": "scene-soft-op15",
+          "en": "Start by offering them something.",
+          "hi": "उन्हें कुछ देकर शुरू करो।"
+        },
+        {
+          "id": "scene-soft-op16",
+          "en": "Start with: I was hoping you would be here.",
+          "hi": "इससे शुरू करो: मुझे उम्मीद थी कि तुम यहीं मिलोगे।"
+        },
+        {
+          "id": "scene-soft-op17",
+          "en": "Start with: Can I sit, or is this taken?",
+          "hi": "इससे शुरू करो: बैठ जाऊँ, या जगह ली हुई है?"
+        },
+        {
+          "id": "scene-soft-op18",
+          "en": "Start with: You are not going to believe this.",
+          "hi": "इससे शुरू करो: तुम्हें यक़ीन नहीं होगा।"
+        },
+        {
+          "id": "scene-soft-op19",
+          "en": "Start with: I have wanted to say this for a while.",
+          "hi": "इससे शुरू करो: काफ़ी समय से ये कहना चाह रहा था।"
+        },
+        {
+          "id": "scene-soft-op20",
+          "en": "Start with: Stay a little longer.",
+          "hi": "इससे शुरू करो: थोड़ी देर और रुक जाओ।"
+        }
+      ]
+    },
+    "sensual": {
+      "rolePairs": [
+        {
+          "id": "scene-sensual-r01",
+          "a": {
+            "en": "a massage therapist",
+            "hi": "मसाज थेरेपिस्ट"
+          },
+          "b": {
+            "en": "a very tense client",
+            "hi": "बहुत थका हुआ क्लाइंट"
+          }
+        },
+        {
+          "id": "scene-sensual-r02",
+          "a": {
+            "en": "a boss working late",
+            "hi": "देर तक काम करता बॉस"
+          },
+          "b": {
+            "en": "the assistant who stayed back",
+            "hi": "रुका हुआ असिस्टेंट"
+          }
+        },
+        {
+          "id": "scene-sensual-r03",
+          "a": {
+            "en": "a bartender",
+            "hi": "बारटेंडर"
+          },
+          "b": {
+            "en": "the last customer of the night",
+            "hi": "रात का आख़िरी ग्राहक"
+          }
+        },
+        {
+          "id": "scene-sensual-r04",
+          "a": {
+            "en": "a personal trainer",
+            "hi": "पर्सनल ट्रेनर"
+          },
+          "b": {
+            "en": "a client who cannot focus",
+            "hi": "जिसका ध्यान ही नहीं लग रहा"
+          }
+        },
+        {
+          "id": "scene-sensual-r05",
+          "a": {
+            "en": "a hotel guest",
+            "hi": "होटल का मेहमान"
+          },
+          "b": {
+            "en": "room service at midnight",
+            "hi": "आधी रात की रूम सर्विस"
+          }
+        },
+        {
+          "id": "scene-sensual-r06",
+          "a": {
+            "en": "an ex who never got over it",
+            "hi": "वो एक्स जो भूल नहीं पाया"
+          },
+          "b": {
+            "en": "the one who moved on — supposedly",
+            "hi": "जो आगे बढ़ गया — कहने को"
+          }
+        },
+        {
+          "id": "scene-sensual-r07",
+          "a": {
+            "en": "a tailor taking measurements",
+            "hi": "नाप लेता दर्ज़ी"
+          },
+          "b": {
+            "en": "the one being measured",
+            "hi": "जिसका नाप लिया जा रहा है"
+          }
+        },
+        {
+          "id": "scene-sensual-r08",
+          "a": {
+            "en": "a doctor",
+            "hi": "एक डॉक्टर"
+          },
+          "b": {
+            "en": "a patient with a mystery ache",
+            "hi": "अजीब दर्द वाला मरीज़"
+          }
+        },
+        {
+          "id": "scene-sensual-r09",
+          "a": {
+            "en": "a stranger at a masked party",
+            "hi": "मास्क पार्टी में एक अजनबी"
+          },
+          "b": {
+            "en": "another stranger, also masked",
+            "hi": "दूसरा अजनबी, वो भी मास्क में"
+          }
+        },
+        {
+          "id": "scene-sensual-r10",
+          "a": {
+            "en": "a driver on a long night road",
+            "hi": "रात भर गाड़ी चलाता ड्राइवर"
+          },
+          "b": {
+            "en": "the only passenger in the car",
+            "hi": "गाड़ी में इकलौता यात्री"
+          }
+        },
+        {
+          "id": "scene-sensual-r11",
+          "a": {
+            "en": "a rival at work",
+            "hi": "ऑफ़िस का प्रतिद्वंद्वी"
+          },
+          "b": {
+            "en": "the one who keeps winning",
+            "hi": "जो हर बार जीत जाता है"
+          }
+        },
+        {
+          "id": "scene-sensual-r12",
+          "a": {
+            "en": "a dance partner at a slow song",
+            "hi": "स्लो सॉन्ग पर डांस पार्टनर"
+          },
+          "b": {
+            "en": "someone who leans too close",
+            "hi": "जो ज़रूरत से ज़्यादा पास आ जाए"
+          }
+        },
+        {
+          "id": "scene-sensual-r13",
+          "a": {
+            "en": "a photographer at a private shoot",
+            "hi": "निजी शूट का फोटोग्राफर"
+          },
+          "b": {
+            "en": "the subject who keeps moving closer",
+            "hi": "जो बार-बार पास आ जाता है"
+          }
+        },
+        {
+          "id": "scene-sensual-r14",
+          "a": {
+            "en": "a stranger who bought your drink",
+            "hi": "जिसने तुम्हारा पेय खरीदा"
+          },
+          "b": {
+            "en": "the one who said yes to sitting down",
+            "hi": "जो बैठने को मान गया"
+          }
+        },
+        {
+          "id": "scene-sensual-r15",
+          "a": {
+            "en": "someone stranded overnight",
+            "hi": "रातभर फँसा हुआ कोई"
+          },
+          "b": {
+            "en": "the host with one spare room",
+            "hi": "एक खाली कमरे वाला मेज़बान"
+          }
+        },
+        {
+          "id": "scene-sensual-r16",
+          "a": {
+            "en": "a dance instructor",
+            "hi": "नृत्य सिखाने वाला"
+          },
+          "b": {
+            "en": "a student who cannot stop laughing",
+            "hi": "जिसकी हँसी नहीं रुकती"
+          }
+        },
+        {
+          "id": "scene-sensual-r17",
+          "a": {
+            "en": "an artist who needs a model",
+            "hi": "मॉडल ढूँढता कलाकार"
+          },
+          "b": {
+            "en": "someone who said yes too fast",
+            "hi": "जिसने बहुत जल्दी हाँ कह दी"
+          }
+        },
+        {
+          "id": "scene-sensual-r18",
+          "a": {
+            "en": "a returning traveller",
+            "hi": "लौटा हुआ यात्री"
+          },
+          "b": {
+            "en": "the one who waited",
+            "hi": "जो इंतज़ार करता रहा"
+          }
+        },
+        {
+          "id": "scene-sensual-r19",
+          "a": {
+            "en": "someone who booked one room by mistake",
+            "hi": "जिसने ग़लती से एक ही कमरा बुक किया"
+          },
+          "b": {
+            "en": "the one who is not complaining",
+            "hi": "जिसे कोई शिकायत नहीं"
+          }
+        },
+        {
+          "id": "scene-sensual-r20",
+          "a": {
+            "en": "a photographer running out of light",
+            "hi": "जिस फ़ोटोग्राफ़र की रोशनी ख़त्म हो रही है"
+          },
+          "b": {
+            "en": "the person who agreed to one more shot",
+            "hi": "जो एक और तस्वीर के लिए मान गया"
+          }
+        },
+        {
+          "id": "scene-sensual-r21",
+          "a": {
+            "en": "someone giving a massage they were not asked for",
+            "hi": "जो बिना कहे मालिश कर रहा है"
+          },
+          "b": {
+            "en": "the one who does not stop them",
+            "hi": "जो उन्हें रोक नहीं रहा"
+          }
+        },
+        {
+          "id": "scene-sensual-r22",
+          "a": {
+            "en": "a person zipping up a dress",
+            "hi": "जो ड्रेस की ज़िप बंद कर रहा है"
+          },
+          "b": {
+            "en": "the one who takes their time turning around",
+            "hi": "जो मुड़ने में जान-बूझकर देर लगा रहा है"
+          }
+        },
+        {
+          "id": "scene-sensual-r23",
+          "a": {
+            "en": "someone caught staring",
+            "hi": "जो घूरते हुए पकड़ा गया"
+          },
+          "b": {
+            "en": "the one who lets them keep looking",
+            "hi": "जो उन्हें देखते रहने देता है"
+          }
+        },
+        {
+          "id": "scene-sensual-r24",
+          "a": {
+            "en": "a dance partner who moved too close",
+            "hi": "जो नाचते हुए बहुत पास आ गया"
+          },
+          "b": {
+            "en": "the one who did not step back",
+            "hi": "जो पीछे नहीं हटा"
+          }
+        },
+        {
+          "id": "scene-sensual-r25",
+          "a": {
+            "en": "someone drying the other's hair",
+            "hi": "जो दूसरे के बाल सुखा रहा है"
+          },
+          "b": {
+            "en": "the one sitting perfectly still",
+            "hi": "जो बिलकुल स्थिर बैठा है"
+          }
+        },
+        {
+          "id": "scene-sensual-r26",
+          "a": {
+            "en": "a person counting down from ten",
+            "hi": "जो दस से उलटी गिनती कर रहा है"
+          },
+          "b": {
+            "en": "the one who must not move until zero",
+            "hi": "जो शून्य तक हिल नहीं सकता"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "scene-sensual-pl01",
+          "en": "in an empty office after hours",
+          "hi": "ऑफ़िस बंद होने के बाद, ख़ाली फ़्लोर पर"
+        },
+        {
+          "id": "scene-sensual-pl02",
+          "en": "in a hotel room with the city outside",
+          "hi": "होटल के कमरे में, बाहर पूरा शहर"
+        },
+        {
+          "id": "scene-sensual-pl03",
+          "en": "in a dimly lit bar at closing time",
+          "hi": "बंद होते वक़्त हल्की रोशनी वाले बार में"
+        },
+        {
+          "id": "scene-sensual-pl04",
+          "en": "in a car parked somewhere quiet",
+          "hi": "किसी सुनसान जगह खड़ी गाड़ी में"
+        },
+        {
+          "id": "scene-sensual-pl05",
+          "en": "in a massage room with the door locked",
+          "hi": "बंद दरवाज़े वाले मसाज रूम में"
+        },
+        {
+          "id": "scene-sensual-pl06",
+          "en": "in a changing room that is too small",
+          "hi": "बहुत छोटे से चेंजिंग रूम में"
+        },
+        {
+          "id": "scene-sensual-pl07",
+          "en": "on a balcony where you might be seen",
+          "hi": "बालकनी में, जहाँ कोई देख सकता है"
+        },
+        {
+          "id": "scene-sensual-pl08",
+          "en": "in a shower that has been running too long",
+          "hi": "देर से चल रहे शॉवर के नीचे"
+        },
+        {
+          "id": "scene-sensual-pl09",
+          "en": "in a kitchen at two in the morning",
+          "hi": "रात दो बजे किचन में"
+        },
+        {
+          "id": "scene-sensual-pl10",
+          "en": "in a stairwell between two floors",
+          "hi": "दो मंज़िलों के बीच सीढ़ियों में"
+        },
+        {
+          "id": "scene-sensual-pl11",
+          "en": "at a masked party in a side room",
+          "hi": "मास्क पार्टी के एक किनारे वाले कमरे में"
+        },
+        {
+          "id": "scene-sensual-pl12",
+          "en": "on a long drive with nowhere to be",
+          "hi": "लंबी ड्राइव पर, कहीं पहुँचने की जल्दी नहीं"
+        },
+        {
+          "id": "scene-sensual-pl13",
+          "en": "in a studio after everyone left",
+          "hi": "सबके जाने के बाद स्टूडियो में"
+        },
+        {
+          "id": "scene-sensual-pl14",
+          "en": "in a guest room with thin walls",
+          "hi": "पतली दीवारों वाले मेहमान कमरे में"
+        },
+        {
+          "id": "scene-sensual-pl15",
+          "en": "on a night train with the lights off",
+          "hi": "बत्तियाँ बुझी रात की ट्रेन में"
+        },
+        {
+          "id": "scene-sensual-pl16",
+          "en": "in a garden after a party",
+          "hi": "पार्टी के बाद बगीचे में"
+        },
+        {
+          "id": "scene-sensual-pl17",
+          "en": "in a lift stuck between floors",
+          "hi": "मंज़िलों के बीच अटकी लिफ्ट में"
+        },
+        {
+          "id": "scene-sensual-pl18",
+          "en": "in a room where the rain is loud",
+          "hi": "जहाँ बारिश की आवाज़ तेज़ है"
+        },
+        {
+          "id": "scene-sensual-pl19",
+          "en": "in a hotel room with the curtains open",
+          "hi": "होटल के कमरे में, पर्दे खुले हुए"
+        },
+        {
+          "id": "scene-sensual-pl20",
+          "en": "in a bathroom filled with steam",
+          "hi": "भाप से भरे बाथरूम में"
+        },
+        {
+          "id": "scene-sensual-pl21",
+          "en": "on a sofa with the television still on",
+          "hi": "सोफ़े पर, टीवी अभी चालू है"
+        },
+        {
+          "id": "scene-sensual-pl22",
+          "en": "in a stairwell where footsteps echo",
+          "hi": "उस सीढ़ीघर में जहाँ क़दमों की आवाज़ गूँजती है"
+        },
+        {
+          "id": "scene-sensual-pl23",
+          "en": "on a bed with the sheets pulled off",
+          "hi": "उस बिस्तर पर जिसकी चादर खींच ली गई है"
+        },
+        {
+          "id": "scene-sensual-pl24",
+          "en": "in a changing room with a thin curtain",
+          "hi": "पतले पर्दे वाले चेंजिंग रूम में"
+        }
+      ],
+      "openers": [
+        {
+          "id": "scene-sensual-op01",
+          "en": "Start with: We should not be doing this here.",
+          "hi": "इससे शुरू करो: हमें ये यहाँ नहीं करना चाहिए।"
+        },
+        {
+          "id": "scene-sensual-op02",
+          "en": "Start with: Lock the door.",
+          "hi": "इससे शुरू करो: दरवाज़ा बंद कर दो।"
+        },
+        {
+          "id": "scene-sensual-op03",
+          "en": "Start with: You have been staring all night.",
+          "hi": "इससे शुरू करो: तुम रात भर घूर रहे हो।"
+        },
+        {
+          "id": "scene-sensual-op04",
+          "en": "Start with: Tell me to stop and I will.",
+          "hi": "इससे शुरू करो: रोकने को कहो, मैं रुक जाऊँगा।"
+        },
+        {
+          "id": "scene-sensual-op05",
+          "en": "Start with: Nobody is coming back for an hour.",
+          "hi": "इससे शुरू करो: एक घंटे तक कोई नहीं आएगा।"
+        },
+        {
+          "id": "scene-sensual-op06",
+          "en": "Start with: I have thought about this before.",
+          "hi": "इससे शुरू करो: मैंने ये पहले भी सोचा है।"
+        },
+        {
+          "id": "scene-sensual-op07",
+          "en": "Start with a touch and no words.",
+          "hi": "एक छुअन से शुरू करो, बिना कुछ बोले।"
+        },
+        {
+          "id": "scene-sensual-op08",
+          "en": "Start with: Say it out loud or I stop.",
+          "hi": "इससे शुरू करो: ज़ोर से बोलो वरना मैं रुक जाऊँगा।"
+        },
+        {
+          "id": "scene-sensual-op09",
+          "en": "Start with: We have five minutes.",
+          "hi": "इससे शुरू करो: हमारे पास पाँच मिनट हैं।"
+        },
+        {
+          "id": "scene-sensual-op10",
+          "en": "Start with: Do not make a sound.",
+          "hi": "इससे शुरू करो: आवाज़ मत निकालना।"
+        },
+        {
+          "id": "scene-sensual-op11",
+          "en": "Start with: Come closer, I cannot hear you.",
+          "hi": "इससे शुरू करो: पास आओ, सुनाई नहीं दे रहा।"
+        },
+        {
+          "id": "scene-sensual-op12",
+          "en": "Start with: How long do we have?",
+          "hi": "इससे शुरू करो: हमारे पास कितना वक्त है?"
+        },
+        {
+          "id": "scene-sensual-op13",
+          "en": "Start with: I have wanted to do this since we met.",
+          "hi": "इससे शुरू करो: मिलने के बाद से यही करना चाहता था।"
+        },
+        {
+          "id": "scene-sensual-op14",
+          "en": "Start with: Do not say anything yet.",
+          "hi": "इससे शुरू करो: अभी कुछ मत कहो।"
+        },
+        {
+          "id": "scene-sensual-op15",
+          "en": "Start by turning off the light.",
+          "hi": "बत्ती बुझाकर शुरू करो।"
+        },
+        {
+          "id": "scene-sensual-op16",
+          "en": "Start with: Hold still. I am not finished.",
+          "hi": "इससे शुरू करो: रुके रहो। मेरा अभी हुआ नहीं।"
+        },
+        {
+          "id": "scene-sensual-op17",
+          "en": "Start with: Tell me when you want me to stop.",
+          "hi": "इससे शुरू करो: बता देना कब रुकूँ।"
+        },
+        {
+          "id": "scene-sensual-op18",
+          "en": "Start with: You have been looking at me all night.",
+          "hi": "इससे शुरू करो: तुम पूरी रात मुझे ही देख रहे हो।"
+        },
+        {
+          "id": "scene-sensual-op19",
+          "en": "Start with: Take that off, slowly.",
+          "hi": "इससे शुरू करो: उसे उतारो, धीरे-धीरे।"
+        },
+        {
+          "id": "scene-sensual-op20",
+          "en": "Start with: Come closer. Closer than that.",
+          "hi": "इससे शुरू करो: पास आओ। उससे भी पास।"
+        }
+      ]
+    },
+    "wild": {
+      "rolePairs": [
+        {
+          "id": "scene-wild-r01",
+          "a": {
+            "en": "someone who has been told not to move",
+            "hi": "जिसे हिलने से मना किया गया है"
+          },
+          "b": {
+            "en": "the one giving the orders",
+            "hi": "जो हुक्म दे रहा है"
+          }
+        },
+        {
+          "id": "scene-wild-r02",
+          "a": {
+            "en": "a captive with willing wrists",
+            "hi": "बँधे हाथों वाला क़ैदी"
+          },
+          "b": {
+            "en": "the one holding the rope",
+            "hi": "रस्सी थामे हुए"
+          }
+        },
+        {
+          "id": "scene-wild-r03",
+          "a": {
+            "en": "a student who broke a rule",
+            "hi": "नियम तोड़ने वाला स्टूडेंट"
+          },
+          "b": {
+            "en": "the one deciding the punishment",
+            "hi": "जो सज़ा तय करेगा"
+          }
+        },
+        {
+          "id": "scene-wild-r04",
+          "a": {
+            "en": "a client who paid for the hour",
+            "hi": "एक घंटे के लिए पैसे देने वाला"
+          },
+          "b": {
+            "en": "the one whose hour it is",
+            "hi": "जिसका वो घंटा है"
+          }
+        },
+        {
+          "id": "scene-wild-r05",
+          "a": {
+            "en": "someone blindfolded",
+            "hi": "आँखों पर पट्टी बाँधे हुआ"
+          },
+          "b": {
+            "en": "the one who chose the blindfold",
+            "hi": "जिसने पट्टी बाँधी"
+          }
+        },
+        {
+          "id": "scene-wild-r06",
+          "a": {
+            "en": "a beggar for permission",
+            "hi": "इजाज़त माँगता हुआ"
+          },
+          "b": {
+            "en": "the one who decides when",
+            "hi": "जो तय करेगा कब"
+          }
+        },
+        {
+          "id": "scene-wild-r07",
+          "a": {
+            "en": "a thief caught in the act",
+            "hi": "रंगे हाथों पकड़ा गया चोर"
+          },
+          "b": {
+            "en": "the one who caught them",
+            "hi": "जिसने पकड़ा"
+          }
+        },
+        {
+          "id": "scene-wild-r08",
+          "a": {
+            "en": "someone who lost a bet",
+            "hi": "शर्त हारा हुआ"
+          },
+          "b": {
+            "en": "the winner claiming the prize",
+            "hi": "इनाम वसूलता जीतने वाला"
+          }
+        },
+        {
+          "id": "scene-wild-r09",
+          "a": {
+            "en": "someone being undressed very slowly",
+            "hi": "जिसके कपड़े बहुत धीरे उतारे जा रहे हैं"
+          },
+          "b": {
+            "en": "the one taking their time",
+            "hi": "जो आराम से कर रहा है"
+          }
+        },
+        {
+          "id": "scene-wild-r10",
+          "a": {
+            "en": "someone told to stay silent",
+            "hi": "चुप रहने का हुक्म पाया हुआ"
+          },
+          "b": {
+            "en": "the one testing that silence",
+            "hi": "जो उस चुप्पी को आज़मा रहा है"
+          }
+        },
+        {
+          "id": "scene-wild-r11",
+          "a": {
+            "en": "someone doing whatever they are told tonight",
+            "hi": "जो आज रात हर कहा मानेगा"
+          },
+          "b": {
+            "en": "the one being served",
+            "hi": "जिसकी ख़िदमत हो रही है"
+          }
+        },
+        {
+          "id": "scene-wild-r12",
+          "a": {
+            "en": "someone who will not last much longer",
+            "hi": "जो ज़्यादा देर टिक नहीं पाएगा"
+          },
+          "b": {
+            "en": "the one making sure of it",
+            "hi": "जो यही पक्का कर रहा है"
+          }
+        },
+        {
+          "id": "scene-wild-r13",
+          "a": {
+            "en": "someone who signed up for one hour",
+            "hi": "एक घंटे के लिए राज़ी हुआ कोई"
+          },
+          "b": {
+            "en": "the one keeping time",
+            "hi": "जो वक्त गिन रहा है"
+          }
+        },
+        {
+          "id": "scene-wild-r14",
+          "a": {
+            "en": "a rival finally cornered",
+            "hi": "आखिरकार घिरा हुआ प्रतिद्वंद्वी"
+          },
+          "b": {
+            "en": "the one who cornered them",
+            "hi": "जिसने घेरा"
+          }
+        },
+        {
+          "id": "scene-wild-r15",
+          "a": {
+            "en": "someone forbidden from speaking",
+            "hi": "बोलने से मना किया गया"
+          },
+          "b": {
+            "en": "the one who set that rule",
+            "hi": "जिसने नियम बनाया"
+          }
+        },
+        {
+          "id": "scene-wild-r16",
+          "a": {
+            "en": "a body on loan for the night",
+            "hi": "रातभर के लिए उधार दिया बदन"
+          },
+          "b": {
+            "en": "the one who borrowed it",
+            "hi": "जिसने उधार लिया"
+          }
+        },
+        {
+          "id": "scene-wild-r17",
+          "a": {
+            "en": "someone about to break a promise",
+            "hi": "वादा तोड़ने वाला कोई"
+          },
+          "b": {
+            "en": "the one who made them promise",
+            "hi": "जिसने वादा करवाया"
+          }
+        },
+        {
+          "id": "scene-wild-r18",
+          "a": {
+            "en": "a stranger who will not be seen again",
+            "hi": "फिर कभी न मिलने वाला अजनबी"
+          },
+          "b": {
+            "en": "the one who chose them",
+            "hi": "जिसने उन्हें चुना"
+          }
+        },
+        {
+          "id": "scene-wild-r19",
+          "a": {
+            "en": "someone who agreed to follow every instruction",
+            "hi": "जो हर हुक्म मानने को राज़ी हुआ"
+          },
+          "b": {
+            "en": "the one giving them",
+            "hi": "जो हुक्म दे रहा है"
+          }
+        },
+        {
+          "id": "scene-wild-r20",
+          "a": {
+            "en": "a person who is not allowed to orgasm yet",
+            "hi": "जिसे अभी ऑर्गैज़्म की इजाज़त नहीं"
+          },
+          "b": {
+            "en": "the one deciding when",
+            "hi": "जो तय करेगा कि कब"
+          }
+        },
+        {
+          "id": "scene-wild-r21",
+          "a": {
+            "en": "someone blindfolded and waiting",
+            "hi": "जिसकी आँखें बँधी हैं और जो इंतज़ार में है"
+          },
+          "b": {
+            "en": "the one who will not say what comes next",
+            "hi": "जो नहीं बताएगा कि आगे क्या होगा"
+          }
+        },
+        {
+          "id": "scene-wild-r22",
+          "a": {
+            "en": "a person whose hands are tied behind them",
+            "hi": "जिसके हाथ पीछे बँधे हैं"
+          },
+          "b": {
+            "en": "the one who tied them",
+            "hi": "जिसने बाँधे हैं"
+          }
+        },
+        {
+          "id": "scene-wild-r23",
+          "a": {
+            "en": "someone who has to stay silent",
+            "hi": "जिसे चुप रहना है"
+          },
+          "b": {
+            "en": "the one trying to make them fail",
+            "hi": "जो उन्हें चुप न रहने देने की कोशिश कर रहा है"
+          }
+        },
+        {
+          "id": "scene-wild-r24",
+          "a": {
+            "en": "a person paying off a lost bet with their mouth",
+            "hi": "जो हारी हुई शर्त मुँह से चुका रहा है"
+          },
+          "b": {
+            "en": "the one collecting",
+            "hi": "जो वसूल रहा है"
+          }
+        },
+        {
+          "id": "scene-wild-r25",
+          "a": {
+            "en": "someone kneeling because they were told to",
+            "hi": "जो कहने पर घुटनों के बल बैठा है"
+          },
+          "b": {
+            "en": "the one who told them",
+            "hi": "जिसने कहा था"
+          }
+        },
+        {
+          "id": "scene-wild-r26",
+          "a": {
+            "en": "a person being counted down to their orgasm",
+            "hi": "जिसके ऑर्गैज़्म तक उलटी गिनती हो रही है"
+          },
+          "b": {
+            "en": "the one doing the counting",
+            "hi": "जो गिनती कर रहा है"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "scene-wild-pl01",
+          "en": "in a locked bedroom with the keys thrown away",
+          "hi": "बंद कमरे में, चाबी फेंक दी गई"
+        },
+        {
+          "id": "scene-wild-pl02",
+          "en": "in front of a full-length mirror",
+          "hi": "पूरे क़द के आईने के सामने"
+        },
+        {
+          "id": "scene-wild-pl03",
+          "en": "on a bed with the sheets already ruined",
+          "hi": "उस बिस्तर पर जिसकी चादर पहले ही उजड़ चुकी है"
+        },
+        {
+          "id": "scene-wild-pl04",
+          "en": "in a room where the safe word is the only rule",
+          "hi": "जहाँ बस एक ही नियम है — सेफ़ वर्ड"
+        },
+        {
+          "id": "scene-wild-pl05",
+          "en": "in the dark with the power cut",
+          "hi": "बिजली गुल, पूरा अँधेरा"
+        },
+        {
+          "id": "scene-wild-pl06",
+          "en": "on the floor because the bed was too far",
+          "hi": "फ़र्श पर, क्योंकि बिस्तर दूर था"
+        },
+        {
+          "id": "scene-wild-pl07",
+          "en": "in a hotel where nobody knows either of you",
+          "hi": "उस होटल में जहाँ कोई नहीं पहचानता"
+        },
+        {
+          "id": "scene-wild-pl08",
+          "en": "in a room where the phone keeps ringing, ignored",
+          "hi": "जहाँ फ़ोन बजता रहा और किसी ने नहीं उठाया"
+        },
+        {
+          "id": "scene-wild-pl09",
+          "en": "against a wall because there was no patience",
+          "hi": "दीवार से लगकर, क्योंकि सब्र नहीं था"
+        },
+        {
+          "id": "scene-wild-pl10",
+          "en": "in a shower with the water gone cold",
+          "hi": "शॉवर में, जहाँ पानी ठंडा हो चुका है"
+        },
+        {
+          "id": "scene-wild-pl11",
+          "en": "in a bed you both have to leave in ten minutes",
+          "hi": "उस बिस्तर पर जिसे दस मिनट में छोड़ना है"
+        },
+        {
+          "id": "scene-wild-pl12",
+          "en": "wherever you both end up first",
+          "hi": "जहाँ भी पहले पहुँच जाओ"
+        },
+        {
+          "id": "scene-wild-pl13",
+          "en": "in a room with a chair in the middle",
+          "hi": "बीच में कुर्सी वाले कमरे में"
+        },
+        {
+          "id": "scene-wild-pl14",
+          "en": "wherever the door does not lock",
+          "hi": "जहाँ दरवाज़ा बंद नहीं होता"
+        },
+        {
+          "id": "scene-wild-pl15",
+          "en": "in a bed with the curtains open",
+          "hi": "खुले पर्दों वाले बिस्तर पर"
+        },
+        {
+          "id": "scene-wild-pl16",
+          "en": "on a floor with one lamp on",
+          "hi": "एक दीये वाले फर्श पर"
+        },
+        {
+          "id": "scene-wild-pl17",
+          "en": "in a place with a mirror on every wall",
+          "hi": "हर दीवार पर आईने वाली जगह"
+        },
+        {
+          "id": "scene-wild-pl18",
+          "en": "wherever there is no clock",
+          "hi": "जहाँ कोई घड़ी न हो"
+        },
+        {
+          "id": "scene-wild-pl19",
+          "en": "on a bed with the lights fully on",
+          "hi": "बिस्तर पर, सारी बत्तियाँ जली हुई"
+        },
+        {
+          "id": "scene-wild-pl20",
+          "en": "against a wall with nowhere to move",
+          "hi": "दीवार से लगकर, हिलने की जगह नहीं"
+        },
+        {
+          "id": "scene-wild-pl21",
+          "en": "on a chair placed in the middle of the room",
+          "hi": "कमरे के बीच रखी कुर्सी पर"
+        },
+        {
+          "id": "scene-wild-pl22",
+          "en": "on the floor with a mirror in front",
+          "hi": "फ़र्श पर, सामने आईना"
+        },
+        {
+          "id": "scene-wild-pl23",
+          "en": "in a shower with the water running",
+          "hi": "चलते पानी वाले शावर में"
+        },
+        {
+          "id": "scene-wild-pl24",
+          "en": "across a table cleared for exactly this",
+          "hi": "उस मेज़ पर जो ख़ास इसी के लिए ख़ाली की गई"
+        }
+      ],
+      "openers": [
+        {
+          "id": "scene-wild-op01",
+          "en": "Start with: Do not move until I say.",
+          "hi": "इससे शुरू करो: जब तक मैं न कहूँ, हिलना मत।"
+        },
+        {
+          "id": "scene-wild-op02",
+          "en": "Start with: Ask me nicely.",
+          "hi": "इससे शुरू करो: अच्छे से माँगो।"
+        },
+        {
+          "id": "scene-wild-op03",
+          "en": "Start with: You broke the rule. You know what happens.",
+          "hi": "इससे शुरू करो: तुमने नियम तोड़ा। अब पता है क्या होगा।"
+        },
+        {
+          "id": "scene-wild-op04",
+          "en": "Start with: Take it off. All of it.",
+          "hi": "इससे शुरू करो: उतारो। सब कुछ।"
+        },
+        {
+          "id": "scene-wild-op05",
+          "en": "Start with: Count out loud. Slowly.",
+          "hi": "इससे शुरू करो: ज़ोर से गिनो। धीरे-धीरे।"
+        },
+        {
+          "id": "scene-wild-op06",
+          "en": "Start with: Tonight you do exactly as I say.",
+          "hi": "इससे शुरू करो: आज रात वही करोगे जो मैं कहूँ।"
+        },
+        {
+          "id": "scene-wild-op07",
+          "en": "Start with: Beg, and maybe I will.",
+          "hi": "इससे शुरू करो: गिड़गिड़ाओ, शायद मान जाऊँ।"
+        },
+        {
+          "id": "scene-wild-op08",
+          "en": "Start with: Hands where I can see them.",
+          "hi": "इससे शुरू करो: हाथ वहीं रखो जहाँ मुझे दिखें।"
+        },
+        {
+          "id": "scene-wild-op09",
+          "en": "Start with: You do not finish until I say so.",
+          "hi": "इससे शुरू करो: जब तक मैं न कहूँ, तुम पूरा नहीं करोगे।"
+        },
+        {
+          "id": "scene-wild-op10",
+          "en": "Start with the safe word, then forget everything else.",
+          "hi": "सेफ़ वर्ड तय करो, फिर बाकी सब भूल जाओ।"
+        },
+        {
+          "id": "scene-wild-op11",
+          "en": "Start with: You have one chance to say no.",
+          "hi": "इससे शुरू करो: मना करने का एक मौका है।"
+        },
+        {
+          "id": "scene-wild-op12",
+          "en": "Start with: Sit down. Do not talk.",
+          "hi": "इससे शुरू करो: बैठो। बोलो मत।"
+        },
+        {
+          "id": "scene-wild-op13",
+          "en": "Start with: Say the word and I stop.",
+          "hi": "इससे शुरू करो: शब्द बोलो और मैं रुक जाऊँगा।"
+        },
+        {
+          "id": "scene-wild-op14",
+          "en": "Start with: You knew what tonight was.",
+          "hi": "इससे शुरू करो: तुम्हें पता था आज रात क्या है।"
+        },
+        {
+          "id": "scene-wild-op15",
+          "en": "Start with: Show me.",
+          "hi": "इससे शुरू करो: दिखाओ।"
+        },
+        {
+          "id": "scene-wild-op16",
+          "en": "Start with: Take everything off and wait.",
+          "hi": "इससे शुरू करो: सब उतारो और इंतज़ार करो।"
+        },
+        {
+          "id": "scene-wild-op17",
+          "en": "Start with: You do not get to touch yourself.",
+          "hi": "इससे शुरू करो: तुम्हें खुद को छूने की इजाज़त नहीं।"
+        },
+        {
+          "id": "scene-wild-op18",
+          "en": "Start with: Open your mouth.",
+          "hi": "इससे शुरू करो: मुँह खोलो।"
+        },
+        {
+          "id": "scene-wild-op19",
+          "en": "Start with: You can orgasm when I say, not before.",
+          "hi": "इससे शुरू करो: जब मैं कहूँ तभी ऑर्गैज़्म, उससे पहले नहीं।"
+        },
+        {
+          "id": "scene-wild-op20",
+          "en": "Start with: Turn around and bend over.",
+          "hi": "इससे शुरू करो: पलटो और झुक जाओ।"
+        }
+      ]
+    }
+  }
+}

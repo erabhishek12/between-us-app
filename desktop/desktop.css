@@ -1,0 +1,158 @@
+/**
+ * desktop.css — the desktop layer, injected by main.cjs only in the shell.
+ *
+ * The app was designed for a phone held in one hand. Every rule below exists
+ * because something that feels right at 390 px feels broken at 1280 px:
+ *
+ *  1. POINTER.  A mouse hovering a card must show it, or the app reads as a
+ *     static screenshot. Touch targets stay, but they stop being the only
+ *     affordance.
+ *  2. WIDTH.  A 720 px column centred in a 1400 px window leaves two dead
+ *     margins. The column gets a calm, slightly warm ground and a soft edge,
+ *     so it reads as a page ON a desk rather than a phone in a letterbox.
+ *  3. KEYS.  Focus rings appear for the keyboard, not for the mouse. Nothing
+ *     gets selected by a drag that started on a card.
+ *  4. SHEETS. A bottom sheet belongs at the bottom edge of a phone; in a
+ *     window it becomes a centred dialog that can scroll.
+ */
+
+/* ── 1 · pointer ─────────────────────────────────────────────────────────── */
+@media (hover: hover) and (pointer: fine) {
+  button,
+  [role='button'],
+  a {
+    transition: transform 140ms cubic-bezier(.2, .7, .3, 1),
+                box-shadow 140ms ease, background-color 140ms ease,
+                color 140ms ease, opacity 140ms ease;
+  }
+
+  /* lift, rather than the phone's press-in */
+  button:hover:not(:disabled),
+  [role='button']:hover,
+  a:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.015);
+  }
+
+  button:active:not(:disabled),
+  [role='button']:active,
+  a:active {
+    transform: translateY(0) scale(0.985);
+  }
+
+  /* scrollbars: thin, pink, only where they're needed */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 45, 120, .38) transparent;
+  }
+  *::-webkit-scrollbar { width: 10px; height: 10px; }
+  *::-webkit-scrollbar-track { background: transparent; }
+  *::-webkit-scrollbar-thumb {
+    background: rgba(255, 45, 120, .32);
+    border-radius: 99px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 45, 120, .55);
+    background-clip: content-box;
+  }
+}
+
+/* ── 2 · width ───────────────────────────────────────────────────────────── */
+html[data-desktop='true'] body {
+  /* the desk: a barely-there radial so the column has an edge to sit against */
+  background:
+    radial-gradient(80% 60% at 50% 0%, #FFFDFE 0%, #FFF5F8 42%, #FDEBF1 100%) fixed;
+}
+
+/* the app renders #root > .shell > main, and the column is the app's own
+   .main (max-width: var(--content-max)); a shadow on #root would draw nothing
+   because #root is exactly as wide as its content */
+html[data-desktop='true'] #root > * {
+  min-height: 100vh;
+  box-shadow: 0 0 0 1px rgba(255, 214, 229, .55);
+}
+
+html[data-desktop='true'] #root > * > main {
+  box-shadow: 0 0 0 1px rgba(255, 214, 229, .9),
+              0 60px 140px -80px rgba(196, 60, 106, .45);
+}
+
+@media (min-width: 1100px) {
+  html[data-desktop='true'] {
+    /* a touch more air in the column, without letting lines get unreadable */
+    --content-max: 760px;
+  }
+}
+
+@media (min-width: 1600px) {
+  html[data-desktop='true'] {
+    --content-max: 820px;
+  }
+}
+
+/* ── 3 · keys ────────────────────────────────────────────────────────────── */
+html[data-desktop='true'] :focus { outline: none; }
+
+html[data-desktop='true'] :focus-visible {
+  outline: 3px solid rgba(255, 45, 120, .55);
+  outline-offset: 2px;
+  border-radius: 14px;
+}
+
+/* dragging a card should not select its text */
+html[data-desktop='true'] .card,
+html[data-desktop='true'] [data-tile] {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* ── 4 · the shell's own affordances ─────────────────────────────────────── */
+/* A slim drag strip: the window is frameless-pretty but still easy to move. */
+html[data-desktop='true']::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 6px;
+  -webkit-app-region: drag;
+  z-index: 2147483000;
+  pointer-events: auto;
+}
+
+/* ── 5 · bottom sheets become centred dialogs ────────────────────────────────
+ * On a phone a sheet slides up from the bottom edge, where the thumb already
+ * is. In a 900 px-tall window the same sheet is a card floating in the middle
+ * of a grey field, half-on/half-off nothing — it reads as a bug.
+ *
+ * The app's sheets (the profile prompt, the level picker, the game guide) all
+ * share one shape: a fixed, full-bleed scrim with `align-items: flex-end`,
+ * carrying role="dialog", whose child is the card. Matching on that structure
+ * and re-centring it is enough, and no component has to change.
+ */
+html[data-desktop='true'] [role='dialog'] {
+  align-items: center !important;
+  padding: 32px;
+}
+
+html[data-desktop='true'] [role='dialog'] > * {
+  max-width: 520px;
+  /* A centred dialog taller than the window would push its own primary button
+     off both edges — the game guides are exactly that tall. Capping the height
+     and letting the card scroll keeps every button reachable. */
+  max-height: calc(100vh - 64px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 24px !important;
+  animation: bu-dialog-in 220ms cubic-bezier(.2, .8, .3, 1);
+  box-shadow: 0 40px 90px -40px rgba(58, 31, 43, .55);
+}
+
+@keyframes bu-dialog-in {
+  from { opacity: 0; transform: translateY(14px) scale(.97); }
+  to   { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-desktop='true'] [role='dialog'] > * { animation: none; }
+}

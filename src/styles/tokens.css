@@ -1,0 +1,255 @@
+@import url("/fonts/fonts.css");
+
+/**
+ * tokens.css — Candy theme design tokens.
+ *
+ * THEME.md supersedes the dark palette in DESIGN.md / DESIGN-TOKENS.md.
+ * This is a bright, romantic, candy-coloured light theme. Nothing here is dark.
+ *
+ * Tier 1 primitives -> Tier 2 semantic -> Tier 3 component.
+ * Components may ONLY use tier 2 and tier 3. Never a raw hex.
+ */
+
+:root {
+  /* ---------------------------------------------------------------- TIER 1 */
+
+  /* Pink ramp — the spine of the whole product */
+  --pink-50:  #FFF3F7;
+  --pink-100: #FFE4EE;
+  --pink-200: #FCCAD5;
+  --pink-300: #FFB3D1;
+  --pink-400: #FF80AB;
+  --pink-500: #FF2D78;
+  --pink-600: #E65682;
+  --pink-700: #C2185B;
+
+  /* Supporting hues */
+  --coral: #FF6B6B;
+  --cyan:  #46B8CE;
+  --sunny: #FFC24B;
+  --lilac: #C79BE8;
+  --mint:  #7FD1A8;
+
+  /* Ink */
+  --ink:   #3A1F2B;
+  --ink-2: #7A5A66;
+  --ink-3: #A98D98;
+  --card:  #FFFFFF;
+
+  /* ---------------------------------------------------------------- TIER 2 */
+
+  --accent:        var(--pink-500);
+  --accent-2:      var(--pink-600);
+  --accent-soft:   var(--pink-300);
+  --accent-tint:   var(--pink-100);
+
+  --text:          var(--ink);
+  --text-muted:    var(--ink-2);
+  --text-meta:     var(--ink-3);
+  --text-on-accent: #FFFFFF;
+
+  --surface:       var(--card);
+  --surface-tint:  var(--pink-50);
+  --surface-sunk:  var(--pink-100);
+  --border-subtle: var(--pink-200);
+
+  --success: var(--mint);
+  --warning: var(--sunny);
+  --danger:  var(--coral);
+  --live:    var(--mint);
+  --player-a: var(--cyan);
+  --player-b: var(--pink-500);
+
+  --screen-bg: linear-gradient(180deg, #FFE9F1 0%, #FFF6F9 42%, #FFF9FB 100%);
+
+  /* ------------------------------------------------------------ shape */
+  --r-xs: 8px;
+  --r-sm: 12px;   /* chips */
+  --r-md: 18px;   /* rows, inputs, tiles */
+  --r-lg: 26px;   /* cards, sheets, hero */
+  --r-xl: 34px;
+  --r-pill: 999px;
+
+  /* Shadows are pink-tinted, never neutral grey. */
+  --sh-sm: 0 2px 8px rgba(214, 110, 150, 0.10);
+  --sh-md: 0 8px 22px -6px rgba(214, 110, 150, 0.24);
+  --sh-lg: 0 18px 40px -12px rgba(214, 110, 150, 0.34);
+  --sh-xl: 0 28px 60px -16px rgba(214, 110, 150, 0.40);
+  --sh-accent: 0 10px 24px -8px rgba(255, 45, 120, 0.45);
+
+  /* ------------------------------------------------------------ type */
+  --font-display: 'Baloo 2', 'Quicksand', system-ui, -apple-system, sans-serif;
+  --font-body: 'Nunito', 'Quicksand', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Everything is heavy. There is no light or regular weight in this UI. */
+  --fw-body: 600;
+  --fw-strong: 700;
+  --fw-heading: 800;
+  --fw-display: 800;
+
+  --fs-display-1: clamp(34px, 7vw, 50px);
+  --fs-display-2: clamp(26px, 5.4vw, 38px);
+  --fs-heading:   clamp(19px, 3.6vw, 26px);
+  --fs-title:     clamp(17px, 3vw, 21px);
+  --fs-body-lg:   clamp(15px, 2.6vw, 17px);
+  --fs-body:      clamp(13px, 2.2vw, 15px);
+  --fs-meta:      clamp(9.5px, 1.8vw, 12px);
+
+  --lh-tight: 1.15;
+  --lh-snug: 1.3;
+  --lh-body: 1.55;
+  --tracking-meta: 0.08em;
+
+  /* ------------------------------------------------------------ spacing */
+  --sp-1: 4px;   --sp-2: 8px;   --sp-3: 12px;  --sp-4: 16px;
+  --sp-5: 20px;  --sp-6: 24px;  --sp-8: 32px;  --sp-10: 40px;
+  --sp-12: 48px; --sp-16: 64px;
+
+  /* ------------------------------------------------------------ motion */
+  --dur-instant: 80ms;
+  --dur-fast:    160ms;
+  --dur-base:    240ms;
+  --dur-slow:    380ms;
+  --dur-draw:    900ms;
+  --dur-flip:    850ms;
+  --dur-shuffle: 1500ms;
+
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-soft:  cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-settle:   cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-card:     cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* ------------------------------------------------------------ depth */
+  --z-lift-hover: 40px;
+  --z-lift-press: 12px;
+  --z-card-draw: 180px;
+  --perspective: 1200px;
+  --perspective-tight: 1000px;
+
+  --layer-base: 0;
+  --layer-card: 10;
+  --layer-hud: 100;
+  --layer-sheet: 200;
+  --layer-modal: 300;
+  --layer-toast: 400;
+
+  /* ------------------------------------------------------------ layout */
+  --hud-height: 56px;
+  --controls-height: 76px;
+  --tabbar-height: 64px;
+  --content-max: 720px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /*
+   * --surface-top is the FLAT colour of the top of --screen-bg.
+   *
+   * --screen-bg is a gradient and the Android status bar cannot render one.
+   * The status bar, the window background and the splash screen must all be
+   * one solid colour, so each uses the gradient's own first stop. If these
+   * ever drift apart you get a seam under the status bar — criterion #2.
+   */
+  --surface-top: #FFE9F1;
+  --surface-bottom: #FFF9FB;
+
+  /* ------------------------------------------------------------ TIER 3 */
+  --card-radius: var(--r-lg);
+  --card-frame-width: 3px;
+  --card-aspect: 2 / 3;
+  --btn-height: 52px;
+  --btn-height-sm: 40px;
+  --tap-min: 44px;
+}
+
+/* ---------------------------------------------------------------- heat bands
+ * Between Us uses soft / sensual / wild everywhere. The older
+ * medium / hard vocabulary from GAMES-EXPANDED.md is retired.
+ */
+[data-band='soft'] {
+  --accent: #FF7EB3;
+  --accent-2: #FF4E96;
+  --band-emblem: 'em-soft';
+}
+[data-band='sensual'] {
+  --accent: #FF2D78;
+  --accent-2: #E01E63;
+  --band-emblem: 'em-sensual';
+}
+[data-band='wild'] {
+  --accent: #E5395C;
+  --accent-2: #B8123C;
+  --band-emblem: 'em-wild';
+}
+
+/* ---------------------------------------------------------------- a11y */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-instant: 1ms;
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+    --dur-slow: 1ms;
+    --dur-draw: 120ms;
+    --dur-flip: 1ms;
+    --dur-shuffle: 1ms;
+  }
+}
+
+/* =====================================================================
+   DARK THEME
+   =====================================================================
+   Only TIER 1 is overridden. Every semantic token in tier 2 (--surface,
+   --text, --border-subtle...) is declared as var(--tier1), so redefining
+   the primitives cascades through the whole app without touching a single
+   component stylesheet.
+
+   This is a WARM dark, not a grey one. A couples app in cold slate greys
+   looks like a developer tool at night. The base is a deep plum that keeps
+   the candy identity, and the pinks are lifted in lightness because a hue
+   that reads as vivid on white reads as muddy on a dark ground.
+
+   Applied via data-theme="dark" on <html>, set before first paint by an
+   inline script in index.html so there is no white flash.
+   ===================================================================== */
+:root[data-theme='dark'] {
+  /* Pinks pushed lighter: #C2185B on plum is nearly unreadable, so the
+     700 step becomes a tint rather than a shade. */
+  --pink-50:  #2A1A24;
+  --pink-100: #3A2331;
+  --pink-200: #4D2E40;
+  --pink-300: #7A4560;
+  --pink-400: #FF80AB;
+  --pink-500: #FF5C96;
+  --pink-600: #FF7FAE;
+  --pink-700: #FFA8C8;
+
+  /* Supporting hues, desaturated slightly so they do not glow. */
+  --coral: #FF8585;
+  --cyan:  #5FCBE0;
+  --sunny: #FFD070;
+  --lilac: #D3AEF0;
+  --mint:  #8FDCB6;
+
+  /* Ink inverts: light text on dark ground. */
+  --ink:   #F6E9EF;
+  --ink-2: #C9AEBB;
+  --ink-3: #9A8290;
+  --card:  #241722;
+
+  --surface-tint: #2E1E29;
+  --surface-sunk: #1C121A;
+  --border-subtle: #3E2A37;
+
+  --screen-bg: linear-gradient(180deg, #1A1017 0%, #211621 45%, #1D131C 100%);
+  --surface-top: #1A1017;
+  --surface-bottom: #1D131C;
+
+  /* Shadows do almost nothing on a dark ground — a black shadow on a dark
+     card is invisible. Deepen them and add a faint light rim instead. */
+  --sh-sm: 0 1px 2px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --sh-md: 0 4px 14px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  --sh-lg: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --sh-xl: 0 18px 48px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.07);
+  --sh-accent: 0 6px 22px rgba(255, 92, 150, 0.28);
+}

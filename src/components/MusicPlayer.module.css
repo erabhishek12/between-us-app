@@ -1,0 +1,256 @@
+/* The equaliser bars sit on the accent-filled FAB, so white is correct
+   in BOTH themes. Intentionally white in BOTH themes. */
+/* --pct is set from JS at runtime via style.setProperty. */
+/* ---------------------------------------------------------------- the FAB */
+
+.fab {
+  position: fixed;
+  right: var(--sp-4);
+  bottom: calc(var(--tabbar-height) + var(--sp-4) + var(--safe-bottom));
+  z-index: var(--layer-sheet);
+  display: grid;
+  place-items: center;
+  width: 48px; height: 48px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  box-shadow: var(--sh-md);
+  transition: transform var(--dur-fast) var(--ease-settle),
+              box-shadow var(--dur-fast) var(--ease-standard);
+}
+.fab:active { transform: scale(0.92); }
+.fabPlaying {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: var(--sh-accent);
+}
+
+/* Three bars that dance only while audio is playing. */
+.bars { display: flex; align-items: flex-end; gap: 3px; height: 18px; }
+.bars i {
+  display: block;
+  width: 3.5px;
+  border-radius: 2px;
+  background: var(--accent);
+  height: 40%;
+}
+.fabPlaying .bars i { background: #fff; animation: bounce 900ms ease-in-out infinite; }
+.fabPlaying .bars i:nth-child(2) { animation-delay: 160ms; }
+.fabPlaying .bars i:nth-child(3) { animation-delay: 320ms; }
+
+@keyframes bounce {
+  0%, 100% { height: 35%; }
+  50%      { height: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fabPlaying .bars i { animation: none; height: 70%; }
+}
+
+/* -------------------------------------------------------------- the panel */
+
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: var(--layer-sheet);
+  background: rgba(58, 31, 43, 0.32);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.panel {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--sp-4) + var(--safe-bottom));
+  translate: -50% 0;
+  z-index: var(--layer-modal);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  width: min(calc(100vw - var(--sp-6)), 380px);
+  max-height: 78svh;
+  overflow-y: auto;
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--sh-xl);
+}
+
+.head { display: flex; align-items: center; justify-content: space-between; }
+
+.kicker {
+  font-size: var(--fs-meta);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-meta);
+  color: var(--text-meta);
+  font-weight: var(--fw-heading);
+}
+
+.nowPlaying { display: flex; flex-direction: column; gap: 2px; }
+
+.title {
+  font-family: var(--font-display);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body-lg);
+  color: var(--pink-700);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pos {
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  font-variant-numeric: tabular-nums;
+}
+
+/* range inputs */
+.seek, .vol {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: var(--r-pill);
+  background: linear-gradient(
+    to right,
+    var(--accent) 0%, var(--accent) var(--pct, 0%),
+    var(--pink-100) var(--pct, 0%), var(--pink-100) 100%
+  );
+  cursor: pointer;
+}
+.vol { background: var(--pink-100); }
+
+.seek::-webkit-slider-thumb, .vol::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: var(--sh-sm);
+}
+.seek::-moz-range-thumb, .vol::-moz-range-thumb {
+  width: 16px; height: 16px;
+  border: none;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.transport {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-3);
+}
+
+.iconBtn {
+  display: grid; place-items: center;
+  width: 38px; height: 38px;
+  border-radius: var(--r-pill);
+  background: var(--surface-tint);
+  transition: transform var(--dur-instant) var(--ease-standard),
+              background var(--dur-fast) var(--ease-standard);
+}
+.iconBtn:active { transform: scale(0.9); }
+.on { background: var(--accent-tint); box-shadow: inset 0 0 0 2px var(--accent-soft); }
+
+.playBtn {
+  display: grid; place-items: center;
+  width: 54px; height: 54px;
+  border-radius: var(--r-pill);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: var(--sh-accent);
+  transition: transform var(--dur-instant) var(--ease-standard);
+}
+.playBtn:active { transform: scale(0.93); }
+.playBtn img { filter: brightness(0) invert(1); }
+
+.volRow { display: flex; align-items: center; gap: var(--sp-2); }
+
+.queue {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 168px;
+  overflow-y: auto;
+  padding-top: var(--sp-1);
+  border-top: 1px solid var(--pink-100);
+}
+
+.queue li {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  border-radius: var(--r-sm);
+}
+@media (hover: hover) and (pointer: fine) {
+  .queue li:hover { background: var(--surface-tint); }
+}
+
+.queueName {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2);
+  text-align: left;
+  font-size: var(--fs-body);
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.current .queueName { color: var(--accent); font-weight: var(--fw-heading); }
+
+.dot {
+  flex-shrink: 0;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: livePulse 1.4s ease-in-out infinite;
+}
+@keyframes livePulse { 50% { opacity: 0.3; } }
+
+.remove {
+  display: grid; place-items: center;
+  width: 26px; height: 26px;
+  border-radius: var(--r-pill);
+  opacity: 0.45;
+}
+@media (hover: hover) and (pointer: fine) {
+  .remove:hover { opacity: 1; background: var(--pink-100); }
+}
+
+.foot { display: flex; gap: var(--sp-2); }
+
+.addBtn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: 40px;
+  padding: 0 var(--sp-4);
+  border-radius: var(--r-pill);
+  background: var(--surface-tint);
+  color: var(--accent);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body);
+}
+.addBtn:active { transform: scale(0.98); }
+
+.clearBtn {
+  min-height: 40px;
+  padding: 0 var(--sp-4);
+  border-radius: var(--r-pill);
+  color: var(--text-meta);
+  font-weight: var(--fw-heading);
+  font-size: var(--fs-body);
+}
+@media (hover: hover) and (pointer: fine) {
+  .clearBtn:hover { color: var(--danger); }
+}
+
+.note {
+  font-size: var(--fs-meta);
+  color: var(--text-meta);
+  text-align: center;
+  line-height: 1.4;
+}

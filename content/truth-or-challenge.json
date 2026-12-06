@@ -1,0 +1,4974 @@
+{
+  "version": 1,
+  "gameId": "truth-or-challenge",
+  "_note": "The light, family-friendly cousin of Between Us. Always uses the Soft palette. No heat bands.",
+  "items": [
+    {
+      "id": "toc-001",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the worst haircut you have ever had?",
+      "hi": "सबसे बेकार हेयरकट कौन सा था?"
+    },
+    {
+      "id": "toc-002",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is a talent you have that nobody knows about?",
+      "hi": "तुम्हारा कौन सा हुनर है जो किसी को नहीं पता?"
+    },
+    {
+      "id": "toc-003",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the most childish thing you still do?",
+      "hi": "सबसे बचकानी बात क्या है जो अब भी करते हो?"
+    },
+    {
+      "id": "toc-004",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is your most irrational fear?",
+      "hi": "तुम्हारा सबसे बेतुका डर क्या है?"
+    },
+    {
+      "id": "toc-005",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is the biggest lie you told as a kid?",
+      "hi": "बचपन का सबसे बड़ा झूठ कौन सा था?"
+    },
+    {
+      "id": "toc-006",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What food do you pretend to like?",
+      "hi": "कौन सा खाना पसंद होने का नाटक करते हो?"
+    },
+    {
+      "id": "toc-007",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the longest you have gone without a shower?",
+      "hi": "सबसे लंबा कितने दिन बिना नहाए रहे हो?"
+    },
+    {
+      "id": "toc-008",
+      "kind": "truth",
+      "category": "past",
+      "en": "Who was your first celebrity crush?",
+      "hi": "तुम्हारा पहला सेलिब्रिटी क्रश कौन था?"
+    },
+    {
+      "id": "toc-009",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is something you are secretly proud of?",
+      "hi": "किस बात पर तुम्हें चुपके से गर्व है?"
+    },
+    {
+      "id": "toc-010",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the worst gift you have received?",
+      "hi": "सबसे बेकार गिफ़्ट कौन सा मिला है?"
+    },
+    {
+      "id": "toc-011",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is a rule you always break?",
+      "hi": "कौन सा नियम तुम हमेशा तोड़ते हो?"
+    },
+    {
+      "id": "toc-012",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the most embarrassing thing in your search history?",
+      "hi": "सर्च हिस्ट्री में सबसे शर्मनाक क्या है?"
+    },
+    {
+      "id": "toc-013",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Have you ever pretended to know something you did not?",
+      "hi": "क्या कभी न जानते हुए भी जानने का नाटक किया?"
+    },
+    {
+      "id": "toc-014",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is your guiltiest pleasure?",
+      "hi": "तुम्हारा सबसे गिल्टी वाला शौक़ क्या है?"
+    },
+    {
+      "id": "toc-015",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is the strangest dream you remember?",
+      "hi": "सबसे अजीब सपना कौन सा याद है?"
+    },
+    {
+      "id": "toc-016",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What is one thing you would change about yourself?",
+      "hi": "अपने बारे में एक चीज़ क्या बदलोगे?"
+    },
+    {
+      "id": "toc-017",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What is the nicest thing a stranger has done for you?",
+      "hi": "किसी अजनबी ने तुम्हारे लिए सबसे अच्छा क्या किया?"
+    },
+    {
+      "id": "toc-018",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is your worst habit?",
+      "hi": "तुम्हारी सबसे बुरी आदत क्या है?"
+    },
+    {
+      "id": "toc-019",
+      "kind": "truth",
+      "category": "past",
+      "en": "What did you want to be when you were ten?",
+      "hi": "दस साल की उम्र में क्या बनना चाहते थे?"
+    },
+    {
+      "id": "toc-020",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the most money you have wasted on something silly?",
+      "hi": "किसी बेवकूफ़ी पर सबसे ज़्यादा कितने पैसे उड़ाए?"
+    },
+    {
+      "id": "toc-021",
+      "kind": "truth",
+      "category": "deep",
+      "en": "Who in your life do you most want to be like?",
+      "hi": "अपनी ज़िंदगी में किस जैसा बनना चाहते हो?"
+    },
+    {
+      "id": "toc-022",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What compliment do you never get tired of?",
+      "hi": "कौन सी तारीफ़ सुनकर कभी नहीं थकते?"
+    },
+    {
+      "id": "toc-023",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is something you did that you got away with?",
+      "hi": "ऐसा क्या किया जिसमें पकड़े नहीं गए?"
+    },
+    {
+      "id": "toc-024",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is your most used excuse?",
+      "hi": "तुम्हारा सबसे ज़्यादा इस्तेमाल किया बहाना कौन सा है?"
+    },
+    {
+      "id": "toc-025",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What makes you laugh even when you should not?",
+      "hi": "किस बात पर हँसी आ जाती है जब नहीं आनी चाहिए?"
+    },
+    {
+      "id": "toc-026",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What is one thing you are still learning about yourself?",
+      "hi": "अपने बारे में अब भी क्या सीख रहे हो?"
+    },
+    {
+      "id": "toc-027",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What is the best advice you have ever received?",
+      "hi": "अब तक की सबसे अच्छी सलाह कौन सी मिली?"
+    },
+    {
+      "id": "toc-028",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What would your friends say is your best quality?",
+      "hi": "दोस्त कहेंगे कि तुम्हारी सबसे अच्छी ख़ूबी क्या है?"
+    },
+    {
+      "id": "toc-029",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is something small that instantly ruins your mood?",
+      "hi": "कौन सी छोटी बात तुरंत मूड ख़राब कर देती है?"
+    },
+    {
+      "id": "toc-030",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What is a memory that always makes you smile?",
+      "hi": "कौन सी याद हमेशा मुस्कुरा देती है?"
+    },
+    {
+      "id": "toc-031",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do your best impression of me.",
+      "hi": "मेरी सबसे अच्छी नक़ल करके दिखाओ।"
+    },
+    {
+      "id": "toc-032",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Speak in an accent until your next turn.",
+      "hi": "अगली बारी तक अलग लहज़े में बोलो।"
+    },
+    {
+      "id": "toc-033",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Sing the chorus of any song right now.",
+      "hi": "अभी किसी भी गाने का मुखड़ा गाओ।"
+    },
+    {
+      "id": "toc-034",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Dance for thirty seconds with no music.",
+      "hi": "बिना म्यूज़िक तीस सेकंड नाचो।",
+      "durationSec": 30
+    },
+    {
+      "id": "toc-035",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Text a friend something nice, right now.",
+      "hi": "अभी किसी दोस्त को कुछ अच्छा मैसेज करो।"
+    },
+    {
+      "id": "toc-036",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Do ten pushups or ten jumping jacks.",
+      "hi": "दस पुशअप या दस जंपिंग जैक करो।"
+    },
+    {
+      "id": "toc-037",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Balance something on your head for a minute.",
+      "hi": "एक मिनट सिर पर कुछ बैलेंस करो।",
+      "durationSec": 60
+    },
+    {
+      "id": "toc-038",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Talk without using the letter S for one minute.",
+      "hi": "एक मिनट बिना 'स' अक्षर के बोलो।",
+      "durationSec": 60
+    },
+    {
+      "id": "toc-039",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Show the last five photos in your gallery.",
+      "hi": "गैलरी की आख़िरी पाँच फ़ोटो दिखाओ।"
+    },
+    {
+      "id": "toc-040",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Let me post anything on your behalf. I choose.",
+      "hi": "मुझे तुम्हारी तरफ़ से कुछ भी पोस्ट करने दो। मैं चुनूँगा।"
+    },
+    {
+      "id": "toc-041",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Make up a two line poem about me on the spot.",
+      "hi": "अभी के अभी मुझ पर दो लाइन की कविता बनाओ।"
+    },
+    {
+      "id": "toc-042",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do your best fake cry.",
+      "hi": "सबसे अच्छा नकली रोना करके दिखाओ।"
+    },
+    {
+      "id": "toc-043",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Hold a plank for as long as you can.",
+      "hi": "जितनी देर हो सके प्लैंक पकड़े रहो।"
+    },
+    {
+      "id": "toc-044",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Name ten things in this room in ten seconds.",
+      "hi": "दस सेकंड में इस कमरे की दस चीज़ें बताओ।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-045",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Let me draw on your hand with a pen.",
+      "hi": "मुझे तुम्हारे हाथ पर पेन से कुछ बनाने दो।"
+    },
+    {
+      "id": "toc-046",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Speak only in questions until your next turn.",
+      "hi": "अगली बारी तक सिर्फ़ सवालों में बात करो।"
+    },
+    {
+      "id": "toc-047",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Do a cartwheel or your best attempt.",
+      "hi": "कार्टव्हील करो, या जो बन पड़े।"
+    },
+    {
+      "id": "toc-048",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Give a dramatic reading of the last message you sent.",
+      "hi": "आख़िरी भेजा मैसेज नाटकीय अंदाज़ में पढ़ो।"
+    },
+    {
+      "id": "toc-049",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Imitate an animal until I guess it.",
+      "hi": "किसी जानवर की नक़ल करो जब तक मैं पहचान न लूँ।"
+    },
+    {
+      "id": "toc-050",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Say the alphabet backwards.",
+      "hi": "उल्टी वर्णमाला बोलो।"
+    },
+    {
+      "id": "toc-051",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Let me choose your profile picture for a day.",
+      "hi": "एक दिन के लिए तुम्हारी प्रोफ़ाइल फ़ोटो मैं चुनूँगा।"
+    },
+    {
+      "id": "toc-052",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do your worst dance move on purpose.",
+      "hi": "जानबूझकर सबसे बेकार डांस स्टेप करो।"
+    },
+    {
+      "id": "toc-053",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Keep a straight face while I try to make you laugh.",
+      "hi": "मैं हँसाने की कोशिश करूँगा, तुम गंभीर रहो।"
+    },
+    {
+      "id": "toc-054",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Compliment three things in this room out loud.",
+      "hi": "इस कमरे की तीन चीज़ों की ज़ोर से तारीफ़ करो।"
+    },
+    {
+      "id": "toc-055",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Talk in slow motion for one minute.",
+      "hi": "एक मिनट स्लो मोशन में बोलो।",
+      "durationSec": 60
+    },
+    {
+      "id": "toc-056",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Try to touch your toes without bending your knees.",
+      "hi": "बिना घुटने मोड़े पैर की उँगलियाँ छूने की कोशिश करो।"
+    },
+    {
+      "id": "toc-057",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Make the funniest face you can and hold it.",
+      "hi": "सबसे मज़ेदार शक्ल बनाओ और वैसे ही रखो।"
+    },
+    {
+      "id": "toc-058",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Recite a tongue twister three times fast.",
+      "hi": "कोई टंग ट्विस्टर तीन बार तेज़ी से बोलो।"
+    },
+    {
+      "id": "toc-059",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Let me ask your phone one question out loud.",
+      "hi": "मुझे तुम्हारे फ़ोन से ज़ोर से एक सवाल पूछने दो।"
+    },
+    {
+      "id": "toc-060",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Give me a genuine round of applause for no reason.",
+      "hi": "बिना वजह मेरे लिए तालियाँ बजाओ।"
+    },
+    {
+      "id": "toc-061",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the least useful talent you have?",
+      "hi": "सबसे बेकार टैलेंट तुम्हारे पास क्या है?"
+    },
+    {
+      "id": "toc-062",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Do your best impression of a kettle boiling.",
+      "hi": "केतली उबलने की सबसे अच्छी नकल करो।"
+    },
+    {
+      "id": "toc-063",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What food do you eat in a way that would embarrass a chef?",
+      "hi": "कौन सा खाना ऐसे खाते हो कि शेफ़ शर्मिंदा हो?"
+    },
+    {
+      "id": "toc-064",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Walk across the room like you are on a very slow runway.",
+      "hi": "बहुत धीमे रनवे जैसे कमरे में चलो।"
+    },
+    {
+      "id": "toc-065",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your villain origin story be, in one sentence?",
+      "hi": "तुम्हारी विलन ओरिजिन एक वाक्य में क्या होगी?"
+    },
+    {
+      "id": "toc-066",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Narrate what I am doing right now like a sports commentator.",
+      "hi": "मैं अभी जो कर रहा हूँ वो कमेंटेटर जैसे सुनाओ।"
+    },
+    {
+      "id": "toc-067",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which household object would you marry for the tax benefits?",
+      "hi": "टैक्स के लिए किस घरेलू चीज़ से शादी करोगे?"
+    },
+    {
+      "id": "toc-068",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Invent a jingle for drinking water and sing it once.",
+      "hi": "पानी पीने का जिंगल बनाकर एक बार गाओ।"
+    },
+    {
+      "id": "toc-069",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is a hill you would die on that nobody asked about?",
+      "hi": "कौन सी छोटी राय पर जान दे दोगे जो किसी ने नहीं पूछी?"
+    },
+    {
+      "id": "toc-070",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Talk for twenty seconds without using the letter e in English.",
+      "hi": "अंग्रेज़ी में ई अक्षर बिना बीस सेकंड बोलो।",
+      "durationSec": 30
+    },
+    {
+      "id": "toc-071",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If your mood had a ringtone, what would it play today?",
+      "hi": "अगर तुम्हारे मूड की कोई रिंगटोन होती, तो आज वो कौन सी बजती?"
+    },
+    {
+      "id": "toc-072",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Swap walking styles with an imaginary penguin for ten steps.",
+      "hi": "काल्पनिक पेंगुइन की चाल दस कदम चलो।"
+    },
+    {
+      "id": "toc-073",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What conspiracy do you half believe about leftovers?",
+      "hi": "बचे खाने के बारे में कौन सी थ्योरी आधी मानते हो?"
+    },
+    {
+      "id": "toc-074",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Give a weather report using only food words.",
+      "hi": "सिर्फ़ खाने के शब्दों में मौसम बताओ।"
+    },
+    {
+      "id": "toc-075",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which superpower would you waste on chores?",
+      "hi": "कौन सी सुपरपावर घरेलू काम पर बर्बाद करोगे?"
+    },
+    {
+      "id": "toc-076",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What tiny thing from today are you still carrying?",
+      "hi": "आज की कौन सी छोटी बात अभी भी साथ है?"
+    },
+    {
+      "id": "toc-077",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me one thing you liked about your morning, in one sentence.",
+      "hi": "सुबह की एक अच्छी बात एक वाक्य में कहो।"
+    },
+    {
+      "id": "toc-078",
+      "kind": "truth",
+      "category": "personal",
+      "en": "When do you feel most like yourself in a week?",
+      "hi": "हफ़्ते में कब सबसे ज़्यादा अपने जैसे लगते हो?"
+    },
+    {
+      "id": "toc-079",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Show me the photo on your phone that is not of a person, just a thing you kept.",
+      "hi": "फ़ोन की वो फ़ोटो दिखाओ जिसमें इंसान नहीं, कोई चीज़ है जो रखी।"
+    },
+    {
+      "id": "toc-080",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you protect without calling it important?",
+      "hi": "क्या बचाते हो बिना ज़रूरी कहे?"
+    },
+    {
+      "id": "toc-081",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Name three apps you would miss and one you would not.",
+      "hi": "तीन ऐप जो याद आएँ, एक जो नहीं।"
+    },
+    {
+      "id": "toc-082",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Where does your mind go when a song has no lyrics?",
+      "hi": "बिना बोल वाले गाने में दिमाग कहाँ जाता है?"
+    },
+    {
+      "id": "toc-083",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Describe your current mood as a kind of weather.",
+      "hi": "अभी का मूड मौसम की तरह बताओ।"
+    },
+    {
+      "id": "toc-084",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is a small rule you live by that nobody knows?",
+      "hi": "छोटा नियम जो जीते हो और किसी को नहीं पता?"
+    },
+    {
+      "id": "toc-085",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a compliment you wish strangers would give you.",
+      "hi": "अजनबी से कौन सी तारीफ़ सुनना चाहोगे।"
+    },
+    {
+      "id": "toc-086",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you do with leftover courage at the end of a day?",
+      "hi": "दिन के आख़िर बची हिम्मत का क्या करते हो?"
+    },
+    {
+      "id": "toc-087",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Share one thing you are proud of from this month, even if it is tiny.",
+      "hi": "इस महीने की एक छोटी शान की बात बताओ।"
+    },
+    {
+      "id": "toc-088",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Which room in a house feels most like you?",
+      "hi": "घर का कौन सा कमरा सबसे तुम्हारा लगता है?"
+    },
+    {
+      "id": "toc-089",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Pick an object in this room and say why it is on your team.",
+      "hi": "कमरे की एक चीज़ चुनो, क्यों तुम्हारी टीम में है।"
+    },
+    {
+      "id": "toc-090",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What question do you wish people asked you more?",
+      "hi": "कौन सा सवाल लोग ज़्यादा पूछें ये चाहो?"
+    },
+    {
+      "id": "toc-091",
+      "kind": "truth",
+      "category": "perform",
+      "en": "If you had to teach a class on one useless skill, what would it be?",
+      "hi": "एक बेकार स्किल की क्लास पढ़ाओ तो क्या?"
+    },
+    {
+      "id": "toc-092",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime brushing your teeth as if it is a film scene.",
+      "hi": "दाँत साफ़ करना फ़िल्म सीन जैसे बिना बोल दिखाओ।"
+    },
+    {
+      "id": "toc-093",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What song would you lip-sync if the volume died?",
+      "hi": "आवाज़ चली जाए तो कौन सा गाना लिप सिंक?"
+    },
+    {
+      "id": "toc-094",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do a silent toast commercial for the drink in your hand.",
+      "hi": "हाथ के ड्रिंक का चुप विज्ञापन करो।"
+    },
+    {
+      "id": "toc-095",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Would you rather freeze mid-dance or mid-yawn on camera?",
+      "hi": "कैमरे पर डांस बीच रुकोगे या जम्हाई बीच?"
+    },
+    {
+      "id": "toc-096",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What movie scene would you replay if you had to perform it silently?",
+      "hi": "चुपचाप करना हो तो कौन सा फ़िल्म सीन दोहराओगे?"
+    },
+    {
+      "id": "toc-097",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Give a one-minute tour of this room as if it is a museum.",
+      "hi": "एक मिनट इस कमरे का म्यूज़ियम टूर दो।",
+      "durationSec": 60
+    },
+    {
+      "id": "toc-098",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Dance for ten seconds using only your shoulders.",
+      "hi": "दस सेकंड सिर्फ़ कंधों से नाचो।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-099",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which animal walk would you refuse to do even as a joke?",
+      "hi": "मज़ाक में भी कौन सी जानवर चाल न चलोगे?"
+    },
+    {
+      "id": "toc-100",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Read the last notification out loud in a movie-trailer voice.",
+      "hi": "आख़िरी नोटिफ़िकेशन ट्रेलर आवाज़ में पढ़ो।"
+    },
+    {
+      "id": "toc-101",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do your best impression of this room if it could complain.",
+      "hi": "अगर यह कमरा शिकायत करे तो नकल करो।"
+    },
+    {
+      "id": "toc-102",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime folding an enormous bedsheet alone.",
+      "hi": "अकेले बहुत बड़ी चादर तह करने का माइम करो।"
+    },
+    {
+      "id": "toc-103",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What sound would you use as an entrance theme?",
+      "hi": "एंट्रेंस थीम कौन सी आवाज़ होती?"
+    },
+    {
+      "id": "toc-104",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Strike three statue poses and hold each for three seconds.",
+      "hi": "तीन मूर्ति पोज़, हर एक तीन सेकंड।"
+    },
+    {
+      "id": "toc-105",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When did you last feel proud of yourself in private?",
+      "hi": "अकेले में खुद पर गर्व आख़िरी कब लगा?"
+    },
+    {
+      "id": "toc-106",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me one fear that is smaller than people think.",
+      "hi": "एक डर बताओ जो लोग समझते हैं उससे छोटा है।"
+    },
+    {
+      "id": "toc-107",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What does rest actually look like for you, not the Instagram version?",
+      "hi": "आराम तुम्हारे लिए सच में कैसा है, फ़ोटो वाला नहीं?"
+    },
+    {
+      "id": "toc-108",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Say one true thing about today that you have not said yet.",
+      "hi": "आज की एक सच्ची बात जो अभी नहीं कही।"
+    },
+    {
+      "id": "toc-109",
+      "kind": "truth",
+      "category": "deep",
+      "en": "Who taught you how to apologize, for better or worse?",
+      "hi": "माफ़ी माँगना किसने सिखाया, अच्छा या बुरा?"
+    },
+    {
+      "id": "toc-110",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Name a person who made you kinder, without telling the story.",
+      "hi": "जिसने नरम बनाया उसका नाम लो, कहानी मत बताना।"
+    },
+    {
+      "id": "toc-111",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What do you need when you go quiet, besides space?",
+      "hi": "चुप हो तो स्पेस के अलावा क्या चाहिए?"
+    },
+    {
+      "id": "toc-112",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Share a hope for this year that is not about work.",
+      "hi": "इस साल की एक उम्मीद जो काम से जुड़ी नहीं।"
+    },
+    {
+      "id": "toc-113",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When do you feel most believed?",
+      "hi": "कब लगता है तुम्हारी बात मानी गई?"
+    },
+    {
+      "id": "toc-114",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a boundary you are glad you have.",
+      "hi": "एक सीमा बताओ जिस पर खुश हो कि है।"
+    },
+    {
+      "id": "toc-115",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What old story about yourself are you tired of repeating?",
+      "hi": "अपने बारे में कौन सी पुरानी कहानी दोहराने से थक गए?"
+    },
+    {
+      "id": "toc-116",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Say thank you to yourself out loud for one specific thing today.",
+      "hi": "आज की एक बात के लिए खुद को ज़ोर से शुक्रिया कहो।"
+    },
+    {
+      "id": "toc-117",
+      "kind": "truth",
+      "category": "word",
+      "en": "What word do you overuse when you are nervous?",
+      "hi": "घबराहट में कौन सा शब्द ज़्यादा बोलते हो?"
+    },
+    {
+      "id": "toc-118",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Describe this room without using color words.",
+      "hi": "रंग के शब्द बिना यह कमरा बताओ।"
+    },
+    {
+      "id": "toc-119",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which word feels like home even if it is ordinary?",
+      "hi": "कौन सा साधारण शब्द घर जैसा लगता है?"
+    },
+    {
+      "id": "toc-120",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Make a two-line poem that includes the word spoon.",
+      "hi": "चम्मच शब्द वाली दो लाइन कविता बनाओ।"
+    },
+    {
+      "id": "toc-121",
+      "kind": "truth",
+      "category": "word",
+      "en": "What nickname would you give a rainy Monday?",
+      "hi": "बरसाती सोमवार का निकनेम क्या रखोगे?"
+    },
+    {
+      "id": "toc-122",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Speak for fifteen seconds using only questions.",
+      "hi": "पंद्रह सेकंड सिर्फ़ सवाल बोलो।"
+    },
+    {
+      "id": "toc-123",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which English word do you enjoy saying for no reason?",
+      "hi": "कौन सा अंग्रेज़ी शब्द बिना वजह बोलना अच्छा लगता है?"
+    },
+    {
+      "id": "toc-124",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Give three rhymes for the word pocket.",
+      "hi": "पॉकेट के तीन तुक बताओ।"
+    },
+    {
+      "id": "toc-125",
+      "kind": "truth",
+      "category": "word",
+      "en": "What would you name a small bakery if it had to be two words?",
+      "hi": "छोटी बेकरी का दो-शब्द नाम क्या होगा?"
+    },
+    {
+      "id": "toc-126",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Repeat a tongue twister I invent: red lorry yellow lorry, twice.",
+      "hi": "मेरा बनाया टंग ट्विस्टर दो बार बोलो: रेड लॉरी येलो लॉरी।"
+    },
+    {
+      "id": "toc-127",
+      "kind": "truth",
+      "category": "physical",
+      "en": "How do you sit when you are actually comfortable?",
+      "hi": "सच में आराम हो तो कैसे बैठते हो?"
+    },
+    {
+      "id": "toc-128",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Balance on one foot for ten seconds.",
+      "hi": "दस सेकंड एक पैर पर संतुलन।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-129",
+      "kind": "truth",
+      "category": "physical",
+      "en": "What stretch does your body ask for at the end of a day?",
+      "hi": "दिन के आख़िर शरीर कौन सा स्ट्रेच माँगता है?"
+    },
+    {
+      "id": "toc-130",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Do ten slow shoulder rolls, five each way.",
+      "hi": "दस धीमे कंधे घुमाओ, पाँच-पाँच तरफ़।"
+    },
+    {
+      "id": "toc-131",
+      "kind": "truth",
+      "category": "physical",
+      "en": "Are you more of a walk-it-out or sit-it-out person?",
+      "hi": "परेशानी में तुम टहलकर सुलझाते हो या एक जगह बैठकर?"
+    },
+    {
+      "id": "toc-132",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Touch your toes or as close as you can, and hold three seconds.",
+      "hi": "पैर की उँगली या जितना हो तीन सेकंड रुको।"
+    },
+    {
+      "id": "toc-133",
+      "kind": "truth",
+      "category": "physical",
+      "en": "What time of day does your energy actually show up?",
+      "hi": "एनर्जी सच में दिन के किस वक्त आती है?"
+    },
+    {
+      "id": "toc-134",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Hold a wall sit for ten seconds if you can, or sit and laugh.",
+      "hi": "दस सेकंड दीवार के सहारे कुर्सी वाली मुद्रा में रुको, या बैठकर हँस दो।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-135",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who would you call if you needed a boring errand buddy?",
+      "hi": "बोरिंग काम के लिए किसे साथ बुलाओगे?"
+    },
+    {
+      "id": "toc-136",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Send a kind sticker or a single good-word message to someone you like.",
+      "hi": "किसी पसंद इंसान को एक अच्छा शब्द या स्टिकर भेजो।"
+    },
+    {
+      "id": "toc-137",
+      "kind": "truth",
+      "category": "social",
+      "en": "What group chat energy are you, in one word?",
+      "hi": "ग्रुप चैट में तुम एक शब्द में क्या हो?"
+    },
+    {
+      "id": "toc-138",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Draft a two-line thank-you text you could actually send later.",
+      "hi": "दो लाइन शुक्रिया मैसेज लिखो जो बाद में भेज सको।"
+    },
+    {
+      "id": "toc-139",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who taught you how to enter a room without making it about you?",
+      "hi": "कमरे में ऐसे घुसना किसने सिखाया कि सब तुम पर न हो?"
+    },
+    {
+      "id": "toc-140",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Compliment me the way you would compliment a friend, out loud.",
+      "hi": "जैसा दोस्त की तारीफ़ करो वैसी मेरी ज़ोर से करो।"
+    },
+    {
+      "id": "toc-141",
+      "kind": "truth",
+      "category": "social",
+      "en": "What do you do when a conversation goes quiet?",
+      "hi": "बात चुप हो जाए तो क्या करते हो?"
+    },
+    {
+      "id": "toc-142",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Wave at yourself in a mirror as if you are greeting a neighbor.",
+      "hi": "पड़ोसी जैसे शीशे में खुद को हाथ हिलाओ।"
+    },
+    {
+      "id": "toc-143",
+      "kind": "truth",
+      "category": "past",
+      "en": "What snack from childhood would still win today?",
+      "hi": "बचपन का कौन सा स्नैक आज भी जीते?"
+    },
+    {
+      "id": "toc-144",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Tell a three-sentence story from school that is not sad.",
+      "hi": "स्कूल की तीन वाक्य कहानी जो उदास न हो।"
+    },
+    {
+      "id": "toc-145",
+      "kind": "truth",
+      "category": "past",
+      "en": "Which old hairstyle should never return, including yours?",
+      "hi": "कौन सा पुराना हेयरस्टाइल वापस न आए, तुम्हारा भी?"
+    },
+    {
+      "id": "toc-146",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Name a song you loved before you knew it was uncool.",
+      "hi": "गाना बताओ जो अनकूल जानने से पहले पसंद था।"
+    },
+    {
+      "id": "toc-147",
+      "kind": "truth",
+      "category": "past",
+      "en": "What did you think adulthood would smell like?",
+      "hi": "अडल्ट जीवन की खुशबू क्या सोची थी?"
+    },
+    {
+      "id": "toc-148",
+      "kind": "truth",
+      "category": "play",
+      "en": "If we invented a two-player sport in this room, what is the ball?",
+      "hi": "इस कमरे में दो खिलाड़ी खेल हो तो गेंद क्या है?"
+    },
+    {
+      "id": "toc-149",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Play rock paper scissors with me until someone wins two in a row.",
+      "hi": "रॉक पेपर कैंची जब तक कोई दो बार लगातार जीते।"
+    },
+    {
+      "id": "toc-150",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Build a tiny tower of three objects and name it.",
+      "hi": "तीन चीज़ों का टावर बनाकर नाम दो।"
+    },
+    {
+      "id": "toc-151",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your autobiography be called if it had to be a snack name?",
+      "hi": "आत्मकथा का नाम स्नैक हो तो क्या होगा?"
+    },
+    {
+      "id": "toc-152",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Announce the next sip you take as if it is breaking news.",
+      "hi": "अगला घूँट ब्रेकिंग न्यूज़ जैसे घोषित करो।"
+    },
+    {
+      "id": "toc-153",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which appliance judges you the most in your kitchen?",
+      "hi": "रसोई में कौन सा सामान सबसे ज़्यादा जज करता है?"
+    },
+    {
+      "id": "toc-154",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Walk as if the floor is slightly sticky for ten steps.",
+      "hi": "फ़र्श थोड़ा चिपकता हो जैसे दस कदम चलो।"
+    },
+    {
+      "id": "toc-155",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would you ban from breakfast if you were in charge?",
+      "hi": "नाश्ते से क्या बैन करोगे अगर तुम इंचार्ज हो?"
+    },
+    {
+      "id": "toc-156",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Give a TED talk in twenty seconds on why socks go missing.",
+      "hi": "मोज़े गायब होने पर बीस सेकंड का टॉक दो।",
+      "durationSec": 30
+    },
+    {
+      "id": "toc-157",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If your laugh had a job, what would its title be?",
+      "hi": "तुम्हारी हँसी की नौकरी का टाइटल क्या होता?"
+    },
+    {
+      "id": "toc-158",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Imitate a GPS that is politely lost.",
+      "hi": "शिष्ट खोया हुआ GPS बनकर बोलो।"
+    },
+    {
+      "id": "toc-159",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What hill would you die on about how to load a dishwasher?",
+      "hi": "डिशवॉशर भरने पर कौन सी छोटी राय पर अड़ोगे?"
+    },
+    {
+      "id": "toc-160",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Describe me as a houseplant in two sentences.",
+      "hi": "मुझे दो वाक्य में हाउसप्लांट बताओ।"
+    },
+    {
+      "id": "toc-161",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which fictional villain had the most sensible daily travel to work?",
+      "hi": "किस काल्पनिक विलन का रोज़ काम पर आना-जाना सबसे समझदारी भरा था?"
+    },
+    {
+      "id": "toc-162",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Do a slow clap for an imaginary tiny achievement of mine.",
+      "hi": "मेरी काल्पनिक छोटी जीत पर धीमी ताली बजायो।"
+    },
+    {
+      "id": "toc-163",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would you name a cloud if it followed you to work?",
+      "hi": "बादल काम तक आए तो उसका नाम क्या?"
+    },
+    {
+      "id": "toc-164",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Sell me this cushion in a serious luxury-ad voice.",
+      "hi": "इस गद्दी को लग्ज़री विज्ञापन आवाज़ में बेचो।"
+    },
+    {
+      "id": "toc-165",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If yawns were taxed, how would you protest?",
+      "hi": "जम्हाई पर टैक्स हो तो विरोध कैसे करोगे?"
+    },
+    {
+      "id": "toc-166",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What time of day do you actually like your own company?",
+      "hi": "दिन के किस वक्त अपनी संगति अच्छी लगती है?"
+    },
+    {
+      "id": "toc-167",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me one small yes you said this week that mattered.",
+      "hi": "इस हफ़्ते की एक छोटी हाँ बताओ जिसका मतलब था।"
+    },
+    {
+      "id": "toc-168",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you put down first when you come home?",
+      "hi": "घर आकर पहले क्या रखते हो?"
+    },
+    {
+      "id": "toc-169",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Show me a note app line that is not a to-do, if you have one.",
+      "hi": "नोट ऐप की एक लाइन दिखाओ जो टू-डू न हो, अगर हो।"
+    },
+    {
+      "id": "toc-170",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Where do you go in your head in a lift with strangers?",
+      "hi": "अजनबी लिफ़्ट में दिमाग कहाँ जाता है?"
+    },
+    {
+      "id": "toc-171",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Name a smell that means the day is going okay.",
+      "hi": "एक खुशबू बताओ जिसका मतलब दिन ठीक चल रहा है।"
+    },
+    {
+      "id": "toc-172",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is a kindness you prefer to do quietly?",
+      "hi": "कौन सी दया चुपचाप करना पसंद है?"
+    },
+    {
+      "id": "toc-173",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Describe your ideal ten minutes of doing nothing.",
+      "hi": "कुछ न करने के दस आदर्श मिनट बताओ।"
+    },
+    {
+      "id": "toc-174",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Which of your habits is actually a form of care?",
+      "hi": "कौन सी आदत असल में देखभाल है?"
+    },
+    {
+      "id": "toc-175",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a place in this city that still feels like yours.",
+      "hi": "शहर की एक जगह बताओ जो अभी भी तुम्हारी लगे।"
+    },
+    {
+      "id": "toc-176",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you need after a good conversation, oddly?",
+      "hi": "अच्छी बात के बाद अजीब सा क्या चाहिए?"
+    },
+    {
+      "id": "toc-177",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Share one thing you are learning slowly on purpose.",
+      "hi": "एक बात बताओ जो जानबूझकर धीरे सीख रहे हो।"
+    },
+    {
+      "id": "toc-178",
+      "kind": "truth",
+      "category": "personal",
+      "en": "When do you feel most honest in a week?",
+      "hi": "हफ़्ते में कब सबसे ईमानदार लगते हो?"
+    },
+    {
+      "id": "toc-179",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Pick a color for this week and say why in one line.",
+      "hi": "इस हफ़्ते का रंग चुनो, एक लाइन में क्यों।"
+    },
+    {
+      "id": "toc-180",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What question do you ask yourself more than anyone else?",
+      "hi": "खुद से कौन सा सवाल सबसे ज़्यादा पूछते हो?"
+    },
+    {
+      "id": "toc-181",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What talent show would you enter just to be eliminated kindly?",
+      "hi": "किस टैलेंट शो में सिर्फ़ प्यार से बाहर होने जाओगे?"
+    },
+    {
+      "id": "toc-182",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime opening a very stubborn jar for twenty seconds.",
+      "hi": "बीस सेकंड बहुत ज़िद्दी जार खोलने का माइम।",
+      "durationSec": 30
+    },
+    {
+      "id": "toc-183",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which celebrity walk would you refuse to copy?",
+      "hi": "किस सेलिब्रिटी की चाल कॉपी न करोगे?"
+    },
+    {
+      "id": "toc-184",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Present the remote control as if it is a royal artifact.",
+      "hi": "रिमोट को शाही चीज़ जैसे पेश करो।"
+    },
+    {
+      "id": "toc-185",
+      "kind": "truth",
+      "category": "perform",
+      "en": "If you had a theme song for folding laundry, what genre?",
+      "hi": "कपड़े तह करने का थीम सॉन्ग कौन सा जॉनर?"
+    },
+    {
+      "id": "toc-186",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Act out waiting for a website that will never load.",
+      "hi": "कभी न खुलने वाली साइट का इंतज़ार एक्ट करो।"
+    },
+    {
+      "id": "toc-187",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What silent film title fits your morning?",
+      "hi": "तुम्हारी सुबह का साइलेंट फ़िल्म टाइटल क्या है?"
+    },
+    {
+      "id": "toc-188",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do a museum whisper about the nearest shoe.",
+      "hi": "सबसे पास जूते पर म्यूज़ियम फुसफुसाहट करो।"
+    },
+    {
+      "id": "toc-189",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Bow as if you just finished a very small concert.",
+      "hi": "बहुत छोटे कॉन्सर्ट के बाद जैसा झुको।"
+    },
+    {
+      "id": "toc-190",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime putting on a coat that is two sizes too proud.",
+      "hi": "दो साइज़ गमंड वाली कोट पहनने का माइम।"
+    },
+    {
+      "id": "toc-191",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Give a weather forecast using only hand gestures for fifteen seconds.",
+      "hi": "पंद्रह सेकंड सिर्फ़ हाथों से मौसम बताओ।"
+    },
+    {
+      "id": "toc-192",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Walk to the nearest wall like you are late for a train in a film.",
+      "hi": "फ़िल्म में ट्रेन लेट जैसे दीवार तक चलो।"
+    },
+    {
+      "id": "toc-193",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What song would you hum if you had to fill an awkward lift?",
+      "hi": "अजीब लिफ़्ट भरनी हो तो कौन सा गाना गुनगुनाओगे?"
+    },
+    {
+      "id": "toc-194",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When did someone believing you change a day?",
+      "hi": "किसी का यकीन करना कब दिन बदल गया?"
+    },
+    {
+      "id": "toc-195",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a small promise you kept to yourself this year.",
+      "hi": "इस साल खुद से निभाया छोटा वादा बताओ।"
+    },
+    {
+      "id": "toc-196",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What does being taken seriously feel like in your body?",
+      "hi": "गंभीरता से लिया जाना शरीर में कैसा लगता है?"
+    },
+    {
+      "id": "toc-197",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Name a quiet pride you rarely mention.",
+      "hi": "एक चुप गर्व बताओ जो कम कहते हो।"
+    },
+    {
+      "id": "toc-198",
+      "kind": "truth",
+      "category": "deep",
+      "en": "Who do you become kinder toward when you have slept?",
+      "hi": "नींद पूरी हो तो किस पर ज़्यादा दया आती है?"
+    },
+    {
+      "id": "toc-199",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Say one thing you unlearned that you are glad about.",
+      "hi": "एक ऐसी बात बताओ जो तुमने भुला दी और अच्छा हुआ कि भुला दी।"
+    },
+    {
+      "id": "toc-200",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What do you need in a hard week that is not advice?",
+      "hi": "कठिन हफ़्ते सलाह के अलावा क्या चाहिए?"
+    },
+    {
+      "id": "toc-201",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Share a hope that still feels a bit embarrassing.",
+      "hi": "एक उम्मीद बताओ जिसमें अभी भी थोड़ी शर्म है।"
+    },
+    {
+      "id": "toc-202",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When do you feel most at home in a conversation?",
+      "hi": "बात में कब सबसे घर जैसा लगता है?"
+    },
+    {
+      "id": "toc-203",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Thank a past version of you for one specific choice, out loud.",
+      "hi": "पुराने खुद को एक चुनाव के लिए ज़ोर से शुक्रिया।"
+    },
+    {
+      "id": "toc-204",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What story about strength are you ready to retire?",
+      "hi": "ताकत की कौन सी कहानी अब रिटायर करोगे?"
+    },
+    {
+      "id": "toc-205",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a boundary you learned the long way.",
+      "hi": "एक सीमा बताओ जो लंबी राह से आई।"
+    },
+    {
+      "id": "toc-206",
+      "kind": "truth",
+      "category": "word",
+      "en": "What word do you save for people you actually like?",
+      "hi": "सच में पसंद लोगों के लिए कौन सा शब्द बचाकर रखते हो?"
+    },
+    {
+      "id": "toc-207",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Describe water without using the words wet or cold.",
+      "hi": "गीला या ठंडा बिना पानी बताओ।"
+    },
+    {
+      "id": "toc-208",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which ordinary verb feels like care to you?",
+      "hi": "कौन सा साधारण क्रिया शब्द देखभाल जैसा है?"
+    },
+    {
+      "id": "toc-209",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Make a haiku that includes the word bus.",
+      "hi": "बस शब्द वाला हाइकू बनाओ।"
+    },
+    {
+      "id": "toc-210",
+      "kind": "truth",
+      "category": "word",
+      "en": "What would you name a tiny library in a staircase?",
+      "hi": "सीढ़ी की छोटी लाइब्रेरी का नाम क्या?"
+    },
+    {
+      "id": "toc-211",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Speak for ten seconds using only food words.",
+      "hi": "दस सेकंड सिर्फ़ खाने के शब्द बोलो।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-212",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which Hindi word do you like the mouth-feel of?",
+      "hi": "कौन सा हिंदी शब्द मुँह में अच्छा बैठता है?"
+    },
+    {
+      "id": "toc-213",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Give three rhymes for the word window.",
+      "hi": "विंडो के तीन तुक बताओ।"
+    },
+    {
+      "id": "toc-214",
+      "kind": "truth",
+      "category": "word",
+      "en": "What two-word shop name would you steal for a bakery of feelings?",
+      "hi": "भावों की बेकरी का दो-शब्द नाम क्या चुराओगे?"
+    },
+    {
+      "id": "toc-215",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Say red lorry yellow lorry twice, then your own twist once.",
+      "hi": "रेड लॉरी येलो लॉरी दो बार, फिर अपना ट्विस्ट एक बार।"
+    },
+    {
+      "id": "toc-216",
+      "kind": "truth",
+      "category": "physical",
+      "en": "How does your body tell you it is actually done for the day?",
+      "hi": "शरीर कैसे बताता है दिन खत्म हो गया?"
+    },
+    {
+      "id": "toc-217",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Stretch both arms up and sigh once, properly.",
+      "hi": "दोनों बाँहें ऊपर करो और एक ठीक साँस छोड़ो।"
+    },
+    {
+      "id": "toc-218",
+      "kind": "truth",
+      "category": "physical",
+      "en": "Are you a heat-pack person or a walk-it-off person?",
+      "hi": "गरमी सेक वाले हो या चलकर ठीक वाले?"
+    },
+    {
+      "id": "toc-219",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Roll your wrists slowly ten times.",
+      "hi": "कलाई दस बार धीमे घुमाओ।"
+    },
+    {
+      "id": "toc-220",
+      "kind": "truth",
+      "category": "physical",
+      "en": "What posture do you catch yourself in when you are thinking?",
+      "hi": "सोचते हुए कौन सी मुद्रा पकड़ में आती है?"
+    },
+    {
+      "id": "toc-221",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Stand up, sit down, stand up, as if it is a tiny ceremony.",
+      "hi": "खड़े बैठो खड़े, छोटी रस्म जैसे।"
+    },
+    {
+      "id": "toc-222",
+      "kind": "truth",
+      "category": "physical",
+      "en": "When does your energy usually lie to you?",
+      "hi": "एनर्जी कब झूठ बोलती है?"
+    },
+    {
+      "id": "toc-223",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Hold a gentle neck stretch to each side for five seconds.",
+      "hi": "गरदन दोनों तरफ़ पाँच सेकंड हल्के खींचो।"
+    },
+    {
+      "id": "toc-224",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Shake out your hands as if they fell asleep.",
+      "hi": "हाथ ऐसे झटको जैसे सो गए हों।"
+    },
+    {
+      "id": "toc-225",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who would you trust with a plant, not a secret?",
+      "hi": "राज़ नहीं, पौधा किसे सौंपोगे?"
+    },
+    {
+      "id": "toc-226",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Send a two-word check-in to someone you have been meaning to.",
+      "hi": "जिसको मैसेज सोचा था उसे दो शब्द चेक-इन भेजो।"
+    },
+    {
+      "id": "toc-227",
+      "kind": "truth",
+      "category": "social",
+      "en": "What do you do in a group when you need air?",
+      "hi": "ग्रुप में हवा चाहिए तो क्या करते हो?"
+    },
+    {
+      "id": "toc-228",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Write a one-line compliment you could leave on a friend voice note later.",
+      "hi": "दोस्त के वॉइस नोट पर बाद में छोड़ने लायक एक लाइन तारीफ़ लिखो।"
+    },
+    {
+      "id": "toc-229",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who taught you how to leave a party without a speech?",
+      "hi": "पार्टी बिना भाषण छोड़े जाना किसने सिखाया?"
+    },
+    {
+      "id": "toc-230",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Compliment the way I wait, out loud, in one sentence.",
+      "hi": "मैं कैसे इंतज़ार करता हूँ उसकी तारीफ़ एक वाक्य में।"
+    },
+    {
+      "id": "toc-231",
+      "kind": "truth",
+      "category": "social",
+      "en": "What is your honest role in a group photo?",
+      "hi": "ग्रुप फ़ोटो में तुम्हारी ईमानदार भूमिका क्या है?"
+    },
+    {
+      "id": "toc-232",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Greet the nearest object as if it is a neighbor you like.",
+      "hi": "सबसे पास चीज़ को पसंद पड़ोसी जैसे नमस्ते कहो।"
+    },
+    {
+      "id": "toc-233",
+      "kind": "truth",
+      "category": "past",
+      "en": "What school supply still feels powerful to you?",
+      "hi": "कौन सा स्कूल सामान अभी भी ताकतवर लगता है?"
+    },
+    {
+      "id": "toc-234",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Tell a two-sentence story about a bus or train from years ago.",
+      "hi": "सालों पहले बस या ट्रेन की दो वाक्य कहानी।"
+    },
+    {
+      "id": "toc-235",
+      "kind": "truth",
+      "category": "past",
+      "en": "Which old trend should stay in the past, besides fashion?",
+      "hi": "फ़ैशन छोड़ कौन सा पुराना ट्रेंड भूत में रहे?"
+    },
+    {
+      "id": "toc-236",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Name a cartoon or show you defended too hard as a kid.",
+      "hi": "बचपन में किस कार्टून या शो की ज़्यादा रक्षा की।"
+    },
+    {
+      "id": "toc-237",
+      "kind": "truth",
+      "category": "past",
+      "en": "What did you think money smelled like when you were little?",
+      "hi": "बचपन में पैसे की खुशबू क्या सोची थी?"
+    },
+    {
+      "id": "toc-238",
+      "kind": "truth",
+      "category": "play",
+      "en": "If we scored points for ordinary kindness, what is worth ten?",
+      "hi": "साधारण दया पर अंक हों तो दस अंक किस पर?"
+    },
+    {
+      "id": "toc-239",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Play I spy with only shapes, not colors, one round.",
+      "hi": "रंग नहीं आकार से आई स्पाई एक राउंड।"
+    },
+    {
+      "id": "toc-240",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Invent a two-rule game using only this cushion or pillow.",
+      "hi": "इस गद्दी से दो नियम का खेल बनाओ।"
+    },
+    {
+      "id": "toc-241",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would a very honest fridge magnet say about you?",
+      "hi": "ईमानदार फ्रिज मैग्नेट तुम्हारे बारे में क्या लिखे?"
+    },
+    {
+      "id": "toc-242",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Narrate tying your shoelace as if it is a heist.",
+      "hi": "फीता बाँधना हेइस्ट जैसे सुनाओ।"
+    },
+    {
+      "id": "toc-243",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which vegetable has the most main-character energy?",
+      "hi": "किस सब्ज़ी में सबसे ज़्यादा हीरो वाला ऊर्जा है?"
+    },
+    {
+      "id": "toc-244",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Walk as if you are late but trying to look calm, ten steps.",
+      "hi": "लेट हो पर शांत दिखो जैसे दस कदम।"
+    },
+    {
+      "id": "toc-245",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would you outlaw in group selfies?",
+      "hi": "ग्रुप सेल्फ़ी में क्या अवैध घोषित करोगे?"
+    },
+    {
+      "id": "toc-246",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Give a two-sentence infomercial for blinking.",
+      "hi": "पलक झपकाने का दो वाक्य इन्फ़ोमर्शियल।"
+    },
+    {
+      "id": "toc-247",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If your to-do list could sigh, what would it say first?",
+      "hi": "टू-डू लिस्ट साँस छोड़े तो पहले क्या कहे?"
+    },
+    {
+      "id": "toc-248",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Imitate a printer that has given up politely.",
+      "hi": "शिष्ट हारा हुआ प्रिंटर बनो।"
+    },
+    {
+      "id": "toc-249",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What snack would betray you in a court of law?",
+      "hi": "अदालत में कौन सा स्नैक गवाही देकर धोखा दे?"
+    },
+    {
+      "id": "toc-250",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Describe this light switch as a minor celebrity.",
+      "hi": "इस स्विच को छोटे सेलिब्रिटी जैसे बताओ।"
+    },
+    {
+      "id": "toc-251",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which chore would you make an Olympic event?",
+      "hi": "कौन सा काम ओलंपिक इवेंट बनाओगे?"
+    },
+    {
+      "id": "toc-252",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Clap once for each object you can see that is blue, max ten.",
+      "hi": "नीली चीज़ जितनी दिखें ताली, ज़्यादा से ज़्यादा दस।"
+    },
+    {
+      "id": "toc-253",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your shadow complain about in a union meeting?",
+      "hi": "परछाईं यूनियन मीटिंग में किस बात की शिकायत करे?"
+    },
+    {
+      "id": "toc-254",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Sell me silence as if it is a limited product.",
+      "hi": "खामोशी को लिमिटेड प्रॉडक्ट जैसे बेचो।"
+    },
+    {
+      "id": "toc-255",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If Mondays had a mascot, what animal would you fire?",
+      "hi": "सोमवार का मस्कॉट हो तो किस जानवर को निकालोगे?"
+    },
+    {
+      "id": "toc-256",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What tiny ritual starts your day whether you admit it or not?",
+      "hi": "दिन की छोटी रस्म क्या है चाहे मानो या न मानो?"
+    },
+    {
+      "id": "toc-257",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me one kind thing you did that nobody saw.",
+      "hi": "एक दया बताओ जो किसी ने नहीं देखी।"
+    },
+    {
+      "id": "toc-258",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Where do you put worries when you need both hands?",
+      "hi": "दोनों हाथ चाहिए हों तो चिंता कहाँ रखते हो?"
+    },
+    {
+      "id": "toc-259",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Name a sound that means you can relax a little.",
+      "hi": "एक आवाज़ बताओ जिसका मतलब थोड़ा आराम।"
+    },
+    {
+      "id": "toc-260",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you collect without meaning to?",
+      "hi": "बिना मतलब क्या इकट्ठा हो जाता है?"
+    },
+    {
+      "id": "toc-261",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Describe a perfect ordinary lunch in three words then one extra.",
+      "hi": "आदर्श साधारण लंच तीन शब्द फिर एक और।"
+    },
+    {
+      "id": "toc-262",
+      "kind": "truth",
+      "category": "personal",
+      "en": "When do you feel most like a guest in your own week?",
+      "hi": "हफ़्ते में कब अपने मेहमान जैसे लगते हो?"
+    },
+    {
+      "id": "toc-263",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Share a small win from yesterday, even if it is sleep.",
+      "hi": "कल की छोटी जीत बताओ, नींद भी चलती है।"
+    },
+    {
+      "id": "toc-264",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Which of your silences is the friendly kind?",
+      "hi": "कौन सी खामोशी दोस्ताना वाली है?"
+    },
+    {
+      "id": "toc-265",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a street or corner that still feels like a pause.",
+      "hi": "एक गली या कोना बताओ जो अभी भी पॉज़ लगे।"
+    },
+    {
+      "id": "toc-266",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you protect in conversations without naming it?",
+      "hi": "बात में बिना नाम लिए क्या बचाते हो?"
+    },
+    {
+      "id": "toc-267",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Pick an object you would save from a silly flood in this room.",
+      "hi": "मज़ाकिया बाढ़ में इस कमरे से क्या बचाओगे।"
+    },
+    {
+      "id": "toc-268",
+      "kind": "truth",
+      "category": "personal",
+      "en": "How do you know you actually listened to someone?",
+      "hi": "कैसे पता चलता है सच में सुना?"
+    },
+    {
+      "id": "toc-269",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Say one thing you want more of that is not money.",
+      "hi": "पैसे नहीं, और क्या ज़्यादा चाहिए एक बात।"
+    },
+    {
+      "id": "toc-270",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What question would you like at the end of a long day?",
+      "hi": "लंबे दिन के आख़िर कौन सा सवाल अच्छा लगे?"
+    },
+    {
+      "id": "toc-271",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What awards show would you host just to leave early?",
+      "hi": "किस अवार्ड शो की मेज़बानी सिर्फ़ जल्दी निकलने के लिए?"
+    },
+    {
+      "id": "toc-272",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime charging a phone with great ceremony.",
+      "hi": "फ़ोन चार्ज करना बड़ी रस्म जैसे माइम करो।"
+    },
+    {
+      "id": "toc-273",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which dance would you do only if the lights were off?",
+      "hi": "कौन सा डांस तुम सिर्फ़ तभी करोगे जब लाइट बंद हो?"
+    },
+    {
+      "id": "toc-274",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Introduce this cup as a visiting diplomat.",
+      "hi": "इस कप को मेहमान राजनयिक जैसे पेश करो।"
+    },
+    {
+      "id": "toc-275",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What genre is your walk when you are carrying too much?",
+      "hi": "ज़्यादा सामान उठाए चाल कौन सा जॉनर है?"
+    },
+    {
+      "id": "toc-276",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Act out losing a pen and finding it in the same place.",
+      "hi": "पेन खोना और उसी जगह मिलना एक्ट करो।"
+    },
+    {
+      "id": "toc-277",
+      "kind": "truth",
+      "category": "perform",
+      "en": "If your yawn was a short film, what is the title?",
+      "hi": "जम्हाई छोटी फ़िल्म हो तो टाइटल क्या?"
+    },
+    {
+      "id": "toc-278",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do a nature-documentary whisper about the nearest cable.",
+      "hi": "सबसे पास तार पर नेचर डॉक्यूमेंट्री फुसफुसाहट।"
+    },
+    {
+      "id": "toc-279",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Take a tiny bow after pretending to finish a puzzle.",
+      "hi": "पहेली खत्म करने का नाटक कर झुको।"
+    },
+    {
+      "id": "toc-280",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime putting on sunglasses indoors for no reason.",
+      "hi": "बिना वजह घर में चश्मा लगाने का माइम।"
+    },
+    {
+      "id": "toc-281",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Give a silent cheer as if a kettle just won an award.",
+      "hi": "केतली ने अवार्ड जीता हो जैसे चुप ताली।"
+    },
+    {
+      "id": "toc-282",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What song would you assign to waiting in a queue?",
+      "hi": "लाइन में इंतज़ार का गाना क्या होता?"
+    },
+    {
+      "id": "toc-283",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which famous walk would you use to fetch water?",
+      "hi": "पानी लेने कौन सी मशहूर चाल?"
+    },
+    {
+      "id": "toc-284",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When did a small yes from someone change your week?",
+      "hi": "किसी की छोटी हाँ ने हफ़्ता कब बदला?"
+    },
+    {
+      "id": "toc-285",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a quiet thing you are still practicing.",
+      "hi": "एक चुप बात बताओ जो अभी भी प्रैक्टिस में है।"
+    },
+    {
+      "id": "toc-286",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What does enough look like on an ordinary Tuesday?",
+      "hi": "साधारण मंगलवार पर काफ़ी कैसा दिखता है?"
+    },
+    {
+      "id": "toc-287",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Name a person whose patience you borrowed once.",
+      "hi": "जिसका सब्र एक बार उधार लिया उनका नाम।"
+    },
+    {
+      "id": "toc-288",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When do you feel allowed to take up space in a room?",
+      "hi": "कमरे में जगह लेने की इजाज़त कब लगती है?"
+    },
+    {
+      "id": "toc-289",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Say one belief you replaced with a kinder one.",
+      "hi": "एक यकीन बताओ जो बेहतर से बदला।"
+    },
+    {
+      "id": "toc-290",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What do you need after being brave that is not applause?",
+      "hi": "हिम्मत बाद ताली के अलावा क्या चाहिए?"
+    },
+    {
+      "id": "toc-291",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Share a hope that fits in one breath.",
+      "hi": "एक साँस में समा जाए ऐसी उम्मीद बताओ।"
+    },
+    {
+      "id": "toc-292",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When does honesty feel like rest to you?",
+      "hi": "ईमानदारी कब आराम जैसी लगती है?"
+    },
+    {
+      "id": "toc-293",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Thank the part of you that showed up today, out loud.",
+      "hi": "आज आए अपने हिस्से को ज़ोर से शुक्रिया।"
+    },
+    {
+      "id": "toc-294",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What old armor are you ready to leave at the door?",
+      "hi": "कौन सी पुरानी कवच दरवाज़े पर छोड़ोगे?"
+    },
+    {
+      "id": "toc-295",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a lesson that arrived without a big speech.",
+      "hi": "एक सबक बताओ जो बिना बड़े भाषण आया।"
+    },
+    {
+      "id": "toc-296",
+      "kind": "truth",
+      "category": "word",
+      "en": "What word do you use when you mean I am trying?",
+      "hi": "कोशिश है इसके लिए कौन सा शब्द बोलते हो?"
+    },
+    {
+      "id": "toc-297",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Describe a door without using open or close.",
+      "hi": "खुला या बंद बिना दरवाज़ा बताओ।"
+    },
+    {
+      "id": "toc-298",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which ordinary noun feels lucky in your mouth?",
+      "hi": "कौन सा साधारण संज्ञा मुँह में किस्मत जैसा है?"
+    },
+    {
+      "id": "toc-299",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Make two lines that both end with the word rain.",
+      "hi": "दो लाइनें दोनों बारिश पर खत्म हों।"
+    },
+    {
+      "id": "toc-300",
+      "kind": "truth",
+      "category": "word",
+      "en": "What would you name a tiny ferry that only carries secrets?",
+      "hi": "राज़ ढोने वाली छोटी नाव का नाम क्या?"
+    },
+    {
+      "id": "toc-301",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Speak ten seconds in only questions about this room.",
+      "hi": "इस कमरे पर दस सेकंड सिर्फ़ सवाल।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-302",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which English word do you type and then delete often?",
+      "hi": "कौन सा अंग्रेज़ी शब्द टाइप कर मिटाते हो?"
+    },
+    {
+      "id": "toc-303",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Give three rhymes for the word kettle.",
+      "hi": "'केटल' शब्द के साथ तुक मिलाने वाले तीन शब्द बताओ।"
+    },
+    {
+      "id": "toc-304",
+      "kind": "truth",
+      "category": "word",
+      "en": "What two-word cafe name would fit a rainy platform?",
+      "hi": "बरसाती प्लेटफ़ॉर्म वाले कैफ़े का दो-शब्द नाम?"
+    },
+    {
+      "id": "toc-305",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Say unique New York twice slowly, then once fast.",
+      "hi": "यूनिक न्यू यॉर्क दो बार धीमे, एक तेज़।"
+    },
+    {
+      "id": "toc-306",
+      "kind": "truth",
+      "category": "physical",
+      "en": "How do your shoulders announce that you are done pretending?",
+      "hi": "तुम्हारे कंधे कैसे बता देते हैं कि अब नाटक करना बंद?"
+    },
+    {
+      "id": "toc-307",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Drop your shoulders on purpose and keep them there five seconds.",
+      "hi": "कंधे जानबूझकर गिराकर पाँच सेकंड रखो।"
+    },
+    {
+      "id": "toc-308",
+      "kind": "truth",
+      "category": "physical",
+      "en": "Are you a stairs person or a wait-for-the-lift person when tired?",
+      "hi": "थके हुए हो तो तुम सीढ़ी चढ़ते हो या लिफ़्ट का इंतज़ार करते हो?"
+    },
+    {
+      "id": "toc-309",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Open and close your hands slowly ten times.",
+      "hi": "हाथ दस बार धीमे खोलो बंद करो।"
+    },
+    {
+      "id": "toc-310",
+      "kind": "truth",
+      "category": "physical",
+      "en": "What tiny stretch do you steal in public without naming it?",
+      "hi": "पब्लिक में कौन सा छोटा स्ट्रेच चुपके करते हो?"
+    },
+    {
+      "id": "toc-311",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Stand on your heels then toes, five times, slowly.",
+      "hi": "एड़ी फिर पंजे पाँच बार धीमे।"
+    },
+    {
+      "id": "toc-312",
+      "kind": "truth",
+      "category": "physical",
+      "en": "When does sitting still feel like work?",
+      "hi": "बैठे रहना कब काम जैसा लगे?"
+    },
+    {
+      "id": "toc-313",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Roll your shoulders back four times as if resetting.",
+      "hi": "कंधे पीछे चार बार रीसेट जैसे।"
+    },
+    {
+      "id": "toc-314",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who would you send a postcard with no news, just weather?",
+      "hi": "बिना खबर सिर्फ़ मौसम वाला पोस्टकार्ड किसे?"
+    },
+    {
+      "id": "toc-315",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Send a weather-only message to someone who would get it.",
+      "hi": "मौसम-मात्र मैसेज किसी को भेजो जो समझे।"
+    },
+    {
+      "id": "toc-316",
+      "kind": "truth",
+      "category": "social",
+      "en": "What do you do with your face in a crowded lift?",
+      "hi": "भीड़ लिफ़्ट में चेहरे का क्या करते हो?"
+    },
+    {
+      "id": "toc-317",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Write a one-line thank you you could actually mean later.",
+      "hi": "एक लाइन शुक्रिया लिखो जो बाद में सच लगे।"
+    },
+    {
+      "id": "toc-318",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who taught you how to share a silence without filling it?",
+      "hi": "खामोशी बिना भरे बाँटना किसने सिखाया?"
+    },
+    {
+      "id": "toc-319",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Compliment how I entered this conversation, one sentence.",
+      "hi": "मैं बात में कैसे घुसा उसकी तारीफ़ एक वाक्य।"
+    },
+    {
+      "id": "toc-320",
+      "kind": "truth",
+      "category": "social",
+      "en": "What is your honest job in a group that is deciding where to eat?",
+      "hi": "खाना कहाँ हो ग्रुप में तुम्हारी ईमानदार भूमिका?"
+    },
+    {
+      "id": "toc-321",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Wave at a plant or a chair as if it waited for you.",
+      "hi": "पौधे या कुर्सी को जैसे इंतज़ार किया हो हाथ हिलाओ।"
+    },
+    {
+      "id": "toc-322",
+      "kind": "truth",
+      "category": "past",
+      "en": "What childhood game still lives in your hands?",
+      "hi": "कौन सा बचपन खेल अभी भी हाथों में है?"
+    },
+    {
+      "id": "toc-323",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Tell a two-sentence story about a homework excuse.",
+      "hi": "होमवर्क बहाने की दो वाक्य कहानी।"
+    },
+    {
+      "id": "toc-324",
+      "kind": "truth",
+      "category": "past",
+      "en": "Which old gadget should have stayed forever?",
+      "hi": "कौन सा पुराना गैजेट हमेशा रहता?"
+    },
+    {
+      "id": "toc-325",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Name a school subject you still defend at parties.",
+      "hi": "पार्टी में अभी भी किस विषय की रक्षा करते हो।"
+    },
+    {
+      "id": "toc-326",
+      "kind": "truth",
+      "category": "past",
+      "en": "What did you think offices smelled like before you saw one?",
+      "hi": "ऑफ़िस देखने से पहले खुशबू क्या सोची थी?"
+    },
+    {
+      "id": "toc-327",
+      "kind": "truth",
+      "category": "play",
+      "en": "If boredom was a sport, what is a legal move?",
+      "hi": "बोरियत खेल हो तो कानूनी चाल क्या है?"
+    },
+    {
+      "id": "toc-328",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Play one round of categories: name three soft things in this room.",
+      "hi": "एक राउंड: कमरे की तीन नरम चीज़ें नाम लो।"
+    },
+    {
+      "id": "toc-329",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Make a two-rule race using only standing up and sitting down.",
+      "hi": "खड़े बैठने से दो नियम की रेस बनाओ।"
+    },
+    {
+      "id": "toc-330",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Invent a point system for pouring water neatly.",
+      "hi": "पानी साफ़ उंडेलने के अंक नियम बनाओ।"
+    },
+    {
+      "id": "toc-331",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your house keys gossip about at night?",
+      "hi": "घर की चाबियाँ रात को क्या गपशप करें?"
+    },
+    {
+      "id": "toc-332",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Announce sitting down as if it is a historic landing.",
+      "hi": "बैठना ऐतिहासिक लैंडिंग जैसे घोषित करो।"
+    },
+    {
+      "id": "toc-333",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which condiment has the most chaotic personality?",
+      "hi": "किस चटनी में सबसे ज़्यादा हंगामा व्यक्तित्व है?"
+    },
+    {
+      "id": "toc-334",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Walk as if you are on a very serious red carpet, five steps.",
+      "hi": "बहुत गंभीर रेड कार्पेट पाँच कदम।"
+    },
+    {
+      "id": "toc-335",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would you ban from group chats if you were mayor?",
+      "hi": "ग्रुप चैट से मेयर होकर क्या बैन करोगे?"
+    },
+    {
+      "id": "toc-336",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Give a movie-trailer voice to boiling water.",
+      "hi": "पानी उबलने को ट्रेलर आवाज़ दो।"
+    },
+    {
+      "id": "toc-337",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If your alarm clock could sue you, for what?",
+      "hi": "अलार्म घड़ी मुकदमा करे तो किस बात पर?"
+    },
+    {
+      "id": "toc-338",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Imitate a bag that is trying not to spill.",
+      "hi": "गिरने से बचता बैग बनो।"
+    },
+    {
+      "id": "toc-339",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What fruit would you elect as class monitor?",
+      "hi": "किस फल को क्लास मॉनिटर चुनोगे?"
+    },
+    {
+      "id": "toc-340",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Describe the ceiling as if it is a tourist attraction.",
+      "hi": "इस छत का ऐसे वर्णन करो जैसे वो कोई मशहूर पर्यटन स्थल हो।"
+    },
+    {
+      "id": "toc-341",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which everyday sound deserves a standing ovation?",
+      "hi": "कौन सी रोज़ की आवाज़ पर खड़े ताली?"
+    },
+    {
+      "id": "toc-342",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Do a tiny drumroll on your knees then reveal nothing.",
+      "hi": "घुटनों पर ड्रमरोल फिर कुछ मत दिखाओ।"
+    },
+    {
+      "id": "toc-343",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your umbrella say about your commitment issues?",
+      "hi": "छाता तुम्हारे कमिटमेंट पर क्या कहे?"
+    },
+    {
+      "id": "toc-344",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Sell me this wall as premium quiet.",
+      "hi": "इस दीवार को प्रीमियम शांति जैसे बेचो।"
+    },
+    {
+      "id": "toc-345",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If Fridays had a dress code, what would you ignore?",
+      "hi": "शुक्रवार ड्रेस कोड हो तो क्या इग्नोर करोगे?"
+    },
+    {
+      "id": "toc-346",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you do with extra gentleness when nobody needs it?",
+      "hi": "अतिरिक्त नर्मी किसी को न चाहिए तो क्या करते हो?"
+    },
+    {
+      "id": "toc-347",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a small comfort you built for yourself.",
+      "hi": "खुद के लिए बनाई छोटी राहत बताओ।"
+    },
+    {
+      "id": "toc-348",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Where does your attention go when you are actually safe?",
+      "hi": "सच में सुरक्षित हो तो ध्यान कहाँ जाता है?"
+    },
+    {
+      "id": "toc-349",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Name a texture that means the day can end now.",
+      "hi": "एक स्पर्श बताओ जिसका मतलब दिन खत्म हो सकता है।"
+    },
+    {
+      "id": "toc-350",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you repair first, a plan or a mood?",
+      "hi": "पहले क्या ठीक करते हो, प्लान या मूड?"
+    },
+    {
+      "id": "toc-351",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Describe your current energy as a kind of traffic.",
+      "hi": "अभी की एनर्जी ट्रैफ़िक जैसी बताओ।"
+    },
+    {
+      "id": "toc-352",
+      "kind": "truth",
+      "category": "personal",
+      "en": "When do you feel most like a person, not a role?",
+      "hi": "भूमिका नहीं इंसान कब लगते हो?"
+    },
+    {
+      "id": "toc-353",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Share one thing you did slowly today on purpose.",
+      "hi": "आज जानबूझकर धीरे की एक बात।"
+    },
+    {
+      "id": "toc-354",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Which of your pauses is the brave kind?",
+      "hi": "कौन सा पॉज़ हिम्मत वाला है?"
+    },
+    {
+      "id": "toc-355",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a window you like for no good reason.",
+      "hi": "बिना वजह पसंद खिड़की बताओ।"
+    },
+    {
+      "id": "toc-356",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you keep private because it is still tender?",
+      "hi": "क्या प्राइवेट रखते हो क्योंकि अभी नरम है?"
+    },
+    {
+      "id": "toc-357",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Pick a sound in this room and say what memory it is not.",
+      "hi": "कमरे की एक आवाज़ चुनो, वो याद क्या नहीं है।"
+    },
+    {
+      "id": "toc-358",
+      "kind": "truth",
+      "category": "personal",
+      "en": "How do you know a conversation fed you?",
+      "hi": "बात ने खिलाया ये कैसे पता?"
+    },
+    {
+      "id": "toc-359",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Say one thing you want less of that is not work.",
+      "hi": "काम नहीं, क्या कम चाहिए एक बात।"
+    },
+    {
+      "id": "toc-360",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What question would you like at the start of a week?",
+      "hi": "हफ़्ते की शुरुआत कौन सा सवाल?"
+    },
+    {
+      "id": "toc-361",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What talent would you fake for one round of a gameshow?",
+      "hi": "गेम शो के एक राउंड कौन सी टैलेंट नकली?"
+    },
+    {
+      "id": "toc-362",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime unlocking a door with the wrong keys, dramatically.",
+      "hi": "ग़लत चाभी से ताला नाटकीय माइम।"
+    },
+    {
+      "id": "toc-363",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which walk from a film would you never attempt in public?",
+      "hi": "पब्लिक में कौन सी फ़िल्मी चाल न आज़माओगे?"
+    },
+    {
+      "id": "toc-364",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Present this charger as a relic from a kinder century.",
+      "hi": "यह चार्जर बेहतर सदी का अवशेष जैसे पेश करो।"
+    },
+    {
+      "id": "toc-365",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What genre is your typing when you are annoyed?",
+      "hi": "चिढ़ में टाइपिंग कौन सा जॉनर?"
+    },
+    {
+      "id": "toc-366",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Act out waiting for toast that is taking personally long.",
+      "hi": "टोस्ट का निजी तौर पर लंबा इंतज़ार एक्ट।"
+    },
+    {
+      "id": "toc-367",
+      "kind": "truth",
+      "category": "perform",
+      "en": "If your stretch was a dance style, what would critics call it?",
+      "hi": "स्ट्रेच डांस स्टाइल हो तो आलोचक क्या कहें?"
+    },
+    {
+      "id": "toc-368",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do a sports-whisper about the nearest bottle.",
+      "hi": "सबसे पास बोतल पर स्पोर्ट्स फुसफुसाहट।"
+    },
+    {
+      "id": "toc-369",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Bow to the light switch as if it granted a wish.",
+      "hi": "स्विच को जैसे ख्वाहिश पूरी की झुको।"
+    },
+    {
+      "id": "toc-370",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime folding a map that will not stay folded.",
+      "hi": "न तह होने वाला नक्शा तह करने का माइम।"
+    },
+    {
+      "id": "toc-371",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Give a silent standing ovation to the nearest chair.",
+      "hi": "सबसे पास कुर्सी को चुप खड़ी ताली।"
+    },
+    {
+      "id": "toc-372",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What music would you hum while staring at your palm?",
+      "hi": "हथेली घूरते कौन सा गाना गुनगुनाओगे?"
+    },
+    {
+      "id": "toc-373",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which book would you pretend to balance on your head?",
+      "hi": "सिर पर कौन सी किताब का नाटक करोगे?"
+    },
+    {
+      "id": "toc-374",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When did being believed feel like a full meal?",
+      "hi": "यकीन किया जाना कब पूरा खाना लगा?"
+    },
+    {
+      "id": "toc-375",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a small courage you spent this month.",
+      "hi": "इस महीने खर्च की छोटी हिम्मत बताओ।"
+    },
+    {
+      "id": "toc-376",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What does being chosen kindly look like, not loudly?",
+      "hi": "प्यार से चुना जाना ज़ोर से नहीं, कैसा दिखता है?"
+    },
+    {
+      "id": "toc-377",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Name a habit that is actually how you say sorry.",
+      "hi": "एक आदत बताओ जो असल में माफ़ी है।"
+    },
+    {
+      "id": "toc-378",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When do you feel most permitted to rest without earning it?",
+      "hi": "बिना कमाए आराम की इजाज़त कब लगती है?"
+    },
+    {
+      "id": "toc-379",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Say one thing you forgave yourself for, briefly.",
+      "hi": "खुद को माफ़ की एक बात संक्षेप में।"
+    },
+    {
+      "id": "toc-380",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What do you need in joy that people forget to give?",
+      "hi": "खुशी में लोग क्या देना भूल जाते हैं?"
+    },
+    {
+      "id": "toc-381",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Share a hope that is allowed to be unfinished.",
+      "hi": "अधूरी रहने लायक उम्मीद बताओ।"
+    },
+    {
+      "id": "toc-382",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When does asking for help feel like respect, not debt?",
+      "hi": "मदद माँगना कर्ज़ नहीं इज़्ज़त कब लगे?"
+    },
+    {
+      "id": "toc-383",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Thank your patience out loud for one specific wait.",
+      "hi": "एक इंतज़ार के लिए सब्र को ज़ोर से शुक्रिया।"
+    },
+    {
+      "id": "toc-384",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What story about being fine are you ready to complicate?",
+      "hi": "ठीक हूँ वाली कौन सी कहानी अब उलझाओगे?"
+    },
+    {
+      "id": "toc-385",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a kindness you received that still surprises you.",
+      "hi": "एक दया बताओ जो अभी भी हैरान करे।"
+    },
+    {
+      "id": "toc-386",
+      "kind": "truth",
+      "category": "word",
+      "en": "What word do you reach for when you mean I heard you?",
+      "hi": "सुन लिया इसके लिए कौन सा शब्द?"
+    },
+    {
+      "id": "toc-387",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Describe a window without using glass or outside.",
+      "hi": "काँच या बाहर बिना खिड़की बताओ।"
+    },
+    {
+      "id": "toc-388",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which ordinary adjective feels like a hug?",
+      "hi": "कौन सा साधारण विशेषण हग जैसा है?"
+    },
+    {
+      "id": "toc-389",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Make two lines that both include the word pocket.",
+      "hi": "दो लाइनें दोनों में पॉकेट हो।"
+    },
+    {
+      "id": "toc-390",
+      "kind": "truth",
+      "category": "word",
+      "en": "What would you name a night bus that only runs when it rains?",
+      "hi": "बारिश में चलने वाली रात बस का नाम?"
+    },
+    {
+      "id": "toc-391",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Speak ten seconds using only the words you see on nearby objects.",
+      "hi": "पास चीज़ों के शब्द से दस सेकंड बोलो।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-392",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which Hindi word would you keep if you could keep only five?",
+      "hi": "पाँच हिंदी शब्द रखो तो कौन सा ज़रूर?"
+    },
+    {
+      "id": "toc-393",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Give three rhymes for the word button.",
+      "hi": "'बटन' शब्द के साथ तुक मिलाने वाले तीन शब्द बताओ।"
+    },
+    {
+      "id": "toc-394",
+      "kind": "truth",
+      "category": "word",
+      "en": "What two-word stall name would you give a seller of pauses?",
+      "hi": "पॉज़ बेचने वाले ठेले का दो-शब्द नाम?"
+    },
+    {
+      "id": "toc-395",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Say she sells seashells once slowly, once like you are late.",
+      "hi": "शी सेल्स सीशेल्स एक धीमे, एक जैसे लेट हो।"
+    },
+    {
+      "id": "toc-396",
+      "kind": "truth",
+      "category": "physical",
+      "en": "How do your feet vote at the end of a long standing day?",
+      "hi": "लंबे खड़े दिन पैर कैसे वोट करते हैं?"
+    },
+    {
+      "id": "toc-397",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Wiggle your toes inside your shoes or on the floor, ten seconds.",
+      "hi": "दस सेकंड तक पैर की उँगलियाँ हिलाओ, जूतों के अंदर या फ़र्श पर।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-398",
+      "kind": "truth",
+      "category": "physical",
+      "en": "Are you a sit-near-the-fan person or a window person?",
+      "hi": "तुम पंखे के पास बैठने वाले हो या खिड़की के पास?"
+    },
+    {
+      "id": "toc-399",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Turn your head slowly as if watching a tennis ball, four times.",
+      "hi": "टेनिस की गेंद देखने जैसे धीरे-धीरे चार बार सिर इधर-उधर घुमाओ।"
+    },
+    {
+      "id": "toc-400",
+      "kind": "truth",
+      "category": "physical",
+      "en": "What tiny movement do you do when a thought finally lands?",
+      "hi": "ख्याल बैठे तो कौन सा छोटा हिलना?"
+    },
+    {
+      "id": "toc-401",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Reach for the sky then fold forward gently, once.",
+      "hi": "आकाश छूओ फिर धीमे आगे झुको एक बार।"
+    },
+    {
+      "id": "toc-402",
+      "kind": "truth",
+      "category": "physical",
+      "en": "When does walking start to feel like thinking?",
+      "hi": "चलना कब सोचने जैसा लगने लगता है?"
+    },
+    {
+      "id": "toc-403",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Shake one leg then the other as if waking them.",
+      "hi": "एक टाँग फिर दूसरी जगाते झटको।"
+    },
+    {
+      "id": "toc-404",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who would you sit next to on a long bus without talking?",
+      "hi": "लंबी बस में बिना बात किसके पास बैठोगे?"
+    },
+    {
+      "id": "toc-405",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Send a one-line I thought of you that is not heavy.",
+      "hi": "एक लाइन याद आए जो भारी न हो भेजो।"
+    },
+    {
+      "id": "toc-406",
+      "kind": "truth",
+      "category": "social",
+      "en": "What do you do with your hands in a circle of new people?",
+      "hi": "नए लोगों के घेरे में हाथों का क्या करते हो?"
+    },
+    {
+      "id": "toc-407",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Write a two-word toast you could give a friend later.",
+      "hi": "दोस्त को बाद में देने लायक दो शब्द टोस्ट लिखो।"
+    },
+    {
+      "id": "toc-408",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who taught you how to share food without making it a test?",
+      "hi": "खाना बाँटना टेस्ट बिना किसने सिखाया?"
+    },
+    {
+      "id": "toc-409",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Compliment my timing in this game, one sentence.",
+      "hi": "इस खेल में मेरे टाइमिंग की तारीफ़ एक वाक्य।"
+    },
+    {
+      "id": "toc-410",
+      "kind": "truth",
+      "category": "social",
+      "en": "What is your honest job when two friends disagree about a film?",
+      "hi": "दो दोस्त फ़िल्म पर असहमत हों तो तुम्हारी भूमिका?"
+    },
+    {
+      "id": "toc-411",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Nod at the nearest object as if you are co-workers.",
+      "hi": "सबसे पास चीज़ को सहकर्मी जैसे सिर हिलाओ।"
+    },
+    {
+      "id": "toc-412",
+      "kind": "truth",
+      "category": "past",
+      "en": "What playground rule still lives in your body?",
+      "hi": "कौन सा मैदान नियम अभी शरीर में है?"
+    },
+    {
+      "id": "toc-413",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Tell a two-sentence story about a lost stationery item.",
+      "hi": "खोए स्टेशनरी की दो वाक्य कहानी।"
+    },
+    {
+      "id": "toc-414",
+      "kind": "truth",
+      "category": "past",
+      "en": "Which old snack packaging should win a design award?",
+      "hi": "कौन सी पुरानी स्नैक पैकिंग अवार्ड जीते?"
+    },
+    {
+      "id": "toc-415",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Name a teacher phrase you still hear in your head.",
+      "hi": "शिक्षक का वाक्य जो अभी सिर में है।"
+    },
+    {
+      "id": "toc-416",
+      "kind": "truth",
+      "category": "past",
+      "en": "What did you think rain on a tin roof would solve?",
+      "hi": "टिन की छत पर बारिश क्या सुलझाएगी सोचा था?"
+    },
+    {
+      "id": "toc-417",
+      "kind": "truth",
+      "category": "play",
+      "en": "If we invented points for waiting well, what earns five?",
+      "hi": "अच्छा इंतज़ार पर अंक हों तो पाँच किस पर?"
+    },
+    {
+      "id": "toc-418",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Play one round: I say a letter, you name an object here starting with it.",
+      "hi": "एक राउंड: मैं अक्षर, तुम यहाँ की चीज़।"
+    },
+    {
+      "id": "toc-419",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Invent a tiny penalty for blinking too much, then cancel it.",
+      "hi": "ज़्यादा पलक पर छोटी सज़ा बनाओ फिर रद्द करो।"
+    },
+    {
+      "id": "toc-420",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Make a scoring rule for folding a napkin neatly.",
+      "hi": "रूमाल तह करने के अंक नियम।"
+    },
+    {
+      "id": "toc-421",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your leftover rice say in a diary entry?",
+      "hi": "बचा भात डायरी में क्या लिखे?"
+    },
+    {
+      "id": "toc-422",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Announce folding a shirt as if it is a peace treaty.",
+      "hi": "शर्ट तह करना शांति संधि जैसे घोषित करो।"
+    },
+    {
+      "id": "toc-423",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which kitchen tool would start a union?",
+      "hi": "कौन सा रसोई औजार यूनियन शुरू करे?"
+    },
+    {
+      "id": "toc-424",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Walk as if the floor is giving you compliments, ten steps.",
+      "hi": "फ़र्श तारीफ़ कर रहा हो जैसे दस कदम।"
+    },
+    {
+      "id": "toc-425",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would you outlaw on public buses besides shouting?",
+      "hi": "बस में चिल्लाने के अलावा क्या अवैध?"
+    },
+    {
+      "id": "toc-426",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Give a luxury-ad voice to drinking tap water.",
+      "hi": "नल का पानी लग्ज़री विज्ञापन आवाज़ में पीकर बताओ।"
+    },
+    {
+      "id": "toc-427",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If your calendar could roll its eyes, on which day?",
+      "hi": "कैलेंडर आँखें गढ़ाए तो किस दिन?"
+    },
+    {
+      "id": "toc-428",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Imitate a fan on its last setting.",
+      "hi": "पंखा आख़िरी स्पीड पर नकल करो।"
+    },
+    {
+      "id": "toc-429",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What fruit would you appoint as traffic police?",
+      "hi": "किस फल को ट्रैफ़िक पुलिस बनाओगे?"
+    },
+    {
+      "id": "toc-430",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Describe this doorframe as a retired bouncer.",
+      "hi": "इस चौखट को रिटायर्ड बाउंसर बताओ।"
+    },
+    {
+      "id": "toc-431",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which daily sound should have its own theme music?",
+      "hi": "कौन सी रोज़ आवाज़ का थीम म्यूज़िक हो?"
+    },
+    {
+      "id": "toc-432",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Do a tiny fanfare then show your empty hands.",
+      "hi": "छोटी धूमधाम फिर खाली हाथ दिखाओ।"
+    },
+    {
+      "id": "toc-433",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your backpack complain about in a review?",
+      "hi": "बैग रिव्यू में क्या शिकायत करे?"
+    },
+    {
+      "id": "toc-434",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Sell me this floor as artisanal flatness.",
+      "hi": "इस फ़र्श को दस्तकारी सपाट जैसे बेचो।"
+    },
+    {
+      "id": "toc-435",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If Tuesdays hired a coach, what would they train?",
+      "hi": "मंगलवार कोच रखे तो क्या ट्रेन करे?"
+    },
+    {
+      "id": "toc-436",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What tiny thing tells you you are actually home?",
+      "hi": "कौन सी छोटी बात बताए सच में घर हो?"
+    },
+    {
+      "id": "toc-437",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a small comfort you repeat without noticing.",
+      "hi": "बिना नोटिस दोहराई छोटी राहत बताओ।"
+    },
+    {
+      "id": "toc-438",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Where do you put your face when a day is too much?",
+      "hi": "दिन ज़्यादा हो तो चेहरा कहाँ रखते हो?"
+    },
+    {
+      "id": "toc-439",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Name a sound that means you can start the evening.",
+      "hi": "शाम शुरू करने वाली आवाज़ बताओ।"
+    },
+    {
+      "id": "toc-440",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you keep that is useless and still necessary?",
+      "hi": "क्या बेकार है फिर भी ज़रूरी रखते हो?"
+    },
+    {
+      "id": "toc-441",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Describe a good pause in three words.",
+      "hi": "अच्छा पॉज़ तीन शब्दों में।"
+    },
+    {
+      "id": "toc-442",
+      "kind": "truth",
+      "category": "personal",
+      "en": "When do you feel most like a neighbor to yourself?",
+      "hi": "कब तुम्हें लगता है कि तुम खुद से ही अजनबी हो गए हो?"
+    },
+    {
+      "id": "toc-443",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Share a small decision you made today that was kind.",
+      "hi": "आज का छोटा दयालु फ़ैसला बताओ।"
+    },
+    {
+      "id": "toc-444",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Which of your waits is the patient kind?",
+      "hi": "कौन सा इंतज़ार सब्र वाला है?"
+    },
+    {
+      "id": "toc-445",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a bench or step you like for no reason.",
+      "hi": "बिना वजह पसंद बेंच या सीढ़ी बताओ।"
+    },
+    {
+      "id": "toc-446",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you not photograph because it would ruin it?",
+      "hi": "क्या फ़ोटो नहीं करते क्योंकि ख़राब हो जाए?"
+    },
+    {
+      "id": "toc-447",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Pick a color in this room and say what mood it is not.",
+      "hi": "कमरे का एक रंग चुनो, वो मूड क्या नहीं है।"
+    },
+    {
+      "id": "toc-448",
+      "kind": "truth",
+      "category": "personal",
+      "en": "How do you know you have had enough people for a day?",
+      "hi": "दिन के लोगों की मात्रा कैसे पता?"
+    },
+    {
+      "id": "toc-449",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Say one thing you want nearby, not more of.",
+      "hi": "ज़्यादा नहीं, पास क्या चाहिए एक बात।"
+    },
+    {
+      "id": "toc-450",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What question would you like just after waking?",
+      "hi": "जागते ही कौन सा सवाल अच्छा लगे?"
+    },
+    {
+      "id": "toc-451",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What prize show would you enter only for the snacks?",
+      "hi": "किस प्राइज़ शो में सिर्फ़ स्नैक के लिए जाओगे?"
+    },
+    {
+      "id": "toc-452",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime hanging a very important towel.",
+      "hi": "बहुत ज़रूरी तौलिया टांगने का माइम।"
+    },
+    {
+      "id": "toc-453",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which red-carpet pose would you refuse even alone?",
+      "hi": "अकेले भी कौन सा रेड कार्पेट पोज़ न करोगे?"
+    },
+    {
+      "id": "toc-454",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Introduce this spoon as a visiting scholar.",
+      "hi": "इस चम्मच को मेहमान विद्वान जैसे पेश करो।"
+    },
+    {
+      "id": "toc-455",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What genre is your walk when you are carrying tea?",
+      "hi": "चाय ले जाते चाल कौन सा जॉनर?"
+    },
+    {
+      "id": "toc-456",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Act out finding a signal in a house with no signal.",
+      "hi": "बिना सिग्नल घर में सिग्नल ढूँढना एक्ट।"
+    },
+    {
+      "id": "toc-457",
+      "kind": "truth",
+      "category": "perform",
+      "en": "If your stretch had a title card, what would it read?",
+      "hi": "स्ट्रेच का टाइटल कार्ड क्या लिखे?"
+    },
+    {
+      "id": "toc-458",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do a wildlife whisper about the nearest plug.",
+      "hi": "सबसे पास प्लग पर वन्यजीव फुसफुसाहट।"
+    },
+    {
+      "id": "toc-459",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Bow to the nearest bottle as if it performed well.",
+      "hi": "सबसे पास बोतल को अच्छा प्रदर्शन जैसे झुको।"
+    },
+    {
+      "id": "toc-460",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime putting on gloves that are slightly too fancy.",
+      "hi": "थोड़े फ़ैंसी दस्ताने पहनने का माइम।"
+    },
+    {
+      "id": "toc-461",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Give a silent round of applause to the ceiling fan.",
+      "hi": "सीलिंग फैन के लिए बिना आवाज़ की तालियाँ बजाओ।"
+    },
+    {
+      "id": "toc-462",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Walk as if you are late for a very small appointment.",
+      "hi": "बहुत छोटी अपॉइंटमेंट से लेट जैसे चलो।"
+    },
+    {
+      "id": "toc-463",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What entrance music would you pick for returning with groceries?",
+      "hi": "किराने के साथ लौटने का एंट्रेंस गाना क्या?"
+    },
+    {
+      "id": "toc-464",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which animal would you hire to demonstrate waiting?",
+      "hi": "इंतज़ार दिखाने कौन सी जानवर रखोगे?"
+    },
+    {
+      "id": "toc-465",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When did a small kindness rearrange your afternoon?",
+      "hi": "छोटी दया ने दोपहर कब बदल दी?"
+    },
+    {
+      "id": "toc-466",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a quiet skill you are still clumsy at.",
+      "hi": "एक चुप स्किल बताओ जिसमें अभी भी अनड़ी हो।"
+    },
+    {
+      "id": "toc-467",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What does being accompanied well feel like, in one word?",
+      "hi": "अच्छा साथ एक शब्द में कैसा लगता है?"
+    },
+    {
+      "id": "toc-468",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Name a patience you did not know you had until recently.",
+      "hi": "अपने अंदर का एक ऐसा सब्र बताओ जिसका पता तुम्हें हाल ही में चला।"
+    },
+    {
+      "id": "toc-469",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When do you feel allowed to take the long way home?",
+      "hi": "घर लंबा रास्ता लेने की इजाज़त कब लगे?"
+    },
+    {
+      "id": "toc-470",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Say one opinion you softened without losing it.",
+      "hi": "एक राय बताओ जो नरम हुई पर गई नहीं।"
+    },
+    {
+      "id": "toc-471",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What do you need after good news that is not a party?",
+      "hi": "अच्छी खबर बाद पार्टी नहीं तो क्या चाहिए?"
+    },
+    {
+      "id": "toc-472",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Share a hope that can live in a weekday.",
+      "hi": "हफ़्ते के दिन रहने लायक उम्मीद बताओ।"
+    },
+    {
+      "id": "toc-473",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When does telling the truth feel like taking off a bag?",
+      "hi": "सच बोलना बैग उतारने जैसा कब लगे?"
+    },
+    {
+      "id": "toc-474",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Thank your feet out loud for getting you through today.",
+      "hi": "आज ले जाने पर पैरों को ज़ोर से शुक्रिया।"
+    },
+    {
+      "id": "toc-475",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What old hurry are you ready to walk slower than?",
+      "hi": "कौन सी पुरानी जल्दी से धीमे चलोगे?"
+    },
+    {
+      "id": "toc-476",
+      "kind": "truth",
+      "category": "word",
+      "en": "What word do you use when you mean I am here?",
+      "hi": "मैं यहाँ हूँ इसके लिए कौन सा शब्द?"
+    },
+    {
+      "id": "toc-477",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Describe a chair without using sit or wood.",
+      "hi": "बैठना या लकड़ी बिना कुर्सी बताओ।"
+    },
+    {
+      "id": "toc-478",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which ordinary verb feels like arriving?",
+      "hi": "कौन सी साधारण क्रिया पहुँचने जैसी है?"
+    },
+    {
+      "id": "toc-479",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Make two lines that both end with the word home.",
+      "hi": "दो लाइनें दोनों घर पर खत्म।"
+    },
+    {
+      "id": "toc-480",
+      "kind": "truth",
+      "category": "word",
+      "en": "What would you name a kiosk that sells extra minutes?",
+      "hi": "अतिरिक्त मिनट बेचने वाले स्टॉल का नाम?"
+    },
+    {
+      "id": "toc-481",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Speak ten seconds only naming things you can touch from here.",
+      "hi": "यहाँ से छू सको वो दस सेकंड नाम लो।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-482",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which English word feels like a closed door, kindly?",
+      "hi": "कौन सा अंग्रेज़ी शब्द बंद दरवाज़ा जैसा नरम है?"
+    },
+    {
+      "id": "toc-483",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Say three words that rhyme with the word letter.",
+      "hi": "लेटर शब्द से मिलते-जुलते तीन शब्द बोलो।"
+    },
+    {
+      "id": "toc-484",
+      "kind": "truth",
+      "category": "word",
+      "en": "What two-word shop would sell leftover daylight?",
+      "hi": "बची दिन की रोशनी बेचने वाली दो-शब्द दुकान?"
+    },
+    {
+      "id": "toc-485",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Say toy boat toy boat twice slowly.",
+      "hi": "टॉय बोट टॉय बोट दो बार धीमे बोलो।"
+    },
+    {
+      "id": "toc-486",
+      "kind": "truth",
+      "category": "physical",
+      "en": "How do your hands tell you the day is actually over?",
+      "hi": "हाथ कैसे बताएँ दिन सच में खत्म?"
+    },
+    {
+      "id": "toc-487",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Open your palms and look at them for five seconds.",
+      "hi": "हथेलियाँ खोलकर पाँच सेकंड देखो।"
+    },
+    {
+      "id": "toc-488",
+      "kind": "truth",
+      "category": "physical",
+      "en": "Are you a shade person or a sun-patch person while waiting?",
+      "hi": "इंतज़ार में छाया वाले या धूप टुकड़े वाले?"
+    },
+    {
+      "id": "toc-489",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Roll your ankles slowly eight times.",
+      "hi": "टखने आठ बार धीमे घुमाओ।"
+    },
+    {
+      "id": "toc-490",
+      "kind": "truth",
+      "category": "physical",
+      "en": "What tiny slump do you do when a message is kind?",
+      "hi": "मेहरबान मैसेज आए तो कौन सा छोटा ढीलापन?"
+    },
+    {
+      "id": "toc-491",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Reach sideways as if fetching a mug from a high shelf, once.",
+      "hi": "ऊँची शेल्फ से मग जैसे एक बार बाजू बढ़ाओ।"
+    },
+    {
+      "id": "toc-492",
+      "kind": "truth",
+      "category": "physical",
+      "en": "When does standing still feel like a decision?",
+      "hi": "खड़े रहना कब फ़ैसला लगे?"
+    },
+    {
+      "id": "toc-493",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Shrug once as if putting a bag down that is not there.",
+      "hi": "जो बैग नहीं उसे उतारने जैसा एक कंधा उचकाओ।"
+    },
+    {
+      "id": "toc-494",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who would you share an umbrella with without a speech?",
+      "hi": "बिना भाषण किसके साथ छाता बाँटोगे?"
+    },
+    {
+      "id": "toc-495",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Send a three-word weather report to someone who would smile.",
+      "hi": "मुस्काए ऐसे किसी को तीन शब्द मौसम भेजो।"
+    },
+    {
+      "id": "toc-496",
+      "kind": "truth",
+      "category": "social",
+      "en": "What do you do with your bag in a tight circle of people?",
+      "hi": "तंग घेरे में बैग का क्या करते हो?"
+    },
+    {
+      "id": "toc-497",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Write a one-line thanks you could leave under a cup later.",
+      "hi": "कप तले छोड़ने लायक एक लाइन शुक्रिया लिखो।"
+    },
+    {
+      "id": "toc-498",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who taught you how to pass a plate without making it a fuss?",
+      "hi": "प्लेट बिना हंगामे आगे बढ़ाना किसने सिखाया?"
+    },
+    {
+      "id": "toc-499",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Compliment the way I listen, one sentence.",
+      "hi": "मैं कैसे सुनता हूँ उसकी तारीफ़ एक वाक्य।"
+    },
+    {
+      "id": "toc-500",
+      "kind": "truth",
+      "category": "social",
+      "en": "What is your honest job when a group cannot pick a cafe?",
+      "hi": "कैफ़े न चुने ग्रुप में तुम्हारी भूमिका?"
+    },
+    {
+      "id": "toc-501",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Nod at the nearest bag as if you have a long history.",
+      "hi": "सबसे पास बैग को पुरानी जान-पहचान जैसे सिर हिलाओ।"
+    },
+    {
+      "id": "toc-502",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Draft a short we-got-home line you might send.",
+      "hi": "घर पहुँचे छोटी लाइन लिखो जो भेज सको।"
+    },
+    {
+      "id": "toc-503",
+      "kind": "truth",
+      "category": "past",
+      "en": "What childhood shortcut still lives in your walking?",
+      "hi": "बचपन का कौन सा शॉर्टकट चाल में है?"
+    },
+    {
+      "id": "toc-504",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Tell a two-sentence story about a lost library book.",
+      "hi": "खोई लाइब्रेरी किताब की दो वाक्य कहानी।"
+    },
+    {
+      "id": "toc-505",
+      "kind": "truth",
+      "category": "past",
+      "en": "Which old stationery smell should be bottled?",
+      "hi": "कौन सी पुरानी स्टेशनरी खुशबू बोतल में आए?"
+    },
+    {
+      "id": "toc-506",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Name a playground dare you would now politely decline.",
+      "hi": "मैदान की डेयर जो अब शिष्ट मना करोगे।"
+    },
+    {
+      "id": "toc-507",
+      "kind": "truth",
+      "category": "past",
+      "en": "What did you think the sea smelled like before you met it?",
+      "hi": "समुंदर मिलने से पहले खुशबू क्या सोची थी?"
+    },
+    {
+      "id": "toc-508",
+      "kind": "truth",
+      "category": "play",
+      "en": "If waiting was a card game, what is the wild card?",
+      "hi": "इंतज़ार कार्ड गेम हो तो वाइल्ड कार्ड क्या?"
+    },
+    {
+      "id": "toc-509",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Play one round: name three round things without pointing.",
+      "hi": "एक राउंड: तीन गोल चीज़ें बिना इशारा।"
+    },
+    {
+      "id": "toc-510",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Invent a tiny prize for blinking last, then refuse it.",
+      "hi": "आख़िरी पलक पर छोटा इनाम बनाओ फिर मना करो।"
+    },
+    {
+      "id": "toc-511",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your charger confess in a small-town paper?",
+      "hi": "चार्जर कस्बे के अख़बार में क्या कबूल करे?"
+    },
+    {
+      "id": "toc-512",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Announce closing a book as if a stadium went quiet.",
+      "hi": "किताब बंद करना स्टेडियम शांत जैसे घोषित करो।"
+    },
+    {
+      "id": "toc-513",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which spice would run for local office and win?",
+      "hi": "कौन सा मसाला लोकल चुनाव जीते?"
+    },
+    {
+      "id": "toc-514",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Walk as if you are being interviewed by pigeons, eight steps.",
+      "hi": "कबूतर इंटरव्यू ले रहे हों जैसे आठ कदम।"
+    },
+    {
+      "id": "toc-515",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would you ban from office microwaves besides fish?",
+      "hi": "ऑफ़िस माइक्रोवेव से मछली छोड़ क्या बैन?"
+    },
+    {
+      "id": "toc-516",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Give a nature-doc voice to a dripping tap.",
+      "hi": "टपकते नल को नेचर डॉक आवाज़ दो।"
+    },
+    {
+      "id": "toc-517",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If your shopping list could mutiny, who leads?",
+      "hi": "खरीदारी लिस्ट बग़ावत करे तो लीड कौन?"
+    },
+    {
+      "id": "toc-518",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Imitate a suitcase that is pretending to be light.",
+      "hi": "हल्का होने का नाटक करता सूटकेस बनो।"
+    },
+    {
+      "id": "toc-519",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What biscuit would you send as an ambassador?",
+      "hi": "किस बिस्किट को राजदूत भेजोगे?"
+    },
+    {
+      "id": "toc-520",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Describe this pillow as a diplomat on holiday.",
+      "hi": "इस तकिए को छुट्टी पर राजनयिक बताओ।"
+    },
+    {
+      "id": "toc-521",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Which elevator sound should be a hit single?",
+      "hi": "लिफ़्ट की कौन सी आवाज़ हिट सिंगल बने?"
+    },
+    {
+      "id": "toc-522",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Do a tiny wave as if the room just recognized you.",
+      "hi": "कमरे ने पहचान लिया हो जैसे छोटा हाथ।"
+    },
+    {
+      "id": "toc-523",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What would your rainboots gossip about the sky?",
+      "hi": "रेनबूट आसमान की क्या गपशप करें?"
+    },
+    {
+      "id": "toc-524",
+      "kind": "challenge",
+      "category": "funny",
+      "en": "Sell me this pause as a premium feature.",
+      "hi": "इस पॉज़ को प्रीमियम फ़ीचर जैसे बेचो।"
+    },
+    {
+      "id": "toc-525",
+      "kind": "truth",
+      "category": "funny",
+      "en": "If Sundays had a vice president, what would they veto?",
+      "hi": "रविवार का उपपति हो तो क्या वीटो करे?"
+    },
+    {
+      "id": "toc-526",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What tiny proof do you need that a day was yours?",
+      "hi": "दिन तुम्हारा था इसका छोटा सबूत क्या?"
+    },
+    {
+      "id": "toc-527",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a small yes you gave your body today.",
+      "hi": "आज शरीर को दी छोटी हाँ बताओ।"
+    },
+    {
+      "id": "toc-528",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Where do you put hope when it is still shy?",
+      "hi": "उम्मीद शर्मीली हो तो कहाँ रखते हो?"
+    },
+    {
+      "id": "toc-529",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Name a temperature that means you can think again.",
+      "hi": "सोच फिर शुरू करने वाला तापमान बताओ।"
+    },
+    {
+      "id": "toc-530",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you mend first, a sock or a sentence?",
+      "hi": "पहले क्या ठीक, मोज़ा या वाक्य?"
+    },
+    {
+      "id": "toc-531",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Describe your current luck as a kind of weather.",
+      "hi": "अभी की क़िस्मत मौसम जैसी बताओ।"
+    },
+    {
+      "id": "toc-532",
+      "kind": "truth",
+      "category": "personal",
+      "en": "When do you feel most borrowed from the future?",
+      "hi": "भविष्य से उधार कब लगते हो?"
+    },
+    {
+      "id": "toc-533",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Share one thing you delayed that deserved delaying.",
+      "hi": "एक बात बताओ जो टाली और टालना सही था।"
+    },
+    {
+      "id": "toc-534",
+      "kind": "truth",
+      "category": "personal",
+      "en": "Which of your goodbyes is the honest length?",
+      "hi": "कौन सी अलविदा सही लंबाई की है?"
+    },
+    {
+      "id": "toc-535",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Tell me a staircase you remember for no plot reason.",
+      "hi": "कोई ऐसी सीढ़ी बताओ जो बिना किसी खास वजह के तुम्हें याद रह गई।"
+    },
+    {
+      "id": "toc-536",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you keep unshared because it is still growing?",
+      "hi": "क्या नहीं बाँटते क्योंकि अभी बढ़ रहा है?"
+    },
+    {
+      "id": "toc-537",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Pick a shadow in this room and say what it is not hiding.",
+      "hi": "कमरे की परछाईं चुनो, वो क्या नहीं छुपा रही।"
+    },
+    {
+      "id": "toc-538",
+      "kind": "truth",
+      "category": "personal",
+      "en": "How do you know a silence was shared, not empty?",
+      "hi": "खामोशी साझा थी खाली नहीं कैसे पता?"
+    },
+    {
+      "id": "toc-539",
+      "kind": "challenge",
+      "category": "personal",
+      "en": "Say one thing you want finished, not started.",
+      "hi": "शुरू नहीं, खत्म क्या चाहिए एक बात।"
+    },
+    {
+      "id": "toc-540",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What question would you like on a train platform?",
+      "hi": "प्लेटफ़ॉर्म पर कौन सा सवाल अच्छा लगे?"
+    },
+    {
+      "id": "toc-541",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What contest would you lose on purpose for the story?",
+      "hi": "किस मुकाबले में कहानी के लिए जानबूझकर हारोगे?"
+    },
+    {
+      "id": "toc-542",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime watering a plant that is judging you.",
+      "hi": "जज करता पौधा सींचने का माइम।"
+    },
+    {
+      "id": "toc-543",
+      "kind": "truth",
+      "category": "perform",
+      "en": "Which slow-motion walk belongs only in ads?",
+      "hi": "कौन सी स्लो मोशन चाल सिर्फ़ विज्ञापन में रहे?"
+    },
+    {
+      "id": "toc-544",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Introduce this notebook as a visiting poet.",
+      "hi": "इस कॉपी को मेहमान कवि जैसे पेश करो।"
+    },
+    {
+      "id": "toc-545",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What genre is your sigh when the lift skips your floor?",
+      "hi": "लिफ़्ट मंज़िल छोड़े तो साँस कौन सा जॉनर?"
+    },
+    {
+      "id": "toc-546",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Act out waiting for a download at one percent.",
+      "hi": "एक प्रतिशत डाउनलोड का इंतज़ार एक्ट।"
+    },
+    {
+      "id": "toc-547",
+      "kind": "truth",
+      "category": "perform",
+      "en": "If your nod had a soundtrack, what instrument?",
+      "hi": "सिर हिलाने का साउंडट्रैक कौन सा वाद्य?"
+    },
+    {
+      "id": "toc-548",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Do a cooking-show whisper about toast that is not happening.",
+      "hi": "जो टोस्ट नहीं हो रहा उस पर कुकिंग शो फुसफुसाहट।"
+    },
+    {
+      "id": "toc-549",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Bow as if a very small audience just stood up.",
+      "hi": "बहुत छोटा दर्शक खड़ा हो गया हो जैसे झुको।"
+    },
+    {
+      "id": "toc-550",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Mime closing a laptop with great moral weight.",
+      "hi": "लैपटॉप बंद करना नैतिक वज़न जैसे माइम।"
+    },
+    {
+      "id": "toc-551",
+      "kind": "challenge",
+      "category": "perform",
+      "en": "Give a silent toast to the nearest working light.",
+      "hi": "सबसे पास जलती लाइट को चुप टोस्ट।"
+    },
+    {
+      "id": "toc-552",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What cake-in-the-wind walk would you refuse in public?",
+      "hi": "पब्लिक में हवा-केक वाली चाल कब मना करोगे?"
+    },
+    {
+      "id": "toc-553",
+      "kind": "truth",
+      "category": "perform",
+      "en": "What hold music would you pick for calling yourself?",
+      "hi": "खुद को कॉल करने का होल्ड म्यूज़िक क्या?"
+    },
+    {
+      "id": "toc-554",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When did being waited for feel like a gift?",
+      "hi": "इंतज़ार किया जाना कब तोहफ़ा लगा?"
+    },
+    {
+      "id": "toc-555",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Tell me a small bravery that did not look like bravery.",
+      "hi": "छोटी हिम्मत बताओ जो हिम्मत नहीं दिखी।"
+    },
+    {
+      "id": "toc-556",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What does being gently interrupted well feel like?",
+      "hi": "जब कोई प्यार से तुम्हारी बात बीच में काटता है, तो कैसा लगता है?"
+    },
+    {
+      "id": "toc-557",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Name a rest you took that you still feel proud of.",
+      "hi": "एक आराम बताओ जिस पर अभी गर्व है।"
+    },
+    {
+      "id": "toc-558",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When do you feel permitted to want ordinary things?",
+      "hi": "साधारण चीज़ें चाहने की इजाज़त कब लगे?"
+    },
+    {
+      "id": "toc-559",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Say one story you stopped telling because it shrank you.",
+      "hi": "एक कहानी जो बंद की क्योंकि सिकोड़ती थी।"
+    },
+    {
+      "id": "toc-560",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What do you need in pride that is not a stage?",
+      "hi": "गर्व में स्टेज नहीं तो क्या चाहिए?"
+    },
+    {
+      "id": "toc-561",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Share a hope that is allowed to be local, not huge.",
+      "hi": "बड़ी नहीं, लोकल रहने लायक उम्मीद।"
+    },
+    {
+      "id": "toc-562",
+      "kind": "truth",
+      "category": "deep",
+      "en": "When does receiving feel as skilled as giving?",
+      "hi": "पाना देना जितना हुनरमंद कब लगे?"
+    },
+    {
+      "id": "toc-563",
+      "kind": "challenge",
+      "category": "deep",
+      "en": "Thank a past afternoon of yours for existing, out loud.",
+      "hi": "किसी पुरानी दोपहर को ज़ोर से शुक्रिया कि थी।"
+    },
+    {
+      "id": "toc-564",
+      "kind": "truth",
+      "category": "deep",
+      "en": "What armor would you hang up if the room was kind enough?",
+      "hi": "कमरा पर्याप्त दयालु हो तो कौन सी कवच टांगोगे?"
+    },
+    {
+      "id": "toc-565",
+      "kind": "truth",
+      "category": "word",
+      "en": "What word do you keep for almost-home?",
+      "hi": "लगभग-घर के लिए कौन सा शब्द?"
+    },
+    {
+      "id": "toc-566",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Describe a bag without using carry or heavy.",
+      "hi": "उठाना या भारी बिना बैग बताओ।"
+    },
+    {
+      "id": "toc-567",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which ordinary noun feels like a porch light?",
+      "hi": "कौन सा साधारण संज्ञा बरामदे की लाइट जैसा?"
+    },
+    {
+      "id": "toc-568",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Make two lines that both include the word slow.",
+      "hi": "दो लाइनें दोनों में स्लो हो।"
+    },
+    {
+      "id": "toc-569",
+      "kind": "truth",
+      "category": "word",
+      "en": "What would you name a stall that sells extra quiet?",
+      "hi": "अतिरिक्त शांति बेचने वाले ठेले का नाम?"
+    },
+    {
+      "id": "toc-570",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Speak ten seconds using only words that start with s.",
+      "hi": "दस सेकंड तक सिर्फ़ 'स' से शुरू होने वाले शब्दों में बोलो।",
+      "durationSec": 10
+    },
+    {
+      "id": "toc-571",
+      "kind": "truth",
+      "category": "word",
+      "en": "Which Hindi word would you write on a borrowed umbrella?",
+      "hi": "उधार छाते पर कौन सा हिंदी शब्द लिखोगे?"
+    },
+    {
+      "id": "toc-572",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Say three words that rhyme with the word summer.",
+      "hi": "समर शब्द से मिलते-जुलते तीन शब्द बोलो।"
+    },
+    {
+      "id": "toc-573",
+      "kind": "truth",
+      "category": "word",
+      "en": "What two-word cafe would serve leftover evenings?",
+      "hi": "बची शाम परोसने वाले कैफ़े का दो-शब्द नाम?"
+    },
+    {
+      "id": "toc-574",
+      "kind": "challenge",
+      "category": "word",
+      "en": "Say Irish wristwatch once slowly, once smiling.",
+      "hi": "आयरिश रिस्टवॉच एक धीमे, एक मुस्काकर।"
+    },
+    {
+      "id": "toc-575",
+      "kind": "truth",
+      "category": "physical",
+      "en": "How do your eyes vote for sleep before you do?",
+      "hi": "आँखें नींद के लिए तुमसे पहले कैसे वोट करें?"
+    },
+    {
+      "id": "toc-576",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Blink slowly five times as if resetting.",
+      "hi": "पाँच बार धीमी पलक रीसेट जैसे।"
+    },
+    {
+      "id": "toc-577",
+      "kind": "truth",
+      "category": "physical",
+      "en": "Are you a lean-on-the-rail person or a stand-free person?",
+      "hi": "रेल पर झुकने वाले या खड़े आज़ाद?"
+    },
+    {
+      "id": "toc-578",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Turn your wrists as if winding a very old clock, six times.",
+      "hi": "बहुत पुरानी घड़ी में चाबी भरने जैसे छह बार कलाई घुमाओ।"
+    },
+    {
+      "id": "toc-579",
+      "kind": "truth",
+      "category": "physical",
+      "en": "What tiny drop in the shoulders means you understood?",
+      "hi": "कंधे का कौन सा गिरना मतलब समझ गए?"
+    },
+    {
+      "id": "toc-580",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Reach up as if changing a bulb that is already fine, once.",
+      "hi": "ठीक बल्ब बदलने जैसा एक बार ऊपर हाथ।"
+    },
+    {
+      "id": "toc-581",
+      "kind": "truth",
+      "category": "physical",
+      "en": "When does sitting on the floor feel like a choice, not a lack?",
+      "hi": "फ़र्श पर बैठना कमी नहीं चुनाव कब लगे?"
+    },
+    {
+      "id": "toc-582",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Shake your hands out as if drying them without a towel.",
+      "hi": "हाथों को ऐसे झटको जैसे बिना तौलिये के सुखा रहे हो।"
+    },
+    {
+      "id": "toc-583",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Tiptoe three steps then return like a joke.",
+      "hi": "तीन कदम पंजों पर जाओ लौटो मज़ाक जैसे।"
+    },
+    {
+      "id": "toc-584",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who would you stand beside in a queue without filling the air?",
+      "hi": "लाइन में हवा भरे बिना किसके पास खड़े होगे?"
+    },
+    {
+      "id": "toc-585",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Send a four-word we-are-alive message that is not dramatic.",
+      "hi": "चार शब्द जीवित हैं मैसेज जो नाटकीय न हो।"
+    },
+    {
+      "id": "toc-586",
+      "kind": "truth",
+      "category": "social",
+      "en": "What do you do with your keys in a circle of talkers?",
+      "hi": "बातूनी घेरे में चाबियों का क्या?"
+    },
+    {
+      "id": "toc-587",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Write a one-line toast for a friend who made tea.",
+      "hi": "चाय बनाने वाले दोस्त की एक लाइन टोस्ट लिखो।"
+    },
+    {
+      "id": "toc-588",
+      "kind": "truth",
+      "category": "social",
+      "en": "Who taught you how to share a cab without mapping the talk?",
+      "hi": "कैब में बात मैप किए बिना बाँटना किसने सिखाया?"
+    },
+    {
+      "id": "toc-589",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Compliment how I wait, without using the word patient.",
+      "hi": "पेशेंट शब्द बिना मेरे इंतज़ार की तारीफ़।"
+    },
+    {
+      "id": "toc-590",
+      "kind": "truth",
+      "category": "social",
+      "en": "What is your honest job when everyone is saying bye at once?",
+      "hi": "सब एक साथ अलविदा कहें तो भूमिका?"
+    },
+    {
+      "id": "toc-591",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Salute the nearest switch as if it is going off duty.",
+      "hi": "सबसे पास स्विच को ड्यूटी खत्म जैसे सलाम।"
+    },
+    {
+      "id": "toc-592",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Draft a see-you-in-the-ordinary-week line.",
+      "hi": "साधारण हफ़्ते में मिलेंगे वाली लाइन लिखो।"
+    },
+    {
+      "id": "toc-593",
+      "kind": "truth",
+      "category": "past",
+      "en": "What schoolyard treaty still lives in how you share food?",
+      "hi": "खाना बाँटने में कौन सी मैदान संधि बची है?"
+    },
+    {
+      "id": "toc-594",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Tell a two-sentence story about a broken cassette or CD.",
+      "hi": "टूटी कैसेट या सीडी की दो वाक्य कहानी।"
+    },
+    {
+      "id": "toc-595",
+      "kind": "truth",
+      "category": "past",
+      "en": "Which old bus ticket design should return?",
+      "hi": "कौन सी पुरानी बस टिकट डिज़ाइन लौटे?"
+    },
+    {
+      "id": "toc-596",
+      "kind": "challenge",
+      "category": "past",
+      "en": "Name a cartoon theme you can still hum, then hum one line.",
+      "hi": "कार्टून थीम गुनगुना सकते हो वो नाम, एक लाइन गुनगुनाओ।"
+    },
+    {
+      "id": "toc-597",
+      "kind": "truth",
+      "category": "past",
+      "en": "What did you think airports smelled like in films versus life?",
+      "hi": "फ़िल्म बनाम ज़िंदगी में एयरपोर्ट की खुशबू?"
+    },
+    {
+      "id": "toc-598",
+      "kind": "truth",
+      "category": "play",
+      "en": "If kindness had a scoreboard, what is a three-point play?",
+      "hi": "दया का स्कोरबोर्ड हो तो तीन अंक की चाल क्या?"
+    },
+    {
+      "id": "toc-599",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Play one round: I name a texture, you find it in the room.",
+      "hi": "एक राउंड: मैं स्पर्श, तुम कमरे में ढूँढो।"
+    },
+    {
+      "id": "toc-600",
+      "kind": "challenge",
+      "category": "play",
+      "en": "Invent a two-point rule for waiting, then award me one point.",
+      "hi": "इंतज़ार के दो अंक नियम बनाओ, मुझे एक अंक दो।"
+    },
+    {
+      "id": "toc-601",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the most childish thing you still do?",
+      "hi": "सबसे बचकाना काम कौन सा अब भी करते हो?"
+    },
+    {
+      "id": "toc-602",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is your most useless talent?",
+      "hi": "तुम्हारी सबसे बेकार प्रतिभा क्या है?"
+    },
+    {
+      "id": "toc-603",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What food do you pretend to like?",
+      "hi": "किस खाने को पसंद करने का नाटक करते हो?"
+    },
+    {
+      "id": "toc-604",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the worst advice you have given?",
+      "hi": "सबसे बुरी सलाह कौन सी दी है?"
+    },
+    {
+      "id": "toc-605",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the longest you have gone without a shower?",
+      "hi": "सबसे ज़्यादा कितने दिन बिना नहाए रहे हो?"
+    },
+    {
+      "id": "toc-606",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What app do you waste the most time on?",
+      "hi": "किस ऐप पर सबसे ज़्यादा वक्त बर्बाद करते हो?"
+    },
+    {
+      "id": "toc-607",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What lie do you tell most often?",
+      "hi": "सबसे ज़्यादा कौन सा झूठ बोलते हो?"
+    },
+    {
+      "id": "toc-608",
+      "kind": "truth",
+      "category": "funny",
+      "en": "Who is the last person you stalked online?",
+      "hi": "आखिरी बार ऑनलाइन किसे ढूँढा था?"
+    },
+    {
+      "id": "toc-609",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is something you are secretly good at?",
+      "hi": "किस चीज़ में चुपके से माहिर हो?"
+    },
+    {
+      "id": "toc-610",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is your biggest insecurity?",
+      "hi": "तुम्हारी सबसे बड़ी असुरक्षा क्या है?"
+    },
+    {
+      "id": "toc-611",
+      "kind": "truth",
+      "category": "personal",
+      "en": "When did you last cry and why?",
+      "hi": "आखिरी बार कब और क्यों रोए?"
+    },
+    {
+      "id": "toc-612",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is a compliment you cannot accept?",
+      "hi": "कौन सी तारीफ स्वीकार नहीं कर पाते?"
+    },
+    {
+      "id": "toc-613",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you think people misunderstand about you?",
+      "hi": "लोग तुम्हारे बारे में क्या गलत समझते हैं?"
+    },
+    {
+      "id": "toc-614",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What are you avoiding right now?",
+      "hi": "अभी किस चीज़ से बच रहे हो?"
+    },
+    {
+      "id": "toc-615",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What would younger you be disappointed about?",
+      "hi": "छोटी उम्र का तुम किस बात से निराश होता?"
+    },
+    {
+      "id": "toc-616",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is your worst habit?",
+      "hi": "तुम्हारी सबसे बुरी आदत क्या है?"
+    },
+    {
+      "id": "toc-617",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is the biggest trouble you got into as a kid?",
+      "hi": "बचपन में सबसे बड़ी मुसीबत में कैसे फँसे?"
+    },
+    {
+      "id": "toc-618",
+      "kind": "truth",
+      "category": "past",
+      "en": "Who was your first crush?",
+      "hi": "तुम्हारा पहला क्रश कौन था?"
+    },
+    {
+      "id": "toc-619",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is something you have never told your parents?",
+      "hi": "माता-पिता को कभी क्या नहीं बताया?"
+    },
+    {
+      "id": "toc-620",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is your most cringe memory?",
+      "hi": "सबसे शर्मनाक याद कौन सी है?"
+    },
+    {
+      "id": "toc-621",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is a friendship you regret losing?",
+      "hi": "किस दोस्ती के टूटने का अफसोस है?"
+    },
+    {
+      "id": "toc-622",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "Who in your life gives the worst advice?",
+      "hi": "तुम्हारे जीवन में सबसे बुरी सलाह कौन देता है?"
+    },
+    {
+      "id": "toc-623",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "What trend do you not understand?",
+      "hi": "कौन सा ट्रेंड तुम्हें समझ नहीं आता?"
+    },
+    {
+      "id": "toc-624",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "What is overrated?",
+      "hi": "किस चीज़ को ज़रूरत से ज़्यादा आँका जाता है?"
+    },
+    {
+      "id": "toc-625",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "What is one rule you think is pointless?",
+      "hi": "कौन सा नियम बेमतलब लगता है?"
+    },
+    {
+      "id": "toc-626",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "Would you rather be feared or forgotten?",
+      "hi": "डर पैदा करना पसंद करोगे या भुला दिया जाना?"
+    },
+    {
+      "id": "toc-627",
+      "kind": "truth",
+      "category": "future",
+      "en": "What do you want to be doing in five years?",
+      "hi": "पाँच साल में क्या कर रहे होना चाहते हो?"
+    },
+    {
+      "id": "toc-628",
+      "kind": "truth",
+      "category": "future",
+      "en": "What is on your list that you keep postponing?",
+      "hi": "तुम्हारी सूची में क्या है जो टालते रहते हो?"
+    },
+    {
+      "id": "toc-629",
+      "kind": "truth",
+      "category": "future",
+      "en": "What would you do with a free year?",
+      "hi": "एक साल खाली मिले तो क्या करोगे?"
+    },
+    {
+      "id": "toc-630",
+      "kind": "truth",
+      "category": "future",
+      "en": "Where do you want to live one day?",
+      "hi": "एक दिन कहाँ रहना चाहते हो?"
+    },
+    {
+      "id": "toc-631",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Do twenty jumping jacks right now.",
+      "hi": "अभी बीस जंपिंग जैक करो।"
+    },
+    {
+      "id": "toc-632",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Hold a plank for thirty seconds.",
+      "hi": "तीस सेकंड प्लैंक पकड़ो।"
+    },
+    {
+      "id": "toc-633",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Balance on one leg for a minute.",
+      "hi": "एक मिनट एक पैर पर संतुलन बनाओ।"
+    },
+    {
+      "id": "toc-634",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Do your best cartwheel or attempt one.",
+      "hi": "अपना सबसे अच्छा कार्टव्हील करो या कोशिश करो।"
+    },
+    {
+      "id": "toc-635",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Carry someone across the room.",
+      "hi": "किसी को उठाकर कमरे के उस पार ले जाओ।"
+    },
+    {
+      "id": "toc-636",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Speak only in questions for two minutes.",
+      "hi": "दो मिनट सिर्फ सवालों में बात करो।"
+    },
+    {
+      "id": "toc-637",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Talk in an accent until your next turn.",
+      "hi": "अगली बारी तक किसी लहजे में बोलो।"
+    },
+    {
+      "id": "toc-638",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Let someone draw on your face.",
+      "hi": "किसी को अपने चेहरे पर बनाने दो।"
+    },
+    {
+      "id": "toc-639",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Do a dramatic reading of the last text you got.",
+      "hi": "आखिरी आए मैसेज को नाटकीय अंदाज़ में पढ़ो।"
+    },
+    {
+      "id": "toc-640",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Pretend to be a news anchor describing this room.",
+      "hi": "न्यूज़ एंकर बनकर इस कमरे का वर्णन करो।"
+    },
+    {
+      "id": "toc-641",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Imitate someone in this room until they guess.",
+      "hi": "इस कमरे में किसी की नकल करो जब तक वो पहचान न लें।"
+    },
+    {
+      "id": "toc-642",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Sing your answer to the next question.",
+      "hi": "अगले सवाल का जवाब गाकर दो।"
+    },
+    {
+      "id": "toc-643",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Wear something backwards for three rounds.",
+      "hi": "तीन दौर तक कुछ उल्टा पहनो।"
+    },
+    {
+      "id": "toc-644",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Text the third person in your recents something nice.",
+      "hi": "हाल की सूची में तीसरे व्यक्ति को कुछ अच्छा भेजो।"
+    },
+    {
+      "id": "toc-645",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Post the last photo in your gallery. No caption.",
+      "hi": "गैलरी की आखिरी फोटो पोस्ट करो। कोई कैप्शन नहीं।"
+    },
+    {
+      "id": "toc-646",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Call someone and sing happy birthday.",
+      "hi": "किसी को कॉल करके हैप्पी बर्थडे गाओ।"
+    },
+    {
+      "id": "toc-647",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Let the group send one message from your phone.",
+      "hi": "समूह को अपने फोन से एक मैसेज भेजने दो।"
+    },
+    {
+      "id": "toc-648",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Give everyone here a genuine compliment.",
+      "hi": "यहाँ मौजूद सबकी सच्ची तारीफ करो।"
+    },
+    {
+      "id": "toc-649",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Say the alphabet backwards.",
+      "hi": "उल्टा वर्णमाला बोलो।"
+    },
+    {
+      "id": "toc-650",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Name ten countries in twenty seconds.",
+      "hi": "बीस सेकंड में दस देशों के नाम लो।"
+    },
+    {
+      "id": "toc-651",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Draw the person on your left in thirty seconds.",
+      "hi": "तीस सेकंड में बाईं ओर वाले का चित्र बनाओ।"
+    },
+    {
+      "id": "toc-652",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Make up a four line poem about someone here.",
+      "hi": "यहाँ किसी पर चार लाइन की कविता बनाओ।"
+    },
+    {
+      "id": "toc-653",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Tell a story where each sentence starts with the next letter.",
+      "hi": "ऐसी कहानी सुनाओ जिसका हर वाक्य अगले अक्षर से शुरू हो।"
+    },
+    {
+      "id": "toc-654",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Keep a straight face while everyone tries to make you laugh.",
+      "hi": "सब हँसाने की कोशिश करेंगे, तुम्हें गंभीर रहना है।"
+    },
+    {
+      "id": "toc-655",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Recite something from memory.",
+      "hi": "याद से कुछ सुनाओ।"
+    },
+    {
+      "id": "toc-656",
+      "kind": "challenge",
+      "category": "food",
+      "en": "Eat something with no hands.",
+      "hi": "बिना हाथ लगाए कुछ खाओ।"
+    },
+    {
+      "id": "toc-657",
+      "kind": "challenge",
+      "category": "food",
+      "en": "Let someone else choose your next drink.",
+      "hi": "अगला पेय किसी और को चुनने दो।"
+    },
+    {
+      "id": "toc-658",
+      "kind": "challenge",
+      "category": "food",
+      "en": "Describe your favourite food so well everyone gets hungry.",
+      "hi": "अपना पसंदीदा खाना ऐसे बताओ कि सबको भूख लग जाए।"
+    },
+    {
+      "id": "toc-659",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Swap one item of clothing with someone.",
+      "hi": "किसी के साथ एक कपड़ा बदलो।"
+    },
+    {
+      "id": "toc-660",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the most useless skill you are weirdly proud of?",
+      "hi": "कौन सा बेकार सा हुनर है जिस पर तुम्हें अजीब सा गर्व है?"
+    },
+    {
+      "id": "toc-661",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Balance on one leg for thirty seconds with your eyes closed.",
+      "hi": "आँखें बंद करके तीस सेकंड तक एक पैर पर संतुलन बनाओ।"
+    },
+    {
+      "id": "toc-662",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is the worst advice you have ever given someone?",
+      "hi": "तुमने किसी को दी हुई सबसे बुरी सलाह क्या थी?"
+    },
+    {
+      "id": "toc-663",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Speak in a fake accent until your next turn.",
+      "hi": "अगली बारी आने तक किसी नकली लहजे में बात करो।"
+    },
+    {
+      "id": "toc-664",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is something you believed for far too long?",
+      "hi": "ऐसी कौन सी बात है जिस पर तुमने हद से ज़्यादा देर तक यक़ीन किया?"
+    },
+    {
+      "id": "toc-665",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Send a one-word message to the third person in your chat list.",
+      "hi": "अपनी चैट लिस्ट के तीसरे व्यक्ति को एक शब्द का मैसेज भेजो।"
+    },
+    {
+      "id": "toc-666",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "Which popular thing do you genuinely not understand?",
+      "hi": "कौन सी लोकप्रिय चीज़ तुम्हें सच में समझ नहीं आती?"
+    },
+    {
+      "id": "toc-667",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Draw a recognisable elephant in fifteen seconds.",
+      "hi": "पंद्रह सेकंड में पहचानने लायक़ हाथी बनाओ।"
+    },
+    {
+      "id": "toc-668",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the strangest thing you have said out loud alone?",
+      "hi": "अकेले में तुमने ज़ोर से कही हुई सबसे अजीब बात क्या है?"
+    },
+    {
+      "id": "toc-669",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Do ten jumping jacks without laughing.",
+      "hi": "बिना हँसे दस जंपिंग जैक करो।"
+    },
+    {
+      "id": "toc-670",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is a compliment you did not know how to accept?",
+      "hi": "कौन सी तारीफ़ थी जिसे लेना तुम्हें आया ही नहीं?"
+    },
+    {
+      "id": "toc-671",
+      "kind": "challenge",
+      "category": "food",
+      "en": "Eat something without using your hands.",
+      "hi": "बिना हाथ लगाए कुछ खाओ।"
+    },
+    {
+      "id": "toc-672",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is the biggest thing you have lied about to get out of plans?",
+      "hi": "किसी योजना से बचने के लिए तुमने सबसे बड़ा झूठ क्या बोला है?"
+    },
+    {
+      "id": "toc-673",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Narrate what everyone is doing like a sports commentator.",
+      "hi": "खेल कमेंटेटर की तरह बताओ कि यहाँ हर कोई क्या कर रहा है।"
+    },
+    {
+      "id": "toc-674",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "Which rule do you break most often without feeling guilty?",
+      "hi": "कौन सा नियम तुम सबसे ज़्यादा बार बिना अपराधबोध के तोड़ते हो?"
+    },
+    {
+      "id": "toc-675",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Say the alphabet backwards from M.",
+      "hi": "M से उलटा वर्णमाला बोलो।"
+    },
+    {
+      "id": "toc-676",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the pettiest reason you have disliked someone?",
+      "hi": "किसी को नापसंद करने की तुम्हारी सबसे छोटी वजह क्या रही है?"
+    },
+    {
+      "id": "toc-677",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Hold a plank for as long as you can while answering a question.",
+      "hi": "एक सवाल का जवाब देते हुए जितनी देर हो सके प्लैंक पकड़े रहो।"
+    },
+    {
+      "id": "toc-678",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is something you pretend to enjoy?",
+      "hi": "ऐसी कौन सी चीज़ है जिसका तुम मज़ा लेने का नाटक करते हो?"
+    },
+    {
+      "id": "toc-679",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Call someone and ask them a completely ordinary question.",
+      "hi": "किसी को फ़ोन करके बिलकुल आम सा सवाल पूछो।"
+    },
+    {
+      "id": "toc-680",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is the earliest memory you can actually trust?",
+      "hi": "सबसे पुरानी याद कौन सी है जिस पर तुम सच में भरोसा कर सकते हो?"
+    },
+    {
+      "id": "toc-681",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Explain your job to the group as if they are five years old.",
+      "hi": "सबको अपना काम ऐसे समझाओ जैसे वो पाँच साल के हों।"
+    },
+    {
+      "id": "toc-682",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "What do people think is a personality trait of yours but is actually an act?",
+      "hi": "लोग तुम्हारी कौन सी बात को स्वभाव समझते हैं जो असल में दिखावा है?"
+    },
+    {
+      "id": "toc-683",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the worst haircut decision you have made?",
+      "hi": "बाल कटवाने का तुम्हारा सबसे बुरा फ़ैसला क्या था?"
+    },
+    {
+      "id": "toc-684",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Touch your toes and stay there while counting to twenty.",
+      "hi": "पैर की उँगलियाँ छुओ और बीस तक गिनते हुए वहीं रुके रहो।"
+    },
+    {
+      "id": "toc-685",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What is something small that ruins your whole day?",
+      "hi": "कौन सी छोटी बात तुम्हारा पूरा दिन ख़राब कर देती है?"
+    },
+    {
+      "id": "toc-686",
+      "kind": "challenge",
+      "category": "food",
+      "en": "Describe the last thing you ate as if reviewing it professionally.",
+      "hi": "आख़िरी खाई चीज़ के बारे में ऐसे बताओ जैसे पेशेवर समीक्षा कर रहे हो।"
+    },
+    {
+      "id": "toc-687",
+      "kind": "truth",
+      "category": "past",
+      "en": "Which decision would you undo if you could undo exactly one?",
+      "hi": "अगर सिर्फ़ एक फ़ैसला पलट सकते तो कौन सा पलटते?"
+    },
+    {
+      "id": "toc-688",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Laugh convincingly for fifteen seconds without stopping.",
+      "hi": "पंद्रह सेकंड तक बिना रुके भरोसेमंद तरीक़े से हँसो।"
+    },
+    {
+      "id": "toc-689",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "What is the most overrated thing everyone seems to love?",
+      "hi": "सबको पसंद आने वाली सबसे ज़्यादा बढ़ा-चढ़ाकर बताई गई चीज़ कौन सी है?"
+    },
+    {
+      "id": "toc-690",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Whistle a song and make the group guess it.",
+      "hi": "कोई गाना सीटी से बजाओ और सबसे अंदाज़ा लगवाओ।"
+    },
+    {
+      "id": "toc-691",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Walk across the room with a book on your head.",
+      "hi": "सिर पर किताब रखकर कमरा पार करो।"
+    },
+    {
+      "id": "toc-692",
+      "kind": "truth",
+      "category": "personal",
+      "en": "When did you last change your mind about something important?",
+      "hi": "आख़िरी बार तुमने किसी अहम बात पर अपनी राय कब बदली?"
+    },
+    {
+      "id": "toc-693",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Give a genuine compliment to everyone here, one by one.",
+      "hi": "यहाँ मौजूद हर एक की, एक-एक करके, सच्ची तारीफ़ करो।"
+    },
+    {
+      "id": "toc-694",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is something you were sure you would grow out of but did not?",
+      "hi": "ऐसा क्या है जिसके बारे में तुम्हें यक़ीन था कि बड़े होकर छूट जाएगा पर छूटा नहीं?"
+    },
+    {
+      "id": "toc-695",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Answer the next three questions in rhyme.",
+      "hi": "अगले तीन सवालों के जवाब तुकबंदी में दो।"
+    },
+    {
+      "id": "toc-696",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "Which food does everyone praise that you find ordinary?",
+      "hi": "कौन सा खाना सब सराहते हैं जो तुम्हें आम लगता है?"
+    },
+    {
+      "id": "toc-697",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Count backwards from fifty in sevens.",
+      "hi": "पचास से सात-सात घटाते हुए उलटी गिनती करो।"
+    },
+    {
+      "id": "toc-698",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is the silliest thing you have cried about as an adult?",
+      "hi": "बड़े होकर तुम सबसे बेवक़ूफ़ी वाली किस बात पर रोए हो?"
+    },
+    {
+      "id": "toc-699",
+      "kind": "challenge",
+      "category": "physical",
+      "en": "Stand up and sit down five times without using your hands.",
+      "hi": "बिना हाथ लगाए पाँच बार खड़े होकर बैठो।"
+    },
+    {
+      "id": "toc-700",
+      "kind": "truth",
+      "category": "personal",
+      "en": "What do you do that you would be embarrassed for anyone to see?",
+      "hi": "तुम ऐसा क्या करते हो जिसे कोई देख ले तो शर्म आएगी?"
+    },
+    {
+      "id": "toc-701",
+      "kind": "challenge",
+      "category": "food",
+      "en": "Guess what someone else here would order at a restaurant.",
+      "hi": "अंदाज़ा लगाओ कि यहाँ मौजूद कोई और रेस्तराँ में क्या ऑर्डर करेगा।"
+    },
+    {
+      "id": "toc-702",
+      "kind": "truth",
+      "category": "past",
+      "en": "What is the longest you have gone without telling someone something?",
+      "hi": "किसी को कोई बात न बताते हुए तुमने सबसे लंबा वक़्त कितना निकाला है?"
+    },
+    {
+      "id": "toc-703",
+      "kind": "challenge",
+      "category": "silly",
+      "en": "Do your best impression of someone in this room.",
+      "hi": "इस कमरे में मौजूद किसी एक की सबसे अच्छी नक़ल करो।"
+    },
+    {
+      "id": "toc-704",
+      "kind": "truth",
+      "category": "opinion",
+      "en": "Which habit of other people do you find hardest to tolerate?",
+      "hi": "दूसरों की कौन सी आदत तुम्हें सबसे मुश्किल से बर्दाश्त होती है?"
+    },
+    {
+      "id": "toc-705",
+      "kind": "challenge",
+      "category": "skill",
+      "en": "Spell a long word backwards without writing it down.",
+      "hi": "बिना लिखे किसी लंबे शब्द की उलटी वर्तनी बोलो।"
+    },
+    {
+      "id": "toc-706",
+      "kind": "truth",
+      "category": "funny",
+      "en": "What is a rumour about you that turned out to be useful?",
+      "hi": "तुम्हारे बारे में फैली कौन सी अफ़वाह आख़िर में काम आ गई?"
+    },
+    {
+      "id": "toc-707",
+      "kind": "challenge",
+      "category": "social",
+      "en": "Let the person on your left choose your next drink or snack.",
+      "hi": "अपने बाएँ बैठे व्यक्ति को तुम्हारा अगला पेय या नाश्ता चुनने दो।"
+    }
+  ]
+}

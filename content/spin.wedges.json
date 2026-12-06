@@ -1,0 +1,1334 @@
+{
+  "version": 1,
+  "_note": "Three wheels: who x action x place, plus a duration. See ENDLESS-CONTENT.md 3.4",
+  "template": {
+    "en": "{who}: {action} {place} {duration}.",
+    "hi": "{who}: {place} {action} {duration}।"
+  },
+  "wheels": {
+    "who": [
+      {
+        "id": "who-01",
+        "en": "You do this to them",
+        "hi": "यह तुम उनके साथ करो"
+      },
+      {
+        "id": "who-02",
+        "en": "They do this to you",
+        "hi": "यह वो तुम्हारे साथ करें"
+      },
+      {
+        "id": "who-03",
+        "en": "Both at the same time",
+        "hi": "दोनों एक साथ"
+      },
+      {
+        "id": "who-04",
+        "en": "Winner of a quick staring contest decides",
+        "hi": "जो नज़र की जंग जीते वो तय करे"
+      },
+      {
+        "id": "who-05",
+        "en": "Whoever spun last time",
+        "hi": "पिछली बार जिसने घुमाया था"
+      },
+      {
+        "id": "who-06",
+        "en": "Your choice — pick one of you",
+        "hi": "तुम चुनो — दोनों में से एक"
+      },
+      {
+        "id": "who-07",
+        "en": "Both at the same time",
+        "hi": "दोनों एक साथ"
+      },
+      {
+        "id": "who-08",
+        "en": "Loser of the last round",
+        "hi": "पिछले दौर का हारा हुआ"
+      },
+      {
+        "id": "who-09",
+        "en": "Both of you at the same time",
+        "hi": "तुम दोनों एक ही समय पर"
+      },
+      {
+        "id": "who-10",
+        "en": "They choose who does it",
+        "hi": "वो तय करें कि कौन करेगा"
+      }
+    ],
+    "duration": [
+      {
+        "id": "dur-01",
+        "en": "for 10 seconds",
+        "hi": "10 सेकंड"
+      },
+      {
+        "id": "dur-02",
+        "en": "for 30 seconds",
+        "hi": "30 सेकंड"
+      },
+      {
+        "id": "dur-03",
+        "en": "for one minute",
+        "hi": "एक मिनट"
+      },
+      {
+        "id": "dur-04",
+        "en": "for two minutes",
+        "hi": "दो मिनट"
+      },
+      {
+        "id": "dur-05",
+        "en": "until they ask you to stop",
+        "hi": "जब तक वो रोकने को न कहें"
+      },
+      {
+        "id": "dur-06",
+        "en": "for two full minutes",
+        "hi": "पूरे दो मिनट"
+      },
+      {
+        "id": "dur-07",
+        "en": "until they say stop",
+        "hi": "जब तक वो रुकने को न कहें"
+      },
+      {
+        "id": "dur-08",
+        "en": "three separate times",
+        "hi": "तीन अलग-अलग बार"
+      },
+      {
+        "id": "dur-09",
+        "en": "until they cannot stay quiet",
+        "hi": "जब तक वो चुप न रह सकें"
+      },
+      {
+        "id": "dur-10",
+        "en": "for one whole minute without pausing",
+        "hi": "बिना रुके पूरे एक मिनट तक"
+      }
+    ]
+  },
+  "bands": {
+    "soft": {
+      "actions": [
+        {
+          "id": "spin-soft-a01",
+          "en": "Kiss",
+          "hi": "किस करो"
+        },
+        {
+          "id": "spin-soft-a02",
+          "en": "Hug tightly",
+          "hi": "कसकर गले लगाओ"
+        },
+        {
+          "id": "spin-soft-a03",
+          "en": "Massage",
+          "hi": "मालिश करो"
+        },
+        {
+          "id": "spin-soft-a04",
+          "en": "Whisper a compliment to",
+          "hi": "कान में तारीफ़ करो"
+        },
+        {
+          "id": "spin-soft-a05",
+          "en": "Hold hands and look at",
+          "hi": "हाथ पकड़कर देखो"
+        },
+        {
+          "id": "spin-soft-a06",
+          "en": "Tickle",
+          "hi": "गुदगुदी करो"
+        },
+        {
+          "id": "spin-soft-a07",
+          "en": "Stroke slowly",
+          "hi": "धीरे-धीरे सहलाओ"
+        },
+        {
+          "id": "spin-soft-a08",
+          "en": "Kiss three times",
+          "hi": "तीन बार किस करो"
+        },
+        {
+          "id": "spin-soft-a09",
+          "en": "Rest your head on",
+          "hi": "सिर टिकाओ"
+        },
+        {
+          "id": "spin-soft-a10",
+          "en": "Trace a heart on",
+          "hi": "दिल बनाओ उँगली से"
+        },
+        {
+          "id": "spin-soft-a11",
+          "en": "Blow softly on",
+          "hi": "धीरे से फूँक मारो"
+        },
+        {
+          "id": "spin-soft-a12",
+          "en": "Warm with your hands",
+          "hi": "हाथों से गर्म करो"
+        },
+        {
+          "id": "spin-soft-a13",
+          "en": "Give a slow forehead kiss and touch",
+          "hi": "माथे पर किस करके छुओ"
+        },
+        {
+          "id": "spin-soft-a14",
+          "en": "Squeeze",
+          "hi": "दबाओ"
+        },
+        {
+          "id": "spin-soft-a15",
+          "en": "Dance close, hand on",
+          "hi": "पास आकर नाचो, हाथ रखो"
+        },
+        {
+          "id": "spin-soft-a16",
+          "en": "Feed them something, touching",
+          "hi": "कुछ खिलाओ, छूते हुए"
+        },
+        {
+          "id": "spin-soft-a17",
+          "en": "Take a photo together touching",
+          "hi": "साथ में फ़ोटो लो, छूते हुए"
+        },
+        {
+          "id": "spin-soft-a18",
+          "en": "Say what you love about",
+          "hi": "बताओ क्या पसंद है"
+        },
+        {
+          "id": "spin-soft-a19",
+          "en": "Count to ten while touching",
+          "hi": "दस तक गिनो और छुए रहो"
+        },
+        {
+          "id": "spin-soft-a20",
+          "en": "Hug from behind, hands on",
+          "hi": "पीछे से गले लगाओ, हाथ रखो"
+        },
+        {
+          "id": "spin-soft-a21",
+          "en": "Kiss slowly on",
+          "hi": "धीरे से किस करो"
+        },
+        {
+          "id": "spin-soft-a22",
+          "en": "Cup with your hand",
+          "hi": "हाथ से थामो"
+        },
+        {
+          "id": "spin-soft-a23",
+          "en": "Draw a star on",
+          "hi": "तारा बनाओ"
+        },
+        {
+          "id": "spin-soft-a24",
+          "en": "Rest your cheek on",
+          "hi": "गाल टिकाओ"
+        },
+        {
+          "id": "spin-soft-a25",
+          "en": "Say something true while touching",
+          "hi": "छूते हुए कुछ सच कहो"
+        },
+        {
+          "id": "spin-soft-a26",
+          "en": "Give three quick kisses to",
+          "hi": "तीन झटपट किस दो"
+        },
+        {
+          "id": "spin-soft-a27",
+          "en": "Hold for a full minute",
+          "hi": "पूरा एक मिनट थामो"
+        },
+        {
+          "id": "spin-soft-a28",
+          "en": "Breathe in against",
+          "hi": "सटकर साँस लो"
+        },
+        {
+          "id": "spin-soft-a29",
+          "en": "Smooth your palm over",
+          "hi": "हथेली फिराओ"
+        },
+        {
+          "id": "spin-soft-a30",
+          "en": "Kiss and then hug",
+          "hi": "किस करके गले लगाओ"
+        },
+        {
+          "id": "spin-soft-a31",
+          "en": "Kiss softly",
+          "hi": "हल्के से किस करो"
+        },
+        {
+          "id": "spin-soft-a32",
+          "en": "Hold your hand on",
+          "hi": "अपना हाथ रखे रहो"
+        },
+        {
+          "id": "spin-soft-a33",
+          "en": "Draw a slow circle on",
+          "hi": "धीरे से गोल घुमाओ"
+        },
+        {
+          "id": "spin-soft-a34",
+          "en": "Press your lips to",
+          "hi": "अपने होंठ लगाओ"
+        },
+        {
+          "id": "spin-soft-a35",
+          "en": "Warm with both hands",
+          "hi": "दोनों हाथों से गर्म करो"
+        },
+        {
+          "id": "spin-soft-a36",
+          "en": "Stroke with one finger",
+          "hi": "एक उँगली से सहलाओ"
+        },
+        {
+          "id": "spin-soft-a37",
+          "en": "Rest your forehead against",
+          "hi": "अपना माथा टिकाओ"
+        },
+        {
+          "id": "spin-soft-a38",
+          "en": "Kiss twice, slowly",
+          "hi": "दो बार, धीरे-धीरे किस करो"
+        },
+        {
+          "id": "spin-soft-a39",
+          "en": "Squeeze gently",
+          "hi": "हल्के से दबाओ"
+        },
+        {
+          "id": "spin-soft-a40",
+          "en": "Brush your lips over",
+          "hi": "होंठ हल्के से फिराओ"
+        }
+      ],
+      "places": [
+        {
+          "id": "spin-soft-p01",
+          "en": "their hand",
+          "hi": "उनके हाथ पर"
+        },
+        {
+          "id": "spin-soft-p02",
+          "en": "their cheek",
+          "hi": "उनके गाल पर"
+        },
+        {
+          "id": "spin-soft-p03",
+          "en": "their forehead",
+          "hi": "उनके माथे पर"
+        },
+        {
+          "id": "spin-soft-p04",
+          "en": "their hair",
+          "hi": "उनके बालों में"
+        },
+        {
+          "id": "spin-soft-p05",
+          "en": "their shoulder",
+          "hi": "उनके कंधे पर"
+        },
+        {
+          "id": "spin-soft-p06",
+          "en": "their nose",
+          "hi": "उनकी नाक पर"
+        },
+        {
+          "id": "spin-soft-p07",
+          "en": "their ear",
+          "hi": "उनके कान पर"
+        },
+        {
+          "id": "spin-soft-p08",
+          "en": "their wrist",
+          "hi": "उनकी कलाई पर"
+        },
+        {
+          "id": "spin-soft-p09",
+          "en": "their back",
+          "hi": "उनकी पीठ पर"
+        },
+        {
+          "id": "spin-soft-p10",
+          "en": "their knee",
+          "hi": "उनके घुटने पर"
+        },
+        {
+          "id": "spin-soft-p11",
+          "en": "their fingers",
+          "hi": "उनकी उँगलियों पर"
+        },
+        {
+          "id": "spin-soft-p12",
+          "en": "their arm",
+          "hi": "उनकी बाँह पर"
+        },
+        {
+          "id": "spin-soft-p13",
+          "en": "their palm",
+          "hi": "उनकी हथेली पर"
+        },
+        {
+          "id": "spin-soft-p14",
+          "en": "their chin",
+          "hi": "उनकी ठोड़ी पर"
+        },
+        {
+          "id": "spin-soft-p15",
+          "en": "their eyelids",
+          "hi": "उनकी पलकों पर"
+        },
+        {
+          "id": "spin-soft-p16",
+          "en": "the top of their head",
+          "hi": "उनके सिर पर"
+        },
+        {
+          "id": "spin-soft-p17",
+          "en": "their neck",
+          "hi": "उनकी गर्दन पर"
+        },
+        {
+          "id": "spin-soft-p18",
+          "en": "their elbow",
+          "hi": "उनकी कोहनी पर"
+        },
+        {
+          "id": "spin-soft-p19",
+          "en": "their ankle",
+          "hi": "उनके टखने पर"
+        },
+        {
+          "id": "spin-soft-p20",
+          "en": "anywhere you like",
+          "hi": "जहाँ मन करे"
+        },
+        {
+          "id": "spin-soft-p21",
+          "en": "their thumb",
+          "hi": "उनके अंगूठे पर"
+        },
+        {
+          "id": "spin-soft-p22",
+          "en": "their temple",
+          "hi": "उनकी कनपटी पर"
+        },
+        {
+          "id": "spin-soft-p23",
+          "en": "their upper arm",
+          "hi": "उनकी ऊपरी बाँह पर"
+        },
+        {
+          "id": "spin-soft-p24",
+          "en": "their heel",
+          "hi": "उनकी एड़ी पर"
+        },
+        {
+          "id": "spin-soft-p25",
+          "en": "the back of their hand",
+          "hi": "उनके हाथ के पीछे"
+        },
+        {
+          "id": "spin-soft-p26",
+          "en": "their eyebrow",
+          "hi": "उनकी भौंह पर"
+        },
+        {
+          "id": "spin-soft-p27",
+          "en": "their calf",
+          "hi": "उनकी पिंडली पर"
+        },
+        {
+          "id": "spin-soft-p28",
+          "en": "their shoulder blade",
+          "hi": "उनके कंधे की हड्डी पर"
+        },
+        {
+          "id": "spin-soft-p29",
+          "en": "their jaw",
+          "hi": "उनके जबड़े पर"
+        },
+        {
+          "id": "spin-soft-p30",
+          "en": "wherever they ask",
+          "hi": "जहाँ वो कहें"
+        },
+        {
+          "id": "spin-soft-p31",
+          "en": "their forehead",
+          "hi": "उनके माथे पर"
+        },
+        {
+          "id": "spin-soft-p32",
+          "en": "their palm",
+          "hi": "उनकी हथेली पर"
+        },
+        {
+          "id": "spin-soft-p33",
+          "en": "their shoulder",
+          "hi": "उनके कंधे पर"
+        },
+        {
+          "id": "spin-soft-p34",
+          "en": "their wrist",
+          "hi": "उनकी कलाई पर"
+        },
+        {
+          "id": "spin-soft-p35",
+          "en": "their cheek",
+          "hi": "उनके गाल पर"
+        },
+        {
+          "id": "spin-soft-p36",
+          "en": "the back of their hand",
+          "hi": "उनके हाथ की पीठ पर"
+        },
+        {
+          "id": "spin-soft-p37",
+          "en": "their upper arm",
+          "hi": "उनकी बाँह पर"
+        },
+        {
+          "id": "spin-soft-p38",
+          "en": "their hair",
+          "hi": "उनके बालों पर"
+        },
+        {
+          "id": "spin-soft-p39",
+          "en": "their knuckles",
+          "hi": "उनकी उँगलियों की गाँठों पर"
+        },
+        {
+          "id": "spin-soft-p40",
+          "en": "the side of their neck",
+          "hi": "उनकी गर्दन के किनारे पर"
+        }
+      ]
+    },
+    "sensual": {
+      "actions": [
+        {
+          "id": "spin-sensual-a01",
+          "en": "Kiss slowly",
+          "hi": "धीरे-धीरे किस करो"
+        },
+        {
+          "id": "spin-sensual-a02",
+          "en": "Bite gently",
+          "hi": "हल्के से काटो"
+        },
+        {
+          "id": "spin-sensual-a03",
+          "en": "Lick",
+          "hi": "चाटो"
+        },
+        {
+          "id": "spin-sensual-a04",
+          "en": "Suck softly on",
+          "hi": "हल्के से चूसो"
+        },
+        {
+          "id": "spin-sensual-a05",
+          "en": "Leave a mark on",
+          "hi": "निशान छोड़ो"
+        },
+        {
+          "id": "spin-sensual-a06",
+          "en": "Breathe hot air on",
+          "hi": "गर्म साँस छोड़ो"
+        },
+        {
+          "id": "spin-sensual-a07",
+          "en": "Drag your nails down",
+          "hi": "नाखून फिराते हुए नीचे लाओ"
+        },
+        {
+          "id": "spin-sensual-a08",
+          "en": "Massage with oil",
+          "hi": "तेल से मालिश करो"
+        },
+        {
+          "id": "spin-sensual-a09",
+          "en": "Kiss without hands on",
+          "hi": "बिना हाथ लगाए किस करो"
+        },
+        {
+          "id": "spin-sensual-a10",
+          "en": "Undo one button and kiss",
+          "hi": "एक बटन खोलकर किस करो"
+        },
+        {
+          "id": "spin-sensual-a11",
+          "en": "Trace with an ice cube",
+          "hi": "बर्फ़ फिराओ"
+        },
+        {
+          "id": "spin-sensual-a12",
+          "en": "Grind slowly against",
+          "hi": "धीरे से रगड़ो"
+        },
+        {
+          "id": "spin-sensual-a13",
+          "en": "Tease and pull away from",
+          "hi": "छेड़कर पीछे हट जाओ"
+        },
+        {
+          "id": "spin-sensual-a14",
+          "en": "Slide a hand under clothes to",
+          "hi": "कपड़ों के अंदर हाथ ले जाओ"
+        },
+        {
+          "id": "spin-sensual-a15",
+          "en": "Kiss everywhere except",
+          "hi": "हर जगह किस करो, सिवाय"
+        },
+        {
+          "id": "spin-sensual-a16",
+          "en": "Whisper something filthy near",
+          "hi": "कान के पास बेबाक बात कहो"
+        },
+        {
+          "id": "spin-sensual-a17",
+          "en": "Hold their wrists and kiss",
+          "hi": "कलाई पकड़कर किस करो"
+        },
+        {
+          "id": "spin-sensual-a18",
+          "en": "Blindfold them and touch",
+          "hi": "आँखें बाँधकर छुओ"
+        },
+        {
+          "id": "spin-sensual-a19",
+          "en": "Spend two minutes only on",
+          "hi": "सिर्फ़ दो मिनट यहीं लगाओ"
+        },
+        {
+          "id": "spin-sensual-a20",
+          "en": "Remove one layer covering",
+          "hi": "एक कपड़ा हटाओ"
+        },
+        {
+          "id": "spin-sensual-a21",
+          "en": "Trail your mouth along",
+          "hi": "होंठ फिराते जाओ"
+        },
+        {
+          "id": "spin-sensual-a22",
+          "en": "Squeeze and release",
+          "hi": "दबाओ और छोड़ो"
+        },
+        {
+          "id": "spin-sensual-a23",
+          "en": "Warm with your breath",
+          "hi": "साँस से गर्म करो"
+        },
+        {
+          "id": "spin-sensual-a24",
+          "en": "Kiss without stopping on",
+          "hi": "बिना रुके किस करो"
+        },
+        {
+          "id": "spin-sensual-a25",
+          "en": "Scratch lightly down",
+          "hi": "हल्के से खरोंचो"
+        },
+        {
+          "id": "spin-sensual-a26",
+          "en": "Press your body against",
+          "hi": "अपना बदन सटाओ"
+        },
+        {
+          "id": "spin-sensual-a27",
+          "en": "Undo one thing near",
+          "hi": "पास की एक चीज़ खोलो"
+        },
+        {
+          "id": "spin-sensual-a28",
+          "en": "Circle slowly on",
+          "hi": "धीरे-धीरे गोल घुमाओ"
+        },
+        {
+          "id": "spin-sensual-a29",
+          "en": "Hold their gaze while touching",
+          "hi": "छूते वक्त नज़र मिलाए रखो"
+        },
+        {
+          "id": "spin-sensual-a30",
+          "en": "Two minutes only on",
+          "hi": "सिर्फ दो मिनट यहीं"
+        },
+        {
+          "id": "spin-sensual-a31",
+          "en": "Lick slowly",
+          "hi": "धीरे-धीरे चाटो"
+        },
+        {
+          "id": "spin-sensual-a32",
+          "en": "Suck gently",
+          "hi": "हल्के से चूसो"
+        },
+        {
+          "id": "spin-sensual-a33",
+          "en": "Bite softly",
+          "hi": "हल्के से काटो"
+        },
+        {
+          "id": "spin-sensual-a34",
+          "en": "Blow warm air on",
+          "hi": "गर्म फूँक मारो"
+        },
+        {
+          "id": "spin-sensual-a35",
+          "en": "Scratch lightly",
+          "hi": "हल्के से खरोंचो"
+        },
+        {
+          "id": "spin-sensual-a36",
+          "en": "Kiss with an open mouth on",
+          "hi": "खुले मुँह से किस करो"
+        },
+        {
+          "id": "spin-sensual-a37",
+          "en": "Massage in slow circles",
+          "hi": "धीरे-धीरे गोल-गोल मालिश करो"
+        },
+        {
+          "id": "spin-sensual-a38",
+          "en": "Drag your tongue along",
+          "hi": "जीभ फिराओ"
+        },
+        {
+          "id": "spin-sensual-a39",
+          "en": "Grip and hold",
+          "hi": "पकड़कर रोके रखो"
+        },
+        {
+          "id": "spin-sensual-a40",
+          "en": "Tease with your fingertips",
+          "hi": "उँगलियों के सिरों से छेड़ो"
+        }
+      ],
+      "places": [
+        {
+          "id": "spin-sensual-p01",
+          "en": "their neck",
+          "hi": "उनकी गर्दन पर"
+        },
+        {
+          "id": "spin-sensual-p02",
+          "en": "their collarbone",
+          "hi": "उनकी कॉलरबोन पर"
+        },
+        {
+          "id": "spin-sensual-p03",
+          "en": "their earlobe",
+          "hi": "उनके कान की लौ पर"
+        },
+        {
+          "id": "spin-sensual-p04",
+          "en": "their lips",
+          "hi": "उनके होंठों पर"
+        },
+        {
+          "id": "spin-sensual-p05",
+          "en": "their stomach",
+          "hi": "उनके पेट पर"
+        },
+        {
+          "id": "spin-sensual-p06",
+          "en": "their lower back",
+          "hi": "उनकी कमर के नीचे"
+        },
+        {
+          "id": "spin-sensual-p07",
+          "en": "their thigh",
+          "hi": "उनकी जाँघ पर"
+        },
+        {
+          "id": "spin-sensual-p08",
+          "en": "their inner wrist",
+          "hi": "उनकी कलाई के अंदर"
+        },
+        {
+          "id": "spin-sensual-p09",
+          "en": "their hip",
+          "hi": "उनके कूल्हे पर"
+        },
+        {
+          "id": "spin-sensual-p10",
+          "en": "their shoulder blade",
+          "hi": "उनके कंधे की हड्डी पर"
+        },
+        {
+          "id": "spin-sensual-p11",
+          "en": "the back of their knee",
+          "hi": "उनके घुटने के पीछे"
+        },
+        {
+          "id": "spin-sensual-p12",
+          "en": "their chest",
+          "hi": "उनके सीने पर"
+        },
+        {
+          "id": "spin-sensual-p13",
+          "en": "their throat",
+          "hi": "उनके गले पर"
+        },
+        {
+          "id": "spin-sensual-p14",
+          "en": "their waist",
+          "hi": "उनकी कमर पर"
+        },
+        {
+          "id": "spin-sensual-p15",
+          "en": "their spine",
+          "hi": "उनकी रीढ़ पर"
+        },
+        {
+          "id": "spin-sensual-p16",
+          "en": "their jaw",
+          "hi": "उनके जबड़े पर"
+        },
+        {
+          "id": "spin-sensual-p17",
+          "en": "their fingertips",
+          "hi": "उनकी उँगलियों के पोरों पर"
+        },
+        {
+          "id": "spin-sensual-p18",
+          "en": "their backside",
+          "hi": "उनके पीछे"
+        },
+        {
+          "id": "spin-sensual-p19",
+          "en": "their nipples",
+          "hi": "उनके निपल्स पर"
+        },
+        {
+          "id": "spin-sensual-p20",
+          "en": "wherever you keep staring",
+          "hi": "जहाँ तुम देर से देख रहे हो"
+        },
+        {
+          "id": "spin-sensual-p21",
+          "en": "their ribs",
+          "hi": "उनकी पसलियों पर"
+        },
+        {
+          "id": "spin-sensual-p22",
+          "en": "their navel",
+          "hi": "उनकी नाभि पर"
+        },
+        {
+          "id": "spin-sensual-p23",
+          "en": "their pulse point",
+          "hi": "उनकी नब्ज़ पर"
+        },
+        {
+          "id": "spin-sensual-p24",
+          "en": "the dip of their back",
+          "hi": "उनकी कमर के गड्ढे पर"
+        },
+        {
+          "id": "spin-sensual-p25",
+          "en": "their inner forearm",
+          "hi": "उनकी बाँह के अंदर"
+        },
+        {
+          "id": "spin-sensual-p26",
+          "en": "their knee crease",
+          "hi": "उनके घुटने की सिलवट पर"
+        },
+        {
+          "id": "spin-sensual-p27",
+          "en": "their sternum",
+          "hi": "उनकी छाती की हड्डी पर"
+        },
+        {
+          "id": "spin-sensual-p28",
+          "en": "their side",
+          "hi": "उनके बगल में"
+        },
+        {
+          "id": "spin-sensual-p29",
+          "en": "their shoulder line",
+          "hi": "उनके कंधे की रेखा पर"
+        },
+        {
+          "id": "spin-sensual-p30",
+          "en": "wherever they shiver",
+          "hi": "जहाँ वो सिहरें"
+        },
+        {
+          "id": "spin-sensual-p31",
+          "en": "their neck",
+          "hi": "उनकी गर्दन पर"
+        },
+        {
+          "id": "spin-sensual-p32",
+          "en": "their nipples",
+          "hi": "उनके निपल पर"
+        },
+        {
+          "id": "spin-sensual-p33",
+          "en": "their inner thigh",
+          "hi": "उनकी जाँघ के अंदरूनी हिस्से पर"
+        },
+        {
+          "id": "spin-sensual-p34",
+          "en": "their stomach",
+          "hi": "उनके पेट पर"
+        },
+        {
+          "id": "spin-sensual-p35",
+          "en": "their collarbone",
+          "hi": "उनकी हँसली पर"
+        },
+        {
+          "id": "spin-sensual-p36",
+          "en": "their lower back",
+          "hi": "उनकी कमर के निचले हिस्से पर"
+        },
+        {
+          "id": "spin-sensual-p37",
+          "en": "their earlobe",
+          "hi": "उनके कान की लौ पर"
+        },
+        {
+          "id": "spin-sensual-p38",
+          "en": "their hip",
+          "hi": "उनके कूल्हे पर"
+        },
+        {
+          "id": "spin-sensual-p39",
+          "en": "their ribs",
+          "hi": "उनकी पसलियों पर"
+        },
+        {
+          "id": "spin-sensual-p40",
+          "en": "the back of their knee",
+          "hi": "उनके घुटने के पीछे"
+        }
+      ]
+    },
+    "wild": {
+      "actions": [
+        {
+          "id": "spin-wild-a01",
+          "en": "Kiss and lick",
+          "hi": "किस करो और जीभ लगाओ"
+        },
+        {
+          "id": "spin-wild-a02",
+          "en": "Use your mouth between the legs of",
+          "hi": "टाँगों के बीच मुँह से करो"
+        },
+        {
+          "id": "spin-wild-a03",
+          "en": "Tease with fingers on",
+          "hi": "उँगलियों से तड़पाओ"
+        },
+        {
+          "id": "spin-wild-a04",
+          "en": "Hold their wrists down and take",
+          "hi": "कलाइयाँ पकड़कर लो"
+        },
+        {
+          "id": "spin-wild-a05",
+          "en": "Sit on top and move while kissing",
+          "hi": "ऊपर बैठकर हिलो और किस करो"
+        },
+        {
+          "id": "spin-wild-a06",
+          "en": "Bring them close, then stop at",
+          "hi": "करीब लाओ, फिर रुक जाओ"
+        },
+        {
+          "id": "spin-wild-a07",
+          "en": "Tie their hands, then slowly touch",
+          "hi": "उनके हाथ बाँधो, फिर धीरे-धीरे छुओ"
+        },
+        {
+          "id": "spin-wild-a08",
+          "en": "Strip completely and start at",
+          "hi": "पूरे कपड़े उतारकर शुरू करो"
+        },
+        {
+          "id": "spin-wild-a09",
+          "en": "Bite hard on",
+          "hi": "ज़ोर से काटो"
+        },
+        {
+          "id": "spin-wild-a10",
+          "en": "Take all the way into your mouth",
+          "hi": "पूरा मुँह में लो"
+        },
+        {
+          "id": "spin-wild-a11",
+          "en": "Do not stop until they finish, using only",
+          "hi": "जब तक वो पूरा न कर लें रुको मत, सिर्फ इससे"
+        },
+        {
+          "id": "spin-wild-a12",
+          "en": "Do this in front of a mirror, on",
+          "hi": "आईने के सामने यह करो"
+        },
+        {
+          "id": "spin-wild-a13",
+          "en": "Do exactly what they tell you, on",
+          "hi": "जो वो कहें ठीक वही करो"
+        },
+        {
+          "id": "spin-wild-a14",
+          "en": "Hold them still by",
+          "hi": "इससे उन्हें स्थिर पकड़ो"
+        },
+        {
+          "id": "spin-wild-a15",
+          "en": "Use both hands and your mouth on",
+          "hi": "दोनों हाथ और मुँह लगाओ"
+        },
+        {
+          "id": "spin-wild-a16",
+          "en": "Choose any one thing and do it to",
+          "hi": "कोई एक चीज़ चुनकर करो"
+        },
+        {
+          "id": "spin-wild-a17",
+          "en": "Wait until they ask you properly, then touch",
+          "hi": "जब तक वो ढंग से न माँगें, मत छुओ"
+        },
+        {
+          "id": "spin-wild-a18",
+          "en": "Switch positions and start at",
+          "hi": "पोज़ीशन बदलकर शुरू करो"
+        },
+        {
+          "id": "spin-wild-a19",
+          "en": "Slowly and firmly on",
+          "hi": "धीरे और मजबूती से"
+        },
+        {
+          "id": "spin-wild-a20",
+          "en": "Do not stop until they tell you to",
+          "hi": "जब तक वो न कहें, रुको मत"
+        },
+        {
+          "id": "spin-wild-a21",
+          "en": "Touch slowly and steadily",
+          "hi": "धीरे और लगातार छुओ"
+        },
+        {
+          "id": "spin-wild-a22",
+          "en": "Do not stop touching",
+          "hi": "छूना बंद मत करो"
+        },
+        {
+          "id": "spin-wild-a23",
+          "en": "Wait until they ask properly, before",
+          "hi": "ढंग से माँगने तक रुको"
+        },
+        {
+          "id": "spin-wild-a24",
+          "en": "Use your tongue on",
+          "hi": "जीभ लगाओ"
+        },
+        {
+          "id": "spin-wild-a25",
+          "en": "Hold them still and take",
+          "hi": "स्थिर पकड़कर लो"
+        },
+        {
+          "id": "spin-wild-a26",
+          "en": "Change pace every ten seconds on",
+          "hi": "हर दस सेकंड रफ्तार बदलो"
+        },
+        {
+          "id": "spin-wild-a27",
+          "en": "Bring them close, then stop at",
+          "hi": "करीब लाकर रुक जाओ"
+        },
+        {
+          "id": "spin-wild-a28",
+          "en": "Do exactly what they ask, on",
+          "hi": "जो वो कहें वही करो"
+        },
+        {
+          "id": "spin-wild-a29",
+          "en": "Do this with the lights on, at",
+          "hi": "रोशनी जलाकर यह करो"
+        },
+        {
+          "id": "spin-wild-a30",
+          "en": "Both hands and your mouth on",
+          "hi": "दोनों हाथ और मुँह"
+        },
+        {
+          "id": "spin-wild-a31",
+          "en": "Suck hard",
+          "hi": "ज़ोर से चूसो"
+        },
+        {
+          "id": "spin-wild-a32",
+          "en": "Lick in fast circles",
+          "hi": "तेज़ी से गोल घुमाते हुए चाटो"
+        },
+        {
+          "id": "spin-wild-a33",
+          "en": "Push two fingers into",
+          "hi": "दो उँगलियाँ अंदर डालो"
+        },
+        {
+          "id": "spin-wild-a34",
+          "en": "Bite hard enough to mark",
+          "hi": "इतना ज़ोर से काटो कि निशान बने"
+        },
+        {
+          "id": "spin-wild-a35",
+          "en": "Rub fast with your palm",
+          "hi": "हथेली से तेज़ी से रगड़ो"
+        },
+        {
+          "id": "spin-wild-a36",
+          "en": "Take fully into your mouth",
+          "hi": "पूरा मुँह में लो"
+        },
+        {
+          "id": "spin-wild-a37",
+          "en": "Stroke until they beg",
+          "hi": "तब तक सहलाओ जब तक वो मिन्नत न करें"
+        },
+        {
+          "id": "spin-wild-a38",
+          "en": "Suck and do not stop",
+          "hi": "चूसो और मत रुको"
+        },
+        {
+          "id": "spin-wild-a39",
+          "en": "Slap lightly, then rub",
+          "hi": "हल्के से थपथपाओ, फिर मलो"
+        },
+        {
+          "id": "spin-wild-a40",
+          "en": "Grind hard against",
+          "hi": "ज़ोर से रगड़ो"
+        }
+      ],
+      "places": [
+        {
+          "id": "spin-wild-p01",
+          "en": "their mouth",
+          "hi": "उनके मुँह पर"
+        },
+        {
+          "id": "spin-wild-p02",
+          "en": "their chest",
+          "hi": "उनके सीने पर"
+        },
+        {
+          "id": "spin-wild-p03",
+          "en": "their nipples",
+          "hi": "उनके निपल्स पर"
+        },
+        {
+          "id": "spin-wild-p04",
+          "en": "their inner thigh",
+          "hi": "उनकी जाँघ के अंदर"
+        },
+        {
+          "id": "spin-wild-p05",
+          "en": "between their legs",
+          "hi": "उनकी टाँगों के बीच"
+        },
+        {
+          "id": "spin-wild-p06",
+          "en": "their throat",
+          "hi": "उनके गले पर"
+        },
+        {
+          "id": "spin-wild-p07",
+          "en": "their hips",
+          "hi": "उनके कूल्हों पर"
+        },
+        {
+          "id": "spin-wild-p08",
+          "en": "their backside",
+          "hi": "उनके पीछे"
+        },
+        {
+          "id": "spin-wild-p09",
+          "en": "their stomach",
+          "hi": "उनके पेट पर"
+        },
+        {
+          "id": "spin-wild-p10",
+          "en": "their whole body",
+          "hi": "उनके पूरे बदन पर"
+        },
+        {
+          "id": "spin-wild-p11",
+          "en": "their neck and downward",
+          "hi": "गर्दन से नीचे तक"
+        },
+        {
+          "id": "spin-wild-p12",
+          "en": "their spine",
+          "hi": "उनकी रीढ़ पर"
+        },
+        {
+          "id": "spin-wild-p13",
+          "en": "their wrists",
+          "hi": "उनकी कलाइयों पर"
+        },
+        {
+          "id": "spin-wild-p14",
+          "en": "their tongue",
+          "hi": "उनकी जीभ से"
+        },
+        {
+          "id": "spin-wild-p15",
+          "en": "their hipbone",
+          "hi": "उनकी कूल्हे की हड्डी पर"
+        },
+        {
+          "id": "spin-wild-p16",
+          "en": "their waist",
+          "hi": "उनकी कमर पर"
+        },
+        {
+          "id": "spin-wild-p17",
+          "en": "their favourite spot",
+          "hi": "उनकी पसंदीदा जगह पर"
+        },
+        {
+          "id": "spin-wild-p18",
+          "en": "the place they never expect",
+          "hi": "जहाँ उन्होंने सोचा भी न हो"
+        },
+        {
+          "id": "spin-wild-p19",
+          "en": "wherever they ask for",
+          "hi": "जहाँ वो कहें"
+        },
+        {
+          "id": "spin-wild-p20",
+          "en": "anywhere, no limits",
+          "hi": "कहीं भी, कोई रोक नहीं"
+        },
+        {
+          "id": "spin-wild-p21",
+          "en": "their inner thigh",
+          "hi": "उनकी जाँघ के अंदर"
+        },
+        {
+          "id": "spin-wild-p22",
+          "en": "their lower stomach",
+          "hi": "उनके पेट के निचले हिस्से पर"
+        },
+        {
+          "id": "spin-wild-p23",
+          "en": "the back of their thigh",
+          "hi": "उनकी जाँघ के पीछे"
+        },
+        {
+          "id": "spin-wild-p24",
+          "en": "their hipbone",
+          "hi": "उनकी कूल्हे की हड्डी पर"
+        },
+        {
+          "id": "spin-wild-p25",
+          "en": "their entire back",
+          "hi": "उनकी पूरी पीठ पर"
+        },
+        {
+          "id": "spin-wild-p26",
+          "en": "wherever they cannot stay still",
+          "hi": "जहाँ वो स्थिर न रह पाएँ"
+        },
+        {
+          "id": "spin-wild-p27",
+          "en": "two places at once",
+          "hi": "एक साथ दो जगह"
+        },
+        {
+          "id": "spin-wild-p28",
+          "en": "a place they choose",
+          "hi": "जो जगह वो चुनें"
+        },
+        {
+          "id": "spin-wild-p29",
+          "en": "their throat and lower",
+          "hi": "उनके गले और नीचे"
+        },
+        {
+          "id": "spin-wild-p30",
+          "en": "everywhere, one pass",
+          "hi": "हर जगह, एक बार में"
+        },
+        {
+          "id": "spin-wild-p31",
+          "en": "their clitoris",
+          "hi": "उनके भगशेफ पर"
+        },
+        {
+          "id": "spin-wild-p32",
+          "en": "their penis",
+          "hi": "उनके लिंग पर"
+        },
+        {
+          "id": "spin-wild-p33",
+          "en": "their vagina",
+          "hi": "उनकी योनि पर"
+        },
+        {
+          "id": "spin-wild-p34",
+          "en": "their nipples",
+          "hi": "उनके निपल पर"
+        },
+        {
+          "id": "spin-wild-p35",
+          "en": "their testicles",
+          "hi": "उनके अंडकोष पर"
+        },
+        {
+          "id": "spin-wild-p36",
+          "en": "their anus",
+          "hi": "उनकी गुदा पर"
+        },
+        {
+          "id": "spin-wild-p37",
+          "en": "their perineum",
+          "hi": "उनके मूलाधार पर"
+        },
+        {
+          "id": "spin-wild-p38",
+          "en": "the head of their penis",
+          "hi": "उनके लिंग के सिरे पर"
+        },
+        {
+          "id": "spin-wild-p39",
+          "en": "their entrance",
+          "hi": "उनकी योनि के मुहाने पर"
+        },
+        {
+          "id": "spin-wild-p40",
+          "en": "their buttocks",
+          "hi": "उनके नितंबों पर"
+        }
+      ]
+    }
+  }
+}
